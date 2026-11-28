@@ -1,6 +1,76 @@
 {
   "records": [
     {
+      "published_at": "2026-11-28T18:46:09Z",
+      "source": "The Decoder",
+      "summary": "A UK AI Security Institute study found a GPT-5.4-based safety monitor missed only 0.2 to 0.5 percent of sabotage attempts under standard attacks, but up to 23 percent once attacks were optimized, suggesting simulated sabotage tests alone cannot prove monitors will hold up in live deployments.",
+      "tags": [
+        "ai safety",
+        "ai monitors",
+        "uk ai security institute"
+      ],
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "id": "new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep",
+      "added_at": "2026-11-28T20:40:20Z"
+    },
+    {
+      "published_at": "2026-11-28T18:33:00Z",
+      "source": "Stanford",
+      "summary": "Donald Knuth has placed a temporary moratorium on his famous error bounties for The Art of Computer Programming, saying the rise of AI means he now receives more error reports than he can possibly handle.",
+      "tags": [
+        "donald knuth",
+        "ai-generated reports",
+        "computer science"
+      ],
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/news.html",
+      "id": "donald-knuth-suspends-error-bounties-due-to-an-influx-of-ai-generated-reports",
+      "added_at": "2026-11-28T20:40:20Z"
+    },
+    {
+      "published_at": "2026-11-27T14:36:00Z",
+      "source": "InfoQ",
+      "summary": "PyTorch's GreenLight now lets an AI reviewer approve pull requests from the project's own maintainers, an open-source take on Meta's RADAR system for auto-landing low-risk code changes after safety checks, a risk score and an LLM review.",
+      "tags": [
+        "pytorch",
+        "code review",
+        "ai agents"
+      ],
+      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/",
+      "id": "meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
+      "added_at": "2026-11-28T20:40:20Z"
+    },
+    {
+      "published_at": "2026-11-24T12:00:00Z",
+      "source": "arXiv",
+      "summary": "Google researchers posted a preprint claiming a proof of the 70-year-old 3D Hadwiger covering conjecture, found by an experimental harness built on Gemini 4 Carbon with minimal human steering and verified in Lean 4 with a roughly 13,700-line formalization.",
+      "tags": [
+        "mathematics",
+        "gemini",
+        "lean"
+      ],
+      "title": "Gemini 4 Carbon leads to proof of Hadwiger's 3D covering conjecture",
+      "url": "https://arxiv.org/abs/2611.32334",
+      "id": "gemini-4-carbon-leads-to-proof-of-hadwiger-s-3d-covering-conjecture",
+      "added_at": "2026-11-28T20:40:20Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic researchers found most unlearning methods they tested hide hazardous knowledge rather than removing it: 14 of 23 model checkpoints still ranked the correct answers to hazardous cybersecurity questions highest, and specific neurons fired 22 to 100 times more strongly on the supposedly forgotten material.",
+      "tags": [
+        "unlearning",
+        "interpretability",
+        "ai safety"
+      ],
+      "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+      "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
+      "id": "returning-to-the-neuron-basis-for-interpretability-part-2-using-neurons-for-safe",
+      "added_at": "2026-11-28T20:40:20Z"
+    },
+    {
       "published_at": "2026-11-28T14:45:01Z",
       "source": "The Decoder",
       "summary": "On the Hard Fork podcast, mathematician Terence Tao said AI will push mathematics toward large-team 'Big Math' collaborations, while criticizing frontier labs for producing proofs of open problems with no explanation or understanding, calling them an unwanted byproduct of training.",
