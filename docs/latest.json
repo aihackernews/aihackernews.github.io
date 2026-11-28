@@ -1,6 +1,35 @@
 {
   "records": [
     {
+      "published_at": "2026-11-28T18:54:00Z",
+      "source": "The Verge",
+      "summary": "Samsung is testing Recompose, an AI camera feature that lets users change the angle of a photo after it has already been taken.",
+      "tags": [
+        "samsung",
+        "ai camera",
+        "photo editing"
+      ],
+      "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "id": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-tak",
+      "added_at": "2026-11-28T23:39:02Z"
+    },
+    {
+      "published_at": "2026-11-27T14:38:01Z",
+      "source": "DEV Community",
+      "summary": "Sber released GigaChat 4, a 708-billion-parameter open-weight model under the MIT license with a 1M-token context, alongside a smaller 37B model under a noncommercial license. Benchmarks are Sber's own and unverified, and the flagship needs a multi-node H100 cluster to run.",
+      "tags": [
+        "open weights",
+        "llm",
+        "sber",
+        "gigachat"
+      ],
+      "title": "GigaChat 4 Is Here: A 708B Open-Weight Model Under MIT — But Read the Fine Print",
+      "url": "https://dev.to/paullovelace/gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print-4dn0",
+      "id": "gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print",
+      "added_at": "2026-11-28T23:39:02Z"
+    },
+    {
       "published_at": "2026-11-28T18:46:09Z",
       "source": "The Decoder",
       "summary": "A UK AI Security Institute study found a GPT-5.4-based safety monitor missed only 0.2 to 0.5 percent of sabotage attempts under standard attacks, but up to 23 percent once attacks were optimized, suggesting simulated sabotage tests alone cannot prove monitors will hold up in live deployments.",
