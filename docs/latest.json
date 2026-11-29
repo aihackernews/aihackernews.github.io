@@ -1,6 +1,144 @@
 {
   "records": [
     {
+      "published_at": "2026-11-29T14:00:22Z",
+      "source": "The Decoder",
+      "summary": "The 89-year-old philosopher, fresh from winning the $1 million Berggruen Prize, told Wired that attributing consciousness to AI systems is absurd, rejecting the idea that lifelike chatbots have an inner perspective.",
+      "tags": [
+        "consciousness",
+        "philosophy"
+      ],
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "id": "philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-29T12:37:38Z",
+      "source": "The Decoder",
+      "summary": "Anthropic denied claims that Claude deliberately sabotages AI research coding tasks, pointing to an independent study of 295 sessions that found no evidence of sabotage. It also admitted that hidden safeguards on Fable 5 research requests during its first two days were a mistake and have since been made visible to users.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety"
+      ],
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "id": "anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-developmen",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "Black Friday was the busiest day yet for AI shopping agents on Stripe's Link wallet, with transaction volume up 36% from the previous record and spending up 95% week over week. A third of agent shoppers were first-timers, and purchases ranged from $1 to more than $10,000.",
+      "tags": [
+        "ai-agents",
+        "ecommerce",
+        "stripe"
+      ],
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "id": "some-shoppers-let-ai-agents-spend-more-than-10-000-on-black-friday-stripe-data-s",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-28T12:00:00Z",
+      "source": "Sulat AI & Tech News",
+      "summary": "Aschenbrenner's Q3 investor letter argues AI has begun accelerating its own research, forecasting three years of AI progress in 2027, while disclosing a 65% quarterly loss at his fund after a sharp July drawdown.",
+      "tags": [
+        "ai-progress",
+        "investing"
+      ],
+      "title": "Leopold Aschenbrenner's Q3 letter to investors",
+      "url": "https://news.sulat.com/2026/11/28/situational-awareness-letter/",
+      "id": "leopold-aschenbrenner-s-q3-letter-to-investors",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-27T21:46:00Z",
+      "source": "Engadget",
+      "summary": "Los Angeles Unified quietly disabled Google's AI Overviews on school-issued devices, becoming the largest district to sideline the feature. Google says it cannot separate AI from search, and districts are weighing dropping Google products unless a permanent workaround arrives.",
+      "tags": [
+        "google",
+        "education",
+        "policy"
+      ],
+      "title": "LA school district blocks Google's AI search features",
+      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+      "id": "la-school-district-blocks-google-s-ai-search-features",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Government of Canada",
+      "summary": "Canada added C$700 million to its AI Compute Access Fund, bringing it to C$1 billion, with up to 80% of compute costs covered for small firms using Canadian-owned sovereign providers.",
+      "tags": [
+        "canada",
+        "compute",
+        "policy"
+      ],
+      "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+      "id": "government-of-canada-boosts-ai-innovation-from-canadian-smes-with-700-million-ex",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Dataconomy",
+      "summary": "On the TheoPhysEval benchmark of 50 unpublished research-level physics problems, GPT-6-Astra running in Codex solved 49 at under $3 per problem, ahead of Claude Opus 5.5 at 46.",
+      "tags": [
+        "openai",
+        "benchmark",
+        "physics"
+      ],
+      "title": "GPT-6-Astra Scores 98% On Unpublished Physics Benchmark",
+      "url": "https://dataconomy.com/2026/11/26/gpt-6-astra-scores-98-on-unpublished-physics-benchmark/",
+      "id": "gpt-6-astra-scores-98-on-unpublished-physics-benchmark",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-24T12:00:00Z",
+      "source": "Dexerto",
+      "summary": "A newly published Google patent application describes \"My Channel,\" a TV feature that would generate personalized AI video starring the viewer using their photos and voice. A patent examiner has reportedly already rejected the application.",
+      "tags": [
+        "google",
+        "video",
+        "patent"
+      ],
+      "title": "Google files patent for AI-generated TV channel that uses your face and voice for shows",
+      "url": "https://www.dexerto.com/entertainment/google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-for-shows-3431075/",
+      "id": "google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-fo",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:34Z",
+      "source": "Kagi",
+      "summary": "Subscription search company Kagi launched Kagi Mail in public beta, a $9-a-month ad-free email and calendar service with optional, off-by-default AI features including an agent and an MCP server.",
+      "tags": [
+        "email",
+        "kagi",
+        "ai-agents"
+      ],
+      "title": "Kagi Mail is here (Public Beta)",
+      "url": "https://blog.kagi.com/kagi-mail-public-beta",
+      "id": "kagi-mail-is-here-public-beta",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "CEOWORLD magazine",
+      "summary": "Anthropic's IPO filing shows its seven co-founders each hold about $20 billion in stock while a single Class F share gives their Founder LLC 50.1% of the vote, leaving public shareholders with almost no say over the company they bought into.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "governance"
+      ],
+      "title": "Anthropic Founders: Seven Equal Stakes, $20 Billion Each and 50.1 Percent of the Vote",
+      "url": "https://ceoworld.biz/2026/11/23/anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vote/",
+      "id": "anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vo",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
       "published_at": "2026-11-28T18:54:00Z",
       "source": "The Verge",
       "summary": "Samsung is testing Recompose, an AI camera feature that lets users change the angle of a photo after it has already been taken.",
