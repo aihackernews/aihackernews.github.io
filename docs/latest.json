@@ -1,6 +1,105 @@
 {
   "records": [
     {
+      "published_at": "2026-11-29T15:36:00Z",
+      "source": "TechCrunch",
+      "summary": "Indian vibe-coding startup Rocket (formerly DhiWise) will shut down on December 31 after investors cancelled a planned funding round following its CEO's serious medical event; users must export their code and data before then.",
+      "tags": [
+        "startups",
+        "vibe-coding",
+        "shutdown"
+      ],
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-29T10:14:12Z",
+      "source": "The Decoder",
+      "summary": "Historian Mark Humphries fed an anonymous 1808 sketchbook to GPT-6.2 Astra, which identified its artist in 22 minutes and surfaced a previously unknown travel diary; Anthropic's Claude Fable 5.2 independently reached the same answer.",
+      "tags": [
+        "gpt-6",
+        "research",
+        "history"
+      ],
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "id": "ai-s-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-h",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-29T09:35:23Z",
+      "source": "The Decoder",
+      "summary": "Two amateur astronomers used OpenAI's Codex and GPT-6.2 Astra to mine old Kepler and TESS telescope data for exoplanet transits, surfacing two candidates that a SETI Institute astronomer independently confirmed as worth follow-up observation.",
+      "tags": [
+        "codex",
+        "exoplanets",
+        "science"
+      ],
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "id": "amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-27T18:30:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Liquid AI released d1.3-ultra, a decision model that ties Bison 31B at the top of Artificial Analysis' Decision Index with a 76.4 score, adding ranked outputs and extraction of numbers and dates from images and audio.",
+      "tags": [
+        "liquid-ai",
+        "decision-models",
+        "benchmarks"
+      ],
+      "title": "Liquid AI's d1.3-ultra ties Bison 31B for top decision index score at a lower cost",
+      "url": "https://cryptobriefing.com/liquid-ai-d1-3-ultra-ties-bison-31b/",
+      "id": "liquid-ai-s-d1-3-ultra-ties-bison-31b-for-top-decision-index-score-at-a-lower-co",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-27T12:00:00Z",
+      "source": "Business Wire",
+      "summary": "Ant Group's embodied-AI unit Robbyant open-sourced LingBot-Map 2.0, a streaming 3D reconstruction model, and LingBot-Navi, a navigation model with reusable spatial memory, along with code, weights, and a dataset of 511 real-world scenes.",
+      "tags": [
+        "robotics",
+        "open-source",
+        "spatial-memory"
+      ],
+      "title": "Robbyant Open-Sources LingBot-Map 2.0 and LingBot-Navi, Enabling Long-Term Spatial Memory and Autonomous Navigation for Robots",
+      "url": "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots",
+      "id": "robbyant-open-sources-lingbot-map-2-0-and-lingbot-navi-enabling-long-term-spatia",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-27T09:56:36Z",
+      "source": "BleepingComputer",
+      "summary": "SAP confirmed a security incident after Der Spiegel reported attackers stole employee tokens and copied and modified source code in its GitHub environment, possibly with AI assistance; SAP says it has found no evidence of unauthorized access to customer business data.",
+      "tags": [
+        "security",
+        "sap",
+        "ai-assisted-attacks"
+      ],
+      "title": "SAP confirms security incident after suspicious GitHub activity",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "id": "sap-confirms-security-incident-after-suspicious-github-activity",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
+      "published_at": "2026-11-25T18:58:00Z",
+      "source": "arXiv",
+      "summary": "Stanford physicist Venkatesa Chandrasekaran posted a preprint proposing a new quantization of vacuum general relativity, developed over months of work with OpenAI's GPT-6 Astra using about 400 million tokens; the unreviewed paper is already drawing counterarguments from other physicists.",
+      "tags": [
+        "gpt-6",
+        "physics",
+        "preprint",
+        "research"
+      ],
+      "title": "An algebraic quantization of gravity from the null cone",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "id": "an-algebraic-quantization-of-gravity-from-the-null-cone",
+      "added_at": "2026-11-29T20:39:35Z"
+    },
+    {
       "published_at": "2026-11-29T14:00:22Z",
       "source": "The Decoder",
       "summary": "The 89-year-old philosopher, fresh from winning the $1 million Berggruen Prize, told Wired that attributing consciousness to AI systems is absurd, rejecting the idea that lifelike chatbots have an inner perspective.",
