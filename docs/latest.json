@@ -1,6 +1,103 @@
 {
   "records": [
     {
+      "published_at": "2026-11-29T21:37:00Z",
+      "source": "The Verge",
+      "summary": "Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, as scrutiny grows over how the company's most powerful AI chips ended up in Chinese data centers.",
+      "tags": [
+        "nvidia",
+        "congress",
+        "export-controls"
+      ],
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "id": "jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-28T17:46:00Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI has countersued Apple, accusing it of unlawfully pressuring vendors not to work with OpenAI and using employment restraints to limit its hiring, after Apple sued OpenAI this summer alleging trade-secret theft.",
+      "tags": [
+        "openai",
+        "apple",
+        "lawsuit"
+      ],
+      "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "id": "openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-26T20:03:54Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia has told manufacturing partners including Dell and Supermicro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it assesses whether regional partners are meeting US export requirements, after Chinese firms were found tapping its chips remotely from data centers there.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "id": "nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-26T05:49:44Z",
+      "source": "GitHub",
+      "summary": "Users report that Google's Antigravity CLI charged about four times the Gemini quota per token when using a custom agent instead of the default one, though a follow-up test on an Enterprise Plus project could not reproduce the gap.",
+      "tags": [
+        "google",
+        "antigravity",
+        "pricing"
+      ],
+      "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-25T16:47:14Z",
+      "source": "Ars Technica",
+      "summary": "An Ars Live panel on AI data centers concluded that military attacks on the facilities are unlikely to stop, as data centers have become strategic assets in geopolitical competition.",
+      "tags": [
+        "data-centers",
+        "security"
+      ],
+      "title": "Ars Live recap: Don't expect military attacks on data centers to stop",
+      "url": "https://arstechnica.com/ai/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+      "id": "ars-live-recap-don-t-expect-military-attacks-on-data-centers-to-stop",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-25T08:57:04Z",
+      "source": "TorrentFreak",
+      "summary": "Authors suing Nvidia have amended their complaint to allege the company seeded pirated books via BitTorrent after downloading them from shadow libraries, and shared them with partners including Adobe through a PDF-extraction project.",
+      "tags": [
+        "nvidia",
+        "copyright",
+        "training-data"
+      ],
+      "title": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "id": "nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-24T12:00:00Z",
+      "source": "VentureBeat",
+      "summary": "Chinese lab Z.ai has released GLM-5.4, a flagship model built on a 'Loop Transformer' architecture that runs 28 layers twice to gain depth without adding parameters, claiming performance comparable to models two to four times its size.",
+      "tags": [
+        "z.ai",
+        "glm",
+        "models"
+      ],
+      "title": "Z.ai's GLM-5.4 aims to match models up to four times its size by running 28 layers twice",
+      "url": "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice",
+      "id": "z-ai-s-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-laye",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
       "published_at": "2026-11-29T15:36:00Z",
       "source": "TechCrunch",
       "summary": "Indian vibe-coding startup Rocket (formerly DhiWise) will shut down on December 31 after investors cancelled a planned funding round following its CEO's serious medical event; users must export their code and data before then.",
