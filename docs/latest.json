@@ -1,6 +1,100 @@
 {
   "records": [
     {
+      "published_at": "2026-11-30T22:00:00Z",
+      "source": "CIRG",
+      "summary": "An independent panel of 21 cryptographers assessed Anthropic's lattice-cryptography findings and concluded the new quantum attack on NIST post-quantum standards is 'galactic' in scale, far beyond practical reach, while urging continued migration to post-quantum encryption.",
+      "tags": [
+        "anthropic",
+        "cryptography",
+        "post-quantum",
+        "security",
+        "research"
+      ],
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-cryptography",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
+      "published_at": "2026-11-30T20:30:00Z",
+      "source": "CrowdGPT",
+      "summary": "CrowdGPT is a community project training a shared 1B-parameter open model on volunteers' consumer GPUs, with contributors running a single-file client that trains locally and uploads only weight updates.",
+      "tags": [
+        "crowdgpt",
+        "distributed-training",
+        "open-source",
+        "community"
+      ],
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "id": "crowdgpt-a-collaboratively-trained-ai",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
+      "published_at": "2026-11-30T18:00:00Z",
+      "source": "Grok",
+      "summary": "SpaceX has folded Cursor into its Grok brand as Grok Build: the Cursor desktop app becomes the Grok Build desktop app, with a rewritten, faster Agents Window now in open beta and the @Cursor tag switching to @Build on December 7.",
+      "tags": [
+        "cursor",
+        "grok",
+        "coding",
+        "xai",
+        "spacex"
+      ],
+      "title": "Cursor is now Grok Build",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "id": "cursor-is-now-grok-build",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
+      "published_at": "2026-11-30T15:45:19Z",
+      "source": "TechCrunch",
+      "summary": "Gigabyte said AI servers with Nvidia Blackwell chips that Bloomberg found at a Shanghai data center were originally shipped to a buyer in Malaysia in late 2025 under valid export permits, and that it does not know how the equipment reached China.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "export-controls",
+        "gigabyte"
+      ],
+      "title": "Taiwan's Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "id": "taiwan-s-gigabyte-says-nvidia-servers-reportedly-in-china-were-shipped-to-malays",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
+      "published_at": "2026-11-30T14:55:00Z",
+      "source": "InfoQ",
+      "summary": "DoorDash built a Decoupled Search Grounding gateway that separates web retrieval from LLM reasoning, cutting search-provider costs by over 98% while matching native search accuracy on its query-understanding workload.",
+      "tags": [
+        "doordash",
+        "llm",
+        "search",
+        "costs",
+        "engineering"
+      ],
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+      "id": "doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-from-reasoning",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:18Z",
+      "source": "Mistral",
+      "summary": "Mistral released Clipstral, a 1.2B-parameter open-weight embedding model that puts images, video clips, and multilingual text into one shared search space, with weights and code on Hugging Face under Apache 2.0.",
+      "tags": [
+        "mistral",
+        "embeddings",
+        "multimodal",
+        "open-weights",
+        "search"
+      ],
+      "title": "Mistral Multimodal Embed, aka Clipstral",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "id": "mistral-multimodal-embed-aka-clipstral",
+      "added_at": "2026-11-30T23:36:40Z"
+    },
+    {
       "published_at": "2026-11-30T18:00:00Z",
       "source": "Netflix",
       "summary": "Netflix detailed GlowNet, a video model that rebuilds compressed 8-bit SDR footage into 16-bit, 4K, scene-referred HDR, cleaning up compression artifacts and expanding dynamic range and color gamut in a single workflow for production use.",
