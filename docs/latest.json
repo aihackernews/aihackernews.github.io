@@ -1,6 +1,119 @@
 {
   "records": [
     {
+      "published_at": "2026-11-30T00:30:00Z",
+      "source": "Joshua Wolk",
+      "summary": "Using Claude, the author found a roughly 590 km object, about the 50th largest known in the solar system, in Rubin Observatory data, confirmed it in 13 archival telescope images, and filed it with the Minor Planet Center after Rubin astronomers verified it.",
+      "tags": [
+        "science",
+        "claude",
+        "astronomy"
+      ],
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "id": "claude-and-i-found-a-dwarf-planet-candidate",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T21:30:00Z",
+      "source": "TechCrunch",
+      "summary": "A New York Times profile describes a man who secretly recorded dates with the Granola transcription app and asked Claude for post-date intelligence reports. He was later banned from Hinge.",
+      "tags": [
+        "privacy",
+        "ai-apps",
+        "claude"
+      ],
+      "title": "Whatever you do with AI, don't use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "id": "whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T19:04:31Z",
+      "source": "The Decoder",
+      "summary": "Twenty-one cryptographers formed the Cryptography Incident Review Group to advise on disclosing cryptanalysis breakthroughs, amid unverified online claims that AI labs are near a theoretical breakthrough in encryption. Anthropic's Steve Weis stressed the group is independent of Anthropic.",
+      "tags": [
+        "cryptography",
+        "ai-safety",
+        "anthropic"
+      ],
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "id": "an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-lab",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T15:45:46Z",
+      "source": "Ai Lately",
+      "summary": "Four DOJ cases filed since November 2025 describe shell companies buying banned Nvidia chips with forged paperwork and rerouting them through Southeast Asia, totaling about $974M in diverted hardware, with 11 people charged.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "policy"
+      ],
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "id": "four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Samsung showed its first humanoid robot prototype to its board last week and plans a public debut at CES in January. The demo focused on full-body control and hand manipulation for factory work, with household robots as a longer-term goal.",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "samsung"
+      ],
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "id": "samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "PYMNTS",
+      "summary": "DeepMind chief Koray Kavukcuoglu told the Financial Times that recursive self-improvement helped drive Gemini's recent capability leap and faster release cadence, with four Gemini 4 models shipped in recent months, while stressing Google will not give up human oversight.",
+      "tags": [
+        "google",
+        "deepmind",
+        "gemini",
+        "research"
+      ],
+      "title": "Google Says Self-Improvement Driving AI Advances",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
+      "id": "google-says-self-improvement-driving-ai-advances",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-25T19:00:00Z",
+      "source": "Engadget",
+      "summary": "The FDA cleared Neuralink to launch LINK, the first pivotal US trial of an implantable brain-computer interface, testing whether people with severe paralysis from ALS can control digital devices by thought. Enrollment is now open.",
+      "tags": [
+        "neuralink",
+        "bci",
+        "health"
+      ],
+      "title": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
+      "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+      "id": "neuralink-receives-fda-approval-for-pivotal-brain-implant-trial-in-als-patients",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "China Telecom",
+      "summary": "China Telecom released open weights for Xing4.1-Preview, a 285B-parameter mixture-of-experts model with a 1M-token context, trained end to end on 8,192 Huawei Ascend 910C chips with no Nvidia hardware, under the Apache 2.0 license.",
+      "tags": [
+        "open-weights",
+        "models",
+        "china"
+      ],
+      "title": "China Telecom open-sources Xing4.1-Preview, a 285B model trained entirely on Huawei Ascend chips",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "id": "china-telecom-open-sources-xing4-1-preview-a-285b-model-trained-entirely-on-huaw",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
       "published_at": "2026-11-29T21:37:00Z",
       "source": "The Verge",
       "summary": "Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, as scrutiny grows over how the company's most powerful AI chips ended up in Chinese data centers.",
