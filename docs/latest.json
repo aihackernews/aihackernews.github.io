@@ -1,6 +1,230 @@
 {
   "records": [
     {
+      "published_at": "2026-11-30T18:00:00Z",
+      "source": "Netflix",
+      "summary": "Netflix detailed GlowNet, a video model that rebuilds compressed 8-bit SDR footage into 16-bit, 4K, scene-referred HDR, cleaning up compression artifacts and expanding dynamic range and color gamut in a single workflow for production use.",
+      "tags": [
+        "netflix",
+        "video",
+        "hdr",
+        "models"
+      ],
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "id": "how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T17:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Google's Gemini 4 Argon paired with Molecule.one's Maria platform and autonomous lab devised and ran experiments that achieved a sought-after skeletal edit in organic chemistry, removing a single nitrogen atom, in a month-long project that hints at AI-led scientific discovery.",
+      "tags": [
+        "google",
+        "gemini",
+        "science",
+        "chemistry",
+        "drug-discovery"
+      ],
+      "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "id": "new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T16:44:41Z",
+      "source": "TechCrunch",
+      "summary": "Google will decouple users' search history from AI training consent, so people can keep recording search history without being forced to let Google train its models on it, reversing an all-or-nothing policy that drew criticism from privacy advocates.",
+      "tags": [
+        "google",
+        "privacy",
+        "ai-training",
+        "policy"
+      ],
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "id": "google-backtracks-on-controversial-ai-training-policy",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T16:15:00Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia created chief compliance and chief security officer roles and will require non-U.S. neocloud customers to run its Fleet Intelligence monitoring software, making GPU activity verifiable to regulators, days before Jensen Huang testifies before Congress on China chip sales.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "chips",
+        "compliance"
+      ],
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "id": "nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T16:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic made Claude Mythos 5.2, its cybersecurity model, available to verified U.S. public sector teams through Amazon Bedrock in AWS GovCloud, the first region where it can run on ITAR workloads, after a limited program surfaced at least 129,000 verified vulnerabilities.",
+      "tags": [
+        "anthropic",
+        "cybersecurity",
+        "government",
+        "claude"
+      ],
+      "title": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "id": "verified-u-s-public-sector-cyber-defenders-can-now-find-and-fix-hidden-vulnerabi",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T15:05:53Z",
+      "source": "TechCrunch",
+      "summary": "Apple struck partnerships with the AP, BBC, CNN, The Guardian, The Washington Post, Conde Nast and other publishers to integrate their reporting into Siri AI's answers with source links, taking a licensing approach where rivals face lawsuits over training data.",
+      "tags": [
+        "apple",
+        "siri",
+        "publishers",
+        "licensing"
+      ],
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "id": "apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T14:23:06Z",
+      "source": "TechCrunch",
+      "summary": "Israeli startup Caelus Space raised $3 million in pre-seed funding for AI models that read satellite imagery to detect millimeter-scale ground movement and predict structural failures in buildings, bridges and roads for insurers and infrastructure operators.",
+      "tags": [
+        "startups",
+        "funding",
+        "satellite",
+        "infrastructure"
+      ],
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T13:47:50Z",
+      "source": "TechCrunch",
+      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native productivity apps inside its AWS Quick workspace where AI agents can update files, leave comments and make tracked changes with their own cursor, entering preview in December and January.",
+      "tags": [
+        "amazon",
+        "aws",
+        "productivity",
+        "agents"
+      ],
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T13:00:00Z",
+      "source": "Preprints.org",
+      "summary": "A researcher had Gemini 4 Neon write a compiler that builds 97% of a language model's weights from corpus statistics with no gradient steps, then trained a small 103M-parameter network on top, reaching lower perplexity than a parameter-matched baseline and allowing facts to be added later without retraining.",
+      "tags": [
+        "research",
+        "gemini",
+        "weights",
+        "language-models"
+      ],
+      "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+      "url": "https://weights-as-code.pages.dev/",
+      "id": "a-language-model-architecture-whose-initial-weights-an-llm-can-write-as-code",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI argues AI should maximize human empowerment and proposes shared safety standards for superintelligence, including evolving limits on how capable it becomes relative to people and capability thresholds that require demonstrated safeguards before progress continues.",
+      "tags": [
+        "openai",
+        "policy",
+        "superintelligence",
+        "ai-safety"
+      ],
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "id": "people-must-remain-in-control-of-the-future",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Dario Amodei",
+      "summary": "Anthropic CEO Dario Amodei outlines five principles for frontier AI legislation, including risk assessments, testing, embedded evaluators, and a waiting period to prevent full recursive self-improvement, and says Anthropic delayed pretraining of its next model by at least six weeks to improve weight security and alignment.",
+      "tags": [
+        "anthropic",
+        "policy",
+        "ai-safety",
+        "regulation"
+      ],
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "id": "we-must-pace-the-frontier-part-2",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "TechSpot",
+      "summary": "Amazon plans to begin shipping Trainium AI chips to outside customers' own data centers in late 2027, initially as ready-to-use systems, putting its custom silicon in direct competition with Nvidia, AMD and Google after a decade of keeping it inside AWS.",
+      "tags": [
+        "amazon",
+        "chips",
+        "infrastructure",
+        "trainium"
+      ],
+      "title": "Amazon will sell its Trainium AI chips directly to customers starting in late 2027",
+      "url": "https://www.techspot.com/news/114753-amazon-sell-trainium-ai-chips-directly-customers-starting.html",
+      "id": "amazon-will-sell-its-trainium-ai-chips-directly-to-customers-starting-in-late-20",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T00:30:00Z",
+      "source": "StartupHub",
+      "summary": "Sakana AI established Sakana Defense K.K. on November 27, a subsidiary for defense and intelligence work led by co-founder Ren Ito, formalizing its existing engagements with Japan's Ministry of Defense as it also begins training a sovereign Japanese model family.",
+      "tags": [
+        "sakana",
+        "japan",
+        "defense"
+      ],
+      "title": "Sakana AI Spins Out a Defense Unit for Japan",
+      "url": "https://www.startuphub.ai/ai-news/startup-news/2026/sakana-ai-spins-out-a-defense-unit-for-japan",
+      "id": "sakana-ai-spins-out-a-defense-unit-for-japan",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-29T16:05:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Hugging Face data shows Alibaba's Qwen models logged more than 3 billion downloads in six months against about 227 million for Meta's Llama, making Qwen the most-downloaded open-weight model family as developers shift to Chinese open weights.",
+      "tags": [
+        "alibaba",
+        "qwen",
+        "open-models",
+        "llama"
+      ],
+      "title": "Alibaba's Qwen overtakes Meta's Llama as developers' go-to open AI model",
+      "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+      "id": "alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-to-open-ai-model",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-29T05:49:00Z",
+      "source": "Asia Daily",
+      "summary": "An APK teardown of ChatGPT for Android found code for calls, SMS, media controls and on-screen context, suggesting OpenAI is building ChatGPT into a system-level assistant on Android to rival Gemini, though none of the features are confirmed to ship.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "android"
+      ],
+      "title": "ChatGPT Gains Android Control to Challenge Google Gemini",
+      "url": "https://asiadaily.org/news/21404/",
+      "id": "chatgpt-gains-android-control-to-challenge-google-gemini",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
       "published_at": "2026-11-30T00:30:00Z",
       "source": "Joshua Wolk",
       "summary": "Using Claude, the author found a roughly 590 km object, about the 50th largest known in the solar system, in Rubin Observatory data, confirmed it in 13 archival telescope images, and filed it with the Minor Planet Center after Rubin astronomers verified it.",
