@@ -1,6 +1,107 @@
 {
   "records": [
     {
+      "published_at": "2026-11-30T21:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Hours after Anthropic's CEO proposed legislation to slow frontier AI development, OpenAI's Sam Altman and Greg Brockman published their own call for evolving limits on superintelligence, but with far fewer details and no enforcement mechanism.",
+      "tags": [
+        "openai",
+        "anthropic",
+        "policy",
+        "safety"
+      ],
+      "title": "OpenAI echoes Anthropic's call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "id": "openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T16:17:39Z",
+      "source": "Allen AI",
+      "summary": "Ai2 released Olmicro, five fully open base models from 275M to 2.7B parameters with a hybrid recurrent-attention architecture, along with training data, code, and 1,707 intermediate checkpoints for studying how models learn.",
+      "tags": [
+        "allen-ai",
+        "open-models",
+        "research"
+      ],
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "id": "introducing-olmicro-small-efficient-hybrid-models-built-in-the-open",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T15:10:01Z",
+      "source": "IBM",
+      "summary": "IBM released Granite Docling V2, two compact open vision-language models that convert full document pages into structured Markdown, HTML, or JSON while preserving tables, formulas, and reading order.",
+      "tags": [
+        "ibm",
+        "document-ai",
+        "open-models"
+      ],
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "id": "granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conver",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T14:11:43Z",
+      "source": "TechCrunch",
+      "summary": "Chip startup Nuvacore, founded eight months ago by former Apple engineers behind Nuvia, raised over $200M in a Series A led by Coatue at a $2.2B valuation to build energy-efficient CPUs aimed at AI inference workloads.",
+      "tags": [
+        "startups",
+        "funding",
+        "chips",
+        "ai-infrastructure"
+      ],
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "id": "next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T13:56:10Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA released AutoFA, an open-source toolkit that analyzes why AI models fail on evaluations, combining a failure taxonomy with automated discovery of recurring failure modes so teams can target fixes instead of just seeing aggregate scores.",
+      "tags": [
+        "nvidia",
+        "research",
+        "evaluation"
+      ],
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "id": "autofa-towards-targeted-ai-improvement",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Google Research",
+      "summary": "Google introduced GenFocal, a probabilistic ML framework that downscales coarse global climate simulations into sharp local weather trajectories, reconstructing hurricanes and multi-day heat waves far more accurately than standard statistical methods.",
+      "tags": [
+        "google",
+        "climate",
+        "research",
+        "machine-learning"
+      ],
+      "title": "Bringing climate risk into focus with GenFocal",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+      "id": "bringing-climate-risk-into-focus-with-genfocal",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
+      "published_at": "2026-11-30T00:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic says an internal research model found a critical remote code execution flaw in EDK II, the open-source firmware underpinning most servers, a bug that survived 18 years of audits and fuzzing, and helped develop the patch.",
+      "tags": [
+        "anthropic",
+        "security",
+        "research"
+      ],
+      "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "id": "finding-and-fixing-an-18-year-old-vulnerability-in-server-firmware",
+      "added_at": "2026-12-01T02:41:47Z"
+    },
+    {
       "published_at": "2026-11-30T22:00:00Z",
       "source": "CIRG",
       "summary": "An independent panel of 21 cryptographers assessed Anthropic's lattice-cryptography findings and concluded the new quantum attack on NIST post-quantum standards is 'galactic' in scale, far beyond practical reach, while urging continued migration to post-quantum encryption.",
