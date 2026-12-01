@@ -1,6 +1,50 @@
 {
   "records": [
     {
+      "published_at": "2026-12-01T08:30:00Z",
+      "source": "TechCrunch",
+      "summary": "India's government led a $27M seed round for Bengaluru startup Soket AI, mostly in compute and storage via the IndiaAI Mission, after private VCs passed on its plan to build sovereign foundation models. Soket has released its 26.3B-parameter Eka-1 model as open weights and is now raising over $200M more.",
+      "tags": [
+        "funding",
+        "india",
+        "sovereign-ai",
+        "open-weights"
+      ],
+      "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "id": "india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
+      "added_at": "2026-12-01T08:34:03Z"
+    },
+    {
+      "published_at": "2026-12-01T08:00:00Z",
+      "source": "TechCrunch",
+      "summary": "UK startup Aries Global, which buys established B2B software firms and embeds AI to grow them, raised $500M in non-dilutive financing from General Catalyst's Customer Value Fund. The capital lets it pursue much larger acquisitions than the 10-plus companies it has already bought.",
+      "tags": [
+        "funding",
+        "startups",
+        "ai-rollup"
+      ],
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "id": "ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-c",
+      "added_at": "2026-12-01T08:34:03Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "Notebookcheck",
+      "summary": "Security firm AIR uncovered a campaign dubbed TrojanPony distributing fake 'improved' copies of popular Claude Code skills and plugins on GitHub since July, spreading a Windows credential-stealing trojan. As of Nov 26 the fakes spanned 487 public repositories, and one copy passed three security scanners on the skills.sh directory.",
+      "tags": [
+        "security",
+        "malware",
+        "claude-code",
+        "coding-agents"
+      ],
+      "title": "Fake Claude Code skills install a Windows password stealer",
+      "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
+      "id": "fake-claude-code-skills-install-a-windows-password-stealer",
+      "added_at": "2026-12-01T08:34:03Z"
+    },
+    {
       "published_at": "2026-11-27T12:00:00Z",
       "source": "Android Authority",
       "summary": "An APK teardown of ChatGPT for Android v1.2026.328 found unreleased code for placing calls, reading contacts and call history, sending texts, controlling music playback and reading the screen, plus hooks for OpenAI's Dots agents. None of the features is announced or live yet, but they would close much of the gap with Gemini as a system-level assistant.",
