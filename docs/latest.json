@@ -1,6 +1,77 @@
 {
   "records": [
     {
+      "published_at": "2026-11-27T12:00:00Z",
+      "source": "Android Authority",
+      "summary": "An APK teardown of ChatGPT for Android v1.2026.328 found unreleased code for placing calls, reading contacts and call history, sending texts, controlling music playback and reading the screen, plus hooks for OpenAI's Dots agents. None of the features is announced or live yet, but they would close much of the gap with Gemini as a system-level assistant.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "android",
+        "agents"
+      ],
+      "title": "ChatGPT is eyeing Gemini's job on Android, with ability to make calls, send texts, and more",
+      "url": "https://mobile.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/",
+      "id": "chatgpt-is-eyeing-gemini-s-job-on-android-with-ability-to-make-calls-send-texts",
+      "added_at": "2026-12-01T03:45:06Z"
+    },
+    {
+      "published_at": "2026-11-29T21:48:10Z",
+      "source": "Kyle Vedder",
+      "summary": "Robotics researcher Kyle Vedder argues robot learning has hit a wall: unstructured manipulation still barely works even as humanoids roll off production lines, and the field's faith that manipulation will be solved within a year is unfounded. He lays out what he sees as the last remaining research agenda for general-purpose robots.",
+      "tags": [
+        "robotics",
+        "research",
+        "opinion"
+      ],
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "id": "the-end-of-robot-learning-and-the-last-research-agenda",
+      "added_at": "2026-12-01T03:45:06Z"
+    },
+    {
+      "published_at": "2026-11-28T12:00:00Z",
+      "source": "Simon Willison",
+      "summary": "Frontier LLMs such as Gemini 4 Neon, Claude Opus 5.5 and GPT-6 Astra now produce more useful illustrations by writing code (SVG, HTML/Canvas, Blender scripts) than dedicated image models do, because the result stays fully editable element by element instead of requiring regeneration. Willison demonstrates it with a Gemini-made SVG poster for a kakapo conservation project.",
+      "tags": [
+        "llms",
+        "image-generation",
+        "design"
+      ],
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/",
+      "id": "code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated-image-mo",
+      "added_at": "2026-12-01T03:45:06Z"
+    },
+    {
+      "published_at": "2026-11-25T10:55:26Z",
+      "source": "VideoCardz",
+      "summary": "Nvidia has reportedly told graphics card partners to expect another 20-30% cut in gaming GPU allocations for its fourth quarter, which runs through January, according to distributor reports. The squeeze follows earlier shortages of RTX 50-series cards and could push prices higher, though Nvidia has not confirmed the reduction.",
+      "tags": [
+        "nvidia",
+        "gpus",
+        "chips"
+      ],
+      "title": "NVIDIA reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "id": "nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "added_at": "2026-12-01T03:45:06Z"
+    },
+    {
+      "published_at": "2026-11-25T07:16:56Z",
+      "source": "arXiv",
+      "summary": "Researchers introduce Floodgates, a self-speculative decoding method that lets shallow passes of a looped language model draft several future tokens at once, then verifies them with the full model. Across seven models and five benchmarks it was the fastest lossless decoding method in most cases, reaching up to 7.5x faster generation with no accuracy loss.",
+      "tags": [
+        "research",
+        "inference",
+        "models"
+      ],
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "id": "looped-models-are-fast-multi-token-predictors",
+      "added_at": "2026-12-01T03:45:06Z"
+    },
+    {
       "published_at": "2026-11-30T17:00:54Z",
       "source": "Microsoft Research",
       "summary": "A Microsoft study found six popular machine-unlearning methods that look successful on clean tests still leak supposedly forgotten facts in 73–84% of adversarial prompting attempts, nearly matching a model that never tried to forget.",
