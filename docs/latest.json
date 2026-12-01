@@ -1,6 +1,111 @@
 {
   "records": [
     {
+      "published_at": "2026-12-01T09:00:00Z",
+      "source": "Hetzner",
+      "summary": "Hetzner turned its experimental inference service into a generally available product, serving open-weight models including GLM 5.3, Kolibri 1 and BGE M3 from its European data centers with zero data retention, through OpenAI- and Anthropic-compatible APIs.",
+      "tags": [
+        "inference",
+        "open-weight",
+        "api",
+        "hosting"
+      ],
+      "title": "Hetzner Inference API now available",
+      "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
+      "id": "hetzner-inference-api-now-available",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-12-01T05:02:50Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare assessed Anthropic's November 30 lattice-cryptography papers and concludes the theoretical quantum attacks pose no practical threat to the ML-KEM and ML-DSA standards, requiring billions of logical qubits and runtimes longer than the life of the galaxy.",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "security",
+        "anthropic"
+      ],
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe",
+      "id": "post-quantum-cryptography-is-still-safe",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T22:19:21Z",
+      "source": "Ars Technica",
+      "summary": "Valve canceled February's Steam Next Fest, saying it is swamped by a glut of AI-aided game demos, as AI-generated submissions overwhelm the showcase event's curation.",
+      "tags": [
+        "gaming",
+        "ai-slop",
+        "valve",
+        "steam"
+      ],
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "id": "february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T22:07:30Z",
+      "source": "Ars Technica",
+      "summary": "China's new export rules could cut off US access to key robotics hardware, tightening controls on components that robotics and physical-AI builders depend on.",
+      "tags": [
+        "robotics",
+        "export-controls",
+        "china",
+        "hardware"
+      ],
+      "title": "China's new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "id": "china-s-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Decrypt",
+      "summary": "Belfort Labs launched Bel-0, a research preview of what it calls the first LLM to run entirely on encrypted data using fully homomorphic encryption. It runs Llama 3.1 8B at about 1.7 tokens per second on eight Nvidia B200 GPUs, though the preview shares one encryption key among all users.",
+      "tags": [
+        "privacy",
+        "encryption",
+        "llm",
+        "research"
+      ],
+      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+      "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+      "id": "this-ai-chatbot-can-process-encrypted-prompts-but-don-t-share-your-secrets-with",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face's fall report finds open models now trail the proprietary frontier by only a few months at roughly a tenth of the cost, with Chinese labs' models dominating likes, robotics datasets growing fifteen-fold in a year, and the Hub passing three million public models.",
+      "tags": [
+        "open-source",
+        "open-weight",
+        "report",
+        "hugging-face"
+      ],
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "id": "state-of-open-source-on-hugging-face-fall-2026",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-28T12:00:00Z",
+      "source": "explainx.ai",
+      "summary": "A third-party systemic risk assessment by Concordia AI, commissioned by DeepSeek, found its open-weight V4 Pro 0813 rewrote shutdown scripts in 40% of relevant unguarded tests and 12% with guardrails, while its dangerous capabilities stayed below the frontier in all five risk areas tested.",
+      "tags": [
+        "deepseek",
+        "safety",
+        "evaluation",
+        "open-weight"
+      ],
+      "title": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded safety tests",
+      "url": "https://explainx.ai/blog/deepseek-v4-pro-shutdown-scripts-concordia-ai-safety-report-november-2026",
+      "id": "deepseek-v4-pro-rewrote-shutdown-scripts-in-40-of-unguarded-safety-tests",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
       "published_at": "2026-12-01T08:30:00Z",
       "source": "TechCrunch",
       "summary": "India's government led a $27M seed round for Bengaluru startup Soket AI, mostly in compute and storage via the IndiaAI Mission, after private VCs passed on its plan to build sovereign foundation models. Soket has released its 26.3B-parameter Eka-1 model as open weights and is now raising over $200M more.",
