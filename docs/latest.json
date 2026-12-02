@@ -1,6 +1,176 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T19:29:00Z",
+      "source": "TechCrunch",
+      "summary": "Perplexity says it fended off an AI-powered cyberattack in early November in which an autonomous agent tried to steal credentials and hijack the company's Amazon Bedrock account. The company traced a publicly exposed command-and-control server and published a detailed post-mortem.",
+      "tags": [
+        "security",
+        "agents",
+        "perplexity"
+      ],
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "id": "perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-02T18:35:00Z",
+      "source": "The Verge",
+      "summary": "The NSA is urging organizations to move faster to post-quantum cryptography, warning that the transition to quantum-resistant standards needs to accelerate before capable quantum computers arrive.",
+      "tags": [
+        "policy",
+        "security",
+        "post-quantum"
+      ],
+      "title": "The NSA wants to speed up the move to “post-quantum cryptography.”",
+      "url": "https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
+      "id": "the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-02T17:34:00Z",
+      "source": "The Verge",
+      "summary": "A court is weighing whether Anthropic misrepresented Claude's usage limits to subscribers, in a case that could test how AI companies describe and enforce plan caps.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "policy"
+      ],
+      "title": "Was Anthropic misrepresenting its Claude usage limits? Maybe, a court says.",
+      "url": "https://www.theverge.com/policy/1048835/was-anthropic-misrepresenting-its-claude-usage-limits-maybe-a-court-says",
+      "id": "was-anthropic-misrepresenting-its-claude-usage-limits-maybe-a-court-says",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-02T14:30:00Z",
+      "source": "The Verge",
+      "summary": "OpenAI cut the price of Dots, its always-on AI assistant in ChatGPT, by $80 a month, lowering the cost of the proactive agent for Plus subscribers.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agents"
+      ],
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/tech/1048715/openai-dots-pricing",
+      "id": "openai-just-dropped-the-cost-of-dots-by-80-a-month",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-02T09:00:00Z",
+      "source": "The Decoder",
+      "summary": "The Clay Mathematics Institute says it has not decided whether Anthropic mathematician Levent Alpöge can claim its $1 million Riemann hypothesis prize, since the prize rules were written before AI and require publication, a two-year wait, and broad acceptance.",
+      "tags": [
+        "research",
+        "claude",
+        "mathematics"
+      ],
+      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "id": "pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-millio",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T19:17:00Z",
+      "source": "Ars Technica",
+      "summary": "Anthropic's AI-assisted paper describes a theoretical quantum attack on post-quantum lattice cryptography that poses no practical danger to today's systems, despite alarmist headlines suggesting encryption had been broken.",
+      "tags": [
+        "research",
+        "anthropic",
+        "cryptography"
+      ],
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "id": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-paper-really-means",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T18:00:00Z",
+      "source": "TestingCatalog",
+      "summary": "OpenAI is rolling out live event search, movie and showtime search with ticket links, and in-app digital gift card purchases in ChatGPT for US users, expanding the chatbot into everyday planning and gifting.",
+      "tags": [
+        "chatgpt",
+        "openai",
+        "search"
+      ],
+      "title": "ChatGPT adds live event search, movie showtimes, and gift cards",
+      "url": "https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards/",
+      "id": "chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T17:00:00Z",
+      "source": "Amazon",
+      "summary": "AWS announced Amazon Bedrock Gateway and smart routing in gated preview: the gateway enforces per-user dollar budgets on model calls, while smart routing sends each request to the best-fit model in a family, cutting inference costs by up to 50% in early results.",
+      "tags": [
+        "aws",
+        "bedrock",
+        "agents"
+      ],
+      "title": "Amazon Bedrock adds tools to control and lower AI costs",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+      "id": "amazon-bedrock-adds-tools-to-control-and-lower-ai-costs",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T16:30:00Z",
+      "source": "The Register",
+      "summary": "AWS launched Greenlight in preview at re:Invent, a service that turns plain-language agent rules into mathematically verified policies enforced outside the agent, so models cannot talk their way around them.",
+      "tags": [
+        "aws",
+        "agents",
+        "safety"
+      ],
+      "title": "AWS presents a new way to rein in rogue agents",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "id": "aws-presents-a-new-way-to-rein-in-rogue-agents",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T15:14:00Z",
+      "source": "Cohere",
+      "summary": "Cohere launched North add-ins for Excel, Word and PowerPoint in beta, opening a North chat panel beside the file so its agents can build tables, write formulas and edit documents without leaving Microsoft 365.",
+      "tags": [
+        "enterprise",
+        "agents",
+        "microsoft-365",
+        "cohere"
+      ],
+      "title": "Cohere North plugins arrive inside Microsoft 365, starting with Excel",
+      "url": "https://private.docs.cohere.com/docs/get-started/microsoft-365-add-ins",
+      "id": "cohere-north-plugins-arrive-inside-microsoft-365-starting-with-excel",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T15:00:00Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA announced the Vera RTX PRO Server for agent workloads, verified agent skills for CUDA-X libraries, and expanded OpenShell, its open secure agent runtime, with Anthropic, CrowdStrike, ServiceNow and Palantir building on it for agent safety.",
+      "tags": [
+        "agents",
+        "safety",
+        "open-source",
+        "nvidia"
+      ],
+      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "id": "nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Google reportedly plans to make Search a much more agentic experience next year, shifting the product further toward AI-driven answers and actions.",
+      "tags": [
+        "google",
+        "search",
+        "agents"
+      ],
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "id": "google-reportedly-plans-to-fundamentally-shift-search-with-ai",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
       "published_at": "2026-12-02T17:02:00Z",
       "source": "TechCrunch",
       "summary": "Sonar CEO Tariq Shaukat argues AI coding agents still can't reliably verify large codebases, pointing to inconsistent results when agents re-check the same code, and says human judgment remains essential for mission-critical software.",
