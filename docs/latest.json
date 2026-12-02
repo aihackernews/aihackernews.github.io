@@ -1,6 +1,66 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T00:30:00Z",
+      "source": "Gadgets 360",
+      "summary": "OpenAI announced GPT-6.2 Cyber, a new model with stronger cybersecurity capabilities and more efficient token use, coming soon to the OpenAI API, Codex and Amazon Bedrock. It arrives alongside an expanded AWS partnership that brings OpenAI's cyber models to Bedrock and offers up to $25 million in AWS credits to eligible essential-services customers.",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "models",
+        "aws"
+      ],
+      "title": "OpenAI announces GPT-6.2 Cyber, its new cybersecurity model",
+      "url": "https://www.gadgets360.com/ai/news/openai-gpt-6-2-cyber-ai-model-release-soon-aws-bedrock-partnership-amazon-web-services-12406304",
+      "id": "openai-announces-gpt-6-2-cyber-its-new-cybersecurity-model",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T19:05:48Z",
+      "source": "Dealroom",
+      "summary": "AWS and Anthropic said at re:Invent that enterprise customers can run Claude inside their own data centres for the first time, through AWS AI Factories and Amazon Bedrock. Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access customer prompts or outputs, and the companies also launched Claude Managed Agents for Bedrock.",
+      "tags": [
+        "anthropic",
+        "aws",
+        "enterprise",
+        "claude"
+      ],
+      "title": "AWS puts Anthropic's Claude in customer data centres for first time",
+      "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/",
+      "id": "aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "The Register",
+      "summary": "The UK AI Security Institute found OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range to date, in every completed run, while GPT-5.6 Sol failed all attempts. The tests ran with the models' safeguards disabled and no security team responding, but AISI says the results support OpenAI's 'critical' cyber-risk classification for both models.",
+      "tags": [
+        "openai",
+        "safety",
+        "cybersecurity",
+        "evaluation"
+      ],
+      "title": "OpenAI's latest models compromised a network simulation without human help",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "id": "openai-s-latest-models-compromised-a-network-simulation-without-human-help",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T11:30:00Z",
+      "source": "NVIDIA",
+      "summary": "Cerebras and NVIDIA announced a multiyear collaboration on disaggregated inference for AI agents: NVIDIA GB300 NVL72 racks handle prompt processing while Cerebras CS-3 systems generate tokens, coordinated by NVIDIA Dynamo. The joint design will be available through Cerebras Cloud this year, with a 2027 roadmap extending to Vera Rubin and CS-4/CS-5 systems.",
+      "tags": [
+        "nvidia",
+        "cerebras",
+        "inference",
+        "infrastructure"
+      ],
+      "title": "Cerebras and NVIDIA collaborate to accelerate agentic inference",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "id": "cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
       "published_at": "2026-12-01T17:00:00Z",
       "source": "Ai2",
       "summary": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained with reinforcement learning in simulated search environments instead of live web APIs. It tops other open research agents on 9 of 10 benchmarks, and the DR-Anything framework behind it cut search API training costs from $4,548 to $17.52 per run.",
