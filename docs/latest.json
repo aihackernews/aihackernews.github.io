@@ -1,6 +1,95 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T04:23:00Z",
+      "source": "DeepSeek",
+      "summary": "DeepSeek has open-sourced the production inference code for DeepInfer on Huawei's Ascend platform, with published online figures for its V4.1 Flash model running on Ascend 950DT hardware.",
+      "tags": [
+        "deepseek",
+        "open-source",
+        "inference",
+        "ascend"
+      ],
+      "title": "DeepSeek open-sources production DeepInfer inference code for Huawei Ascend",
+      "url": "https://github.com/deepseek-ai/DeepInfer",
+      "id": "deepseek-open-sources-production-deepinfer-inference-code-for-huawei-ascend",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
+      "published_at": "2026-12-01T20:50:04Z",
+      "source": "TechCrunch",
+      "summary": "Hugging Face's semi-annual open-source report shows robotics data is now the second most popular dataset category on the platform, as hobbyists post robot telemetry that can train physical AI models.",
+      "tags": [
+        "robotics",
+        "open-source",
+        "datasets",
+        "hugging-face"
+      ],
+      "title": "There's a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "id": "there-s-a-lot-of-open-source-robotics-data-all-of-a-sudden",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
+      "published_at": "2026-12-01T20:11:00Z",
+      "source": "TechCrunch",
+      "summary": "Meta's Tamagotchi-like AI device Muse Charm, a $299 stopwatch-sized companion for its Muse assistant, is now available to order and hits Meta stores this week.",
+      "tags": [
+        "meta",
+        "muse",
+        "hardware",
+        "ai-device"
+      ],
+      "title": "Meta's Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "id": "meta-s-muse-charm-is-officially-on-sale",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
+      "published_at": "2026-12-01T17:15:52Z",
+      "source": "TechCrunch",
+      "summary": "A federal judge in Illinois rebuked a lawyer who used AI on his phone to answer her questions during a hearing, and revised her courtroom guidelines to bar AI use while presenting arguments.",
+      "tags": [
+        "ai-policy",
+        "legal",
+        "courts"
+      ],
+      "title": "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "id": "us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-c",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
+      "published_at": "2026-12-01T17:00:00Z",
+      "source": "NVIDIA",
+      "summary": "At GTC Washington, NVIDIA unveiled the Nemotron 4 open model family for long-running agents, with Nemotron 4 Super due in early 2027, plus an 8B Nemotron 3.5 Decision model and new open models for robotics, driving, and biology.",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "open-models",
+        "agents"
+      ],
+      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "id": "nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI is deepening its work with AWS, bringing its Cyber models to Amazon Bedrock, offering up to $25 million in credits to eligible customers, and jointly staffing engineers to help enterprises put AI into production.",
+      "tags": [
+        "openai",
+        "aws",
+        "partnership",
+        "enterprise"
+      ],
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "id": "openai-and-aws-expand-partnership-at-re-invent",
+      "added_at": "2026-12-02T05:33:49Z"
+    },
+    {
       "published_at": "2026-12-02T00:35:00Z",
       "source": "The Verge",
       "summary": "Apple filed an amended complaint in its trade-secrets lawsuit against OpenAI, escalating the legal fight over alleged theft of trade secrets and pressure on shared suppliers. OpenAI countersued last week, accusing Apple of trying to crush its hardware ambitions.",
