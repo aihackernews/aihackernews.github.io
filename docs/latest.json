@@ -1,6 +1,231 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T17:02:00Z",
+      "source": "TechCrunch",
+      "summary": "Sonar CEO Tariq Shaukat argues AI coding agents still can't reliably verify large codebases, pointing to inconsistent results when agents re-check the same code, and says human judgment remains essential for mission-critical software.",
+      "tags": [
+        "coding",
+        "agents",
+        "software",
+        "interview"
+      ],
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "id": "ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T17:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google launches Gemini 4 Live and Gemini 4 Live Translate, real-time audio models that cut time to first audio by over 3x and live translation startup time nearly in half across 70+ languages, rolling out in AI Studio, the Gemini Live API, and the Gemini app.",
+      "tags": [
+        "gemini",
+        "models",
+        "voice",
+        "translation"
+      ],
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "id": "introducing-gemini-4-live-gemini-4-live-translate",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T16:56:00Z",
+      "source": "TechCrunch",
+      "summary": "Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers, acknowledging under oath that some Nvidia chips were diverted to China and repeatedly answering that he did not recall key facts about Megaspeed and his ties to alleged spy Alice Huang.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "china",
+        "chips"
+      ],
+      "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "id": "nvidia-ceo-jensen-huang-s-hearing-in-a-word-yikes",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T15:59:23Z",
+      "source": "Hugging Face",
+      "summary": "Ai2 releases MolmoWeb 2, a family of open visual web agents in 4B to 27B sizes trained with reinforcement learning on live websites, with the 27B model completing 46% of complex browsing tasks on Odysseys and refusing 95.5% of harmful requests.",
+      "tags": [
+        "agents",
+        "open-source",
+        "web",
+        "ai2"
+      ],
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "id": "introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learn",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T15:35:00Z",
+      "source": "The Verge",
+      "summary": "Instagram will block realistic AI-generated content that isn't labeled as such from its recommendations, cracking down on undisclosed synthetic media on the platform.",
+      "tags": [
+        "instagram",
+        "meta",
+        "policy",
+        "synthetic-media"
+      ],
+      "title": "Instagram bans 'unlabeled realistic AI content' from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "id": "instagram-bans-unlabeled-realistic-ai-content-from-recommendations",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T15:12:00Z",
+      "source": "The Decoder",
+      "summary": "A South Korean man who angrily typed a bomb threat at Anthropic's headquarters into a Claude chat had his account flagged to the FBI, leading South Korean police and a tactical unit to his apartment, where officers found no explosives and closed the case as a joke.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety",
+        "law-enforcement"
+      ],
+      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "id": "anthropic-alerted-the-fbi-over-a-claude-user-s-bomb-joke-bringing-south-korean-p",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T15:01:49Z",
+      "source": "The Decoder",
+      "summary": "Famed hacker George Hotz writes that frontier models now beat him at small coding tasks and GPU kernel writing, naming GPT-6.2 Astra, Gemini 4 Neon, and Claude Fable 5.2, and says he now takes AI safety more seriously.",
+      "tags": [
+        "coding",
+        "models",
+        "safety",
+        "opinion"
+      ],
+      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
+      "id": "us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-won-t-lose",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T14:30:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI brings its proactive Dots assistants to ChatGPT Plus worldwide and expands them across plans to the EEA, UK, and Switzerland, adding checkout with ChatGPT Wallet, a mobile redesign, and a new dots Privacy Center.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agents",
+        "dots"
+      ],
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "id": "bringing-dots-to-more-people-in-chatgpt",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T13:01:50Z",
+      "source": "TechCrunch",
+      "summary": "Reliance's Jio Platforms and Accenture are forming a $480 million joint venture to build AI products that automate enterprise operations in the U.S. and Europe, with each side committing $240 million.",
+      "tags": [
+        "funding",
+        "enterprise",
+        "india",
+        "accenture"
+      ],
+      "title": "Ambani's Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "id": "ambani-s-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-acce",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Stealth startup Ora emerges with $75 million from Sequoia, Index, and Bessemer to help websites work better for AI agents, arguing agents waste tokens navigating pages designed for humans.",
+      "tags": [
+        "funding",
+        "startup",
+        "agents",
+        "web"
+      ],
+      "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "id": "sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agent",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T12:41:00Z",
+      "source": "The Decoder",
+      "summary": "At re:Invent, AWS unveiled Trainium3SR, a two-chip inference system pairing Trainium3 with an SRAM chip that pushes its Ergo model to up to 2,200 tokens per second, while reaffirming plans to deploy 2 million more Nvidia GPUs by the end of 2028.",
+      "tags": [
+        "aws",
+        "chips",
+        "nvidia",
+        "infrastructure"
+      ],
+      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "id": "amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-milli",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral introduces Keyrings, a distortion-free LLM watermark that preserves output diversity via banks of hidden keys, and TextOrca, a detector with exact p-values that catches 91-95% of watermarked text at a 0.1% false-positive rate.",
+      "tags": [
+        "mistral",
+        "watermarking",
+        "research",
+        "detection"
+      ],
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "id": "keyrings-and-textorca-a-diversity-preserving-distortion-free-watermark-and-a-str",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T10:43:32Z",
+      "source": "Mistral AI",
+      "summary": "Mistral launches generative output marking and detection across its products, combining invisible watermarks with C2PA-signed metadata, plus a public detection tool at mistral.ai/verify; marking is always on in Vibe and opt-in in the API and Studio.",
+      "tags": [
+        "mistral",
+        "watermarking",
+        "provenance",
+        "c2pa"
+      ],
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "id": "content-authenticity-and-detection-tools-for-generative-ai-transparency",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:23Z",
+      "source": "Mistral AI",
+      "summary": "Mistral details Voxtral Transcribe 3, a speech recognition family covering 53 languages with state-of-the-art transcription and diarization, including a realtime variant with semantic turn detection for agentic voice applications.",
+      "tags": [
+        "mistral",
+        "speech",
+        "transcription",
+        "models"
+      ],
+      "title": "Voxtral Transcribe 3: Under the hood",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "id": "voxtral-transcribe-3-under-the-hood",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind adds Dataset Curator and Citation Checker to Antigravity's Scientific Literature plugin, letting researchers extract verifiable datasets from papers and audit references against authoritative databases, with provenance linked to the source text.",
+      "tags": [
+        "deepmind",
+        "antigravity",
+        "science",
+        "research"
+      ],
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "id": "accurate-scientific-data-curation-and-citation-verification-with-google-antigrav",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
       "published_at": "2026-12-02T00:30:00Z",
       "source": "Gadgets 360",
       "summary": "OpenAI announced GPT-6.2 Cyber, a new model with stronger cybersecurity capabilities and more efficient token use, coming soon to the OpenAI API, Codex and Amazon Bedrock. It arrives alongside an expanded AWS partnership that brings OpenAI's cyber models to Bedrock and offers up to $25 million in AWS credits to eligible essential-services customers.",
