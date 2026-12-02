@@ -1,6 +1,121 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T21:07:00Z",
+      "source": "Salesforce",
+      "summary": "Salesforce and OpenAI expanded their partnership with ChatGPTforce, connecting live Salesforce records and workflows to ChatGPT's voice interface and proactive dots agents, with Salesforce also joining OpenAI's Daybreak security program.",
+      "tags": [
+        "openai",
+        "salesforce",
+        "agents",
+        "chatgpt"
+      ],
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the #1 AI CRM into ChatGPT",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "id": "salesforce-and-openai-introduce-chatgptforce-bringing-the-1-ai-crm-into-chatgpt",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "Dwarkesh Patel",
+      "summary": "Dwarkesh Patel argues labs should not be allowed to use a model to build its successor until that model has been publicly deployed for at least 90 days, so alignment can be tested in the open and the public can see how capable internal systems really are.",
+      "tags": [
+        "policy",
+        "alignment",
+        "labs"
+      ],
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "id": "anthropic-and-openai-should-release-their-secret-internal-models",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-02T18:15:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic surveyed about 2,000 Claude users and followed up with 624 six months later, finding time spent on Claude had almost no link to wellbeing, while people who used AI more intentionally reported higher life satisfaction, relationships and self-knowledge.",
+      "tags": [
+        "anthropic",
+        "research",
+        "wellbeing"
+      ],
+      "title": "Anthropic study: how deliberately you use AI matters more for wellbeing than how much you use it",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "id": "anthropic-study-how-deliberately-you-use-ai-matters-more-for-wellbeing-than-how",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Windows Forum",
+      "summary": "Microsoft's venture arm M12 made a strategic investment in Model ML, a London- and New York-based startup building AI agents for banks, consultancies and asset managers on Azure and Microsoft 365, weeks after its $250 million Series B.",
+      "tags": [
+        "funding",
+        "microsoft",
+        "agents",
+        "finance"
+      ],
+      "title": "Microsoft's M12 invests in Model ML, an Azure-based AI agent for finance",
+      "url": "https://windowsforum.com/news/microsofts-m12-invests-in-model-ml-an-azure-based-ai-agent-for-finance-and-microsoft-365.455001/",
+      "id": "microsoft-s-m12-invests-in-model-ml-an-azure-based-ai-agent-for-finance",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-02T09:00:00Z",
+      "source": "Help Net Security",
+      "summary": "The UK AI Security Institute reports OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range to date, in every completed run, while the older GPT-5.6 Sol failed every attempt; the tests ran with safeguards disabled and a router misconfiguration gave the models extra starting access.",
+      "tags": [
+        "openai",
+        "safety",
+        "cybersecurity",
+        "evaluation"
+      ],
+      "title": "GPT-6 Astra models crack the UK AI Security Institute's hardest cyber range",
+      "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
+      "id": "gpt-6-astra-models-crack-the-uk-ai-security-institute-s-hardest-cyber-range",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-01T18:00:00Z",
+      "source": "PYMNTS",
+      "summary": "OpenAI now expects to burn $45 billion in cash in 2026, up from the $25 billion it projected in February, and another $40 billion in 2027, The Information reported, even as it raised its 2026 revenue forecast to $35 billion.",
+      "tags": [
+        "openai",
+        "funding",
+        "business"
+      ],
+      "title": "OpenAI expects to burn $45 billion in cash this year, 80% above its February forecast",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/",
+      "id": "openai-expects-to-burn-45-billion-in-cash-this-year-80-above-its-february-foreca",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "Google added clicks and click-through rates from AI Overviews and AI Mode to Search Console, plus AI query groups, impression share and property groups bundling a brand's website with its YouTube, Instagram, TikTok and X accounts.",
+      "tags": [
+        "google",
+        "search",
+        "ai-overviews"
+      ],
+      "title": "Google now shows how much traffic its AI search answers send to websites",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "id": "google-now-shows-how-much-traffic-its-ai-search-answers-send-to-websites",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-01T02:40:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Shanghai lab StepFun released Step 5, a sparse mixture-of-experts model with 600 billion total parameters and 27 billion active per token, a 1M-token context window, and a score of 40 on the Artificial Analysis Intelligence Index, up from 29 for the Preview.",
+      "tags": [
+        "models",
+        "stepfun",
+        "agents"
+      ],
+      "title": "StepFun releases Step 5, a 600B-parameter flagship model for agentic work",
+      "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
+      "id": "stepfun-releases-step-5-a-600b-parameter-flagship-model-for-agentic-work",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
       "published_at": "2026-12-02T19:29:00Z",
       "source": "TechCrunch",
       "summary": "Perplexity says it fended off an AI-powered cyberattack in early November in which an autonomous agent tried to steal credentials and hijack the company's Amazon Bedrock account. The company traced a publicly exposed command-and-control server and published a detailed post-mortem.",
