@@ -1,6 +1,122 @@
 {
   "records": [
     {
+      "published_at": "2026-12-01T17:00:00Z",
+      "source": "Ai2",
+      "summary": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained with reinforcement learning in simulated search environments instead of live web APIs. It tops other open research agents on 9 of 10 benchmarks, and the DR-Anything framework behind it cut search API training costs from $4,548 to $17.52 per run.",
+      "tags": [
+        "ai2",
+        "open-models",
+        "deep-research",
+        "agents"
+      ],
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "id": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-e",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-12-01T17:00:00Z",
+      "source": "PPC Land",
+      "summary": "Google added clicks and click-through rate to Search Console's generative AI performance reports, so publishers can finally see how much traffic AI Overviews and AI Mode actually send. The update also adds AI query groups with impression share, reporting for social and video platform properties, and cross-property brand views.",
+      "tags": [
+        "google",
+        "search",
+        "ai-overviews"
+      ],
+      "title": "Google now shows websites how many clicks its AI answers send",
+      "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
+      "id": "google-now-shows-websites-how-many-clicks-its-ai-answers-send",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-12-01T15:00:00Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA unveiled Kyber Galaxy, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX, as the core of a new Space Computing platform for orbital data centers. The 72-GPU system is built for solar-powered satellites and is targeted to launch in 2027.",
+      "tags": [
+        "nvidia",
+        "spacex",
+        "infrastructure",
+        "vera-rubin"
+      ],
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "id": "nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-sp",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-12-01T15:00:00Z",
+      "source": "Fast Company",
+      "summary": "China will require export licenses for high-performance legged and wheeled-legged robots, key components like dexterous hands and joints, and related software including robot operating systems and AI model training systems, starting December 29. Finished two-legged humanoid robots are largely exempt, but the software and technology controls are broader.",
+      "tags": [
+        "china",
+        "robotics",
+        "policy",
+        "export-controls"
+      ],
+      "title": "Why China is restricting export controls on advanced robots",
+      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
+      "id": "why-china-is-restricting-export-controls-on-advanced-robots",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-12-01T11:30:00Z",
+      "source": "Hut 8",
+      "summary": "Hut 8 signed an 18-year, $7.2 billion triple-net lease with an unnamed developer of frontier AI models and will build the AI data center itself for the first time. The 200 MW build-out is targeted for completion in Q2 2027 and lifts Hut 8's contracted AI lease value to about $35.4 billion.",
+      "tags": [
+        "infrastructure",
+        "data-centers",
+        "funding"
+      ],
+      "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261201FL09089/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out/",
+      "id": "hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-12-01T10:00:04Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA introduced Model Risk Bench, an open suite of shared risk definitions, evaluations and post-training steps built on a risk taxonomy developed with Microsoft. It covers cybersecurity, data protection, content, human-AI interaction and bias to help enterprises assess open-model risk before deployment.",
+      "tags": [
+        "nvidia",
+        "safety",
+        "open-models",
+        "evaluation"
+      ],
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "id": "nvidia-announces-model-risk-bench-to-help-identify-and-mitigate-safety-risks",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-11-30T18:04:00Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA and partners Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 NVIDIA GPUs across AI factories in Israel coming online in phases through 2030. The buildout, already underway, is one of the largest private AI infrastructure investments in the country.",
+      "tags": [
+        "nvidia",
+        "infrastructure",
+        "israel"
+      ],
+      "title": "NVIDIA and Partners Power Israel's AI Infrastructure Buildout",
+      "url": "https://www.morningstar.com/news/globe-newswire/9886422/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+      "id": "nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "Caveman",
+      "summary": "Caveman released Caveling-2-Mini, a post-trained version of Thinking Machines' Inkling-2-Mini that keeps 100.5% of the base model's accuracy while using 43% fewer reasoning tokens. It was trained by updating only the 168 attention projection tensors, leaving the other 1,130 tensors byte-identical, and the weights are open under Apache 2.0.",
+      "tags": [
+        "open-models",
+        "reasoning",
+        "inkling"
+      ],
+      "title": "Caveling-2-Mini: Post-trained Inkling-2-Mini with 43% fewer reasoning tokens",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "id": "caveling-2-mini-post-trained-inkling-2-mini-with-43-fewer-reasoning-tokens",
+      "added_at": "2026-12-02T08:35:37Z"
+    },
+    {
       "published_at": "2026-12-02T04:23:00Z",
       "source": "DeepSeek",
       "summary": "DeepSeek has open-sourced the production inference code for DeepInfer on Huawei's Ascend platform, with published online figures for its V4.1 Flash model running on Ascend 950DT hardware.",
