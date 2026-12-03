@@ -1,6 +1,82 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T01:44:00Z",
+      "source": "TechCrunch",
+      "summary": "AI-native legal startup Manifest acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, for a reported $5 million largely in equity, as it shifts from selling legal software to operating as a law firm itself.",
+      "tags": [
+        "startups",
+        "legal-tech",
+        "acquisition",
+        "ai-agents"
+      ],
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "id": "ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-big",
+      "added_at": "2026-12-03T11:34:07Z"
+    },
+    {
+      "published_at": "2026-12-03T00:30:00Z",
+      "source": "Technology.org",
+      "summary": "The EU AI Act's ban on AI systems that generate non-consensual intimate imagery took effect on December 2, with fines of up to 35 million euros or 7% of global turnover. The European Commission also sent information requests to Google Play, the Apple App Store, Google Search, and Meta.",
+      "tags": [
+        "policy",
+        "regulation",
+        "eu",
+        "ai-act"
+      ],
+      "title": "EU Ban on AI Nudification Apps Takes Effect",
+      "url": "https://www.technology.org/2026/12/03/eu-ai-act-ban-nudification-apps-takes-effect-dsa-app-stores/",
+      "id": "eu-ban-on-ai-nudification-apps-takes-effect",
+      "added_at": "2026-12-03T11:34:07Z"
+    },
+    {
+      "published_at": "2026-12-02T16:00:00Z",
+      "source": "Interesting Engineering",
+      "summary": "Anthropic says an internal Claude research model produced a counterexample to the invariant subspace problem on Hilbert space, a decades-old open question in functional analysis, with a Lean 4 formalization included. The claim has not been peer reviewed and no independent mathematician has yet confirmed it.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "research",
+        "mathematics"
+      ],
+      "title": "Claude cracks decades-old math problem with new Hilbert space proof",
+      "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+      "id": "claude-cracks-decades-old-math-problem-with-new-hilbert-space-proof",
+      "added_at": "2026-12-03T11:34:07Z"
+    },
+    {
+      "published_at": "2026-12-01T18:58:11Z",
+      "source": "arXiv",
+      "summary": "A UC Santa Cruz-led team released OpenEmbed, a family of 0.8B to 9B multimodal embedding models built on Qwen3.5, with the full training data, code, and weights open. The 9B model scores 81.1 on MMEB-V2 image tasks and 82.4 on visual-document tasks.",
+      "tags": [
+        "research",
+        "open-source",
+        "embeddings",
+        "multimodal"
+      ],
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "url": "https://arxiv.org/abs/2612.02432",
+      "id": "openembed-a-family-of-frontier-multimodal-embedding-models-with-open-data-code-a",
+      "added_at": "2026-12-03T11:34:07Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Machine.net",
+      "summary": "Google DeepMind and Molecule.one paired Gemini 4 Argon with the Maria robotic lab to design, run, and analyze a new one-pot chemistry reaction in about a month, succeeding in six of seven final runs. Human chemists still had to catch an ingredient incompatibility the AI missed, and the results are an unreviewed preprint.",
+      "tags": [
+        "google",
+        "gemini",
+        "research",
+        "science",
+        "robotics"
+      ],
+      "title": "Google's AI and a robot lab found a new way to make drug-like molecules in 31 days. Chemists still had to rescue the first attempt",
+      "url": "https://www.machine.net/news/google-gemini-molecule-one-robot-lab-new-drug-chemistry-reaction-31-days-humans-caught-errors-no-cost-disclosed/",
+      "id": "google-s-ai-and-a-robot-lab-found-a-new-way-to-make-drug-like-molecules-in-31-da",
+      "added_at": "2026-12-03T11:34:07Z"
+    },
+    {
       "published_at": "2026-12-02T20:20:00Z",
       "source": "TechProlonged",
       "summary": "Google expanded free access to Gemini Tasks, its background AI agent that handles multi-step jobs like inbox cleanup and price tracking, from six countries to 190, though the UK, European Economic Area, Switzerland and Nigeria remain excluded.",
