@@ -1,6 +1,139 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T21:43:00Z",
+      "source": "MLQ.ai",
+      "summary": "The Allen Institute for AI released Molmo 3, open-weight 4B and 8B vision-language models that add 3D perception, depth estimation and native segmentation, with weights, training data and code published. The 8B model beats closed frontier models on depth, distance and surface-orientation benchmarks.",
+      "tags": [
+        "open-weight",
+        "vision-language",
+        "3d",
+        "allenai"
+      ],
+      "title": "AllenAI's open Molmo 3 8B tops GPT-6 Astra and Gemini 4 on 3D vision",
+      "url": "https://mlq.ai/news/allenais-open-molmo-3-8b-tops-gpt-6-astra-and-gemini-4-on-3d-vision/",
+      "id": "allenai-s-open-molmo-3-8b-tops-gpt-6-astra-and-gemini-4-on-3d-vision",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-03T19:33:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic reports how people used Claude during the 2026 US midterms: on Election Day about 10% of US Claude.ai conversations touched on politics and over 5% on elections or voting, mostly for information rather than voting advice, with election-related misuse extremely rare.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "elections",
+        "policy"
+      ],
+      "title": "Looking back on the 2026 midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "id": "looking-back-on-the-2026-midterms",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-03T18:29:00Z",
+      "source": "Google",
+      "summary": "Google added a preview feature to the Gemini API letting developers update system instructions and function tools mid-conversation via a new system_input step, so long-running agents can adapt rules and tools without breaking the prompt cache.",
+      "tags": [
+        "google",
+        "gemini",
+        "api",
+        "agents"
+      ],
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "id": "mid-conversation-system-instructions-in-the-gemini-api",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-03T15:48:00Z",
+      "source": "TechCrunch",
+      "summary": "Senator Elizabeth Warren opened the Senate Banking Committee hearing with a blistering speech accusing Nvidia CEO Jensen Huang of prioritizing profits over national security through AI chip sales and diversion to China, and of lobbying to weaken export controls.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "export-controls",
+        "china"
+      ],
+      "title": "Warren tears into Nvidia's Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "id": "warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-03T15:17:42Z",
+      "source": "TechCrunch",
+      "summary": "A new browser called Dew from the former SigmaOS founder offers Arc-style workspaces and sidebar tabs plus AI agents for research, tab sorting and workflow automation, with its own CLI and MCP support and plans to open-source the browser.",
+      "tags": [
+        "browser",
+        "agents",
+        "ai-product"
+      ],
+      "title": "Dew's new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "id": "dew-s-new-web-browser-is-an-arc-alternative-with-ai-agents",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Vercel",
+      "summary": "Recursive's Flint 1.1, an open-weight mixture-of-experts model for coding agents with 39.8B total parameters and 2.5B active per token, is now available free on Vercel AI Gateway, with improved tool calling and 76.6% on SWE-bench Verified.",
+      "tags": [
+        "open-weight",
+        "coding",
+        "recursive"
+      ],
+      "title": "Flint v1.1 now available on AI Gateway for free",
+      "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "id": "flint-v1-1-now-available-on-ai-gateway-for-free",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-01T20:16:23Z",
+      "source": "TechCrunch",
+      "summary": "SpaceX plans to power its Texas Starmind AI data center with 4.3 GW of Bloom fuel cells plus gas turbines, arguing the adjacent projects are economically distinct so they avoid stricter major-source air pollution permitting; Texas regulators will decide.",
+      "tags": [
+        "spacex",
+        "datacenter",
+        "energy",
+        "regulation"
+      ],
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Eyerys",
+      "summary": "Anthropic brought its redesigned Claude Projects to Team and Enterprise plans in beta: a coordinator chat splits work into parallel threads that keep running in the cloud, and eligible Team organizations get it switched on by default from December 9 unless an owner opts out.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents",
+        "enterprise"
+      ],
+      "title": "Anthropic Expands its Redesigned Claude Projects to Team and Enterprise Plans in Beta",
+      "url": "https://www.eyerys.com/articles/news/anthropic-brings-redesigned-claude-projects-parallel-threads-team-and-enterprise-plans-public",
+      "id": "anthropic-expands-its-redesigned-claude-projects-to-team-and-enterprise-plans-in",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "LLM Cutover",
+      "summary": "Anthropic retired Claude Sonnet 4.5 on its own platforms on November 30, 2026; API requests to the model now return a 404 error, and developers are pointed to Claude Sonnet 5.5 as the cheaper replacement.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "api",
+        "deprecation"
+      ],
+      "title": "Claude Sonnet 4.5 retired on Nov 30, 2026",
+      "url": "https://llmcutover.com/shutdowns/claude-sonnet-4-5-nov-30/",
+      "id": "claude-sonnet-4-5-retired-on-nov-30-2026",
+      "added_at": "2026-12-03T23:36:25Z"
+    },
+    {
       "published_at": "2026-12-03T19:59:55Z",
       "source": "TechCrunch",
       "summary": "Despite Nvidia's scandals and new chip-sale restrictions, GPU rental prices show little sign of collapsing demand for AI compute: B200s rent for about $8.92 an hour, up from $6.38 three months ago. But token prices are falling while rental prices rise, squeezing the economics for GPU renters.",
