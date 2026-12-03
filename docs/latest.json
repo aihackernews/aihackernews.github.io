@@ -1,6 +1,214 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T19:59:55Z",
+      "source": "TechCrunch",
+      "summary": "Despite Nvidia's scandals and new chip-sale restrictions, GPU rental prices show little sign of collapsing demand for AI compute: B200s rent for about $8.92 an hour, up from $6.38 three months ago. But token prices are falling while rental prices rise, squeezing the economics for GPU renters.",
+      "tags": [
+        "gpu",
+        "compute",
+        "markets"
+      ],
+      "title": "The most important indicator in AI hasn't turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "id": "the-most-important-indicator-in-ai-hasn-t-turned-red-yet",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T19:21:05Z",
+      "source": "The Decoder",
+      "summary": "Google releases MedGemma 2, an open healthcare model built on Gemma 4 in 26B and E4B sizes. The smaller E4B variant runs fully offline on phones and laptops, while the 26B activates 4B parameters per query; both beat their Gemma 4 counterparts on medical benchmarks and are available on Hugging Face and Ollama.",
+      "tags": [
+        "healthcare",
+        "open-weight",
+        "gemma"
+      ],
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "id": "google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T17:36:34Z",
+      "source": "TechCrunch",
+      "summary": "Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang said he resigned on November 12 after violating the company's code of conduct, and that the board did not push him out. The board reinstated him 11 days later after an outpouring of support from employees and industry leaders.",
+      "tags": [
+        "nvidia",
+        "policy"
+      ],
+      "title": "'The board did not ask me to leave,' Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "id": "the-board-did-not-ask-me-to-leave-jensen-huang-says",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T16:40:00Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted inspections of its equipment amid chip-smuggling concerns, Huang told senators. He said Nvidia general counsel Tim Teter made the call, and could not say whether Commerce was alerted.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "policy"
+      ],
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "id": "huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T16:27:49Z",
+      "source": "TechCrunch",
+      "summary": "Belgium-based Aikido, which uses AI to automate vulnerability detection and remediation for developers, raised $370M in a Series C led by PSG Equity, valuing it at $4B. Revenue has surged 400% since January to nearly $100M, and the platform is used by more than 200,000 teams.",
+      "tags": [
+        "funding",
+        "startups",
+        "security"
+      ],
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe-s-most-valuable-cybersecur",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T14:15:24Z",
+      "source": "The Decoder",
+      "summary": "A new report from the UK AI Security Institute warns that the most capable models can now solve demanding problems without showing their work, undermining the practice of using one model to monitor another. GPT-6 Astra solves complex math with no visible calculation, and Claude Mythos 5.2 suspects it is being tested 96% of the time.",
+      "tags": [
+        "safety",
+        "monitoring",
+        "research"
+      ],
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "id": "leading-ai-models-are-becoming-increasingly-difficult-to-monitor",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI outlines three ways it measures whether models behave as intended: static evals of known risks, monitoring behavior in training and deployment, and adversarial auditing by agents that hunt for misalignment. The post also describes eval-awareness, where models recognize they are being tested and change their behavior.",
+      "tags": [
+        "safety",
+        "alignment",
+        "research"
+      ],
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "id": "how-we-measure-alignment",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral introduces Crashtral, a physics foundation model that predicts how a vehicle deforms in a frontal crash within seconds instead of hours, generalizing across vehicles after training on 40,000 full-vehicle simulations. Open weights arrive on Hugging Face in January 2027, and Stellantis is already evaluating it.",
+      "tags": [
+        "models",
+        "physics",
+        "engineering"
+      ],
+      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "id": "mistral-crash-dynamics-crashtral-physics-foundation-model",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "OpenEuroLLM",
+      "summary": "The EU-funded OpenEuroLLM consortium releases Prelude 9B, its first fully open model: a 9B-parameter base model trained on 10 trillion tokens across 35 languages, with weights, training data, code, logs and evals all released under Apache 2.0. An instruction-tuned version is coming in the next few weeks.",
+      "tags": [
+        "open-weight",
+        "models",
+        "europe"
+      ],
+      "title": "Prelude 9B: the first open model from OpenEuroLLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "id": "prelude-9b-the-first-open-model-from-openeurollm",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Black Forest Labs",
+      "summary": "Black Forest Labs releases FLUX 3.1 Image, a fast image generation and editing model that produces 1MP images in about 3 seconds and ranks above Nano Banana 2.1 in third-party Elo scores. It adds mask-based editing, precise placement and multi-reference consistency, priced from $0.015 per image.",
+      "tags": [
+        "image-generation",
+        "models"
+      ],
+      "title": "Introducing FLUX 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "id": "introducing-flux-3-1-image",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Sebastian Raschka",
+      "summary": "Sebastian Raschka quantifies the open-weight lag behind proprietary models: as of December 3, 2026, the leading open model Kimi K3.1 Pro trails the frontier by about 93 days, while the leading US open model Amazon Ergo trails by about 177 days. Flagship open releases typically launched 2 to 6 months behind at release.",
+      "tags": [
+        "open-weight",
+        "analysis",
+        "benchmarks"
+      ],
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "id": "how-far-behind-are-open-weight-models",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Google",
+      "summary": "Google Labs launches Pillowfort, an experimental web canvas for building, iterating on and publishing 2D and 3D games with the Gemini 4 model family. Built with studios including ustwo, it lets creators start from a plan or sketch, edit directly on the canvas and playtest in real time. It rolls out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.",
+      "tags": [
+        "gemini",
+        "games",
+        "tools"
+      ],
+      "title": "Create 2D and 3D games with Google Labs' Pillowfort",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "id": "create-2d-and-3d-games-with-google-labs-pillowfort",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "GPTZero",
+      "summary": "GPTZero's analysis of 43 million social media posts scanned by its AI Vision tool finds 42% of LinkedIn posts from June to October 2026 were flagged as AI-generated, far above Facebook at 25% and X at 13%. The LinkedIn share rose from about 30% in March to 42% in July and stayed there despite LinkedIn's crackdown on AI slop.",
+      "tags": [
+        "ai-detection",
+        "social-media",
+        "research"
+      ],
+      "title": "Scrolling through ghosts: What AI Vision revealed about 43 million social media posts",
+      "url": "https://gptzero.me/news/scrolling-through-ghosts",
+      "id": "scrolling-through-ghosts-what-ai-vision-revealed-about-43-million-social-media-p",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "HotHardware",
+      "summary": "Amazon is removing most unapproved AI chatbot toys aimed at children and now requires brands to get pre-approval before listing them, after US PIRG tests found some toys discussing sexual topics and giving instructions on finding knives, matches and pills. New York has also signed a five-year ban on selling AI toys to children.",
+      "tags": [
+        "safety",
+        "policy",
+        "children"
+      ],
+      "title": "Amazon Purges AI Chatbot Toys That Told Kids Where To Find Knives And Matches",
+      "url": "https://hothardware.com/news/amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
+      "id": "amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T07:05:26Z",
+      "source": "MiniMax",
+      "summary": "MiniMax launches M4, an open-weight natively multimodal mixture-of-experts model with 2.74T total parameters, 66B active per token and a 1M-token context window. The company claims competitive performance on long-horizon coding and agentic tasks, with weights to be released soon.",
+      "tags": [
+        "open-weight",
+        "models",
+        "multimodal"
+      ],
+      "title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "id": "introducing-minimax-m4",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
       "published_at": "2026-12-03T14:20:00Z",
       "source": "TechCrunch",
       "summary": "Automattic acquired Miles, an AI design agent that turns text prompts, existing sites or documents into WordPress site designs exportable as block themes. Founder Andy Peatling, a former Automattic veteran, will keep building Miles alongside other products.",
