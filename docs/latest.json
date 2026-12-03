@@ -1,6 +1,80 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T14:20:00Z",
+      "source": "TechCrunch",
+      "summary": "Automattic acquired Miles, an AI design agent that turns text prompts, existing sites or documents into WordPress site designs exportable as block themes. Founder Andy Peatling, a former Automattic veteran, will keep building Miles alongside other products.",
+      "tags": [
+        "startups",
+        "acquisition",
+        "ai-agents",
+        "wordpress"
+      ],
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-03T08:00:00Z",
+      "source": "Airwars",
+      "summary": "Airwars published an interactive explainer walking through how AI decision-support systems, from anomaly detection and automated translation to social scoring and link analysis, shape military targeting decisions, and where faulty data, automation bias and time pressure can turn civilians into targets.",
+      "tags": [
+        "military-ai",
+        "policy",
+        "research"
+      ],
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org/",
+      "id": "anatomy-of-an-ai-kill-chain",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-03T00:44:28Z",
+      "source": "WIRED",
+      "summary": "ClientEarth and Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI is failing to disclose or mitigate the climate impact of its data-center build-out, estimating its emissions could exceed 127 million tons of CO2 equivalent by 2030. The complaint carries no legal force but asks UN experts to press OpenAI for transparency.",
+      "tags": [
+        "policy",
+        "openai",
+        "climate",
+        "regulation"
+      ],
+      "title": "New human rights complaint targets OpenAI's emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions",
+      "id": "new-human-rights-complaint-targets-openai-s-emissions",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-02T16:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Instagram will limit the reach of realistic AI-generated content that lacks proper disclosure, making it ineligible for recommendations, and will warn creators before publishing when files carry AI signals. Facebook is replacing its 'AI creator' label with 'AI-generated Page' for pages posting AI-generated people.",
+      "tags": [
+        "meta",
+        "policy",
+        "ai-generated-content",
+        "social-media"
+      ],
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "id": "instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI Economic Research studied business use of its frontier reasoning models and found weekly frontier-model requests per active business user rose 3.5x between April and November 2026, led by technical roles, with usage growth tracking benchmark gains across departments.",
+      "tags": [
+        "openai",
+        "research",
+        "models",
+        "economics"
+      ],
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "id": "the-demand-for-frontier-intelligence",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
       "published_at": "2026-12-03T01:44:00Z",
       "source": "TechCrunch",
       "summary": "AI-native legal startup Manifest acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, for a reported $5 million largely in equity, as it shifts from selling legal software to operating as a law firm itself.",
