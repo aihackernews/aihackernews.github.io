@@ -1,6 +1,104 @@
 {
   "records": [
     {
+      "published_at": "2026-12-02T20:20:00Z",
+      "source": "TechProlonged",
+      "summary": "Google expanded free access to Gemini Tasks, its background AI agent that handles multi-step jobs like inbox cleanup and price tracking, from six countries to 190, though the UK, European Economic Area, Switzerland and Nigeria remain excluded.",
+      "tags": [
+        "google",
+        "agents",
+        "gemini"
+      ],
+      "title": "Google makes Gemini Tasks free in 190 countries and territories",
+      "url": "https://techprolonged.com/2026/12/google-makes-gemini-tasks-free-in-190-countries-and-territories/",
+      "id": "google-makes-gemini-tasks-free-in-190-countries-and-territories",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T18:08:35Z",
+      "source": "Reuters",
+      "summary": "Discovery Loop, the AI research startup co-founded by former Google chief scientist Jeff Dean, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, one of the largest seed rounds ever, to build AI systems that automate scientific research.",
+      "tags": [
+        "startups",
+        "funding",
+        "research"
+      ],
+      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+      "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+      "id": "ex-google-chief-scientist-jeff-dean-s-ai-startup-discovery-loop-raises-1-2-billi",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T13:42:13Z",
+      "source": "MarkTechPost",
+      "summary": "Alibaba's Qwen team released Qwen-Audio-3.1-Live, a hosted full-duplex speech model that listens and speaks simultaneously while handing tasks to a backend agent, priced from $0.00071 per second.",
+      "tags": [
+        "models",
+        "voice",
+        "agents"
+      ],
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
+      "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/?amp=1",
+      "id": "alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-that-talks-w",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Motional launched a fully driverless robotaxi service in Las Vegas through Uber, its first commercial deployment after rebuilding its self-driving stack around an AI foundation model.",
+      "tags": [
+        "autonomous-vehicles",
+        "robotics",
+        "uber"
+      ],
+      "title": "Motional goes driverless in Las Vegas",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "id": "motional-goes-driverless-in-las-vegas",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T12:36:45Z",
+      "source": "Reuters",
+      "summary": "Serve Robotics rolled out its Shared-Space Foundation Model, an end-to-end AI model trained on delivery data from more than 2,000 sidewalk robots that reads social cues via lidar and cameras; the company says it cut supervisor interventions by a third and raised speeds in crowded areas by over 50%.",
+      "tags": [
+        "robotics",
+        "models",
+        "physical-ai"
+      ],
+      "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+      "url": "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/",
+      "id": "serve-robotics-launches-ai-model-for-faster-robots-fewer-human-interventions",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Berkeley AI Research",
+      "summary": "Berkeley's BAIR lab released FrontierCS 2, a benchmark of 48 open-ended computer-science R&D tasks built by deleting each paper's key contribution from its own repository; Claude Opus 5.5 leads, passing 28 of 48 tasks.",
+      "tags": [
+        "research",
+        "benchmarks",
+        "agents"
+      ],
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "id": "delete-the-paper-beat-the-authors-introducing-frontiercs-2",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
+      "published_at": "2026-12-02T05:16:31Z",
+      "source": "TechNode",
+      "summary": "ByteDance released Seed TTS 3.0, a text-to-speech model with more than 1,000 voices, over 100 languages, 17 Chinese dialects and 80+ emotion tags, available to developers through Volcano Engine at $20 per million characters.",
+      "tags": [
+        "models",
+        "voice",
+        "text-to-speech"
+      ],
+      "title": "ByteDance launches Seed TTS 3.0 with more than 1,000 voices",
+      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
+      "id": "bytedance-launches-seed-tts-3-0-with-more-than-1-000-voices",
+      "added_at": "2026-12-03T08:35:12Z"
+    },
+    {
       "published_at": "2026-12-03T04:00:00Z",
       "source": "OpenAI",
       "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed the US government's guidance urging organizations to migrate to NIST post-quantum cryptography standards as soon as possible.",
