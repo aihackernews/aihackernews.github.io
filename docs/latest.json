@@ -1,6 +1,124 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T04:00:00Z",
+      "source": "OpenAI",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed the US government's guidance urging organizations to migrate to NIST post-quantum cryptography standards as soon as possible.",
+      "tags": [
+        "policy",
+        "cryptography",
+        "post-quantum"
+      ],
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "id": "joint-statement-on-transition-to-post-quantum-cryptography",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-03T02:10:36Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI reached a new agreement with SpaceX keeping its models, including Astra, available in Grok Build (formerly Cursor), reversing its planned cutoff after SpaceX bought the AI coding tool.",
+      "tags": [
+        "openai",
+        "spacex",
+        "cursor",
+        "coding"
+      ],
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "id": "openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-02T21:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Senator Bernie Sanders declared AI a national emergency on the Senate floor, calling on Congress to pass legislation pausing advanced AI development and banning superintelligence.",
+      "tags": [
+        "policy",
+        "regulation",
+        "congress"
+      ],
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "id": "bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-preve",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-02T15:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic's Frontier Red Team found that running Claude in a standard agentic code-review harness rediscovered 11 of 21 historical logic bugs with no hints, beating fuzzing and symbolic execution, and uncovered new flaws in macOS, Caliptra, eBPF and the Rust compiler.",
+      "tags": [
+        "research",
+        "anthropic",
+        "security",
+        "code-review"
+      ],
+      "title": "Finding logic bugs without general-purpose bug oracles",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs",
+      "id": "finding-logic-bugs-without-general-purpose-bug-oracles",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-02T15:00:00Z",
+      "source": "Engadget",
+      "summary": "Nvidia CEO Jensen Huang acknowledged under oath that some Nvidia AI chips were diverted to China, reversing his earlier denials, after nearly 12 hours of closed-door testimony before House committees.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+      "id": "jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-02T14:00:00Z",
+      "source": "About Amazon",
+      "summary": "AWS and Anthropic will let enterprises run Claude inside their own data centers for the first time via AWS AI Factories, and launched Claude Managed Agents for Bedrock in preview.",
+      "tags": [
+        "aws",
+        "anthropic",
+        "claude",
+        "enterprise"
+      ],
+      "title": "AWS and Anthropic bring Claude on-premises via AI Factories",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "id": "aws-and-anthropic-bring-claude-on-premises-via-ai-factories",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-01T16:30:00Z",
+      "source": "About Amazon",
+      "summary": "AWS launched Greenlight, a preview service that uses automated reasoning to turn plain-language policies into deterministic rules enforced outside the agent, so AI agents cannot work around them; Bedrock Gateway spending controls launched alongside it.",
+      "tags": [
+        "aws",
+        "agents",
+        "safety",
+        "governance"
+      ],
+      "title": "AWS Greenlight lets organizations trust AI with complex work",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "id": "aws-greenlight-lets-organizations-trust-ai-with-complex-work",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-01T16:00:00Z",
+      "source": "NVIDIA Blog",
+      "summary": "Nvidia is bringing its OpenShell secure agent runtime to Perplexity's Portable Computer and ServiceNow's Arc desktop agent, scaling DGX Spark clusters to eight systems, and adding experimental Ubuntu and Omarchy support on RTX Spark.",
+      "tags": [
+        "nvidia",
+        "agents",
+        "openshell",
+        "local-ai"
+      ],
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "id": "nvidia-local-ai-systems-give-america-private-secure-access-to-open-source-models",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
       "published_at": "2026-12-02T21:07:00Z",
       "source": "Salesforce",
       "summary": "Salesforce and OpenAI expanded their partnership with ChatGPTforce, connecting live Salesforce records and workflows to ChatGPT's voice interface and proactive dots agents, with Salesforce also joining OpenAI's Daybreak security program.",
