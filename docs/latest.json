@@ -1,6 +1,65 @@
 {
   "records": [
     {
+      "published_at": "2026-12-03T20:52:29Z",
+      "source": "The Decoder",
+      "summary": "Shaya Zarkesh, who led Anthropic's research infrastructure team until about three months ago, argues in an open letter that Anthropic leans on distrust of OpenAI to justify racing ahead, creating an incentive to keep a pessimistic view of rivals. He urges the two labs to talk directly instead of sparring in public.",
+      "tags": [
+        "anthropic",
+        "openai",
+        "ai-safety"
+      ],
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "id": "former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman",
+      "added_at": "2026-12-04T08:35:33Z"
+    },
+    {
+      "published_at": "2026-12-03T12:13:29Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare is moving its deadline to be fully post-quantum from 2029 to 2027, citing AI-accelerated research that threatens current cryptography and the US government's call for a rapid transition. It lays out a timeline ending with all products and internal infrastructure on post-quantum cryptography by the end of 2027.",
+      "tags": [
+        "cloudflare",
+        "post-quantum",
+        "cryptography",
+        "ai-safety"
+      ],
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "id": "cloudflare-will-be-fully-post-quantum-in-2027",
+      "added_at": "2026-12-04T08:35:33Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Axel Labs",
+      "summary": "Axel Labs ran DeepSeek's full 748-billion-parameter V4.1-Flash model at its original FP8/MXFP4 precision on a single machine with one 24GB RTX 4090 and 468GB of host RAM, reaching about 79 tokens per second during decode. The demo is a step toward privately running frontier-scale models on hardware a person can own.",
+      "tags": [
+        "deepseek",
+        "open-weights",
+        "inference",
+        "hardware"
+      ],
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "id": "unmodified-748b-deepseek-v4-1-flash-on-one-rtx-4090",
+      "added_at": "2026-12-04T08:35:33Z"
+    },
+    {
+      "published_at": "2026-12-01T17:45:47Z",
+      "source": "SiliconANGLE",
+      "summary": "AWS unveiled Trainium3SR, a system pairing its Trainium3 chip with a new SRAM-based chip that handles the decode step of inference, pushing Amazon's Ergo model to up to 2,200 output tokens per second. It is available in limited preview, alongside new Graviton5 instances and Nitro v7.",
+      "tags": [
+        "aws",
+        "trainium",
+        "inference",
+        "chips"
+      ],
+      "title": "AWS unveils Trainium3SR to bring faster inference and introduces advances across infra suite",
+      "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
+      "id": "aws-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across",
+      "added_at": "2026-12-04T08:35:33Z"
+    },
+    {
       "published_at": "2026-12-04T04:00:00Z",
       "source": "Hugging Face",
       "summary": "Alibaba's Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with a 1M-token context window under Apache-2.0, shipping with day-zero support in transformers, llama.cpp, vLLM and SGLang.",
