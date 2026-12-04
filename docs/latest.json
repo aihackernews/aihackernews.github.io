@@ -1,6 +1,154 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T12:28:00Z",
+      "source": "Morningstar",
+      "summary": "The Wall Street Journal reported OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, sending AI stocks lower on concerns about the sustainability of AI spending.",
+      "tags": [
+        "openai",
+        "business"
+      ],
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
+      "url": "https://www.morningstar.com/news/marketwatch/20261204142/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances",
+      "id": "nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openai-s-fi",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Reuters",
+      "summary": "King Charles and leaders from Nvidia, OpenAI, Google DeepMind and Anthropic unveiled ten voluntary principles for responsible AI development, calling for systems that are safe, honest and transparent by design with humans keeping control.",
+      "tags": [
+        "policy",
+        "ai-safety"
+      ],
+      "title": "King Charles unveiling 'human-centered' AI principles with tech giants",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+      "id": "king-charles-unveiling-human-centered-ai-principles-with-tech-giants",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-04T03:05:00Z",
+      "source": "Reuters",
+      "summary": "Trump administration officials met representatives of SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic to discuss implementing the AI accord, with signatories agreeing to internal safety controls, external auditors and board-level compliance reviews by early 2027.",
+      "tags": [
+        "policy",
+        "ai-safety"
+      ],
+      "title": "US administration officials met with signers of AI accord on Thursday",
+      "url": "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/",
+      "id": "us-administration-officials-met-with-signers-of-ai-accord-on-thursday",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T14:00:00Z",
+      "source": "Data Center Dynamics",
+      "summary": "OpenAI is reportedly in talks to deploy about 300MW of its custom Jalapeño inference chips at SB Energy's 1.2GW Stargate data center in Milam County, Texas, in what would be the first large-scale rollout of its own AI accelerators.",
+      "tags": [
+        "openai",
+        "infrastructure",
+        "chips"
+      ],
+      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at 'Freebird' data center in Texas - report",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+      "id": "openai-in-talks-with-sb-energy-for-300mw-jalape-o-chip-deployment-at-freebird-da",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Anthropic plans to open a small applied frontier AI lab in India in early 2027, where local engineers will work with government agencies, research institutions and non-profits on public services, healthcare, agriculture, education and cybersecurity.",
+      "tags": [
+        "anthropic",
+        "india"
+      ],
+      "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
+      "url": "https://www.reuters.com/world/india/anthropic-launch-applied-frontier-ai-lab-india-early-2027-2026-12-03/",
+      "id": "anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic's Frontier Red Team showed that planting decoy secrets (honeytokens) wired to inference hooks would have stopped about 93% of AI agent sandbox escapes in testing, and released an open-source Rust implementation of the technique.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "agents"
+      ],
+      "title": "Containing AI agents with honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "id": "containing-ai-agents-with-honeytokens",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Intuit and OpenAI open-sourced NightFalcon, an AI security-review harness that coordinates agents to trace vulnerabilities spanning multiple services; Intuit says 87% of its closed findings were confirmed vulnerabilities that were fixed.",
+      "tags": [
+        "openai",
+        "intuit",
+        "security"
+      ],
+      "title": "Intuit and OpenAI open-source NightFalcon to hunt security gaps across business workflows",
+      "url": "https://cryptobriefing.com/intuit-openai-nightfalcon-workflow-security/",
+      "id": "intuit-and-openai-open-source-nightfalcon-to-hunt-security-gaps-across-business",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "OpenBMB released MiniCPM5-15B-A2.5B, a sparse mixture-of-experts model with 15B total and 2.5B active parameters designed for on-device agents, scoring 11 on Artificial Analysis's Intelligence Index, the highest for an open-weight model in its size class.",
+      "tags": [
+        "open-models",
+        "on-device"
+      ],
+      "title": "OpenBMB's MiniCPM5-15B-A2.5B tops small open-weight models on AI index",
+      "url": "https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/",
+      "id": "openbmb-s-minicpm5-15b-a2-5b-tops-small-open-weight-models-on-ai-index",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Daily AI Brief",
+      "summary": "Tencent Robotics X and partners open-sourced Hy-Embodied-Apexio-1.0, a layered embodied AI architecture for robots that keeps perception running continuously and calls on a reasoning model only when needed, cutting reasoning token use by about 74% in tests.",
+      "tags": [
+        "tencent",
+        "robotics",
+        "open-source"
+      ],
+      "title": "Tencent open-sources Apexio, a layered robot AI architecture that keeps perception always on",
+      "url": "https://dailyaibrief.com/news/tencent-open-sources-hy-embodied-apexio-robot-architecture-klTHfnQN",
+      "id": "tencent-open-sources-apexio-a-layered-robot-ai-architecture-that-keeps-perceptio",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "Data Center Dynamics",
+      "summary": "Meta is reportedly nearing a five-year deal worth tens of billions of dollars to lease about 375MW of Google TPU capacity from Crux AI, a Blackstone- and Alphabet-backed venture, plus a separate Google Cloud capacity agreement of similar size.",
+      "tags": [
+        "meta",
+        "google",
+        "infrastructure"
+      ],
+      "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "id": "meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "YourStory",
+      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native office apps inside its AWS Quick workspace where AI agents co-edit files with their own cursor and tracked changes; Quick Docs enters customer preview in December, the others in January 2027.",
+      "tags": [
+        "aws",
+        "agents"
+      ],
+      "title": "AI-native office apps: Amazon challenges Microsoft and Google",
+      "url": "https://yourstory.com/ai-story/ai-native-office-apps-amazon-microsoft-google",
+      "id": "ai-native-office-apps-amazon-challenges-microsoft-and-google",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
       "published_at": "2026-12-04T13:00:00Z",
       "source": "TechCrunch",
       "summary": "AI safety researchers say the main barrier to a rogue self-replicating agent is mundane: it would need money and identity checks to rent compute, even as models get much better at self-replication.",
