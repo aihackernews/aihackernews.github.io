@@ -1,6 +1,160 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T04:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Alibaba's Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with a 1M-token context window under Apache-2.0, shipping with day-zero support in transformers, llama.cpp, vLLM and SGLang.",
+      "tags": [
+        "open-models",
+        "qwen",
+        "multimodal"
+      ],
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "id": "welcome-qwen-4-cutting-edge-intelligence-on-device",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:01:00Z",
+      "source": "Reuters",
+      "summary": "Meta began selling Muse Charm, a pocket-sized $299 device for its Muse AI agent, at Meta Lab stores in a limited first run, bundling 12 months of Verizon 5G service and up to 24 hours of battery life.",
+      "tags": [
+        "meta",
+        "ai-devices",
+        "muse"
+      ],
+      "title": "Meta starts selling $299 Muse Charm AI device",
+      "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+      "id": "meta-starts-selling-299-muse-charm-ai-device",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "Reuters",
+      "summary": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation, up from $48 billion just three months ago, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir.",
+      "tags": [
+        "funding",
+        "coding-agents",
+        "cognition"
+      ],
+      "title": "Cognition raises $3B+ at $78B valuation for Devin coding agent",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "id": "cognition-raises-3b-at-78b-valuation-for-devin-coding-agent",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "PYMNTS",
+      "summary": "AI inference startup Baseten raised $3 billion in new financing across two tranches valuing it at $26 billion and $30 billion, bringing its total raised to over $5 billion amid surging demand for inference infrastructure.",
+      "tags": [
+        "funding",
+        "inference",
+        "baseten"
+      ],
+      "title": "AI inference startup Baseten raises $3 billion",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+      "id": "ai-inference-startup-baseten-raises-3-billion",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "Seeking Alpha",
+      "summary": "Former Google chief scientist Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures to build AI that automates scientific and engineering problem-solving.",
+      "tags": [
+        "funding",
+        "startups",
+        "jeff-dean"
+      ],
+      "title": "Former Google chief scientist Jeff Dean raises $1.2B for new AI startup Discovery Loop",
+      "url": "https://seekingalpha.com/news/4679217-former-google-chief-scientist-dean-raises-1_2b-for-new-ai-focused-startup",
+      "id": "former-google-chief-scientist-jeff-dean-raises-1-2b-for-new-ai-startup-discovery",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "Smithsonian Magazine",
+      "summary": "Unreleased Claude models discovered a theoretical quantum attack on lattice-based post-quantum standards ML-KEM and ML-DSA. Experts say it poses no practical threat today but supports migrating to post-quantum cryptography.",
+      "tags": [
+        "anthropic",
+        "security",
+        "cryptography"
+      ],
+      "title": "Anthropic says its AI found a theoretical way to crack certain advanced encryption systems",
+      "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
+      "id": "anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encrypti",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Senator Elizabeth Warren said Nvidia CEO Jensen Huang demonstrably lied in sworn Senate testimony about chip sales to China and said she will discuss a Justice Department referral for prosecution.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "congress"
+      ],
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "id": "jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "TechMonitor",
+      "summary": "Claude models including Opus, Sonnet, Haiku and Fable are now available on-premises in customers' own data centers via AWS AI Factories and Bedrock, with Claude Managed Agents in preview.",
+      "tags": [
+        "aws",
+        "anthropic",
+        "enterprise"
+      ],
+      "title": "AWS expands collaboration with Anthropic to deliver on-premises AI",
+      "url": "https://www.techmonitor.ai/news/aws-expands-collaboration-with-anthropic-to-deliver-on-premises-ai",
+      "id": "aws-expands-collaboration-with-anthropic-to-deliver-on-premises-ai",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Vibe-coding startups such as Emergent now let users run AI-optimized Google Ads from their apps, following Replit, while researchers warn the model could flood the web with spammy AI-built sites.",
+      "tags": [
+        "vibe-coding",
+        "advertising",
+        "startups"
+      ],
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "id": "vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-02T15:00:00Z",
+      "source": "Perplexity",
+      "summary": "Perplexity published a postmortem of a two-week autonomous LLM-driven attack that peaked at about 48,000 requests in 13 minutes hunting for Amazon Bedrock credentials; all probes were blocked, and two other companies were also targeted.",
+      "tags": [
+        "security",
+        "perplexity",
+        "ai-agents"
+      ],
+      "title": "How Perplexity defended against an autonomous AI attacker",
+      "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "id": "how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-02T15:00:00Z",
+      "source": "OpenAI",
+      "summary": "Salesforce workflows are coming to ChatGPT via a plugin and dots agents, while Salesforce rolls out ChatGPT Enterprise and Codex to all of its staff.",
+      "tags": [
+        "openai",
+        "salesforce",
+        "enterprise"
+      ],
+      "title": "OpenAI and Salesforce expand their partnership",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "id": "openai-and-salesforce-expand-their-partnership",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
       "published_at": "2026-12-03T21:43:00Z",
       "source": "MLQ.ai",
       "summary": "The Allen Institute for AI released Molmo 3, open-weight 4B and 8B vision-language models that add 3D perception, depth estimation and native segmentation, with weights, training data and code published. The 8B model beats closed frontier models on depth, distance and surface-orientation benchmarks.",
