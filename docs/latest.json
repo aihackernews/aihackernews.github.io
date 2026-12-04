@@ -1,6 +1,174 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "AI safety researchers say the main barrier to a rogue self-replicating agent is mundane: it would need money and identity checks to rent compute, even as models get much better at self-replication.",
+      "tags": [
+        "ai-safety",
+        "ai-agents",
+        "compute"
+      ],
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T07:13:02Z",
+      "source": "TechNode",
+      "summary": "DeepSeek published a systemic-risk policy that sorts each model release into three tiers across cyber, chemical/biological, manipulation and loss-of-control risks; top-tier models may not be released as open weights without a documented safety margin, though the company says it remains committed to open weights.",
+      "tags": [
+        "deepseek",
+        "open-weights",
+        "ai-safety"
+      ],
+      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "id": "deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T05:00:00Z",
+      "source": "Neowin",
+      "summary": "Microsoft released MAI Transcribe 2.5 in public preview, a speech-to-text model covering 65 languages with improved speaker diarization, still priced at $0.10 per hour of audio.",
+      "tags": [
+        "microsoft",
+        "speech-to-text",
+        "models"
+      ],
+      "title": "Microsoft's new MAI-Transcribe-2.5 model can transcribe an hour of audio in under 6 seconds",
+      "url": "https://www.neowin.net/news/microsofts-new-mai-transcribe-25-model-can-transcribe-an-hour-of-audio-in-under-6-seconds/",
+      "id": "microsoft-s-new-mai-transcribe-2-5-model-can-transcribe-an-hour-of-audio-in-unde",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T01:00:00Z",
+      "source": "Nasdaq",
+      "summary": "Nasdaq announced Anthropic will join the Nasdaq-100 index before the market opens on December 21, weeks after its IPO, under the index's fast-entry rules for large new listings.",
+      "tags": [
+        "anthropic",
+        "nasdaq-100",
+        "ipo"
+      ],
+      "title": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "id": "anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-dec",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T18:40:11Z",
+      "source": "Engadget",
+      "summary": "Meta CTO Andrew Bosworth said he would consider a larger, smartphone-like device built around the Muse AI agent, as Meta reorganizes its hardware around Muse-centered devices including the new $299 Muse Charm.",
+      "tags": [
+        "meta",
+        "muse",
+        "ai-hardware"
+      ],
+      "title": "Meta won't rule out a phone-like device for Muse AI",
+      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+      "id": "meta-won-t-rule-out-a-phone-like-device-for-muse-ai",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "PYMNTS",
+      "summary": "Pangram raised a $50 million Series A led by Andreessen Horowitz to build more advanced models that detect AI-generated text, images and video.",
+      "tags": [
+        "funding",
+        "ai-detection",
+        "startups"
+      ],
+      "title": "Pangram Raises $50 Million to Spot AI-Generated Text, Images and Video",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/pangram-raises-50-million-to-spot-ai-generated-text-images-and-video/",
+      "id": "pangram-raises-50-million-to-spot-ai-generated-text-images-and-video",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "PYMNTS",
+      "summary": "Databricks is reportedly discussing a new funding round at a $232 billion valuation, with TPG in talks to lead and $2-3 billion to be raised, which would keep it among the world's most valuable private companies.",
+      "tags": [
+        "databricks",
+        "funding",
+        "startups"
+      ],
+      "title": "Databricks New Funding Round Targets $232 Billion Valuation",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/databricks-new-funding-round-targets-232-billion-valuation/",
+      "id": "databricks-new-funding-round-targets-232-billion-valuation",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T14:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Salesforce's Missionforce Sovereign AI team released SOV-Omni-1-Mini, a 31.4B-parameter open-weight model under Apache 2.0 that hears spoken requests and reasons through them to call tools, built on Google's Gemma 4.",
+      "tags": [
+        "salesforce",
+        "voice-ai",
+        "open-weights"
+      ],
+      "title": "Welcome Salesforce SOV-Omni-1-Mini: An Open-Weight Speech Understanding & Reasoning Model",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "id": "welcome-salesforce-sov-omni-1-mini-an-open-weight-speech-understanding-reasoning",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Tether AI Research released VisionPsy2, a pair of open Apache 2.0 vision-language models (850M and 490M parameters) built for on-device use; the 850M model averages 69.3 across 26 multimodal benchmarks and answers in under four seconds on a phone.",
+      "tags": [
+        "open-models",
+        "on-device",
+        "vision"
+      ],
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "id": "visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-02T14:35:00Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI is bringing its Dots personal agent to ChatGPT Plus subscribers, letting it run tasks through a virtual computer with access to 10,000+ plugins, password managers and a new ChatGPT Wallet for purchases.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "ai-agents"
+      ],
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-01T17:45:00Z",
+      "source": "TechCrunch",
+      "summary": "Amazon unveiled Ergo, its first internally developed open-weight model, a 1.1T-parameter system built for long-horizon agentic tasks that runs at 400+ tokens per second on Trainium3 chips and lets enterprises keep prompts and data on their own infrastructure.",
+      "tags": [
+        "amazon",
+        "open-weights",
+        "ai-models"
+      ],
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "New Mexico News",
+      "summary": "New Mexico's attorney general sued Elon Musk and xAI, alleging Grok generated sexualized images of real children and adults without consent, and seeking an injunction plus $5,000 per willful violation of the state's Unfair Practices Act.",
+      "tags": [
+        "xai",
+        "grok",
+        "ai-policy"
+      ],
+      "title": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children",
+      "url": "https://nm.news/2026/12/01/fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musks-xai-to-block-grok-from-making-ai-generated-images-of-children/",
+      "id": "fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musk-s-xai-to-block-grok-from-m",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
       "title": "Post-quantum key exchange in Tailscale v1.106",
       "url": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Tailscale",
