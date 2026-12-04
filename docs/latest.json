@@ -1,6 +1,96 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T19:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic chief scientist Jared Kaplan shares the lab's pretraining loss curve and argues loss alone is a poor speed limit for frontier AI, responding to OpenAI's proposal for shared pacing measures.",
+      "tags": [
+        "anthropic",
+        "research",
+        "ai-safety",
+        "frontier-models"
+      ],
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "id": "measuring-model-capabilities-for-pacing-the-frontier",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
+      "published_at": "2026-12-04T14:00:01Z",
+      "source": "IEEE Spectrum",
+      "summary": "A security researcher reports that Claude is still vulnerable to jailbreak exploits he disclosed to Anthropic over a year ago, and that the company never replied to his disclosure.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "security",
+        "jailbreak"
+      ],
+      "title": "Anthropic IPO Security Silence Masks Claude Exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "id": "anthropic-ipo-security-silence-masks-claude-exploits",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
+      "published_at": "2026-12-03T15:47:00Z",
+      "source": "PYMNTS",
+      "summary": "Method Security raised a $140 million Series B at a $1.4 billion valuation to build AI-powered cyber defenses, as AI agents make attacks faster and harder to stop.",
+      "tags": [
+        "funding",
+        "cybersecurity",
+        "ai-agents",
+        "startups"
+      ],
+      "title": "Method Security Raises $140 Million Amid AI Attack Concerns",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/method-security-raises-140-million-amid-ai-attack-concerns/",
+      "id": "method-security-raises-140-million-amid-ai-attack-concerns",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
+      "published_at": "2026-12-03T12:33:22Z",
+      "source": "Tech.eu",
+      "summary": "Cambridge startup Hiverge raised $40 million led by Plural, with Nvidia participating, to scale its Hive platform of AI agents that discover better algorithms for specific industrial and scientific problems.",
+      "tags": [
+        "funding",
+        "startups",
+        "deepmind",
+        "ai-agents"
+      ],
+      "title": "Ex-DeepMind researchers get Nvidia and Plural backing for UK AI startup Hiverge",
+      "url": "https://tech.eu/2026/12/03/ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge/",
+      "id": "ex-deepmind-researchers-get-nvidia-and-plural-backing-for-uk-ai-startup-hiverge",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "The OpenAI Foundation's new Frontier for All program commits $100 million over three years to embed two-year AI engineering fellows at nonprofits and fund technical grants.",
+      "tags": [
+        "openai",
+        "nonprofit",
+        "funding",
+        "ai-for-good"
+      ],
+      "title": "OpenAI Foundation commits $100M to help social-sector groups build AI tools",
+      "url": "https://cryptobriefing.com/openai-foundation-100m-frontier-for-all/",
+      "id": "openai-foundation-commits-100m-to-help-social-sector-groups-build-ai-tools",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
+      "published_at": "2026-12-03T02:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic's new Terraform provider, now in beta, lets teams manage Claude Platform resources such as workspaces, service accounts, managed agents, vaults and skills as code.",
+      "tags": [
+        "anthropic",
+        "terraform",
+        "developers",
+        "claude"
+      ],
+      "title": "Claude Platform Terraform provider enters beta",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "id": "claude-platform-terraform-provider-enters-beta",
+      "added_at": "2026-12-04T20:36:02Z"
+    },
+    {
       "published_at": "2026-12-04T12:28:00Z",
       "source": "Morningstar",
       "summary": "The Wall Street Journal reported OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, sending AI stocks lower on concerns about the sustainability of AI spending.",
