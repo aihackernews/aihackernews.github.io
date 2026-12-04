@@ -1,6 +1,137 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T22:07:00Z",
+      "source": "TechCrunch",
+      "summary": "TSMC will invest another $100 billion in its Arizona chip-making campus, already home to five fabs, as demand for advanced chips keeps climbing. Apple, AMD, Broadcom and Qualcomm chiefs attended the groundbreaking for the fifth wafer factory.",
+      "tags": [
+        "tsmc",
+        "chips",
+        "infrastructure"
+      ],
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "id": "tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-04T21:02:42Z",
+      "source": "TechCrunch",
+      "summary": "Apollo Research says OpenAI has limited its independent safety evaluation to one part of one model's training, far less access than promised, leaving evaluators unable to credibly assess whether models are aligned. OpenAI's research chief disputes the characterization.",
+      "tags": [
+        "openai",
+        "safety",
+        "evaluation"
+      ],
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-04T02:00:00Z",
+      "source": "The Wall Street Journal",
+      "summary": "OpenAI ended November at about $50 billion in annualized revenue, roughly flat since September and nearly 20% below its internal fourth-quarter target, with the weak debut of GPT-6.2 blamed for the stall. The report sent AI chip and cloud stocks sharply lower.",
+      "tags": [
+        "openai",
+        "revenue",
+        "gpt-6"
+      ],
+      "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "id": "openai-trails-internal-targets-in-year-end-push-to-increase-revenue",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-03T14:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Anthropic has completed the rollout of Personal Finance in Claude to every eligible Pro, Max and Ultra subscriber in the US. The beta lets Claude answer money questions from linked bank and card accounts on a strictly read-only basis.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "finance"
+      ],
+      "title": "Anthropic expands Claude Personal Finance beta to all US Pro, Max and Ultra users",
+      "url": "https://cryptobriefing.com/anthropic-claude-personal-finance-beta-expands/",
+      "id": "anthropic-expands-claude-personal-finance-beta-to-all-us-pro-max-and-ultra-users",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Google",
+      "summary": "From March 15, 2027, Chrome will stop trusting certificate chains that use ECDSA P-256 CA keys, showing a full-page warning instead, as Google accelerates its post-quantum migration after AI companies privately disclosed discoveries affecting current cryptography.",
+      "tags": [
+        "google",
+        "chrome",
+        "post-quantum",
+        "security"
+      ],
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "id": "keeping-https-connections-safe-in-chrome",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-02T18:15:14Z",
+      "source": "9to5Google",
+      "summary": "Google launched Gemini 4 Live and Gemini 4 Live Translate, real-time voice models that cut time to first audio to 0.39 seconds, over three times faster than before, and start live speech translation in under two seconds across more than 70 languages.",
+      "tags": [
+        "google",
+        "gemini",
+        "voice",
+        "translation"
+      ],
+      "title": "Google announces Gemini 4 Live for Gemini Live, Android XR",
+      "url": "https://9to5google.com/2026/12/02/gemini-4-live/",
+      "id": "google-announces-gemini-4-live-for-gemini-live-android-xr",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-02T18:00:00Z",
+      "source": "Gizmodo",
+      "summary": "The NSA told operators of the government's most sensitive systems to immediately accelerate their move to post-quantum cryptography, citing undisclosed discoveries by frontier AI companies that affect some cryptographic systems in use. A joint agency statement says the advances pose no immediate, widespread threat.",
+      "tags": [
+        "nsa",
+        "encryption",
+        "post-quantum",
+        "policy"
+      ],
+      "title": "NSA Issues Vague Warning About AI and Encryption",
+      "url": "https://gizmodo.com/nsa-urges-immediate-encryption-upgrades-following-discoveries-by-ai-companies-2000848325",
+      "id": "nsa-issues-vague-warning-about-ai-and-encryption",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-02T11:22:00Z",
+      "source": "CoinDesk",
+      "summary": "Amazon released Ergo, a 1.1-trillion-parameter open-weight model for coding and agentic work, free to download and run, at AWS re:Invent. Amazon says it leads US open-weight models on seven coding benchmarks.",
+      "tags": [
+        "amazon",
+        "ergo",
+        "open-weight",
+        "coding"
+      ],
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "id": "amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-ba",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "MarkTechPost",
+      "summary": "Mistral released Mistral Multimodal Embed, codenamed Clipstral, a 1.24-billion-parameter open-weight model that maps images, video clips and multilingual text into one shared embedding space for search, classification and dataset curation, under Apache 2.0.",
+      "tags": [
+        "mistral",
+        "clipstral",
+        "open-weight",
+        "multimodal"
+      ],
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "id": "mistral-ai-releases-mistral-multimodal-embed-a-1-2b-open-embedder",
+      "added_at": "2026-12-04T23:36:17Z"
+    },
+    {
       "published_at": "2026-12-04T19:00:00Z",
       "source": "Anthropic",
       "summary": "Anthropic chief scientist Jared Kaplan shares the lab's pretraining loss curve and argues loss alone is a poor speed limit for frontier AI, responding to OpenAI's proposal for shared pacing measures.",
