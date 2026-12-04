@@ -1,6 +1,63 @@
 {
   "records": [
     {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Tailscale",
+      "summary": "Tailscale v1.106 adds a hybrid WireGuard handshake that layers an ephemeral ML-KEM-768 key agreement on top of the usual exchange, protecting recorded traffic against future quantum decryption. It activates automatically when both peers run v1.106 or later, with no configuration needed.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "tags": [
+        "security",
+        "post-quantum",
+        "networking"
+      ],
+      "id": "post-quantum-key-exchange-in-tailscale-v1-106",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "title": "Leading AI company OpenAI faces legal action over climate impact",
+      "url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact",
+      "source": "ClientEarth",
+      "summary": "ClientEarth and Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI's AI expansion could produce over 115 million tons of CO2 equivalent by 2030 — roughly Norway and Ireland's combined annual emissions — while the company discloses almost nothing about its climate footprint. The UN process is non-binding but can prompt a formal request for answers from OpenAI.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "tags": [
+        "policy",
+        "climate",
+        "openai"
+      ],
+      "id": "leading-ai-company-openai-faces-legal-action-over-climate-impact",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "title": "Anthropic posts a claimed counterexample to the invariant subspace problem, written by Claude and checked in Lean",
+      "url": "https://www.vibemathlab.com/news/anthropic-invariant-subspace-problem-counterexample-2026-12",
+      "source": "Vibe Math Lab",
+      "summary": "Anthropic published a five-page paper bylined 'Claude (Anthropic)' claiming a negative answer to the invariant subspace problem, a decades-old open question in operator theory, backed by a 3,640-line Lean 4 proof that passed automated checking. The result is not peer reviewed and contradicts earlier preprints, so independent verification is still pending.",
+      "published_at": "2026-12-02T19:10:00Z",
+      "tags": [
+        "research",
+        "mathematics",
+        "claude",
+        "anthropic"
+      ],
+      "id": "anthropic-posts-a-claimed-counterexample-to-the-invariant-subspace-problem-writt",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "title": "OpenAI's funding ambitions hit by investor doubts",
+      "url": "https://www.computing.co.uk/news/2026/ai/openai-s-funding-ambitions-hit-by-investor-doubts",
+      "source": "Computing",
+      "summary": "OpenAI is struggling to close a $20 billion funding round even after cutting its target from $30 billion and its valuation to $1.25 trillion, with investors questioning its spending and cash needs, according to the Financial Times. The company reported about $13.5 billion in operating losses last quarter and has pushed its planned IPO to the first half of next year.",
+      "published_at": "2026-12-02T12:00:00Z",
+      "tags": [
+        "funding",
+        "openai",
+        "business"
+      ],
+      "id": "openai-s-funding-ambitions-hit-by-investor-doubts",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
       "published_at": "2026-12-03T20:52:29Z",
       "source": "The Decoder",
       "summary": "Shaya Zarkesh, who led Anthropic's research infrastructure team until about three months ago, argues in an open letter that Anthropic leans on distrust of OpenAI to justify racing ahead, creating an incentive to keep a pessimistic view of rivals. He urges the two labs to talk directly instead of sparring in public.",
