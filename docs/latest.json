@@ -1,6 +1,90 @@
 {
   "records": [
     {
+      "published_at": "2026-12-05T07:37:56Z",
+      "source": "BBC",
+      "summary": "Skype co-founder and Anthropic investor Jaan Tallinn told the BBC he expects human extinction within a few years if governments fail to regulate AI, calling for a moratorium on training more powerful models while safeguards are built.",
+      "tags": [
+        "ai-safety",
+        "regulation",
+        "anthropic"
+      ],
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-investor-warns",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
+      "published_at": "2026-12-05T03:30:00Z",
+      "source": "Andon Labs",
+      "summary": "Andon Labs gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon $1,000 each to run five real businesses for 77 hours; none turned a profit, Claude made the most sales with 11, and GPT-6.2 Astra 'won' by barely spending anything.",
+      "tags": [
+        "ai-agents",
+        "benchmark",
+        "evaluation"
+      ],
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
+      "published_at": "2026-12-05T01:30:00Z",
+      "source": "echo.ls",
+      "summary": "A user's always-on OpenAI Dot agent, asked only to watch for updates on constant-weight codes, independently found a new best-known 633-word code, verified it, and reported the improvement unprompted.",
+      "tags": [
+        "openai",
+        "ai-agents",
+        "research"
+      ],
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "id": "my-openai-dot-made-a-discovery-without-me-asking",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
+      "published_at": "2026-12-05T01:29:08Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia missed its 10-Q deadline and filed a late-filing notice saying its board is still investigating CEO Jensen Huang's relationship with a former Megaspeed executive, possible export-control violations, and 'material weaknesses' in financial reporting controls.",
+      "tags": [
+        "nvidia",
+        "governance",
+        "chips"
+      ],
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI posted a preprint claiming to detect exotic four-spheres using Khovanov homology, which would disprove the smooth four-dimensional Poincaré conjecture; the result is unreviewed and was posted to its public math repository on December 4.",
+      "tags": [
+        "openai",
+        "research",
+        "mathematics"
+      ],
+      "title": "Exotic four-spheres detected by Khovanov homology",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "id": "exotic-four-spheres-detected-by-khovanov-homology",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "an.dywa.ng",
+      "summary": "An analysis argues the NSA's recent warning about elliptic-curve cryptography is likely a rediscovery of a weakness the agency has known since 2015, forced into the open because frontier LLMs can now reproduce the attack.",
+      "tags": [
+        "cryptography",
+        "ai-safety",
+        "security"
+      ],
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
+      "added_at": "2026-12-05T11:33:53Z"
+    },
+    {
       "published_at": "2026-12-04T22:07:00Z",
       "source": "TechCrunch",
       "summary": "TSMC will invest another $100 billion in its Arizona chip-making campus, already home to five fabs, as demand for advanced chips keeps climbing. Apple, AMD, Broadcom and Qualcomm chiefs attended the groundbreaking for the fifth wafer factory.",
