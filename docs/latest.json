@@ -1,6 +1,192 @@
 {
   "records": [
     {
+      "published_at": "2026-12-05T20:00:14Z",
+      "source": "The Decoder",
+      "summary": "Researchers at Microsoft and several Chinese universities built Freehand, an agent harness that leaves almost every decision to the language model, giving it a Bash shell and letting it manage its own memory. In tests it beat the developers' own harnesses in all 11 comparisons at about half the average cost per task.",
+      "tags": [
+        "agents",
+        "research",
+        "microsoft"
+      ],
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "id": "the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T18:51:00Z",
+      "source": "TechCrunch",
+      "summary": "YouTube will exclude music that is entirely AI-generated from subscription revenue payouts to artists, and is launching a tool that lets artists scan for AI simulations of their voice and request removal. The move aims to protect human musicians while keeping AI-generated music on the platform.",
+      "tags": [
+        "ai-music",
+        "policy",
+        "youtube"
+      ],
+      "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "id": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T16:15:43Z",
+      "source": "The AI Insider",
+      "summary": "Amazon's Frontier AI and Robotics group unveiled FAR-1, a 62-billion-parameter model that serves as the foundation for its robots' perception and reasoning, already running on about 500 robots in production. Amazon plans to expand deployment roughly tenfold next year.",
+      "tags": [
+        "robotics",
+        "amazon",
+        "models"
+      ],
+      "title": "Amazon introduces FAR-1 robotics AI model already running on 500 robots",
+      "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/",
+      "id": "amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T16:07:52Z",
+      "source": "The Decoder",
+      "summary": "Chinese AI developers are increasingly trying to distill Google's Gemini 4 Carbon and Neon models after Anthropic and OpenAI tightened safeguards against extracting reasoning from Claude and GPT-6, The Information reports. Google says it is blocking suspicious accounts, while the efforts have yielded little so far.",
+      "tags": [
+        "distillation",
+        "gemini",
+        "china",
+        "openai",
+        "anthropic"
+      ],
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "id": "chinese-ai-developers-target-google-s-gemini-4-for-distillation-after-anthropic",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T13:32:45Z",
+      "source": "The Decoder",
+      "summary": "Anthropic followed OpenAI in publishing its internal pretraining loss curve as the rival labs debate shared limits on increasingly powerful models. Anthropic cautions that the metric alone cannot capture overall progress.",
+      "tags": [
+        "safety",
+        "research",
+        "anthropic",
+        "openai"
+      ],
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "id": "rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-m",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI and Anthropic say their unreleased models independently found weaknesses in widely used cryptography, and both are accelerating their migration to post-quantum standards, with critical systems moving in the first half of 2027. They say the flaws do not affect NIST's post-quantum standards and are not an immediate public threat.",
+      "tags": [
+        "safety",
+        "cryptography",
+        "openai",
+        "anthropic"
+      ],
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T00:14:47Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI reached about $50 billion in annualized revenue by the end of November, roughly flat versus two months earlier, according to sources cited by the Wall Street Journal, suggesting growth fell short of projections despite the November launch of new flagship models.",
+      "tags": [
+        "openai",
+        "business"
+      ],
+      "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Black Forest Labs published FLUNG-8B, its first language model, which applies the flow-matching approach behind its FLUX image models to text, drafting 128 tokens at once and refining them in parallel. The 7.9B-parameter model was trained from scratch on about 1T tokens and is released for non-commercial research.",
+      "tags": [
+        "open-weights",
+        "research",
+        "language-models"
+      ],
+      "title": "Black Forest Labs releases FLUNG-8B, a flow-based language model",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "id": "black-forest-labs-releases-flung-8b-a-flow-based-language-model",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "London Journal",
+      "summary": "King Charles III unveiled the Dumfries House Principles, ten voluntary guidelines for AI development agreed with leaders from Nvidia, Google, Microsoft, DeepMind and Anthropic. The non-binding principles cover safety, honesty, human accountability and fair sharing of AI's benefits.",
+      "tags": [
+        "policy",
+        "ai-safety",
+        "uk"
+      ],
+      "title": "King Charles III and AI leaders unveil 10 principles for responsible AI",
+      "url": "https://londonjournal.co.uk/2026/12/04/dumfries-house-principles-ai-king/",
+      "id": "king-charles-iii-and-ai-leaders-unveil-10-principles-for-responsible-ai",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-03T17:21:40Z",
+      "source": "Microsoft AI",
+      "summary": "Microsoft released MAI Transcribe 2.5, its fastest and most accurate speech-to-text model yet, covering 65 languages with speaker diarization and up to 10,000 custom vocabulary terms. It is in public preview through Microsoft Foundry, OpenRouter and Vercel at $0.10 per hour of audio.",
+      "tags": [
+        "speech",
+        "microsoft",
+        "models"
+      ],
+      "title": "Microsoft releases MAI Transcribe 2.5 speech-to-text model",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "id": "microsoft-releases-mai-transcribe-2-5-speech-to-text-model",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-02T14:00:00Z",
+      "source": "TechCrunch",
+      "summary": "AWS and Anthropic announced at re:Invent that enterprise customers can run Claude in their own data centers for the first time, via AWS AI Factories and Bedrock. The offering uses a new Nitro v7 chip that isolates workloads so neither Amazon nor Anthropic can access enterprise data.",
+      "tags": [
+        "anthropic",
+        "aws",
+        "enterprise"
+      ],
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "id": "aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic suppliers after the US tightened rules on Chinese firms' remote access to advanced Nvidia computing overseas. Tencent is considering moving up to half of its roughly $4.2 billion Nvidia budget.",
+      "tags": [
+        "chips",
+        "china",
+        "export-controls",
+        "nvidia"
+      ],
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips",
+      "url": "https://goldsea.com/article_details/tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips",
+      "id": "tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Hot Hardware",
+      "summary": "Nvidia will require overseas neocloud providers to run its Fleet Intelligence software, which verifies the identity and location of GPUs, as part of expanded export-control compliance measures. The tool already monitors more than 100,000 data center GPUs, and the move comes ahead of CEO Jensen Huang's congressional testimony on chip smuggling.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Nvidia mandates overseas GPU tracking before Jensen Huang faces Congress",
+      "url": "https://hothardware.com/news/nvidia-mandates-overseas-gpu-tracking-before-ensen-faces-congress",
+      "id": "nvidia-mandates-overseas-gpu-tracking-before-jensen-huang-faces-congress",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
       "published_at": "2026-12-05T12:00:00Z",
       "source": "Nature",
       "summary": "OpenAI announced it has disproved the smooth four-dimensional Poincaré conjecture, posting six manuscripts that construct infinitely many exotic four-spheres. The claim, generated by an unreleased internal model, has not yet been independently verified.",
