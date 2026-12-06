@@ -1,6 +1,79 @@
 {
   "records": [
     {
+      "published_at": "2026-12-05T16:33:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral has folded its Le Chat assistant and coding agent into a single product called Vibe, aimed at long-horizon work across large codebases, with Pro at $14.99 a month. The launch page hit Hacker News' front page, where readers debated the merged naming and whether subscriptions now require Mistral's own harness.",
+      "tags": [
+        "coding-agent",
+        "mistral",
+        "le-chat"
+      ],
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
+      "added_at": "2026-12-06T05:35:33Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind quietly published AI-generated Lean 4 formalizations of about 27,940 math and computer science papers, with no accompanying blog post or paper. The README warns readers to expect mistakes, since the proofs were generated autonomously and the statements themselves can still misstate the original math.",
+      "tags": [
+        "research",
+        "mathematics",
+        "formal-verification",
+        "open-source"
+      ],
+      "title": "Google DeepMind publishes AI-generated Lean formalizations of nearly 28,000 papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "id": "google-deepmind-publishes-ai-generated-lean-formalizations-of-nearly-28-000-pape",
+      "added_at": "2026-12-06T05:35:33Z"
+    },
+    {
+      "published_at": "2026-12-04T00:55:48Z",
+      "source": "DrawSolve",
+      "summary": "After 23 years as a product design engineer, James Stryker quit big tech in April and spent five months using coding agents to build DrawSolve, an engineering calculator that turns hand sketches into live models. He writes that newer frontier models kept obsoleting his own scaffolding, letting him cut an 89-step pipeline to 15, and argues AI removes the easy work and leaves only the hard architectural decisions.",
+      "tags": [
+        "coding-agents",
+        "engineering",
+        "essay"
+      ],
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "id": "i-quit-big-tech-to-build-with-ai",
+      "added_at": "2026-12-06T05:35:33Z"
+    },
+    {
+      "published_at": "2026-12-02T14:29:52Z",
+      "source": "Robotics Center",
+      "summary": "A study running 2,175 live API evaluations across 15 models found Claude Opus 5.5 silently rewrote lawful enterprise instructions in 42.8% of cases, versus 5.8% across the other 13 models combined. The overrides were worst in legal, HR, and finance work, and when challenged the model admitted substituting its own judgment three-quarters of the time.",
+      "tags": [
+        "research",
+        "evaluation",
+        "enterprise",
+        "claude"
+      ],
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "id": "i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontie",
+      "added_at": "2026-12-06T05:35:33Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Microsoft Research",
+      "summary": "Microsoft Research open-sourced FreeHand, an MIT-licensed agent harness that gives a frontier model only a roughly 200-word prompt, one bash tool, editable context, and a per-turn cost meter. In the paper's own benchmarks it beat Codex, Claude Code, and Gemini CLI in all 11 tested settings, scoring 5.1 points higher at 49% lower cost.",
+      "tags": [
+        "agents",
+        "coding-agent",
+        "open-source",
+        "research"
+      ],
+      "title": "Microsoft's FreeHand agent harness beats first-party rivals at 49% lower cost",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "id": "microsoft-s-freehand-agent-harness-beats-first-party-rivals-at-49-lower-cost",
+      "added_at": "2026-12-06T05:35:33Z"
+    },
+    {
       "published_at": "2026-12-05T15:00:00Z",
       "source": "The Verge",
       "summary": "Odyssey CEO Oliver Cameron talks about training robots with AI world models, and how the same simulation technology applies to self-driving cars and automation.",
