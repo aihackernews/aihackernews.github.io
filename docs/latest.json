@@ -1,6 +1,90 @@
 {
   "records": [
     {
+      "published_at": "2026-12-06T20:29:00Z",
+      "source": "TechCrunch",
+      "summary": "U.S. Attorney General Todd Blanche said on Sunday news shows that he has seen no evidence Nvidia violated criminal law, after CEO Jensen Huang's contentious testimony before Congress this week over alleged chip smuggling to China.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "chips"
+      ],
+      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "id": "attorney-general-todd-blanche-doesn-t-think-nvidia-committed-any-crimes",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "UK Business Secretary Jonathan Reynolds rejected calls for a dedicated AI law, arguing it could cost Britain access to frontier models built abroad and calling mandatory pre-release testing of models counter-productive.",
+      "tags": [
+        "policy",
+        "uk",
+        "regulation"
+      ],
+      "title": "UK government prioritises AI growth, rejects calls for new AI laws",
+      "url": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/",
+      "id": "uk-government-prioritises-ai-growth-rejects-calls-for-new-ai-laws",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "VentureBeat",
+      "summary": "As AI agents begin rewriting their own prompts, tools and workflows, VentureBeat argues that point-in-time safety reviews are inadequate and governance must track the agent's evolving setup, not just its model weights.",
+      "tags": [
+        "agents",
+        "safety",
+        "research"
+      ],
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "id": "when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T19:00:00Z",
+      "source": "Cyber Security News",
+      "summary": "The FBI warned in a December 5 public service announcement that attackers are using AI agent frameworks such as ARTEX to automate intrusions from reconnaissance through data theft against government, law enforcement and critical infrastructure targets since at least October.",
+      "tags": [
+        "security",
+        "fbi",
+        "agents"
+      ],
+      "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
+      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+      "id": "fbi-warns-hackers-are-using-artex-ai-to-automate-cyberattacks-on-us-government-a",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Attorneys.org",
+      "summary": "The U.S. Court of Appeals for the Second Circuit ruled 2-1 on December 4 that Raw Story and AlterNet plausibly allege an injury from OpenAI stripping copyright management information from their articles, vacating the dismissal and sending the case back to trial court.",
+      "tags": [
+        "copyright",
+        "openai",
+        "policy"
+      ],
+      "title": "Appeals Court Revives Raw Story's AI Training Suit Against OpenAI",
+      "url": "https://www.attorneys.org/blog/appeals-court-revives-raw-storys-ai-training-suit-against-openai/",
+      "id": "appeals-court-revives-raw-story-s-ai-training-suit-against-openai",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Bloomberg",
+      "summary": "Bloomberg reports that the former CTO of Copenhagen startup Float used Claude Code to mirror the company's GitHub repositories to a private account and hide the activity; Anthropic said some of the requests violated its usage policy.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "security"
+      ],
+      "title": "Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "id": "anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
       "published_at": "2026-12-06T16:32:36Z",
       "source": "TechCrunch",
       "summary": "Pangram CEO Max Spero said people should not treat the startup's AI detector as infallible after programmer Eric S. Raymond called it a 'scam'; mixed human-and-AI text is its weakest case, classified correctly only 65% of the time in Pangram's own tests, even as the tool becomes a default check for publishers.",
@@ -14413,89 +14497,7 @@
       "url": "https://www.anthropic.com/news/roadshow-launch",
       "id": "anthropic-launches-roadshow-for-proposed-initial-public-offering",
       "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-09T09:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2, its most capable models for demanding technical work, with up to 30% faster token generation, lower prices, and strong results in coding, science, and robotics benchmarks.",
-      "tags": [
-        "models",
-        "anthropic",
-        "coding"
-      ],
-      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "id": "introducing-claude-fable-5-2-and-claude-mythos-5-2",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-09T09:00:00Z",
-      "source": "Dealroom",
-      "summary": "Fireworks AI said a second intrusion path through a third-party cloud provider let attackers reach customer billing data and, for a limited set of accounts, secrets, datasets and incomplete model weights. The November 9 update expands an October incident the inference platform first disclosed on October 9.",
-      "tags": [
-        "security",
-        "startups"
-      ],
-      "title": "Fireworks AI breach widened: billing data, datasets and partial model weights accessed",
-      "url": "https://dealroom.co/news/171040-fireworks-ai-says-hackers-reached-customer-datasets-partial-model-weight/",
-      "id": "fireworks-ai-breach-widened-billing-data-datasets-and-partial-model-weights-acce",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-09T09:00:00Z",
-      "source": "i10x",
-      "summary": "Meta released Muse Ember, its smallest and cheapest model, built for the repetitive work inside agents: tool calls, routing, extraction and coding subtasks. At $0.10/$0.50 per million tokens, Artificial Analysis says it matches Claude Haiku 5.5's intelligence score at about a third of the cost per task.",
-      "tags": [
-        "meta",
-        "models"
-      ],
-      "title": "Meta releases Muse Ember, its smallest and cheapest model",
-      "url": "https://i10x.ai/news/meta-muse-ember-cheap-agent-model",
-      "id": "meta-releases-muse-ember-its-smallest-and-cheapest-model",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-05T09:00:00Z",
-      "source": "Cyber Magazine",
-      "summary": "OpenAI announced GPT-6 Cyber, a cybersecurity-specialized variant of GPT-6 Astra for vulnerability discovery, exploit development and penetration testing. Rated Critical under OpenAI's Preparedness Framework, it is limited to vetted Daybreak Red customers; OpenAI says it found 81 previously unknown high-severity Firefox flaws and scored 48.5% on ExploitGym.",
-      "tags": [
-        "openai",
-        "models",
-        "security"
-      ],
-      "title": "OpenAI launches GPT-6 Cyber, a Critical-rated model for vetted security teams",
-      "url": "https://cybermagazine.com/news/gpt-6-cyber-openais-frontier-of-aligned-security-agents",
-      "id": "openai-launches-gpt-6-cyber-a-critical-rated-model-for-vetted-security-teams",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-05T09:00:00Z",
-      "source": "Kompozy",
-      "summary": "Baidu open-sourced ERNIE 5.5 Flash Base, a 280B-parameter mixture-of-experts model with 14B active per token, publishing FP8 and BF16 weights on Hugging Face and ModelScope. It is a raw pre-training checkpoint for others to fine-tune, and its custom license excludes the EU, UK and South Korea.",
-      "tags": [
-        "baidu",
-        "open weights",
-        "models"
-      ],
-      "title": "Baidu open-sources ERNIE 5.5 Flash Base, a 280B MoE model",
-      "url": "https://kompozy.io/news/baidu-ernie-5-5-flash-base-open-source",
-      "id": "baidu-open-sources-ernie-5-5-flash-base-a-280b-moe-model",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-04T09:00:00Z",
-      "source": "Minichart",
-      "summary": "Google will backstop Anthropic's rent obligations under TeraWulf's 20-year leases for about 401 MW at its Justified campus in Kentucky, covering roughly $19 billion of contracted commitments. TeraWulf disclosed the credit support agreements in an 8-K filed November 4, alongside a Fluor construction deal.",
-      "tags": [
-        "infrastructure",
-        "anthropic",
-        "google"
-      ],
-      "title": "Google backstops Anthropic's $19B TeraWulf data-center lease",
-      "url": "https://www.minichart.com.sg/2026/11/04/terawulf-wins-google-backstop-for-19b-anthropic-lease-fluor-epc-deal/",
-      "id": "google-backstops-anthropic-s-19b-terawulf-data-center-lease",
-      "added_at": "2026-11-16T02:57:11Z"
     }
   ],
-  "link": "archive_20261206_b9by.json"
+  "link": "archive_20261206_th25.json"
 }
