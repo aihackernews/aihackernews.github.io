@@ -1,0 +1,32 @@
+{
+  "records": [
+    {
+      "published_at": "2026-10-26T09:00:00Z",
+      "source": "FinRep AI",
+      "summary": "Anthropic publicly filed its preliminary S-1 on October 26, proposing a Nasdaq listing under the ticker ANT. The filing discloses $16.3B in first-half 2026 revenue alongside a large GAAP net loss driven by fair-value changes; the price range and share count are not yet set.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "business"
+      ],
+      "title": "Anthropic files public S-1 for Nasdaq IPO under ticker ANT",
+      "url": "https://www.finrep.ai/blog/anthropic-s-1-edgar-2026-what-finance-professionals-need-to-know",
+      "id": "anthropic-files-public-s-1-for-nasdaq-ipo-under-ticker-ant",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-10-26T09:00:00Z",
+      "source": "ExplainX",
+      "summary": "OpenAI released GPT-6.1 Terra on October 26, a fast mid-tier model for visual reasoning, computer use and writing, priced at $1 per million input tokens and $5 output — half the cost of GPT-5.6 Terra. It is live in ChatGPT Work, Codex and the API with a 1.05M-token context window.",
+      "tags": [
+        "openai",
+        "models"
+      ],
+      "title": "OpenAI launches GPT-6.1 Terra, a cheaper model for computer use",
+      "url": "https://explainx.ai/blog/gpt-6-1-terra-launch-1-5-dollar-pricing-computer-use-benchmarks-2026",
+      "id": "openai-launches-gpt-6-1-terra-a-cheaper-model-for-computer-use",
+      "added_at": "2026-11-16T02:57:11Z"
+    }
+  ],
+  "link": null
+}

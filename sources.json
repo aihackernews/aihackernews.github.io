@@ -3,7 +3,7 @@
     {
       "kind": "lab blog",
       "name": "OpenAI News",
-      "notes": "May block plain bots (403 to curl) — use browser/search if a direct fetch fails.",
+      "notes": "May block plain bots (403 to curl) \u2014 use browser/search if a direct fetch fails.",
       "url": "https://openai.com/news/"
     },
     {
@@ -34,9 +34,9 @@
     },
     {
       "kind": "lab blog",
-      "name": "xAI News",
-      "notes": "May block plain bots (403 to curl) — use browser/search if a direct fetch fails.",
-      "url": "https://x.ai/news"
+      "name": "Grok News (xAI)",
+      "notes": "x.ai/news went stale (last post Oct 22, 2026); xAI news now lives at grok.com/news. Switched Dec 6, 2026 (Sunday review).",
+      "url": "https://grok.com/news"
     },
     {
       "kind": "lab blog",
@@ -51,7 +51,7 @@
     {
       "kind": "lab blog",
       "name": "Microsoft Research Blog",
-      "notes": "May block plain bots (403 to curl) — use browser/search if a direct fetch fails.",
+      "notes": "May block plain bots (403 to curl) \u2014 use browser/search if a direct fetch fails.",
       "url": "https://www.microsoft.com/en-us/research/blog/"
     },
     {
@@ -72,32 +72,32 @@
     {
       "kind": "research",
       "name": "arXiv cs.AI (recent)",
-      "notes": "High volume — only add papers with clear real-world significance or wide discussion, not routine preprints.",
+      "notes": "High volume \u2014 only add papers with clear real-world significance or wide discussion, not routine preprints.",
       "url": "https://arxiv.org/list/cs.AI/recent"
     },
     {
       "name": "arXiv cs.LG (recent)",
       "url": "https://arxiv.org/list/cs.LG/recent",
       "kind": "research",
-      "notes": "High volume — only add papers with clear real-world significance or wide discussion, not routine preprints."
+      "notes": "High volume \u2014 only add papers with clear real-world significance or wide discussion, not routine preprints."
     },
     {
       "name": "arXiv cs.CL (recent)",
       "url": "https://arxiv.org/list/cs.CL/recent",
       "kind": "research",
-      "notes": "High volume — only add papers with clear real-world significance or wide discussion, not routine preprints."
+      "notes": "High volume \u2014 only add papers with clear real-world significance or wide discussion, not routine preprints."
     },
     {
       "name": "arXiv cs.CV (recent)",
       "url": "https://arxiv.org/list/cs.CV/recent",
       "kind": "research",
-      "notes": "High volume — only add papers with clear real-world significance or wide discussion, not routine preprints."
+      "notes": "High volume \u2014 only add papers with clear real-world significance or wide discussion, not routine preprints."
     },
     {
       "name": "Hugging Face Daily Papers",
       "url": "https://huggingface.co/papers",
       "kind": "research",
-      "notes": "Community-ranked trending papers — a notability signal. Link the paper itself (its arXiv page), never this listing page."
+      "notes": "Community-ranked trending papers \u2014 a notability signal. Link the paper itself (its arXiv page), never this listing page."
     },
     {
       "kind": "community",
@@ -123,7 +123,7 @@
     {
       "kind": "trade press",
       "name": "VentureBeat AI",
-      "notes": "May rate-limit bots (429 to curl) — use browser/search if a direct fetch fails.",
+      "notes": "May rate-limit bots (429 to curl) \u2014 use browser/search if a direct fetch fails.",
       "url": "https://venturebeat.com/category/ai"
     },
     {
@@ -137,6 +137,6 @@
       "url": "https://the-decoder.com/"
     }
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-12-06",
   "version": 1
 }

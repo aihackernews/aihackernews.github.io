@@ -1,6 +1,34 @@
 {
   "records": [
     {
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "source": "9to5Mac",
+      "summary": "Grok Bot's iPhone app adds a read-only Apple Health connector, letting its AI agents answer questions about steps, sleep, workouts and heart rate from data the user allows it to read, without ever changing Health data.",
+      "published_at": "2026-12-04T20:47:51Z",
+      "tags": [
+        "grok-bot",
+        "apple-health",
+        "xai"
+      ],
+      "id": "grok-bot-adding-apple-health-integration-in-latest-update",
+      "added_at": "2026-12-06T08:34:34Z"
+    },
+    {
+      "title": "GitHub Copilot Fusion tops Coding Agent Index with a score of 60",
+      "url": "https://cryptobriefing.com/github-copilot-fusion-tops-coding-agent-index/",
+      "source": "Crypto Briefing",
+      "summary": "GitHub's Copilot Fusion leads Artificial Analysis's Coding Agent Index v2.1 with a score of 60, one point ahead of Gemini 4 Neon and two ahead of Claude Fable 5.2, at $4.13 per task — about a third of what Claude Opus 5.5 costs inside Claude Code.",
+      "published_at": "2026-12-04T12:00:00Z",
+      "tags": [
+        "coding-agent",
+        "copilot",
+        "benchmark"
+      ],
+      "id": "github-copilot-fusion-tops-coding-agent-index-with-a-score-of-60",
+      "added_at": "2026-12-06T08:34:34Z"
+    },
+    {
       "published_at": "2026-12-05T16:33:00Z",
       "source": "Mistral AI",
       "summary": "Mistral has folded its Le Chat assistant and coding agent into a single product called Vibe, aimed at long-horizon work across large codebases, with Pro at $14.99 a month. The launch page hit Hacker News' front page, where readers debated the merged naming and whether subscriptions now require Mistral's own harness.",
@@ -14464,34 +14492,7 @@
       "url": "https://www.datacamp.com/blog/genie-4",
       "id": "deepmind-s-genie-4-generates-real-time-worlds-with-sound",
       "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-10-26T09:00:00Z",
-      "source": "FinRep AI",
-      "summary": "Anthropic publicly filed its preliminary S-1 on October 26, proposing a Nasdaq listing under the ticker ANT. The filing discloses $16.3B in first-half 2026 revenue alongside a large GAAP net loss driven by fair-value changes; the price range and share count are not yet set.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "business"
-      ],
-      "title": "Anthropic files public S-1 for Nasdaq IPO under ticker ANT",
-      "url": "https://www.finrep.ai/blog/anthropic-s-1-edgar-2026-what-finance-professionals-need-to-know",
-      "id": "anthropic-files-public-s-1-for-nasdaq-ipo-under-ticker-ant",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-10-26T09:00:00Z",
-      "source": "ExplainX",
-      "summary": "OpenAI released GPT-6.1 Terra on October 26, a fast mid-tier model for visual reasoning, computer use and writing, priced at $1 per million input tokens and $5 output — half the cost of GPT-5.6 Terra. It is live in ChatGPT Work, Codex and the API with a 1.05M-token context window.",
-      "tags": [
-        "openai",
-        "models"
-      ],
-      "title": "OpenAI launches GPT-6.1 Terra, a cheaper model for computer use",
-      "url": "https://explainx.ai/blog/gpt-6-1-terra-launch-1-5-dollar-pricing-computer-use-benchmarks-2026",
-      "id": "openai-launches-gpt-6-1-terra-a-cheaper-model-for-computer-use",
-      "added_at": "2026-11-16T02:57:11Z"
     }
   ],
-  "link": null
+  "link": "archive_20261206_5ryt.json"
 }
