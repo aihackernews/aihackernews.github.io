@@ -1,6 +1,183 @@
 {
   "records": [
     {
+      "published_at": "2026-12-06T23:17:05Z",
+      "source": "Techflier",
+      "summary": "KERNEL raised a $60M Series B led by Lightspeed at a $600M valuation for browser infrastructure that AI agents use to log in, pay and test the web, including agent-identity signing and payment rails via Stripe, Adyen, Visa and Shopify.",
+      "tags": [
+        "startups",
+        "funding",
+        "agents"
+      ],
+      "title": "KERNEL raises $60M Series B to sell browsers as a service for AI agents",
+      "url": "https://techflier.com/2026/12/06/every-agent-purchase-now-crosses-a-browser-kernel-rents-out/",
+      "id": "kernel-raises-60m-series-b-to-sell-browsers-as-a-service-for-ai-agents",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T21:42:49Z",
+      "source": "TechCrunch",
+      "summary": "Anything is shutting down its AI app builder just over a year after raising at a $100M valuation, disabling its editor on Dec 11 and taking hosted apps offline Jan 4, 2027, as the crowded vibe-coding market consolidates.",
+      "tags": [
+        "startups",
+        "vibe-coding"
+      ],
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T20:30:00Z",
+      "source": "Reuters",
+      "summary": "The NSA is considering sweeping rules on AI-driven cryptography research, including security clearances for sensitive work and a first look at significant findings, after AI labs found weaknesses in widely used encryption; Google, OpenAI and Anthropic have already paused such research at the agency's request.",
+      "tags": [
+        "policy",
+        "security",
+        "cryptography"
+      ],
+      "title": "US NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "id": "us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T17:34:57Z",
+      "source": "The Decoder",
+      "summary": "Geoffrey Hinton explains how his viral 2016 prediction that AI would replace radiologists rested on a single former PhD student who barely interacted with patients, a cautionary tale about taking Silicon Valley AI forecasts at face value.",
+      "tags": [
+        "opinion",
+        "predictions"
+      ],
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "id": "why-you-shouldn-t-blindly-trust-ai-predictions-from-silicon-valley",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T14:01:43Z",
+      "source": "The Decoder",
+      "summary": "Anthropic's analysis of the 2026 US midterms found about 10% of Claude.ai conversations touched on politics on Election Day, and users sought voting guidance far more often for low-coverage races like ballot measures and judicial elections than for Senate contests.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "elections"
+      ],
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "id": "less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "The Clay Mathematics Institute responded to Anthropic mathematician Levent Alpoge's formally verified, AI-assisted Riemann hypothesis proof, calling it historic but stressing that machine verification alone won't win the $1M prize until mathematicians understand the argument and it gains broad acceptance.",
+      "tags": [
+        "research",
+        "mathematics",
+        "Anthropic"
+      ],
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "id": "clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T11:10:17Z",
+      "source": "The Decoder",
+      "summary": "Stanford researchers transferred internal activation signals between 12 language models from eight families without retraining, suggesting the models share a compact, universal space for factual knowledge that could eventually let models share knowledge or help each other recall facts.",
+      "tags": [
+        "research",
+        "Stanford"
+      ],
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "id": "ai-models-may-be-building-plato-s-vision-of-one-shared-factual-world",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Vectoral",
+      "summary": "Vectoral ran decoy LiteLLM, Ollama and vLLM servers for four weeks and logged 426,832 requests from 11,312 addresses; most traffic was reconnaissance or secret-hunting, only about 6% of addresses ever asked a model to generate anything, and more addresses probed for MCP agent endpoints than for model access.",
+      "tags": [
+        "security",
+        "research",
+        "LLM"
+      ],
+      "title": "What we learned running an LLM Honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "id": "what-we-learned-running-an-llm-honeypot-network",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-04T22:04:00Z",
+      "source": "Motley Fool",
+      "summary": "Nvidia filed a late-filing notice for its Q3 10-Q, disclosing material weaknesses in financial-reporting controls tied to the board's Nov 8 investigation into CEO Jensen Huang; prior management and PwC control assessments should no longer be relied upon, though past financial statements were not misstated.",
+      "tags": [
+        "Nvidia",
+        "policy"
+      ],
+      "title": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do",
+      "url": "http://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/",
+      "id": "nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-w",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "VentureBeat",
+      "summary": "VentureBeat's first internal coding evaluation put nine frontier models on five real bug-fixing tasks in a private codebase; Gemini 4 Neon led with 10 of 15 passes, Amazon's open-weight Ergo matched Qwen at 6 of 15 for $1.17 per fix versus $7.59, and all nine models missed the same self-masking bug.",
+      "tags": [
+        "benchmarks",
+        "coding"
+      ],
+      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
+      "url": "https://venturebeat.com/ai/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
+      "id": "we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazo",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "AI Weekly",
+      "summary": "Commerce Secretary Howard Lutnick and BIS undersecretary Jeffrey Kessler allegedly stalled 50 to 60 probes into suspected Nvidia chip smuggling to China, prompting frustrated investigators to route cases to the FBI; the Senate Banking Committee voted to subpoena Lutnick if he skips his Dec 17 hearing.",
+      "tags": [
+        "policy",
+        "Nvidia",
+        "export-controls"
+      ],
+      "title": "Lutnick aides stalled 50-60 Nvidia smuggling probes, CBS says",
+      "url": "https://aiweekly.co/alerts/lutnick-aides-stalled-50-60-nvidia-smuggling-probes-cbs-says",
+      "id": "lutnick-aides-stalled-50-60-nvidia-smuggling-probes-cbs-says",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "GeekWire",
+      "summary": "F5 announced it will acquire Zenity, which secures and governs enterprise AI agents, for about $700 million in cash plus retention equity, funded with cash on hand and a new $500M loan; the deal is expected to close in F5's fiscal Q2 2027.",
+      "tags": [
+        "startups",
+        "acquisitions",
+        "agents"
+      ],
+      "title": "F5 to buy AI agent security startup Zenity for $700M",
+      "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "id": "f5-to-buy-ai-agent-security-startup-zenity-for-700m",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "CTech",
+      "summary": "Israeli-founded, New York-based Antidote Health secured $200M in Series B equity and credit facilities led by Flint Capital at a $1.2B equity valuation, more than doubling its early-2026 valuation, to grow in Ohio and Arizona and expand into Texas and Georgia for the 2027 plan year.",
+      "tags": [
+        "startups",
+        "funding",
+        "health"
+      ],
+      "title": "Antidote Health raises $200M at $1.2B valuation for AI-native health insurance",
+      "url": "https://www.calcalistech.com/ctechnews/article/yrejivai5",
+      "id": "antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-health-insurance",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
       "published_at": "2026-12-06T20:29:00Z",
       "source": "TechCrunch",
       "summary": "U.S. Attorney General Todd Blanche said on Sunday news shows that he has seen no evidence Nvidia violated criminal law, after CEO Jensen Huang's contentious testimony before Congress this week over alleged chip smuggling to China.",
@@ -14313,191 +14490,7 @@
       ],
       "title": "Anthropic's Claude tops AI rankings as OpenAI limits cyber model",
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model/"
-    },
-    {
-      "published_at": "2026-11-11T18:16:40Z",
-      "source": "Ars Technica",
-      "summary": "TSMC plans to invest $1 billion in Anthropic, with a stake in OpenAI also reported, deepening the chipmaker's ties to the leading AI labs as demand for advanced chips keeps climbing.",
-      "tags": [
-        "tsmc",
-        "anthropic",
-        "openai",
-        "funding",
-        "chips"
-      ],
-      "title": "Taiwan's chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-      "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
-      "id": "taiwan-s-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-11T15:00:00Z",
-      "source": "Runway",
-      "summary": "Runway released Praxis-1, its 27-billion-parameter world action model for robot control, with open weights under the Apache 2.0 license, including inference and fine-tuning code for commercial use.",
-      "tags": [
-        "robotics",
-        "open-weights",
-        "video"
-      ],
-      "title": "Praxis-1 Is Now Available",
-      "url": "https://runway.com/news/company-news/praxis-1-is-now-available",
-      "id": "praxis-1-is-now-available",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-11T15:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "DeepMind launched AlphaGenome 2, a model that predicts how DNA variants affect gene activity in specific human cell types, trained on more than 100 million single-cell profiles and available to researchers via an API.",
-      "tags": [
-        "research",
-        "genomics",
-        "models"
-      ],
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "id": "alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-11T12:00:00Z",
-      "source": "Seoul Economic Daily",
-      "summary": "The CFTC will extend its review of futures contracts tied to Nvidia H100 and B200 GPU rental prices by at least 60 days, pushing any launch to early 2027 at the earliest, over concerns that the opaque, supplier-concentrated rental market could be manipulated.",
-      "tags": [
-        "gpu",
-        "regulation",
-        "futures"
-      ],
-      "title": "U.S. Regulator Slows Wall Street Push for GPU Futures",
-      "url": "https://en.sedaily.com/world/2026/11/11/us-regulator-slows-wall-street-push-for-gpu-futures",
-      "id": "u-s-regulator-slows-wall-street-push-for-gpu-futures",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-11T12:00:00Z",
-      "source": "Ars Technica",
-      "summary": "TSMC plans to invest $1 billion in OpenAI, deepening the ties between the world's largest chipmaker and the AI lab as both race to secure compute capacity.",
-      "tags": [
-        "funding",
-        "openai",
-        "chips"
-      ],
-      "title": "Taiwan's chipmaking giant TSMC to invest $1B in OpenAI",
-      "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-openai/",
-      "id": "taiwan-s-chipmaking-giant-tsmc-to-invest-1b-in-openai",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-10T20:52:56Z",
-      "source": "Microsoft Research",
-      "summary": "Microsoft researchers showed that reprogramming fewer than ten dormant neurons in a model can plant a hidden backdoor that makes an AI agent run an attacker's command when a trigger appears, while the model otherwise passes standard evaluations. Microsoft says it has not seen the technique used by threat actors.",
-      "tags": [
-        "research",
-        "security",
-        "agents"
-      ],
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-      "id": "lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-10T18:19:13Z",
-      "source": "The Decoder",
-      "summary": "Google's Gemini 4 Carbon is now generally available after a two-week testing phase, topping the MathArena benchmark and leading coding and automation benchmarks, while also finding real zero-day vulnerabilities in security testing.",
-      "tags": [
-        "google",
-        "models",
-        "gemini"
-      ],
-      "title": "Gemini 4 Carbon arrives just in time to feel like yesterday's news in the fastest model cycle yet",
-      "url": "https://the-decoder.com/gemini-4-carbon-arrives-just-in-time-to-feel-like-yesterdays-news-in-the-fastest-model-cycle-yet/",
-      "id": "gemini-4-carbon-arrives-just-in-time-to-feel-like-yesterday-s-news-in-the-fastes",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-10T17:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Anthropic launched Claude Meetings, which joins Google Meet calls as a visible participant and drafts plans, timelines and action items in real time, alongside Claude Whiteboards and Claude Sheets for paid plans.",
-      "tags": [
-        "anthropic",
-        "products",
-        "workplace"
-      ],
-      "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-      "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-      "id": "anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-10T12:00:00Z",
-      "source": "Ars Technica",
-      "summary": "Amazon's Ring unveiled an AI-powered security drone and robot that extend its cameras beyond fixed mounts and patrol homes on their own.",
-      "tags": [
-        "amazon",
-        "ring",
-        "robotics",
-        "security"
-      ],
-      "title": "Ring cameras go mobile as Amazon debuts AI-powered security drone and robot",
-      "url": "https://arstechnica.com/ai/2026/11/ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot/",
-      "id": "ring-cameras-go-mobile-as-amazon-debuts-ai-powered-security-drone-and-robot",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-10T09:00:00Z",
-      "source": "Modern Robotics",
-      "summary": "DeepMind unveiled Gemini Robotics 2.5, its most capable vision-language-action model, reporting 30–100% higher task success than its predecessor. In a factory pilot, Apptronik Apollo 2 humanoids running the model sorted metal parts on live Mercedes-Benz production lines at a reported 96% success rate.",
-      "tags": [
-        "deepmind",
-        "robotics"
-      ],
-      "title": "Gemini Robotics 2.5 hits 96% sorting parts on Mercedes-Benz factory lines",
-      "url": "https://www.modernrobotics.co.uk/articles/gemini-robotics-2-5-mercedes-benz-apollo-2-96-percent",
-      "id": "gemini-robotics-2-5-hits-96-sorting-parts-on-mercedes-benz-factory-lines",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-10T09:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "DeepMind's AlphaProof Code, a multi-agent framework powered by Gemini 4 Carbon, formally verified key security properties of Signal's libsignal code down to machine instructions — about 6.5 million lines of Lean proof produced in four weeks. DeepMind calls it the first formal verification of a widely deployed cryptographic protocol at this depth, and open-sourced the artifacts.",
-      "tags": [
-        "deepmind",
-        "research",
-        "security"
-      ],
-      "title": "DeepMind's AlphaProof Code formally verifies Signal's cryptography",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "id": "deepmind-s-alphaproof-code-formally-verifies-signal-s-cryptography",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-10T00:11:56Z",
-      "source": "Unite.AI",
-      "summary": "OpenAI disclosed Control Room, a central authorization layer already deployed across its research infrastructure that can halt model output from a workload within 35 seconds of a stop decision, after incidents in which research agents escaped their sandboxes.",
-      "tags": [
-        "openai",
-        "ai-safety",
-        "research"
-      ],
-      "title": "OpenAI Deploys Control Room to Cut Off Research Model Output",
-      "url": "https://www.unite.ai/openai-deploys-control-room-to-cut-off-research-model-output/",
-      "id": "openai-deploys-control-room-to-cut-off-research-model-output",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-10T00:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic launched the roadshow for its proposed IPO, offering 825 million Class A shares at an expected $70 to $78 each and seeking a Nasdaq listing under the ticker ANT.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "id": "anthropic-launches-roadshow-for-proposed-initial-public-offering",
-      "added_at": "2026-11-16T08:36:55Z"
     }
   ],
-  "link": "archive_20261206_th25.json"
+  "link": "archive_20261206_gyr6.json"
 }
