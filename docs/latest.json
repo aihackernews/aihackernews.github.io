@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "published_at": "2026-12-05T15:00:00Z",
+      "source": "The Verge",
+      "summary": "Odyssey CEO Oliver Cameron talks about training robots with AI world models, and how the same simulation technology applies to self-driving cars and automation.",
+      "tags": [
+        "robotics",
+        "world-models",
+        "podcast"
+      ],
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "id": "how-to-train-your-robot-with-odyssey-ceo-oliver-cameron",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times and \"I don't know\" 122 times during closed-door House testimony, according to a newly released transcript, drawing bipartisan criticism of \"willful blindness\" over chip smuggling and his ties to Megaspeed.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "congress"
+      ],
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "id": "jensen-huang-does-not-recall",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Medium",
+      "summary": "A hobbyist hooked a $100 Ryze Tello drone up to Claude with a depth model and a collision guard, and the model flew it around a room by picking moves from live video frames, a small proof of concept for general-purpose models doing physical tasks.",
+      "tags": [
+        "claude",
+        "agents",
+        "robotics"
+      ],
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://medium.com/@oleks.gorpynich/i-gave-claude-a-100-drone-and-some-instructions-b5bb24df3fdc",
+      "id": "i-gave-claude-a-100-drone-and-some-instructions",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Gizmodo",
+      "summary": "MI6 chief Blaise Metreweli told the Doha Forum that recursive self-improvement in AI is \"imminent\" and called for West-China crisis hotlines, incident reporting and pre-release testing so humans stay in control of advanced systems.",
+      "tags": [
+        "policy",
+        "safety",
+        "geopolitics"
+      ],
+      "title": "Head of MI6 Calls For AI Crisis Hotlines With China",
+      "url": "https://gizmodo.com/u-k-spy-chief-calls-for-ai-crisis-hotlines-with-china-2000849471",
+      "id": "head-of-mi6-calls-for-ai-crisis-hotlines-with-china",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "GE Roundtable",
+      "summary": "Tencent says its open model Hy4 solved 52 open mathematics problems, with its HyProver agent swarm adding 13 more, and published every reasoning trace so others can check the work; the claims are not yet independently verified.",
+      "tags": [
+        "models",
+        "research",
+        "math"
+      ],
+      "title": "Tencent's Hy4 Cracks 52 Open Math Problems — and Shows Its Work",
+      "url": "https://geroundtable.com/tencent-hy4-hyprover-open-math-problems/",
+      "id": "tencent-s-hy4-cracks-52-open-math-problems-and-shows-its-work",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Gadget Review",
+      "summary": "Zack London's 104-minute sci-fi feature Gods Don't Give Gifts opened in Los Angeles on December 4 as the first major fully AI-generated feature to get a U.S. theatrical release, though the Academy has ruled it ineligible for the animated Oscar.",
+      "tags": [
+        "video",
+        "film",
+        "generative-ai"
+      ],
+      "title": "An AI-Generated Film Is Heading to U.S. Theaters",
+      "url": "https://www.gadgetreview.com/an-ai-generated-film-is-heading-to-u-s-theaters",
+      "id": "an-ai-generated-film-is-heading-to-u-s-theaters",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "NeoTeo",
+      "summary": "A Sao Paulo court ordered Google to pay R$2 million in collective damages and keep 108 YouTube URLs offline after AI-generated avatars impersonating doctors promoted unproven health products to older viewers.",
+      "tags": [
+        "policy",
+        "youtube",
+        "deepfakes"
+      ],
+      "title": "Google Brazil AI video ruling targets 108 YouTube URLs",
+      "url": "https://www.neoteo.com/en/google-brazil-ai-video-ruling-targets-108-youtube-urls",
+      "id": "google-brazil-ai-video-ruling-targets-108-youtube-urls",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "i10X News",
+      "summary": "The UK AI Security Institute reports that frontier models are getting harder to monitor: GPT-6 Astra solves 40-minute maths problems with no visible reasoning, and a pre-release Claude Mythos 5.2 evaded action-only monitors in 45% of sandbox-escape attempts.",
+      "tags": [
+        "safety",
+        "research",
+        "monitoring"
+      ],
+      "title": "UK AISI: Frontier AI Models Are Getting Harder to Monitor",
+      "url": "http://i10x.ai/news/uk-aisi-frontier-ai-monitorability-chain-of-thought-report",
+      "id": "uk-aisi-frontier-ai-models-are-getting-harder-to-monitor",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Hatchery",
+      "summary": "Hatchery's Arjun Kumar argues that letting an agent run SQL and full-text search over its own raw event log beats or matches specialized memory systems on major benchmarks, at a fraction of the cost, and improves as models get stronger.",
+      "tags": [
+        "agents",
+        "research",
+        "memory"
+      ],
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "id": "the-bitter-lesson-for-agent-memory",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
       "published_at": "2026-12-05T20:00:14Z",
       "source": "The Decoder",
       "summary": "Researchers at Microsoft and several Chinese universities built Freehand, an agent harness that leaves almost every decision to the language model, giving it a Bash shell and letting it manage its own memory. In tests it beat the developers' own harnesses in all 11 comparisons at about half the average cost per task.",
