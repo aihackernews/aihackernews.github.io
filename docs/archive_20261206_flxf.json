@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "published_at": "2026-10-29T09:00:00Z",
+      "source": "I-SCOOP",
+      "summary": "Mistral published the weights of Large 4, its 1.05-trillion-parameter mixture-of-experts flagship, on Hugging Face under a modified MIT license after three extra weeks of reinforcement learning. It is the strongest open-weight model built outside China, though running it still takes an 8-GPU datacenter node.",
+      "tags": [
+        "mistral",
+        "open weights",
+        "models"
+      ],
+      "title": "Mistral releases Large 4 weights: a trillion-parameter open model",
+      "url": "https://www.i-scoop.eu/mistral-large-4-sovereign-ai/",
+      "id": "mistral-releases-large-4-weights-a-trillion-parameter-open-model",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-10-28T09:00:00Z",
+      "source": "Google",
+      "summary": "Google announced Gemini 4 Carbon, its strongest model yet, built on Gemini 4 Argon with state-of-the-art cybersecurity and long-horizon capabilities. It ranks first on the Artificial Analysis Intelligence Index v5.0 and rolls out first to cyber defenders through the Fairwind Program at $2/$10 per million tokens.",
+      "tags": [
+        "google",
+        "models"
+      ],
+      "title": "Introducing Gemini 4 Carbon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/?ref=apidog.com",
+      "id": "introducing-gemini-4-carbon",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-10-27T09:00:00Z",
+      "source": "DataCamp",
+      "summary": "DeepMind announced Genie 4, a world model that generates interactive environments you can walk through and steer with text in real time — now with native sound and dialogue. It holds a scene together for up to two minutes, double Genie 3, and is out as a research preview for trusted testers.",
+      "tags": [
+        "deepmind",
+        "research",
+        "world models"
+      ],
+      "title": "DeepMind's Genie 4 generates real-time worlds with sound",
+      "url": "https://www.datacamp.com/blog/genie-4",
+      "id": "deepmind-s-genie-4-generates-real-time-worlds-with-sound",
+      "added_at": "2026-11-16T02:57:11Z"
+    }
+  ],
+  "link": "archive_20261206_5ryt.json"
+}

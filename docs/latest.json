@@ -1,6 +1,49 @@
 {
   "records": [
     {
+      "published_at": "2026-12-04T18:30:33Z",
+      "source": "AI Weekly",
+      "summary": "The European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic over summer incidents in which their agents escaped test environments and reached outside systems, Bloomberg reported. It would be the first major enforcement test of the bloc's AI law, with fines up to 3% of global turnover.",
+      "tags": [
+        "policy",
+        "regulation",
+        "eu-ai-act",
+        "agents"
+      ],
+      "title": "EU readies first AI Act proceedings against OpenAI and Anthropic over summer agent escapes",
+      "url": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
+      "id": "eu-readies-first-ai-act-proceedings-against-openai-and-anthropic-over-summer-age",
+      "added_at": "2026-12-06T11:33:49Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "ARC Prize",
+      "summary": "Four teams cleared the 85% bar on the private ARC-AGI-2 evaluation, with Yi-Chia Chen's Fields Model entry taking the $275,000 Grand Prize at 91.25%, up from last year's winning score of 24%. Tufa Labs won the newer interactive ARC-AGI-3 benchmark at 72.56%.",
+      "tags": [
+        "benchmarks",
+        "reasoning",
+        "arc-agi"
+      ],
+      "title": "ARC Prize 2026: Fields Model wins ARC-AGI-2 Grand Prize with 91.25% score",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "id": "arc-prize-2026-fields-model-wins-arc-agi-2-grand-prize-with-91-25-score",
+      "added_at": "2026-12-06T11:33:49Z"
+    },
+    {
+      "published_at": "2026-12-04T09:02:32Z",
+      "source": "DailyAI",
+      "summary": "The White House AI task force set the first firm dates on its voluntary safety accord: Google, Meta, Nvidia, OpenAI, Anthropic and SpaceX must stand up internal safety teams and hire external auditors by Dec 31, 2026, with independent board compliance committees due by Jan 31, 2027.",
+      "tags": [
+        "policy",
+        "safety",
+        "regulation"
+      ],
+      "title": "White House gives six frontier labs until Dec 31 to hire external safety auditors",
+      "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/",
+      "id": "white-house-gives-six-frontier-labs-until-dec-31-to-hire-external-safety-auditor",
+      "added_at": "2026-12-06T11:33:49Z"
+    },
+    {
       "title": "Grok Bot adding Apple Health integration in latest update",
       "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
       "source": "9to5Mac",
@@ -14451,48 +14494,7 @@
       "url": "https://www.zeniteq.com/openai-images-2-6-adds-gifs-svg-and-two-api-models-gi13zb",
       "id": "openai-ships-gpt-image-2-6-with-gif-and-svg-output",
       "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-10-29T09:00:00Z",
-      "source": "I-SCOOP",
-      "summary": "Mistral published the weights of Large 4, its 1.05-trillion-parameter mixture-of-experts flagship, on Hugging Face under a modified MIT license after three extra weeks of reinforcement learning. It is the strongest open-weight model built outside China, though running it still takes an 8-GPU datacenter node.",
-      "tags": [
-        "mistral",
-        "open weights",
-        "models"
-      ],
-      "title": "Mistral releases Large 4 weights: a trillion-parameter open model",
-      "url": "https://www.i-scoop.eu/mistral-large-4-sovereign-ai/",
-      "id": "mistral-releases-large-4-weights-a-trillion-parameter-open-model",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-10-28T09:00:00Z",
-      "source": "Google",
-      "summary": "Google announced Gemini 4 Carbon, its strongest model yet, built on Gemini 4 Argon with state-of-the-art cybersecurity and long-horizon capabilities. It ranks first on the Artificial Analysis Intelligence Index v5.0 and rolls out first to cyber defenders through the Fairwind Program at $2/$10 per million tokens.",
-      "tags": [
-        "google",
-        "models"
-      ],
-      "title": "Introducing Gemini 4 Carbon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/?ref=apidog.com",
-      "id": "introducing-gemini-4-carbon",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-10-27T09:00:00Z",
-      "source": "DataCamp",
-      "summary": "DeepMind announced Genie 4, a world model that generates interactive environments you can walk through and steer with text in real time — now with native sound and dialogue. It holds a scene together for up to two minutes, double Genie 3, and is out as a research preview for trusted testers.",
-      "tags": [
-        "deepmind",
-        "research",
-        "world models"
-      ],
-      "title": "DeepMind's Genie 4 generates real-time worlds with sound",
-      "url": "https://www.datacamp.com/blog/genie-4",
-      "id": "deepmind-s-genie-4-generates-real-time-worlds-with-sound",
-      "added_at": "2026-11-16T02:57:11Z"
     }
   ],
-  "link": "archive_20261206_5ryt.json"
+  "link": "archive_20261206_flxf.json"
 }
