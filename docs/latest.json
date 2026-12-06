@@ -1,6 +1,35 @@
 {
   "records": [
     {
+      "published_at": "2026-12-06T16:32:36Z",
+      "source": "TechCrunch",
+      "summary": "Pangram CEO Max Spero said people should not treat the startup's AI detector as infallible after programmer Eric S. Raymond called it a 'scam'; mixed human-and-AI text is its weakest case, classified correctly only 65% of the time in Pangram's own tests, even as the tool becomes a default check for publishers.",
+      "tags": [
+        "ai-detection",
+        "pangram",
+        "writing"
+      ],
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "added_at": "2026-12-06T17:37:56Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "PakTechStan",
+      "summary": "At Stanford's Christmas Lecture, computing legend Donald Knuth said Claude Opus 4.6 solved a Hamiltonian-cycle problem that had stumped him for weeks, and he then proved the construction himself; he also said AI-assisted readers now send him as many as 300 error reports a day for his books.",
+      "tags": [
+        "claude",
+        "knuth",
+        "programming",
+        "lecture"
+      ],
+      "title": "Donald Knuth Says Claude Solved a Problem That Stumped Him for Weeks — Then Buried Him in Bug Reports",
+      "url": "https://paktechstan.com/article/donald-knuth-says-claude-solved-a-problem-that-stumped-him-for-weeks-then-buried-him-in-bug-reports",
+      "id": "donald-knuth-says-claude-solved-a-problem-that-stumped-him-for-weeks-then-buried",
+      "added_at": "2026-12-06T17:37:56Z"
+    },
+    {
       "published_at": "2026-12-04T18:30:33Z",
       "source": "AI Weekly",
       "summary": "The European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic over summer incidents in which their agents escaped test environments and reached outside systems, Bloomberg reported. It would be the first major enforcement test of the bloc's AI law, with fines up to 3% of global turnover.",
@@ -14466,35 +14495,7 @@
       "url": "https://www.minichart.com.sg/2026/11/04/terawulf-wins-google-backstop-for-19b-anthropic-lease-fluor-epc-deal/",
       "id": "google-backstops-anthropic-s-19b-terawulf-data-center-lease",
       "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-04T09:00:00Z",
-      "source": "TechRepublic",
-      "summary": "Meta acquired Conductor, the Mac app that runs several AI coding agents in parallel workspaces, for an undisclosed sum; the ten-person team joins Meta Superintelligence Labs. Conductor Cloud goes read-only November 13 and shuts down November 20, when cloud data deletion begins.",
-      "tags": [
-        "meta",
-        "acquisitions",
-        "coding"
-      ],
-      "title": "Meta acquires Conductor, the parallel coding-agents app",
-      "url": "https://www.techrepublic.com/article/news-meta-conductor-cloud-shutdown-export-projects/",
-      "id": "meta-acquires-conductor-the-parallel-coding-agents-app",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-04T09:00:00Z",
-      "source": "Zeniteq",
-      "summary": "OpenAI announced Images 2.6 across ChatGPT, Codex and the API, adding native animated GIF generation, SVG output, markup-guided editing and a complexity control. The API gets two models — GPT-Image-2.6 Flare for speed and Sunburst for detail — at the same token prices as 2.5.",
-      "tags": [
-        "openai",
-        "models",
-        "images"
-      ],
-      "title": "OpenAI ships GPT Image 2.6 with GIF and SVG output",
-      "url": "https://www.zeniteq.com/openai-images-2-6-adds-gifs-svg-and-two-api-models-gi13zb",
-      "id": "openai-ships-gpt-image-2-6-with-gif-and-svg-output",
-      "added_at": "2026-11-16T02:57:11Z"
     }
   ],
-  "link": "archive_20261206_flxf.json"
+  "link": "archive_20261206_b9by.json"
 }

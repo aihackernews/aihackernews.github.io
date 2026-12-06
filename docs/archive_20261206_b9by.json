@@ -1,0 +1,33 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-04T09:00:00Z",
+      "source": "TechRepublic",
+      "summary": "Meta acquired Conductor, the Mac app that runs several AI coding agents in parallel workspaces, for an undisclosed sum; the ten-person team joins Meta Superintelligence Labs. Conductor Cloud goes read-only November 13 and shuts down November 20, when cloud data deletion begins.",
+      "tags": [
+        "meta",
+        "acquisitions",
+        "coding"
+      ],
+      "title": "Meta acquires Conductor, the parallel coding-agents app",
+      "url": "https://www.techrepublic.com/article/news-meta-conductor-cloud-shutdown-export-projects/",
+      "id": "meta-acquires-conductor-the-parallel-coding-agents-app",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-11-04T09:00:00Z",
+      "source": "Zeniteq",
+      "summary": "OpenAI announced Images 2.6 across ChatGPT, Codex and the API, adding native animated GIF generation, SVG output, markup-guided editing and a complexity control. The API gets two models — GPT-Image-2.6 Flare for speed and Sunburst for detail — at the same token prices as 2.5.",
+      "tags": [
+        "openai",
+        "models",
+        "images"
+      ],
+      "title": "OpenAI ships GPT Image 2.6 with GIF and SVG output",
+      "url": "https://www.zeniteq.com/openai-images-2-6-adds-gifs-svg-and-two-api-models-gi13zb",
+      "id": "openai-ships-gpt-image-2-6-with-gif-and-svg-output",
+      "added_at": "2026-11-16T02:57:11Z"
+    }
+  ],
+  "link": "archive_20261206_flxf.json"
+}
