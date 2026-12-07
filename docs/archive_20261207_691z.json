@@ -1,0 +1,145 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "A firm owned by Alice Huang, the former lover of ousted Nvidia CEO Jensen Huang, arranged nearly $12 billion in Nvidia chip orders for Chinese companies between 2024 and 2025, according to documents reviewed by the Wall Street Journal, suggesting far more of Nvidia's revenue came from China than officially reported.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "chips"
+      ],
+      "title": "Firm linked to Jensen Huang's ex-lover reportedly brokered nearly $12 billion in Nvidia chip orders for China",
+      "url": "https://the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china/",
+      "id": "firm-linked-to-jensen-huang-s-ex-lover-reportedly-brokered-nearly-12-billion-in",
+      "added_at": "2026-11-16T08:36:55Z"
+    },
+    {
+      "added_at": "2026-11-16T02:52:00Z",
+      "id": "anthropic-products-automate-jobs-dailycaller",
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "Daily Caller",
+      "summary": "Claude Fable 5.2, released Nov 9, completed 41.25% of real freelance projects on the Remote Labor Index; Anthropic also launched Claude Sheets, Whiteboards and Data on Nov 10.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "agents"
+      ],
+      "title": "Here's how Anthropic's latest products could automate your job",
+      "url": "https://dailycaller.com/2026/11/15/anthropic-claude-fable-work-automation"
+    },
+    {
+      "published_at": "2026-11-15T10:45:58Z",
+      "source": "The Decoder",
+      "summary": "A Reserve Bank of Australia analysis finds AI exposure is hitting young entry-level workers first: job postings and employment for 15- to 24-year-olds in highly exposed fields like software and customer service have fallen more sharply than for older workers since ChatGPT launched.",
+      "tags": [
+        "jobs",
+        "policy",
+        "research"
+      ],
+      "title": "Australia's central bank finds AI hitting young workers first, especially in software and customer service",
+      "url": "https://the-decoder.com/australias-central-bank-finds-ai-hitting-young-workers-first-especially-in-software-and-customer-service/",
+      "id": "australia-s-central-bank-finds-ai-hitting-young-workers-first-especially-in-soft",
+      "added_at": "2026-11-16T08:36:55Z"
+    },
+    {
+      "published_at": "2026-11-15T10:06:06Z",
+      "source": "The Decoder",
+      "summary": "Meituan released the open weights for LongCat-2.5, a 1.6-trillion-parameter model built for autonomous coding agents, under the MIT license; it was trained entirely on Chinese hardware, with a sample deployment running on 194 Huawei Ascend chips.",
+      "tags": [
+        "open-weights",
+        "agents",
+        "china"
+      ],
+      "title": "Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU",
+      "url": "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu/",
+      "id": "meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvid",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "added_at": "2026-11-16T02:52:00Z",
+      "id": "nvidia-allegedly-funded-startups-buy-own-gpus",
+      "published_at": "2026-11-14T12:00:00Z",
+      "source": "Hacker News",
+      "summary": "A WSJ investigation, reported by TechPowerUp, alleges Nvidia engineered GPU scarcity by arranging credit support for AI startups and small cloud providers that bought its chips — financing its own demand while customers faced shortages. The story topped Hacker News with 1,005 points.",
+      "tags": [
+        "Nvidia",
+        "GPU",
+        "chips"
+      ],
+      "title": "Nvidia allegedly funded startups to buy its own GPUs",
+      "url": "https://news.ycombinator.com/item?id=50493251"
+    },
+    {
+      "published_at": "2026-11-14T11:40:51Z",
+      "source": "The Decoder",
+      "summary": "OpenAI dissolved its standalone robotics team for the second time, folding researchers into its main research and applied groups on the view that general-purpose models like GPT-6 Astra can control robots directly.",
+      "tags": [
+        "openai",
+        "robotics",
+        "strategy"
+      ],
+      "title": "OpenAI reassigns robotics researchers to other teams as general-purpose models might make specialized robotics AI unnecessary",
+      "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/",
+      "id": "openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-m",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "published_at": "2026-11-14T11:21:41Z",
+      "source": "The Decoder",
+      "summary": "Former Anthropic researcher Jacob Coxon says a slide from Anthropic's IPO roadshow shows algorithmic efficiency improving at an accelerating rate, claiming its Mythos model could already be retrained with a fraction of its original compute, and he calls for a pause on frontier model development.",
+      "tags": [
+        "anthropic",
+        "models",
+        "research"
+      ],
+      "title": "Anthropic can already retrain Mythos with \"a fraction of the compute originally needed,\" says former researcher Coxon",
+      "url": "https://the-decoder.com/anthropic-can-already-retrain-mythos-with-a-fraction-of-the-compute-originally-needed-says-former-researcher-coxon/",
+      "id": "anthropic-can-already-retrain-mythos-with-a-fraction-of-the-compute-originally-n",
+      "added_at": "2026-11-16T08:36:55Z"
+    },
+    {
+      "published_at": "2026-11-14T02:34:06Z",
+      "source": "Crypto Briefing",
+      "summary": "Google rolled out a Google Wallet connection for Gemini to all eligible US app users, letting the assistant answer questions about spending, subscriptions and budgets from Wallet data and optionally linked bank or card accounts via Plaid. The access is read-only: Gemini cannot move, manage or invest money.",
+      "tags": [
+        "google",
+        "gemini",
+        "products"
+      ],
+      "title": "Google opens Gemini's read-only bank connections to all US app users",
+      "url": "https://cryptobriefing.com/google-gemini-wallet-bank-connections-us/",
+      "id": "google-opens-gemini-s-read-only-bank-connections-to-all-us-app-users",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "added_at": "2026-11-16T02:52:00Z",
+      "id": "langchain-hits-3b-valuation-techcrunch",
+      "published_at": "2026-11-13T19:37:00Z",
+      "source": "TechCrunch",
+      "summary": "Agent management startup LangChain raised a $300M Series C at a $3B valuation led by CapitalG, more than double its $1.25B valuation from a year ago, with GIC, DFJ Growth, IVP and Sapphire Ventures participating.",
+      "tags": [
+        "LangChain",
+        "funding",
+        "agents"
+      ],
+      "title": "AI agent startup LangChain hits $3B valuation",
+      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
+    },
+    {
+      "published_at": "2026-11-13T17:25:45Z",
+      "source": "Ars Technica",
+      "summary": "An OpenAI board member warns that AI systems could take over key parts of society within months, voicing concern about how quickly frontier models are concentrating power and control.",
+      "tags": [
+        "openai",
+        "policy",
+        "safety"
+      ],
+      "title": "OpenAI board member worries an AI \"takeover\" of society could be months away",
+      "url": "https://arstechnica.com/ai/2026/11/openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away/",
+      "id": "openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away",
+      "added_at": "2026-11-16T08:36:55Z"
+    }
+  ],
+  "link": "archive_20261207_6quc.json"
+}

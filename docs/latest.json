@@ -1,6 +1,146 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T20:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Suno plans a new label distinguishing songs made with a single low-effort prompt from tracks with human involvement, as streaming platforms crack down on fully AI-generated music payouts.",
+      "tags": [
+        "music",
+        "ai-generated",
+        "policy"
+      ],
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T18:36:06Z",
+      "source": "The Decoder",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, though economic conditions remained the top driver and surveys suggest some employers overstate AI's role.",
+      "tags": [
+        "jobs",
+        "economy",
+        "policy"
+      ],
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "id": "more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-t",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T17:31:21Z",
+      "source": "Reuters",
+      "summary": "Nvidia, Microsoft, OpenAI and Notion are forming a consortium to help users exchange data and context between different AI agents, building on standards like Anthropic's Model Context Protocol and Google's Agent2Agent.",
+      "tags": [
+        "agents",
+        "interoperability",
+        "industry"
+      ],
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+      "id": "nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloom",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T15:47:33Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement about the shooter's ChatGPT interactions.",
+      "tags": [
+        "legal",
+        "safety",
+        "policy"
+      ],
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T14:00:00Z",
+      "source": "Cohere",
+      "summary": "Cohere released Transcribe 2 and a 450M-parameter Nano version, open-weight speech recognition models under Apache 2.0 that top the Hugging Face Open ASR Leaderboard and add word-level timestamps and automatic language detection.",
+      "tags": [
+        "speech",
+        "open-weight",
+        "models"
+      ],
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "id": "cohere-transcribe-2-open-weight-speech-recognition",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Dataconomy",
+      "summary": "A Harvard Business School working paper based on 114 billion card transactions finds only 2.9% of US consumers paid for a major generative AI service as of April 2026, with annual retention of just 20-45% across OpenAI, Anthropic, Google and xAI.",
+      "tags": [
+        "research",
+        "subscriptions",
+        "economy"
+      ],
+      "title": "Harvard Finds Only 2.9% Of Americans Pay For AI Subscriptions",
+      "url": "https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/",
+      "id": "harvard-finds-only-2-9-of-americans-pay-for-ai-subscriptions",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Emergent",
+      "summary": "Grok Build, the renamed Cursor product, made its Cloud Agents multiplayer: teammates can steer a running agent from Slack, Teams, Linear, GitHub or Jira, with work attributed and billed to whoever is steering.",
+      "tags": [
+        "coding-agents",
+        "tools",
+        "collaboration"
+      ],
+      "title": "Grok Build Adds Multiplayer Cloud Agents in Slack and Jira",
+      "url": "https://emergent.sh/news/grok-build-adds-multiplayer-cloud-agents",
+      "id": "grok-build-adds-multiplayer-cloud-agents-in-slack-and-jira",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Vitalik Buterin",
+      "summary": "Vitalik Buterin dissects an AI-discovered sub-n-log-n integer multiplication algorithm to explain how AI math works: recombining known techniques into constructions far too large for a human to hold in mind, with diminishing returns from growing constants.",
+      "tags": [
+        "research",
+        "math",
+        "reasoning"
+      ],
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "AI Weekly",
+      "summary": "A three-stage training recipe called PokéWorld lifts a video world model's long-horizon history score on Pokémon Emerald from 1% to 86%, showing video models can remember choices made hours earlier in gameplay.",
+      "tags": [
+        "research",
+        "world-models",
+        "video"
+      ],
+      "title": "PokéWorld Lifts Pokémon Emerald History Score From 1% to 86%",
+      "url": "https://aiweekly.co/alerts/pokworld-lifts-pokmon-emerald-history-score-from-1-to-86",
+      "id": "pok-world-lifts-pok-mon-emerald-history-score-from-1-to-86",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T00:12:02Z",
+      "source": "GitHub Gist",
+      "summary": "Jack Morris reports that GPT-6.2 Astra hand-wrote classical retrieval code that beat BM25 and DPR on three BEIR datasets, reaching 76.38 nDCG@10 on ArguAna without any neural inference at ranking time.",
+      "tags": [
+        "research",
+        "retrieval",
+        "models"
+      ],
+      "title": "LLMs can natively read and write entire vector databases",
+      "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
+      "id": "llms-can-natively-read-and-write-entire-vector-databases",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
       "published_at": "2026-12-07T16:09:36Z",
       "source": "The Decoder",
       "summary": "Anthropic CEO Dario Amodei said an investor made mafia-style threats in 2024 to pressure the company into opposing California's SB 1047 outright, and argued AI safety advocates' push for a stricter bill helped build a lasting coalition against regulation.",
@@ -14357,147 +14497,7 @@
       "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
       "id": "a-step-toward-defining-the-standard-model-on-a-lattice",
       "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "A firm owned by Alice Huang, the former lover of ousted Nvidia CEO Jensen Huang, arranged nearly $12 billion in Nvidia chip orders for Chinese companies between 2024 and 2025, according to documents reviewed by the Wall Street Journal, suggesting far more of Nvidia's revenue came from China than officially reported.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "chips"
-      ],
-      "title": "Firm linked to Jensen Huang's ex-lover reportedly brokered nearly $12 billion in Nvidia chip orders for China",
-      "url": "https://the-decoder.com/firm-linked-to-jensen-huangs-ex-lover-reportedly-brokered-nearly-12-billion-in-nvidia-chip-orders-for-china/",
-      "id": "firm-linked-to-jensen-huang-s-ex-lover-reportedly-brokered-nearly-12-billion-in",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "anthropic-products-automate-jobs-dailycaller",
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "Daily Caller",
-      "summary": "Claude Fable 5.2, released Nov 9, completed 41.25% of real freelance projects on the Remote Labor Index; Anthropic also launched Claude Sheets, Whiteboards and Data on Nov 10.",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "agents"
-      ],
-      "title": "Here's how Anthropic's latest products could automate your job",
-      "url": "https://dailycaller.com/2026/11/15/anthropic-claude-fable-work-automation"
-    },
-    {
-      "published_at": "2026-11-15T10:45:58Z",
-      "source": "The Decoder",
-      "summary": "A Reserve Bank of Australia analysis finds AI exposure is hitting young entry-level workers first: job postings and employment for 15- to 24-year-olds in highly exposed fields like software and customer service have fallen more sharply than for older workers since ChatGPT launched.",
-      "tags": [
-        "jobs",
-        "policy",
-        "research"
-      ],
-      "title": "Australia's central bank finds AI hitting young workers first, especially in software and customer service",
-      "url": "https://the-decoder.com/australias-central-bank-finds-ai-hitting-young-workers-first-especially-in-software-and-customer-service/",
-      "id": "australia-s-central-bank-finds-ai-hitting-young-workers-first-especially-in-soft",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-15T10:06:06Z",
-      "source": "The Decoder",
-      "summary": "Meituan released the open weights for LongCat-2.5, a 1.6-trillion-parameter model built for autonomous coding agents, under the MIT license; it was trained entirely on Chinese hardware, with a sample deployment running on 194 Huawei Ascend chips.",
-      "tags": [
-        "open-weights",
-        "agents",
-        "china"
-      ],
-      "title": "Meituan releases a 1.6-trillion-parameter agent model that never touched an Nvidia GPU",
-      "url": "https://the-decoder.com/meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvidia-gpu/",
-      "id": "meituan-releases-a-1-6-trillion-parameter-agent-model-that-never-touched-an-nvid",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "nvidia-allegedly-funded-startups-buy-own-gpus",
-      "published_at": "2026-11-14T12:00:00Z",
-      "source": "Hacker News",
-      "summary": "A WSJ investigation, reported by TechPowerUp, alleges Nvidia engineered GPU scarcity by arranging credit support for AI startups and small cloud providers that bought its chips — financing its own demand while customers faced shortages. The story topped Hacker News with 1,005 points.",
-      "tags": [
-        "Nvidia",
-        "GPU",
-        "chips"
-      ],
-      "title": "Nvidia allegedly funded startups to buy its own GPUs",
-      "url": "https://news.ycombinator.com/item?id=50493251"
-    },
-    {
-      "published_at": "2026-11-14T11:40:51Z",
-      "source": "The Decoder",
-      "summary": "OpenAI dissolved its standalone robotics team for the second time, folding researchers into its main research and applied groups on the view that general-purpose models like GPT-6 Astra can control robots directly.",
-      "tags": [
-        "openai",
-        "robotics",
-        "strategy"
-      ],
-      "title": "OpenAI reassigns robotics researchers to other teams as general-purpose models might make specialized robotics AI unnecessary",
-      "url": "https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/",
-      "id": "openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-m",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-14T11:21:41Z",
-      "source": "The Decoder",
-      "summary": "Former Anthropic researcher Jacob Coxon says a slide from Anthropic's IPO roadshow shows algorithmic efficiency improving at an accelerating rate, claiming its Mythos model could already be retrained with a fraction of its original compute, and he calls for a pause on frontier model development.",
-      "tags": [
-        "anthropic",
-        "models",
-        "research"
-      ],
-      "title": "Anthropic can already retrain Mythos with \"a fraction of the compute originally needed,\" says former researcher Coxon",
-      "url": "https://the-decoder.com/anthropic-can-already-retrain-mythos-with-a-fraction-of-the-compute-originally-needed-says-former-researcher-coxon/",
-      "id": "anthropic-can-already-retrain-mythos-with-a-fraction-of-the-compute-originally-n",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-14T02:34:06Z",
-      "source": "Crypto Briefing",
-      "summary": "Google rolled out a Google Wallet connection for Gemini to all eligible US app users, letting the assistant answer questions about spending, subscriptions and budgets from Wallet data and optionally linked bank or card accounts via Plaid. The access is read-only: Gemini cannot move, manage or invest money.",
-      "tags": [
-        "google",
-        "gemini",
-        "products"
-      ],
-      "title": "Google opens Gemini's read-only bank connections to all US app users",
-      "url": "https://cryptobriefing.com/google-gemini-wallet-bank-connections-us/",
-      "id": "google-opens-gemini-s-read-only-bank-connections-to-all-us-app-users",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "langchain-hits-3b-valuation-techcrunch",
-      "published_at": "2026-11-13T19:37:00Z",
-      "source": "TechCrunch",
-      "summary": "Agent management startup LangChain raised a $300M Series C at a $3B valuation led by CapitalG, more than double its $1.25B valuation from a year ago, with GIC, DFJ Growth, IVP and Sapphire Ventures participating.",
-      "tags": [
-        "LangChain",
-        "funding",
-        "agents"
-      ],
-      "title": "AI agent startup LangChain hits $3B valuation",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/"
-    },
-    {
-      "published_at": "2026-11-13T17:25:45Z",
-      "source": "Ars Technica",
-      "summary": "An OpenAI board member warns that AI systems could take over key parts of society within months, voicing concern about how quickly frontier models are concentrating power and control.",
-      "tags": [
-        "openai",
-        "policy",
-        "safety"
-      ],
-      "title": "OpenAI board member worries an AI \"takeover\" of society could be months away",
-      "url": "https://arstechnica.com/ai/2026/11/openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away/",
-      "id": "openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away",
-      "added_at": "2026-11-16T08:36:55Z"
     }
   ],
-  "link": "archive_20261207_6quc.json"
+  "link": "archive_20261207_691z.json"
 }
