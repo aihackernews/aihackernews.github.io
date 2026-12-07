@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-12T20:48:45Z",
+      "source": "The Register",
+      "summary": "OpenAI unveiled Daybreak Red Team, an early-access agent fleet for authorized penetration testing of web apps, and Daybreak Defense Factory, which automates finding, validating and patching vulnerabilities with merge-ready pull requests for engineer review.",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "ai-agents"
+      ],
+      "title": "OpenAI launches security products, tells orgs they're doomed if they don't use them",
+      "url": "https://assets.theregister.com/2026/11/12/202621/",
+      "id": "openai-launches-security-products-tells-orgs-they-re-doomed-if-they-don-t-use-th",
+      "added_at": "2026-11-16T14:35:26Z"
+    },
+    {
+      "published_at": "2026-11-12T19:07:35Z",
+      "source": "Hugging Face Blog",
+      "summary": "IBM released LLMON, a markup language that gives language models explicit structure for instructions, data, and requirements, plus two experimental Granite 4.1 preview models trained on it. The design sharply reduces indirect prompt-injection attacks by separating instructions from data while keeping general capability on par with standard models.",
+      "tags": [
+        "research",
+        "models",
+        "prompt-injection",
+        "open-models"
+      ],
+      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+      "id": "llmon-an-llm-native-markup-language-now-in-granite-4-1-3b-and-8b",
+      "added_at": "2026-11-17T08:37:58Z"
+    }
+  ],
+  "link": "archive_20261207_m4ku.json"
+}

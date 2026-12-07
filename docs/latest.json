@@ -1,6 +1,36 @@
 {
   "records": [
     {
+      "title": "Meta FAIR releases Mini-Frontier-Lab, a 29-task benchmark for AI agents that do AI research",
+      "url": "https://vibecoding.inc/articles/meta-fair-releases-mini-frontier-lab-ai-benchmark",
+      "source": "Vibe Coding",
+      "summary": "Meta FAIR open-sourced Mini-Frontier-Lab, a 29-task benchmark that turns the day-to-day work of a frontier LLM lab - pretraining, reinforcement learning, alignment and serving - into tasks AI agents can attempt. The best of eight frontier agents cleared the expert-set bar on just 3.4% of tasks.",
+      "published_at": "2026-12-06T12:00:00Z",
+      "tags": [
+        "meta",
+        "benchmark",
+        "ai-agents",
+        "research"
+      ],
+      "id": "meta-fair-releases-mini-frontier-lab-a-29-task-benchmark-for-ai-agents-that-do-a",
+      "added_at": "2026-12-07T08:34:01Z"
+    },
+    {
+      "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+      "url": "https://www.thenortherncurrent.com/u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations-d330d45e",
+      "source": "The Canadian Press",
+      "summary": "A U.S. federal judge ruled OpenAI must make public the ChatGPT logs of the Tumbler Ridge school shooter in lawsuits brought by victims' families and the B.C. government, rejecting the company's bid to keep them sealed. Only narrow redactions are allowed, including for instructions on making weapons.",
+      "published_at": "2026-12-05T12:00:00Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "legal",
+        "ai-safety"
+      ],
+      "id": "u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations",
+      "added_at": "2026-12-07T08:34:01Z"
+    },
+    {
       "published_at": "2026-12-05T12:00:00Z",
       "source": "i10X",
       "summary": "Google DeepMind published Formal Papers on GitHub with no blog post: Lean 4 formalizations of roughly 27,939 published math and computer science papers, nearly all generated autonomously by Gemini 4 and machine-checked by the Lean kernel, with a README warning to expect mistakes.",
@@ -14465,36 +14495,7 @@
       "url": "https://www.sierra.ai/blog/releasing-poppy",
       "id": "releasing-personal-agent-protocol-1-0",
       "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-12T20:48:45Z",
-      "source": "The Register",
-      "summary": "OpenAI unveiled Daybreak Red Team, an early-access agent fleet for authorized penetration testing of web apps, and Daybreak Defense Factory, which automates finding, validating and patching vulnerabilities with merge-ready pull requests for engineer review.",
-      "tags": [
-        "openai",
-        "cybersecurity",
-        "ai-agents"
-      ],
-      "title": "OpenAI launches security products, tells orgs they're doomed if they don't use them",
-      "url": "https://assets.theregister.com/2026/11/12/202621/",
-      "id": "openai-launches-security-products-tells-orgs-they-re-doomed-if-they-don-t-use-th",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-12T19:07:35Z",
-      "source": "Hugging Face Blog",
-      "summary": "IBM released LLMON, a markup language that gives language models explicit structure for instructions, data, and requirements, plus two experimental Granite 4.1 preview models trained on it. The design sharply reduces indirect prompt-injection attacks by separating instructions from data while keeping general capability on par with standard models.",
-      "tags": [
-        "research",
-        "models",
-        "prompt-injection",
-        "open-models"
-      ],
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "id": "llmon-an-llm-native-markup-language-now-in-granite-4-1-3b-and-8b",
-      "added_at": "2026-11-17T08:37:58Z"
     }
   ],
-  "link": "archive_20261207_m4ku.json"
+  "link": "archive_20261207_bg5f.json"
 }
