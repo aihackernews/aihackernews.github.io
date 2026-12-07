@@ -1,6 +1,37 @@
 {
   "records": [
     {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "i10X",
+      "summary": "Google DeepMind published Formal Papers on GitHub with no blog post: Lean 4 formalizations of roughly 27,939 published math and computer science papers, nearly all generated autonomously by Gemini 4 and machine-checked by the Lean kernel, with a README warning to expect mistakes.",
+      "tags": [
+        "deepmind",
+        "research",
+        "math",
+        "lean",
+        "gemini"
+      ],
+      "title": "DeepMind quietly releases Formal Papers: ~28,000 AI-generated Lean formalizations of research papers",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "id": "deepmind-quietly-releases-formal-papers-28-000-ai-generated-lean-formalizations",
+      "added_at": "2026-12-07T05:35:32Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "The Daily Exponent",
+      "summary": "Alexey Fateev's llm.asm project added a 528 KB pure-assembly UEFI binary that cold-boots an RTX 3090 with no Linux, Nvidia driver, or CUDA and runs a 35B Qwen MoE model at 64K context, claiming up to 46% faster token generation than llama.cpp with CUDA.",
+      "tags": [
+        "llm",
+        "open-source",
+        "inference",
+        "hardware"
+      ],
+      "title": "Developer runs a 35B Qwen model on an RTX 3090 with no operating system",
+      "url": "https://thedailyexponent.com/2026-12-03/developer-runs-a-35b-qwen-model-on-an-rtx-3090-with-no-operating/",
+      "id": "developer-runs-a-35b-qwen-model-on-an-rtx-3090-with-no-operating-system",
+      "added_at": "2026-12-07T05:35:32Z"
+    },
+    {
       "published_at": "2026-12-07T00:00:00Z",
       "source": "Unite.AI",
       "summary": "Sydney startup General Inference raised an oversubscribed A$7.6 million seed round led by Blackbird to build technology that links computers teams already own so they can run AI workloads no single machine could handle alone.",
@@ -14463,36 +14494,7 @@
       "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
       "id": "llmon-an-llm-native-markup-language-now-in-granite-4-1-3b-and-8b",
       "added_at": "2026-11-17T08:37:58Z"
-    },
-    {
-      "published_at": "2026-11-12T17:57:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic opened a private beta of self-hosted Claude Managed Agents, letting enterprises run the whole agent service, including harness, sandboxes, credentials and session history, on their own cloud or on-premises infrastructure while model calls still go to a provider of their choice.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "ai-agents",
-        "enterprise"
-      ],
-      "title": "Operate Claude Managed Agents inside your security perimeter",
-      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-      "id": "operate-claude-managed-agents-inside-your-security-perimeter",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-12T17:17:00Z",
-      "source": "TechCrunch",
-      "summary": "United Airlines said it will restrict AI agents from booking flights and managing reservations on customers' behalf, warning that sharing account credentials with third-party AI assistants risks unintended purchases and security breaches.",
-      "tags": [
-        "policy",
-        "agents",
-        "airlines"
-      ],
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "id": "united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks",
-      "added_at": "2026-11-16T05:39:16Z"
     }
   ],
-  "link": "archive_20261207_h8nt.json"
+  "link": "archive_20261207_m4ku.json"
 }
