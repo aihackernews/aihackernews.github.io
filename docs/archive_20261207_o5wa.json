@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "Google Research",
+      "summary": "Google Research is opening Antigravity's /teamwork multi-agent tools to outside researchers, reporting human-supervised Gemini 4 workflows that proved open math conjectures, produced million-line machine-checked Lean formalizations, and rewrote production code.",
+      "tags": [
+        "google",
+        "agents",
+        "research"
+      ],
+      "title": "Advancing science & engineering with Antigravity's /teamwork",
+      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+      "id": "advancing-science-engineering-with-antigravity-s-teamwork",
+      "added_at": "2026-11-16T08:36:55Z"
+    },
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "Ars Technica",
+      "summary": "The FAA expanded its use of AI-based advice for managing air traffic congestion to the entire US airspace, extending a system that helps controllers route flights around delays.",
+      "tags": [
+        "policy",
+        "infrastructure",
+        "aviation"
+      ],
+      "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
+      "url": "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
+      "id": "faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "published_at": "2026-11-13T09:00:00Z",
+      "source": "EUalive",
+      "summary": "EU heads of state and government held their first in-depth discussion devoted to AI at an informal summit in Dublin, hearing from Mistral CEO Arthur Mensch and Geoffrey Hinton. Leaders focused on competitiveness and AI sovereignty; the Commission floated around €30 billion in gigafactory compute and said at least €500 billion is needed overall.",
+      "tags": [
+        "policy",
+        "eu"
+      ],
+      "title": "EU leaders hold first dedicated AI summit in Dublin",
+      "url": "https://eualive.net/eu-leaders-hold-first-high-level-ai-talks-in-dublin/",
+      "id": "eu-leaders-hold-first-dedicated-ai-summit-in-dublin",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-11-13T09:00:00Z",
+      "source": "AI Newsway",
+      "summary": "llama.cpp and its ggml tensor library reached v1.0.0 on November 13, adopting semantic versioning so breaking changes to the public C API will arrive only as major-version bumps. The release removes 35 deprecated functions and adds FP8 KV caches and a host-memory cache for MoE models.",
+      "tags": [
+        "open source",
+        "inference"
+      ],
+      "title": "llama.cpp and ggml reach v1.0 with a stable API promise",
+      "url": "https://ainewsway.com/news/llama-cpp-1-0-locks-in-a-stable-c-api",
+      "id": "llama-cpp-and-ggml-reach-v1-0-with-a-stable-api-promise",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-11-13T00:00:00Z",
+      "source": "Sierra",
+      "summary": "Sierra released version 1.0 of the Personal Agent Protocol, nicknamed Poppy, an open standard that lets personal AI agents interact with businesses through their agents, websites and APIs. Shopify has enabled it for every merchant and Meta's Muse agent now looks for it first.",
+      "tags": [
+        "agents",
+        "protocols",
+        "sierra",
+        "meta",
+        "shopify"
+      ],
+      "title": "Releasing Personal Agent Protocol 1.0",
+      "url": "https://www.sierra.ai/blog/releasing-poppy",
+      "id": "releasing-personal-agent-protocol-1-0",
+      "added_at": "2026-11-17T23:47:22Z"
+    }
+  ],
+  "link": "archive_20261207_bg5f.json"
+}

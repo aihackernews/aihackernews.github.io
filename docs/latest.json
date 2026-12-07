@@ -1,6 +1,81 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "LinkedIn News",
+      "summary": "Microsoft CEO Satya Nadella published 'The Two Frontiers of Intelligence,' arguing companies should focus on the cost-to-outcome frontier: matching the right level of intelligence and effort to what each task is worth, rather than always deploying the most powerful model.",
+      "tags": [
+        "microsoft",
+        "satya-nadella",
+        "ai-strategy",
+        "opinion"
+      ],
+      "title": "Microsoft CEO Satya Nadella publishes essay on the two frontiers of intelligence",
+      "url": "https://www.linkedin.com/news/story/microsoft-ceo-pens-essay-on-intelligence-frontiers-7866404/",
+      "id": "microsoft-ceo-satya-nadella-publishes-essay-on-the-two-frontiers-of-intelligence",
+      "added_at": "2026-12-07T11:33:31Z"
+    },
+    {
+      "published_at": "2026-12-07T05:25:29Z",
+      "source": "Dealroom",
+      "summary": "Beijing-based AI-for-materials startup Kairos Materials closed a nearly $100 million pre-Series A round led by the Beijing Artificial Intelligence Fund and the Beijing New Materials Industry Fund. Its Prophet prediction model topped the Matbench Discovery leaderboard in September 2026.",
+      "tags": [
+        "funding",
+        "ai-materials",
+        "china",
+        "startups"
+      ],
+      "title": "Kairos Materials raises nearly $100M pre-Series A for AI materials R&D",
+      "url": "https://dealroom.co/news/179252-kairos-materials-raises-100m-pre-series-a-for-ai-materials-r-d/",
+      "id": "kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-d",
+      "added_at": "2026-12-07T11:33:31Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "9to5Google",
+      "summary": "Google's Antigravity coding platform reached 5 million weekly active users, and lead Varun Mohan marked the milestone by resetting Gemini quota for all users — the second global reset in five days.",
+      "tags": [
+        "google",
+        "antigravity",
+        "coding-agents",
+        "gemini"
+      ],
+      "title": "Google Antigravity hits 5 million weekly users and resets Gemini quota for everyone",
+      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+      "id": "google-antigravity-hits-5-million-weekly-users-and-resets-gemini-quota-for-every",
+      "added_at": "2026-12-07T11:33:31Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "TradingView",
+      "summary": "San Francisco startup Ora emerged from stealth with $75 million across a seed round led by Sequoia and Index Ventures and a Series A led by Bessemer, at a $435 million valuation. It builds agent-native interfaces so AI agents can use existing websites without mimicking human browsing.",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "startups",
+        "web"
+      ],
+      "title": "Ora emerges from stealth with $75M to make websites usable by AI agents",
+      "url": "https://www.tradingview.com/news/dpa_afx:9e740ff3344ac:0-ora-raises-75-mln-at-435mln-valuation-to-boost-agent-friendly-websites/",
+      "id": "ora-emerges-from-stealth-with-75m-to-make-websites-usable-by-ai-agents",
+      "added_at": "2026-12-07T11:33:31Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "InfiX",
+      "summary": "Hong Kong lab InfiX released InfiX-V1, a mixture-of-experts model with 209B total parameters and 14B active per token, under the MIT license. The team says its PACE progressive-growth training method cut a from-scratch pretraining run to roughly $1 million of compute.",
+      "tags": [
+        "open-models",
+        "llm",
+        "infix",
+        "training"
+      ],
+      "title": "InfiX releases InfiX-V1, a 209B open-weight model trained for about $1M of compute",
+      "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
+      "id": "infix-releases-infix-v1-a-209b-open-weight-model-trained-for-about-1m-of-compute",
+      "added_at": "2026-12-07T11:33:31Z"
+    },
+    {
       "title": "Meta FAIR releases Mini-Frontier-Lab, a 29-task benchmark for AI agents that do AI research",
       "url": "https://vibecoding.inc/articles/meta-fair-releases-mini-frontier-lab-ai-benchmark",
       "source": "Vibe Coding",
@@ -14425,77 +14500,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
       "id": "claude-s-duet-agent-is-a-little-neurotic-and-surprisingly-helpful",
       "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "Google Research",
-      "summary": "Google Research is opening Antigravity's /teamwork multi-agent tools to outside researchers, reporting human-supervised Gemini 4 workflows that proved open math conjectures, produced million-line machine-checked Lean formalizations, and rewrote production code.",
-      "tags": [
-        "google",
-        "agents",
-        "research"
-      ],
-      "title": "Advancing science & engineering with Antigravity's /teamwork",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-      "id": "advancing-science-engineering-with-antigravity-s-teamwork",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "Ars Technica",
-      "summary": "The FAA expanded its use of AI-based advice for managing air traffic congestion to the entire US airspace, extending a system that helps controllers route flights around delays.",
-      "tags": [
-        "policy",
-        "infrastructure",
-        "aviation"
-      ],
-      "title": "FAA expands AI advice to manage air traffic congestion across entire US airspace",
-      "url": "https://arstechnica.com/ai/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/",
-      "id": "faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-13T09:00:00Z",
-      "source": "EUalive",
-      "summary": "EU heads of state and government held their first in-depth discussion devoted to AI at an informal summit in Dublin, hearing from Mistral CEO Arthur Mensch and Geoffrey Hinton. Leaders focused on competitiveness and AI sovereignty; the Commission floated around €30 billion in gigafactory compute and said at least €500 billion is needed overall.",
-      "tags": [
-        "policy",
-        "eu"
-      ],
-      "title": "EU leaders hold first dedicated AI summit in Dublin",
-      "url": "https://eualive.net/eu-leaders-hold-first-high-level-ai-talks-in-dublin/",
-      "id": "eu-leaders-hold-first-dedicated-ai-summit-in-dublin",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-13T09:00:00Z",
-      "source": "AI Newsway",
-      "summary": "llama.cpp and its ggml tensor library reached v1.0.0 on November 13, adopting semantic versioning so breaking changes to the public C API will arrive only as major-version bumps. The release removes 35 deprecated functions and adds FP8 KV caches and a host-memory cache for MoE models.",
-      "tags": [
-        "open source",
-        "inference"
-      ],
-      "title": "llama.cpp and ggml reach v1.0 with a stable API promise",
-      "url": "https://ainewsway.com/news/llama-cpp-1-0-locks-in-a-stable-c-api",
-      "id": "llama-cpp-and-ggml-reach-v1-0-with-a-stable-api-promise",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-13T00:00:00Z",
-      "source": "Sierra",
-      "summary": "Sierra released version 1.0 of the Personal Agent Protocol, nicknamed Poppy, an open standard that lets personal AI agents interact with businesses through their agents, websites and APIs. Shopify has enabled it for every merchant and Meta's Muse agent now looks for it first.",
-      "tags": [
-        "agents",
-        "protocols",
-        "sierra",
-        "meta",
-        "shopify"
-      ],
-      "title": "Releasing Personal Agent Protocol 1.0",
-      "url": "https://www.sierra.ai/blog/releasing-poppy",
-      "id": "releasing-personal-agent-protocol-1-0",
-      "added_at": "2026-11-17T23:47:22Z"
     }
   ],
-  "link": "archive_20261207_bg5f.json"
+  "link": "archive_20261207_o5wa.json"
 }
