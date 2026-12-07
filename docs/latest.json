@@ -1,6 +1,78 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T23:31:00Z",
+      "source": "TechCrunch",
+      "summary": "DoorDash is partnering with AI agent startup Instinct so users can text the agent to order food, groceries and retail items for delivery, pulling details like addresses from their calendar invites. The deal comes as agents remain a tiny share of delivery orders so far.",
+      "tags": [
+        "ai-agents",
+        "delivery",
+        "partnership"
+      ],
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T21:23:35Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia's 2019 non-public agreement with Chinese regulators to win approval for its Mellanox acquisition kept key networking technology in China, and DeepSeek later used that InfiniBand gear to work around limits on its export-restricted H800 chips.",
+      "tags": [
+        "nvidia",
+        "china",
+        "export-controls",
+        "policy"
+      ],
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "id": "nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T20:39:38Z",
+      "source": "The Decoder",
+      "summary": "RMIT University in Australia built Sans AI, a font that swaps each character for a hidden code only its font file can render, so people read normal text while scrapers copy gibberish. It ships as a free Chrome extension and a PDF converter.",
+      "tags": [
+        "ai-scraping",
+        "tools",
+        "research"
+      ],
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "id": "sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Israeli startup QIZ Security raised a $19M Series A led by Team8 for its cryptographic posture management platform, which audits enterprise encryption and plans migration to post-quantum standards amid growing AI-driven cyber fears.",
+      "tags": [
+        "funding",
+        "cybersecurity",
+        "encryption",
+        "startups"
+      ],
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "id": "qiz-security-raises-19m-series-a-promising-better-encryption-in-a-time-of-cyber",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Digitimes",
+      "summary": "Chinese chipmaker Moore Threads completed delivery of 20,000 MTT S5000 GPUs for a single customer-led AI computing cluster, its largest batch to date, with the hardware racked and powered on mainly for large-model training.",
+      "tags": [
+        "gpu",
+        "china",
+        "ai-infrastructure"
+      ],
+      "title": "Moore Threads delivers 20,000 GPUs in largest single-cluster delivery to date",
+      "url": "https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html",
+      "id": "moore-threads-delivers-20-000-gpus-in-largest-single-cluster-delivery-to-date",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
       "published_at": "2026-12-07T20:00:00Z",
       "source": "TechCrunch",
       "summary": "Suno plans a new label distinguishing songs made with a single low-effort prompt from tracks with human involvement, as streaming platforms crack down on fully AI-generated music payouts.",
@@ -14428,76 +14500,7 @@
       ],
       "title": "OpenAI launches ChatGPT Wallet for secure AI agent payments",
       "url": "https://fintechmagazine.com/news/openai-launches-chatgpt-wallet-for-secure-ai-agent-payments"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI launches a dedicated science blog where scientists and academic researchers share discoveries made with AI and the methods behind them, spanning research results, practical guidance, and firsthand accounts from the community. It follows recent OpenAI results on Navier–Stokes, the quasi-Riemann hypothesis, and AI-assisted biology.",
-      "tags": [
-        "openai",
-        "science",
-        "research"
-      ],
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science/",
-      "id": "our-new-blog-for-science",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "Steve Blank",
-      "summary": "Steve Blank argues Nvidia's board must choose between an innovator and an execution-focused CEO after Jensen Huang's resignation, warning that innovation usually dies when a visionary founder leaves.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "analysis"
-      ],
-      "title": "What's Next for Nvidia?",
-      "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
-      "id": "what-s-next-for-nvidia",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Apple researchers published a study arguing that AI reasoning models behave unreliably on complex problems, challenging claims about how well the models actually reason.",
-      "tags": [
-        "apple",
-        "research",
-        "reasoning"
-      ],
-      "title": "Apple's new study tries to show AI reasoning models are 'unreliable'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034127/apple-study-ai-reasoning-models-unreliable",
-      "id": "apple-s-new-study-tries-to-show-ai-reasoning-models-are-unreliable",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Days after resigning as Nvidia CEO, Jensen Huang is reportedly maneuvering for a return to the company, according to a new report on the boardroom fallout.",
-      "tags": [
-        "nvidia",
-        "leadership"
-      ],
-      "title": "Jensen Huang might be plotting a return to Nvidia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034101/jensen-huang-nvidia-ceo-return-board-report",
-      "id": "jensen-huang-might-be-plotting-a-return-to-nvidia",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-15T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI launched a new science blog with a guest post from UCSB physicist Nathaniel Craig, who describes how GPT-6 Astra helped turn his strategy into a candidate lattice definition of the Standard Model, a problem open for decades, while noting key gaps remain before it is a practical tool.",
-      "tags": [
-        "research",
-        "openai",
-        "science"
-      ],
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
-      "id": "a-step-toward-defining-the-standard-model-on-a-lattice",
-      "added_at": "2026-11-16T08:36:55Z"
     }
   ],
-  "link": "archive_20261207_691z.json"
+  "link": "archive_20261207_ekxq.json"
 }

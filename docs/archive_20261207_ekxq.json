@@ -1,0 +1,74 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI launches a dedicated science blog where scientists and academic researchers share discoveries made with AI and the methods behind them, spanning research results, practical guidance, and firsthand accounts from the community. It follows recent OpenAI results on Navier–Stokes, the quasi-Riemann hypothesis, and AI-assisted biology.",
+      "tags": [
+        "openai",
+        "science",
+        "research"
+      ],
+      "title": "Our new blog for science",
+      "url": "https://openai.com/index/our-new-blog-for-science/",
+      "id": "our-new-blog-for-science",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "Steve Blank",
+      "summary": "Steve Blank argues Nvidia's board must choose between an innovator and an execution-focused CEO after Jensen Huang's resignation, warning that innovation usually dies when a visionary founder leaves.",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "analysis"
+      ],
+      "title": "What's Next for Nvidia?",
+      "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
+      "id": "what-s-next-for-nvidia",
+      "added_at": "2026-11-16T17:38:19Z"
+    },
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Apple researchers published a study arguing that AI reasoning models behave unreliably on complex problems, challenging claims about how well the models actually reason.",
+      "tags": [
+        "apple",
+        "research",
+        "reasoning"
+      ],
+      "title": "Apple's new study tries to show AI reasoning models are 'unreliable'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1034127/apple-study-ai-reasoning-models-unreliable",
+      "id": "apple-s-new-study-tries-to-show-ai-reasoning-models-are-unreliable",
+      "added_at": "2026-11-16T11:34:38Z"
+    },
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Days after resigning as Nvidia CEO, Jensen Huang is reportedly maneuvering for a return to the company, according to a new report on the boardroom fallout.",
+      "tags": [
+        "nvidia",
+        "leadership"
+      ],
+      "title": "Jensen Huang might be plotting a return to Nvidia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1034101/jensen-huang-nvidia-ceo-return-board-report",
+      "id": "jensen-huang-might-be-plotting-a-return-to-nvidia",
+      "added_at": "2026-11-16T11:34:38Z"
+    },
+    {
+      "published_at": "2026-11-15T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI launched a new science blog with a guest post from UCSB physicist Nathaniel Craig, who describes how GPT-6 Astra helped turn his strategy into a candidate lattice definition of the Standard Model, a problem open for decades, while noting key gaps remain before it is a practical tool.",
+      "tags": [
+        "research",
+        "openai",
+        "science"
+      ],
+      "title": "A step toward defining the Standard Model on a lattice",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
+      "id": "a-step-toward-defining-the-standard-model-on-a-lattice",
+      "added_at": "2026-11-16T08:36:55Z"
+    }
+  ],
+  "link": "archive_20261207_691z.json"
+}
