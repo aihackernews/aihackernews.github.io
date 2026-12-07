@@ -1,0 +1,120 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-12T14:21:00Z",
+      "source": "The Register",
+      "summary": "Jensen Huang resigned as Nvidia's CEO, president and board member after reports of extramarital affairs, including one with a woman US officials suspect of spying for China. CFO Colette Kress takes over as interim CEO while the board searches for a successor; Nvidia shares fell sharply on the news.",
+      "tags": [
+        "nvidia",
+        "industry"
+      ],
+      "title": "Jensen Huang resigns as Nvidia chief executive",
+      "url": "https://www.theregister.com/systems/2026/11/12/jensen-huang-resigns-as-nvidia-chief-executive/5309411",
+      "id": "jensen-huang-resigns-as-nvidia-chief-executive",
+      "added_at": "2026-11-16T02:57:11Z"
+    },
+    {
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Claude Code 2.1.323 adds an experimental, opt-in Code Mode in which Claude writes JavaScript to make several tool calls in a single step instead of calling tools one at a time, enabled with an environment variable.",
+      "tags": [
+        "anthropic",
+        "claude code",
+        "coding",
+        "agents"
+      ],
+      "title": "Anthropic adds experimental Code Mode to Claude Code",
+      "url": "https://code.claude.com/docs/en/code-mode",
+      "id": "anthropic-adds-experimental-code-mode-to-claude-code",
+      "added_at": "2026-11-18T08:37:40Z"
+    },
+    {
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Neocloud provider Nebius outlined $40 billion in planned 2027 spending, funded largely by customer prepayments and contract-backed loans, while disclosing that its Microsoft data-center capacity in New Jersey is months behind schedule.",
+      "tags": [
+        "infrastructure",
+        "neocloud",
+        "datacenters"
+      ],
+      "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
+      "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
+      "id": "nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending",
+      "added_at": "2026-11-16T14:35:26Z"
+    },
+    {
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "Ars Technica",
+      "summary": "Backlash over Google's Gemini pilot in schools has prompted calls for moratoriums on AI in classrooms, as educators and parents question the rollout.",
+      "tags": [
+        "google",
+        "gemini",
+        "education",
+        "policy"
+      ],
+      "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
+      "url": "https://arstechnica.com/ai/2026/11/google-faces-calls-for-ai-moratoriums-in-schools-after-gemini-pilot-backlash/",
+      "id": "google-faces-calls-for-ai-moratoriums-in-schools-after-gemini-pilot-backlash",
+      "added_at": "2026-11-16T11:34:38Z"
+    },
+    {
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "Ars Technica",
+      "summary": "Google's new Gemini-powered smartglasses start at $395, with the company emphasizing on-device privacy features as it enters the AI glasses market.",
+      "tags": [
+        "google",
+        "gemini",
+        "smartglasses",
+        "hardware"
+      ],
+      "title": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
+      "url": "https://arstechnica.com/ai/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
+      "id": "google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395",
+      "added_at": "2026-11-16T11:34:38Z"
+    },
+    {
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Meta's AI assistant Muse can now place phone calls to US businesses on users' behalf, rolling out to paid subscribers after a limited test in September.",
+      "tags": [
+        "meta",
+        "agents",
+        "products"
+      ],
+      "title": "Muse can now place calls to US businesses — if you pay",
+      "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
+      "id": "muse-can-now-place-calls-to-us-businesses-if-you-pay",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "added_at": "2026-11-16T02:52:00Z",
+      "id": "google-gemini-4-hydrogen-cheaper-model",
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "Nakoda News",
+      "summary": "Google released Gemini 4 Hydrogen, its fast, cheap tier for coding and agentic workflows: $1.50/$7.50 per million tokens, a free API tier, and a 51 score on the Artificial Analysis Intelligence Index — one point above the flagship Argon.",
+      "tags": [
+        "Google",
+        "Gemini",
+        "models"
+      ],
+      "title": "Google releases Gemini 4 Hydrogen, a cheaper model that edges past its flagship Argon",
+      "url": "https://news.nakoda.ai/article/google-gemini-4-hydrogen-cheaper-model-outscores-argon"
+    },
+    {
+      "added_at": "2026-11-16T02:52:00Z",
+      "id": "anthropic-claude-tops-rankings-openai-limits-cyber-model",
+      "published_at": "2026-11-12T12:00:00Z",
+      "source": "PYMNTS",
+      "summary": "Claude Fable 5.2 topped the Artificial Analysis Intelligence Index at 65; Meta released Muse Ember at $0.10 per million input tokens, OpenAI limited GPT-6 Cyber to approved security customers, and Gemini Robotics 2.5 hit 96% success sorting parts on Mercedes-Benz lines.",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "models"
+      ],
+      "title": "Anthropic's Claude tops AI rankings as OpenAI limits cyber model",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model/"
+    }
+  ],
+  "link": "archive_20261206_gyr6.json"
+}

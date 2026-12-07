@@ -1,6 +1,123 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T00:00:00Z",
+      "source": "Unite.AI",
+      "summary": "Sydney startup General Inference raised an oversubscribed A$7.6 million seed round led by Blackbird to build technology that links computers teams already own so they can run AI workloads no single machine could handle alone.",
+      "tags": [
+        "startups",
+        "funding",
+        "inference"
+      ],
+      "title": "General Inference Raises A$7.6M Seed to Run AI on Existing Computers",
+      "url": "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/",
+      "id": "general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-06T22:08:00Z",
+      "source": "Gizmodo",
+      "summary": "Godzilla Minus Zero producer Kazuaki Kishida says generative AI had no role in the film and the team has no interest in using it, calling the technology too correct and lacking humanity, with the filmmakers preferring analogue craftsmanship.",
+      "tags": [
+        "generative-ai",
+        "film",
+        "culture"
+      ],
+      "title": "The 'Godzilla Minus' Team Want to Stay Away From GenAI",
+      "url": "https://gizmodo.com/the-godzilla-minus-team-want-to-stay-away-from-genai-2000849484",
+      "id": "the-godzilla-minus-team-want-to-stay-away-from-genai",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-06T18:11:00Z",
+      "source": "iClarified",
+      "summary": "Apple has held internal discussions about an App Store for AI agents, Bloomberg's Mark Gurman reports, under which downloading an iPhone app could also install its companion agent; Apple plans to start accepting Siri agent integrations for App Store review in spring 2027.",
+      "tags": [
+        "apple",
+        "ai-agents",
+        "app-store",
+        "siri"
+      ],
+      "title": "Apple Considers an App Store for AI Agents [Gurman]",
+      "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman",
+      "id": "apple-considers-an-app-store-for-ai-agents-gurman",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-06T14:30:00Z",
+      "source": "GitHub Gist",
+      "summary": "A widely shared guide catalogues the visual tics LLMs inject into generated interfaces — purple gradients, pulsing badges, monospace eyebrows, emoji decoration — explains why models produce them, and gives practical rules for building restrained, human-grade UI.",
+      "tags": [
+        "llm",
+        "ui-design",
+        "coding"
+      ],
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "id": "llm-ui-smells-and-how-to-avoid-them",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-04T17:12:15Z",
+      "source": "Experiential Labs",
+      "summary": "Experiential Labs has acquired Helicone, the open-source LLM observability platform, and will migrate it onto its own infrastructure; it also launched Observability on every gateway plan, recording every agent call with cost, latency and traces without an SDK.",
+      "tags": [
+        "startups",
+        "acquisition",
+        "llm-observability",
+        "agents"
+      ],
+      "title": "Experiential Labs acquires Helicone and adds Observability to its gateway",
+      "url": "https://www.experientiallabs.ai/blog/observability-and-helicone",
+      "id": "experiential-labs-acquires-helicone-and-adds-observability-to-its-gateway",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-03T19:58:27Z",
+      "source": "AI Weekly",
+      "summary": "FantasticML, a Berkeley-led benchmark of 48 expert-verified machine-learning research tasks, found at least one frontier coding agent beat the best published human method on 45 of them; Claude Fable 5.2 led individually, topping human state of the art on 34 tasks.",
+      "tags": [
+        "research",
+        "benchmark",
+        "agents",
+        "berkeley"
+      ],
+      "title": "Berkeley's FantasticML Agents Top Human SOTA on 45 of 48 Tasks",
+      "url": "https://aiweekly.co/alerts/berkeleys-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
+      "id": "berkeley-s-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-03T17:45:07Z",
+      "source": "Google Developers Blog",
+      "summary": "Google's Antigravity AI coding agent is now available as an Eclipse IDE extension on the Eclipse Marketplace, bringing autonomous Gemini-powered agents, implementation plans and background subagents into Eclipse workspaces for Java, C/C++ and cloud backend work.",
+      "tags": [
+        "google",
+        "antigravity",
+        "coding-agents",
+        "ide"
+      ],
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "id": "bringing-google-antigravity-to-your-eclipse-ide",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral released the weights of Mistral Large 4, nicknamed Le Chonk, its 1-trillion-parameter multimodal flagship, after three more weeks of reinforcement learning that lifted it to the top of open-weight coding benchmarks and improved defensive cybersecurity performance.",
+      "tags": [
+        "mistral",
+        "open-weight",
+        "models",
+        "coding"
+      ],
+      "title": "Mistral Large 4 (Le Chonk) is now open weight",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "id": "mistral-large-4-le-chonk-is-now-open-weight",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
       "published_at": "2026-12-06T23:17:05Z",
       "source": "Techflier",
       "summary": "KERNEL raised a $60M Series B led by Lightspeed at a $600M valuation for browser infrastructure that AI agents use to log in, pay and test the web, including agent-identity signing and payment rails via Stripe, Adyen, Visa and Shopify.",
@@ -14375,122 +14492,7 @@
       "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
       "id": "united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks",
       "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-12T14:21:00Z",
-      "source": "The Register",
-      "summary": "Jensen Huang resigned as Nvidia's CEO, president and board member after reports of extramarital affairs, including one with a woman US officials suspect of spying for China. CFO Colette Kress takes over as interim CEO while the board searches for a successor; Nvidia shares fell sharply on the news.",
-      "tags": [
-        "nvidia",
-        "industry"
-      ],
-      "title": "Jensen Huang resigns as Nvidia chief executive",
-      "url": "https://www.theregister.com/systems/2026/11/12/jensen-huang-resigns-as-nvidia-chief-executive/5309411",
-      "id": "jensen-huang-resigns-as-nvidia-chief-executive",
-      "added_at": "2026-11-16T02:57:11Z"
-    },
-    {
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Claude Code 2.1.323 adds an experimental, opt-in Code Mode in which Claude writes JavaScript to make several tool calls in a single step instead of calling tools one at a time, enabled with an environment variable.",
-      "tags": [
-        "anthropic",
-        "claude code",
-        "coding",
-        "agents"
-      ],
-      "title": "Anthropic adds experimental Code Mode to Claude Code",
-      "url": "https://code.claude.com/docs/en/code-mode",
-      "id": "anthropic-adds-experimental-code-mode-to-claude-code",
-      "added_at": "2026-11-18T08:37:40Z"
-    },
-    {
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Neocloud provider Nebius outlined $40 billion in planned 2027 spending, funded largely by customer prepayments and contract-backed loans, while disclosing that its Microsoft data-center capacity in New Jersey is months behind schedule.",
-      "tags": [
-        "infrastructure",
-        "neocloud",
-        "datacenters"
-      ],
-      "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-      "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
-      "id": "nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "Ars Technica",
-      "summary": "Backlash over Google's Gemini pilot in schools has prompted calls for moratoriums on AI in classrooms, as educators and parents question the rollout.",
-      "tags": [
-        "google",
-        "gemini",
-        "education",
-        "policy"
-      ],
-      "title": "Google faces calls for AI moratoriums in schools after Gemini pilot backlash",
-      "url": "https://arstechnica.com/ai/2026/11/google-faces-calls-for-ai-moratoriums-in-schools-after-gemini-pilot-backlash/",
-      "id": "google-faces-calls-for-ai-moratoriums-in-schools-after-gemini-pilot-backlash",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "Ars Technica",
-      "summary": "Google's new Gemini-powered smartglasses start at $395, with the company emphasizing on-device privacy features as it enters the AI glasses market.",
-      "tags": [
-        "google",
-        "gemini",
-        "smartglasses",
-        "hardware"
-      ],
-      "title": "Google pushes privacy angle as Gemini-powered smartglasses debut starting at $395",
-      "url": "https://arstechnica.com/ai/2026/11/google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395/",
-      "id": "google-pushes-privacy-angle-as-gemini-powered-smartglasses-debut-starting-at-395",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Meta's AI assistant Muse can now place phone calls to US businesses on users' behalf, rolling out to paid subscribers after a limited test in September.",
-      "tags": [
-        "meta",
-        "agents",
-        "products"
-      ],
-      "title": "Muse can now place calls to US businesses — if you pay",
-      "url": "https://techcrunch.com/2026/11/12/muse-can-now-place-calls-to-u-s-businesses-if-you-pay/",
-      "id": "muse-can-now-place-calls-to-us-businesses-if-you-pay",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "google-gemini-4-hydrogen-cheaper-model",
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "Nakoda News",
-      "summary": "Google released Gemini 4 Hydrogen, its fast, cheap tier for coding and agentic workflows: $1.50/$7.50 per million tokens, a free API tier, and a 51 score on the Artificial Analysis Intelligence Index — one point above the flagship Argon.",
-      "tags": [
-        "Google",
-        "Gemini",
-        "models"
-      ],
-      "title": "Google releases Gemini 4 Hydrogen, a cheaper model that edges past its flagship Argon",
-      "url": "https://news.nakoda.ai/article/google-gemini-4-hydrogen-cheaper-model-outscores-argon"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "anthropic-claude-tops-rankings-openai-limits-cyber-model",
-      "published_at": "2026-11-12T12:00:00Z",
-      "source": "PYMNTS",
-      "summary": "Claude Fable 5.2 topped the Artificial Analysis Intelligence Index at 65; Meta released Muse Ember at $0.10 per million input tokens, OpenAI limited GPT-6 Cyber to approved security customers, and Gemini Robotics 2.5 hit 96% success sorting parts on Mercedes-Benz lines.",
-      "tags": [
-        "Anthropic",
-        "OpenAI",
-        "Meta",
-        "models"
-      ],
-      "title": "Anthropic's Claude tops AI rankings as OpenAI limits cyber model",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropics-claude-tops-ai-rankings-as-openai-limits-cyber-model/"
     }
   ],
-  "link": "archive_20261206_gyr6.json"
+  "link": "archive_20261207_h8nt.json"
 }
