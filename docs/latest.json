@@ -1,6 +1,48 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T12:04:44Z",
+      "source": "The Decoder",
+      "summary": "At the GITEX AI Summit, G42 CEO Peng Xiao warned there is no reliable way to contain autonomous AI systems and predicted a serious cybersecurity or biotech incident is only a matter of time, arguing global rules will arrive too late to prevent it.",
+      "tags": [
+        "ai-policy",
+        "ai-safety",
+        "g42"
+      ],
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+      "id": "g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cyb",
+      "added_at": "2026-12-07T14:35:18Z"
+    },
+    {
+      "published_at": "2026-12-07T11:30:28Z",
+      "source": "The Decoder",
+      "summary": "DigitalBridge CEO Marc Ganzi put the global AI infrastructure market at $42 trillion and warned the US will run about 20 gigawatts short of power as early as 2027, while criticizing Germany's renewable-energy rules for data centers.",
+      "tags": [
+        "ai-infrastructure",
+        "data-centers",
+        "energy"
+      ],
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "id": "investor-marc-ganzi-blasts-germany-s-50-percent-renewable-rule-for-data-centers",
+      "added_at": "2026-12-07T14:35:18Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Inside BCI",
+      "summary": "Researchers at Cortical Labs and Honda Research Institute Europe taught lab-grown human neurons on a chip to steer a simulated creature toward food by following a smell, screening 1,296 stimulation settings over more than 4,000 hours; the work is a NeurIPS 2026 poster.",
+      "tags": [
+        "biocomputing",
+        "research",
+        "neurips"
+      ],
+      "title": "Lab-grown neurons learn to find food in a Cortical Labs and Honda study",
+      "url": "https://insidebci.com/research/2026-12-04-cortical-labs-honda-embodied-neurocomputation-neurips-2026-1296-stimulation-settings-gridworld/",
+      "id": "lab-grown-neurons-learn-to-find-food-in-a-cortical-labs-and-honda-study",
+      "added_at": "2026-12-07T14:35:18Z"
+    },
+    {
       "published_at": "2026-12-07T12:00:00Z",
       "source": "LinkedIn News",
       "summary": "Microsoft CEO Satya Nadella published 'The Two Frontiers of Intelligence,' arguing companies should focus on the cost-to-outcome frontier: matching the right level of intelligence and effort to what each task is worth, rather than always deploying the most powerful model.",
@@ -14457,50 +14499,7 @@
       "url": "https://thebeat.tech/articles/google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
       "id": "google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
       "added_at": "2026-11-19T17:34:36Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS showed how Bedrock Managed Knowledge Base can now combine AgentCore memory with retrieval, so agents remember user facts across sessions while respecting per-user document access controls.",
-      "tags": [
-        "aws",
-        "bedrock",
-        "agents",
-        "rag"
-      ],
-      "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base/",
-      "id": "build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-kno",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Amazon plans to put its AI-powered Alexa Plus assistant on devices sold through Walmart, extending the assistant's reach beyond Amazon's own hardware.",
-      "tags": [
-        "amazon",
-        "alexa",
-        "voice-assistant"
-      ],
-      "title": "Amazon has a plan to take its AI-powered Alexa Plus to Walmart",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033657/amazon-alexa-plus-walmart",
-      "id": "amazon-has-a-plan-to-take-its-ai-powered-alexa-plus-to-walmart",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "The Verge",
-      "summary": "A hands-on look at Claude's Duet agent finds an earnest, sometimes anxious AI helper that is nonetheless surprisingly useful at real work.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "agents"
-      ],
-      "title": "Claude's Duet agent is a little neurotic and surprisingly helpful",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-      "id": "claude-s-duet-agent-is-a-little-neurotic-and-surprisingly-helpful",
-      "added_at": "2026-11-16T11:34:38Z"
     }
   ],
-  "link": "archive_20261207_o5wa.json"
+  "link": "archive_20261207_6irv.json"
 }

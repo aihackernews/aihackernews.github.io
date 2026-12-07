@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS showed how Bedrock Managed Knowledge Base can now combine AgentCore memory with retrieval, so agents remember user facts across sessions while respecting per-user document access controls.",
+      "tags": [
+        "aws",
+        "bedrock",
+        "agents",
+        "rag"
+      ],
+      "title": "Build memory-aware AI agents with Agentic Retrieve on Amazon Bedrock Managed Knowledge Base",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-knowledge-base/",
+      "id": "build-memory-aware-ai-agents-with-agentic-retrieve-on-amazon-bedrock-managed-kno",
+      "added_at": "2026-11-17T14:49:58Z"
+    },
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Amazon plans to put its AI-powered Alexa Plus assistant on devices sold through Walmart, extending the assistant's reach beyond Amazon's own hardware.",
+      "tags": [
+        "amazon",
+        "alexa",
+        "voice-assistant"
+      ],
+      "title": "Amazon has a plan to take its AI-powered Alexa Plus to Walmart",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1033657/amazon-alexa-plus-walmart",
+      "id": "amazon-has-a-plan-to-take-its-ai-powered-alexa-plus-to-walmart",
+      "added_at": "2026-11-16T11:34:38Z"
+    },
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "The Verge",
+      "summary": "A hands-on look at Claude's Duet agent finds an earnest, sometimes anxious AI helper that is nonetheless surprisingly useful at real work.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents"
+      ],
+      "title": "Claude's Duet agent is a little neurotic and surprisingly helpful",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
+      "id": "claude-s-duet-agent-is-a-little-neurotic-and-surprisingly-helpful",
+      "added_at": "2026-11-16T11:34:38Z"
+    }
+  ],
+  "link": "archive_20261207_o5wa.json"
+}
