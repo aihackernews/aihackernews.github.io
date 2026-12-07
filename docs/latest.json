@@ -1,6 +1,76 @@
 {
   "records": [
     {
+      "published_at": "2026-12-07T16:09:36Z",
+      "source": "The Decoder",
+      "summary": "Anthropic CEO Dario Amodei said an investor made mafia-style threats in 2024 to pressure the company into opposing California's SB 1047 outright, and argued AI safety advocates' push for a stricter bill helped build a lasting coalition against regulation.",
+      "tags": [
+        "anthropic",
+        "policy",
+        "regulation"
+      ],
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "id": "anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-sa",
+      "added_at": "2026-12-07T17:34:25Z"
+    },
+    {
+      "published_at": "2026-12-07T15:37:59Z",
+      "source": "The Decoder",
+      "summary": "Emaar founder Mohamed Ali Alabbar said AI agents now run job interviews, cost checks and reporting across his companies, while warning he will sue AI providers if their models fail on security after a wave of hostile AI cyberattacks.",
+      "tags": [
+        "agents",
+        "enterprise",
+        "security"
+      ],
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "id": "burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-they-ll-face-lawsuits-if-t",
+      "added_at": "2026-12-07T17:34:25Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Astana Hub",
+      "summary": "The 40th NeurIPS opened in Sydney with a record of more than 30,700 submissions, running December 6-12 alongside satellite events in Atlanta and Paris, with highlights from Google, Apple and NVIDIA.",
+      "tags": [
+        "neurips",
+        "research",
+        "conference"
+      ],
+      "title": "NeurIPS 2026 Opens With Record 30,700+ Submissions",
+      "url": "https://astanahub.com/en/blog/neurips-2026-otkryvaetsia-s-rekordom-v-30-700-zaiavok-glavnye-temy-google-apple-i-nvidia",
+      "id": "neurips-2026-opens-with-record-30-700-submissions",
+      "added_at": "2026-12-07T17:34:25Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "PR Newswire",
+      "summary": "Caris Life Sciences said its HEDGE-M3T model, part of its MI Clarity test, beat the measured 21-gene recurrence score at distinguishing distant recurrence risk in TAILORx patients, using routine pathology slides and clinical data instead of genomic sequencing. The findings will be presented at the San Antonio Breast Cancer Symposium.",
+      "tags": [
+        "healthcare",
+        "research",
+        "caris"
+      ],
+      "title": "Caris AI model outperformed 21-gene score for breast cancer recurrence risk in TAILORx analysis",
+      "url": "https://www.prnewswire.com/news-releases/caris-life-sciences-to-present-featured-research-at-the-2026-san-antonio-breast-cancer-symposium-302957465.html",
+      "id": "caris-ai-model-outperformed-21-gene-score-for-breast-cancer-recurrence-risk-in-t",
+      "added_at": "2026-12-07T17:34:25Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Thomson Reuters",
+      "summary": "Thomson Reuters released Thomson 1.1, a faster version of its proprietary legal and tax model that shortens reasoning traces and cuts agentic tool calls, with preview variants built on Zhipu's GLM and Google's Gemma instead of the Qwen base used in Thomson 1.0.",
+      "tags": [
+        "thomson-reuters",
+        "legal",
+        "models"
+      ],
+      "title": "Thomson Reuters releases Thomson 1.1, its faster legal LLM built on GLM and Gemma",
+      "url": "https://www.thomsonreuters.com/en-us/posts/innovation/thomson-three-months-in-what-weve-learned-and-whats-next/",
+      "id": "thomson-reuters-releases-thomson-1-1-its-faster-legal-llm-built-on-glm-and-gemma",
+      "added_at": "2026-12-07T17:34:25Z"
+    },
+    {
       "published_at": "2026-12-07T12:04:44Z",
       "source": "The Decoder",
       "summary": "At the GITEX AI Summit, G42 CEO Peng Xiao warned there is no reliable way to contain autonomous AI systems and predicted a serious cybersecurity or biotech incident is only a matter of time, arguing global rules will arrive too late to prevent it.",
@@ -14427,79 +14497,7 @@
       "url": "https://arstechnica.com/ai/2026/11/openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away/",
       "id": "openai-board-member-worries-an-ai-takeover-of-society-could-be-months-away",
       "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-13T14:44:00Z",
-      "source": "TechCrunch",
-      "summary": "ElevenLabs launched ElevenAI, a preview app that combines meeting note-taking, dictation, and agent integrations for teams, positioning its voice AI as a workplace knowledge hub.",
-      "tags": [
-        "voice-ai",
-        "products",
-        "startups"
-      ],
-      "title": "ElevenLabs' new app combines meeting note-taking and dictation for teams",
-      "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
-      "id": "elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-13T14:05:22Z",
-      "source": "Hugging Face",
-      "summary": "llama.cpp hit version 1.0.0, a milestone release for the widely used open-source inference engine that powers local AI on consumer hardware, with a stronger foundation for the local AI ecosystem.",
-      "tags": [
-        "llama.cpp",
-        "open-source",
-        "local-ai",
-        "inference"
-      ],
-      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
-      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "id": "llama-cpp-v1-0-0-a-stronger-foundation-for-the-local-ai-ecosystem",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-13T14:00:00Z",
-      "source": "Cohere",
-      "summary": "Cohere completed its acquisition of vulnerability-discovery firm AISLE and welcomed the team behind AI code-review platform cubic, forming a new cybersecurity business, Cohere Cyber, and a secure coding vertical.",
-      "tags": [
-        "acquisitions",
-        "security",
-        "enterprise"
-      ],
-      "title": "Cohere Expands Its Sovereign AI Platform with AISLE and cubic",
-      "url": "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
-      "id": "cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-13T13:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "DeepMind openly released PARDIG and SatWeave, the satellite and precipitation datasets behind its WeatherNext 3 forecasting model, with historical archives and live feeds available on Google Cloud Storage and Earth Engine.",
-      "tags": [
-        "research",
-        "weather",
-        "datasets"
-      ],
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "id": "opening-the-datasets-behind-our-ai-weather-models",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-13T12:00:00Z",
-      "source": "The Beat",
-      "summary": "Unions representing Google DeepMind staff in the UK have asked the Central Arbitration Committee to trigger a formal recognition ballot for about 1,000 workers, after management rejected voluntary recognition. Organizers want a say in how AI is developed and deployed, including limits on military use.",
-      "tags": [
-        "google",
-        "deepmind",
-        "labor",
-        "ai-policy"
-      ],
-      "title": "Google DeepMind Staff Ask UK Government to Settle Union Standoff",
-      "url": "https://thebeat.tech/articles/google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
-      "id": "google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
-      "added_at": "2026-11-19T17:34:36Z"
     }
   ],
-  "link": "archive_20261207_6irv.json"
+  "link": "archive_20261207_6quc.json"
 }

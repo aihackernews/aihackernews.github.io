@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-13T14:44:00Z",
+      "source": "TechCrunch",
+      "summary": "ElevenLabs launched ElevenAI, a preview app that combines meeting note-taking, dictation, and agent integrations for teams, positioning its voice AI as a workplace knowledge hub.",
+      "tags": [
+        "voice-ai",
+        "products",
+        "startups"
+      ],
+      "title": "ElevenLabs' new app combines meeting note-taking and dictation for teams",
+      "url": "https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/",
+      "id": "elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "published_at": "2026-11-13T14:05:22Z",
+      "source": "Hugging Face",
+      "summary": "llama.cpp hit version 1.0.0, a milestone release for the widely used open-source inference engine that powers local AI on consumer hardware, with a stronger foundation for the local AI ecosystem.",
+      "tags": [
+        "llama.cpp",
+        "open-source",
+        "local-ai",
+        "inference"
+      ],
+      "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem",
+      "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
+      "id": "llama-cpp-v1-0-0-a-stronger-foundation-for-the-local-ai-ecosystem",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-13T14:00:00Z",
+      "source": "Cohere",
+      "summary": "Cohere completed its acquisition of vulnerability-discovery firm AISLE and welcomed the team behind AI code-review platform cubic, forming a new cybersecurity business, Cohere Cyber, and a secure coding vertical.",
+      "tags": [
+        "acquisitions",
+        "security",
+        "enterprise"
+      ],
+      "title": "Cohere Expands Its Sovereign AI Platform with AISLE and cubic",
+      "url": "https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
+      "id": "cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "published_at": "2026-11-13T13:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "DeepMind openly released PARDIG and SatWeave, the satellite and precipitation datasets behind its WeatherNext 3 forecasting model, with historical archives and live feeds available on Google Cloud Storage and Earth Engine.",
+      "tags": [
+        "research",
+        "weather",
+        "datasets"
+      ],
+      "title": "Opening the datasets behind our AI weather models",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "id": "opening-the-datasets-behind-our-ai-weather-models",
+      "added_at": "2026-11-16T05:39:16Z"
+    },
+    {
+      "published_at": "2026-11-13T12:00:00Z",
+      "source": "The Beat",
+      "summary": "Unions representing Google DeepMind staff in the UK have asked the Central Arbitration Committee to trigger a formal recognition ballot for about 1,000 workers, after management rejected voluntary recognition. Organizers want a say in how AI is developed and deployed, including limits on military use.",
+      "tags": [
+        "google",
+        "deepmind",
+        "labor",
+        "ai-policy"
+      ],
+      "title": "Google DeepMind Staff Ask UK Government to Settle Union Standoff",
+      "url": "https://thebeat.tech/articles/google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
+      "id": "google-deepmind-staff-ask-uk-government-to-settle-union-standoff",
+      "added_at": "2026-11-19T17:34:36Z"
+    }
+  ],
+  "link": "archive_20261207_6irv.json"
+}
