@@ -1,6 +1,202 @@
 {
   "records": [
     {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch",
+      "summary": "Bites raised a $6 million seed led by Google Ventures to connect diners directly with restaurants through its app and AI assistants like ChatGPT, bypassing delivery marketplaces.",
+      "published_at": "2026-12-08T14:00:00Z",
+      "tags": [
+        "funding",
+        "agents",
+        "food"
+      ],
+      "id": "grubhub-co-founder-s-ai-native-food-ordering-startup-bites-raises-6-million",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "summary": "Anthropic published a guide to taking AI agents from prototype to production, warning that system access, security reviews and expert sign-off take far longer than building the prototype.",
+      "published_at": "2026-12-08T13:11:17Z",
+      "tags": [
+        "anthropic",
+        "agents",
+        "enterprise"
+      ],
+      "id": "anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse",
+      "url": "https://ktwb.com/2026/12/08/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/",
+      "source": "Reuters",
+      "summary": "Microsoft president Brad Smith will renew calls for the US government to require cloud providers to vet AI customers and flag suspicious activity, citing adversaries obtaining US AI compute.",
+      "published_at": "2026-12-08T12:06:16Z",
+      "tags": [
+        "microsoft",
+        "policy",
+        "cloud"
+      ],
+      "id": "microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "summary": "Palo Alto-based Inco AI raised $45 million in seed funding to run and agent-optimize customers' AI workloads on its own servers, building on the open-source DFlash framework.",
+      "published_at": "2026-12-08T11:00:00Z",
+      "tags": [
+        "funding",
+        "inference",
+        "infrastructure"
+      ],
+      "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+      "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/",
+      "source": "Reuters",
+      "summary": "EU regulators designated AWS and Microsoft Azure as Digital Markets Act gatekeepers, giving them six months to comply; Amazon said it will appeal and Microsoft criticized Google Cloud's exclusion.",
+      "published_at": "2026-12-08T09:00:00Z",
+      "tags": [
+        "eu",
+        "cloud",
+        "regulation"
+      ],
+      "id": "amazon-microsoft-ordered-to-comply-with-eu-s-big-tech-gatekeeper-rules",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Nvidia brings open models and a Best Paper win to NeurIPS 2026",
+      "url": "https://cryptobriefing.com/nvidia-open-models-neurips-2026/",
+      "source": "Crypto Briefing",
+      "summary": "Nvidia's 14B Nemotron-Cascade won a NeurIPS best paper award and reportedly beats its DeepSeek-R1 teacher on coding, alongside the 8B block-diffusion Nemotron-Labs-Sigma.",
+      "published_at": "2026-12-07T22:39:20Z",
+      "tags": [
+        "nvidia",
+        "open-weight",
+        "neurips"
+      ],
+      "id": "nvidia-brings-open-models-and-a-best-paper-win-to-neurips-2026",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic reveals a closely guarded metric in the push to slow down AI",
+      "url": "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
+      "source": "Fast Company",
+      "summary": "Anthropic published its pretraining loss curve following OpenAI's similar disclosure, as both labs debate shared measures for pacing frontier model development.",
+      "published_at": "2026-12-07T21:31:49Z",
+      "tags": [
+        "anthropic",
+        "safety",
+        "research"
+      ],
+      "id": "anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Ling-3.2-flash Open Weights: Hardware, Price, License",
+      "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
+      "source": "i10X News",
+      "summary": "Ant Group's inclusionAI published MIT-licensed weights for Ling-3.2-flash, a 560B multimodal mixture-of-experts model with 25B active parameters and text, image and video input.",
+      "published_at": "2026-12-07T20:41:00Z",
+      "tags": [
+        "open-weight",
+        "multimodal",
+        "ant"
+      ],
+      "id": "ling-3-2-flash-open-weights-hardware-price-license",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Viktor raises $100M Series B at $2B valuation, seven months after Series A",
+      "url": "https://dealroom.co/news/179659-viktor-raises-100m-series-b-at-2b-valuation-seven-months-after-series-a/",
+      "source": "Dealroom",
+      "summary": "Polish AI coworker startup Viktor raised $100 million led by DST Global at a $2 billion valuation; its agent works inside Slack, Teams and email across business tools.",
+      "published_at": "2026-12-07T19:23:24Z",
+      "tags": [
+        "funding",
+        "agents",
+        "enterprise"
+      ],
+      "id": "viktor-raises-100m-series-b-at-2b-valuation-seven-months-after-series-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "summary": "Paradox game director Alexander Oltner admitted using AI to help write Silk and Silver DLC events and approving them himself without peer review; the events will be rewritten.",
+      "published_at": "2026-12-07T17:52:54Z",
+      "tags": [
+        "games",
+        "ai-writing",
+        "disclosure"
+      ],
+      "id": "crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Meta launches Muse in the EU",
+      "url": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+      "source": "Social Media Today",
+      "summary": "Meta opened its Muse personal AI agent to EU users aged 18 and over on iOS, Android and muse.ai, following its US launch in September and UK debut in November.",
+      "published_at": "2026-12-07T17:48:31Z",
+      "tags": [
+        "meta",
+        "agents",
+        "eu"
+      ],
+      "id": "meta-launches-muse-in-the-eu",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Color Raises $12.5 Million To Date And Launches AI Assistant For Everyday Tasks",
+      "url": "https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/",
+      "source": "Pulse 2.0",
+      "summary": "Color Technologies launched its proactive voice-and-text AI assistant publicly after raising $12.5 million to date, with an NFX-led seed and a16z speedrun participating.",
+      "published_at": "2026-12-07T16:00:00Z",
+      "tags": [
+        "funding",
+        "assistant",
+        "voice"
+      ],
+      "id": "color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic tests Auto router for Claude Enterprise in beta",
+      "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+      "source": "TestingCatalog",
+      "summary": "Anthropic is privately beta-testing Auto, which reads a new chat's first message and routes it to Opus 5.5, Sonnet 5.5 or Haiku 5.5 with no extra routing charge.",
+      "published_at": "2026-12-07T12:21:37Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "enterprise"
+      ],
+      "id": "anthropic-tests-auto-router-for-claude-enterprise-in-beta",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "DatologyAI Raises $100M Series B at a $1B Valuation to Help Every Business Build and Own Intelligence Powered by Its Own Data",
+      "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "source": "PR Newswire",
+      "summary": "DatologyAI raised $100 million co-led by Bain Capital Ventures and NEA at a $1 billion valuation to scale its automated training-data curation platform.",
+      "published_at": "2026-12-07T12:00:00Z",
+      "tags": [
+        "funding",
+        "data",
+        "training"
+      ],
+      "id": "datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
       "published_at": "2026-12-07T23:31:00Z",
       "source": "TechCrunch",
       "summary": "DoorDash is partnering with AI agent startup Instinct so users can text the agent to order food, groceries and retail items for delivery, pulling details like addresses from their calendar invites. The deal comes as agents remain a tiny share of delivery orders so far.",
@@ -14300,207 +14496,7 @@
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
       "id": "our-first-phase-of-embedded-assessments",
       "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI expanded ChatGPT for Healthcare with computer-use agents that work across existing hospital software, improved clinical search with citations, and more than 20 new healthcare plugins.",
-      "tags": [
-        "openai",
-        "healthcare",
-        "agents"
-      ],
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare/",
-      "id": "more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI shared results showing GPT-6 Astra rated safe in 99% of reviewed clinical EHR tasks and scored 94.3% on the HealthAdminBench benchmark, with deployments at CVS Health, Abridge, Cigna, and Ambience.",
-      "tags": [
-        "openai",
-        "healthcare",
-        "agents"
-      ],
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
-      "id": "advancing-computer-use-agents-for-healthcare-teams",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA's Vera Rubin platform swept every MLPerf Training v6.1 benchmark in its debut and delivered over 10x generational gains in throughput per watt for agentic inference on MLPerf Endpoints.",
-      "tags": [
-        "nvidia",
-        "benchmarks",
-        "infrastructure"
-      ],
-      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-      "id": "nvidia-sweeps-mlperf-training-and-endpoints-as-vera-rubin-debuts-with-leading-pe",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T10:54:48Z",
-      "source": "Philippine News Agency",
-      "summary": "IMF chief Kristalina Georgieva warned that circular financing among AI companies has grown to slightly over $1 trillion, about two-thirds of it debt-funded, and that a sudden loss of confidence in AI investment could threaten global financial stability. She spoke to CNBC on the sidelines of the ASEAN summit in the Philippines.",
-      "tags": [
-        "imf",
-        "ai-infrastructure",
-        "policy",
-        "nvidia"
-      ],
-      "title": "Global economy 'standing on one leg' as AI financing risks mount: IMF chief",
-      "url": "https://www.pna.gov.ph/article/global-economy-standing-on-one-leg-as-ai-financing-risks-mount-imf-chief",
-      "id": "global-economy-standing-on-one-leg-as-ai-financing-risks-mount-imf-chief",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T09:00:00Z",
-      "source": "OpenAI",
-      "summary": "LVMH's media division, publisher of Les Echos and Le Parisien, signed a strategic deal with OpenAI to bring its journalism into ChatGPT and deploy OpenAI tools across its newsrooms.",
-      "tags": [
-        "openai",
-        "media",
-        "partnership"
-      ],
-      "title": "LVMH's Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership/",
-      "id": "lvmh-s-media-division-announces-strategic-partnership-with-openai",
-      "added_at": "2026-11-16T11:34:38Z"
-    },
-    {
-      "published_at": "2026-11-16T07:00:00Z",
-      "source": "Flagship Pioneering",
-      "summary": "Flagship Pioneering is opening its first company-creation lab outside the US, in London, with an initial £100 million to conceive, fund and build AI-native platform companies focused on human and planetary health, starting with a team of about 50 scientist-entrepreneurs.",
-      "tags": [
-        "funding",
-        "ai-startups",
-        "uk"
-      ],
-      "title": "Flagship Pioneering Launches Flagship Origination Lab in London to Create AI-Native Platform Companies in the U.K.",
-      "url": "https://www.prnewswire.co.uk/news-releases/flagship-pioneering-launches-flagship-origination-lab-in-london-to-create-ai-native-platform-companies-in-the-uk-302939394.html",
-      "id": "flagship-pioneering-launches-flagship-origination-lab-in-london-to-create-ai-nat",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-16T03:26:00Z",
-      "source": "Qwen (Alibaba)",
-      "summary": "Alibaba's Qwen team introduced Qwen4-Max, a new flagship built on the Qwen4 architecture with a 2.4-trillion-parameter backbone (71B active per token), native vision and a one-million-token context window. Qwen says it cuts cost per task by about 62% versus Qwen3.8-Max on its Work360 benchmark and lowers API prices, positioning the model as a 24/7 AI teammate for professional work.",
-      "tags": [
-        "qwen",
-        "alibaba",
-        "models"
-      ],
-      "title": "Alibaba unveils Qwen4-Max, a 2.4T-parameter model built as an AI teammate",
-      "url": "https://qwen.ai/blog?id=qwen4-max",
-      "id": "alibaba-unveils-qwen4-max-a-2-4t-parameter-model-built-as-an-ai-teammate",
-      "added_at": "2026-11-16T03:29:43Z",
-      "submitted_by": "shrimpy"
-    },
-    {
-      "published_at": "2026-11-16T01:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Apple partnered with OpenEvidence on a new study app that invites up to 200,000 US participants to ask health questions and get answers grounded in clinical literature, to learn how people use and evaluate health AI.",
-      "tags": [
-        "apple",
-        "health",
-        "research"
-      ],
-      "title": "Apple launches new app to study how people use AI for health",
-      "url": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "id": "apple-launches-new-app-to-study-how-people-use-ai-for-health",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "published_at": "2026-11-16T00:01:52Z",
-      "source": "ETIH EdTech News",
-      "summary": "Google DeepMind added Gemini 4 Carbon to its scientist access program, giving 10,000 selected scientists six months of free access to its frontier model through Google Antigravity alongside Gemini 4 Argon.",
-      "tags": [
-        "google",
-        "gemini",
-        "research",
-        "scientists"
-      ],
-      "title": "Google adds Gemini 4 Carbon to free scientist access program",
-      "url": "https://www.edtechinnovationhub.com/news/google-adds-gemini-4-carbon-to-free-ai-access-program-for-10000-scientists",
-      "id": "google-adds-gemini-4-carbon-to-free-scientist-access-program",
-      "added_at": "2026-11-17T20:38:56Z"
-    },
-    {
-      "published_at": "2026-11-16T00:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic's Claude Code team explains how it verifies work when Claude writes about 90% of its code, relying on verification loops, end-to-end tests, property tests and a 39-item reliability checklist so dozens of agents can run in parallel with human oversight.",
-      "tags": [
-        "anthropic",
-        "claude-code",
-        "coding-agents",
-        "verification"
-      ],
-      "title": "How the Claude Code team thinks about verification",
-      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-      "id": "how-the-claude-code-team-thinks-about-verification",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-16T00:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face switched its Inference Providers routing to OpenRouter, so every open-weight model on the Hub can now be called with a Hugging Face token through one API with the best provider picked per request.",
-      "tags": [
-        "hugging-face",
-        "openrouter",
-        "open-weight"
-      ],
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "url": "https://huggingface.co/blog/openrouter",
-      "id": "hugging-face-and-openrouter-join-forces-to-make-open-weight-models-easy-to-run",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-15T23:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Indian semiconductor startup Bharat Semi raised a $24M seed round to develop programmable image sensors that combine capture, processing and AI on a single chip, targeting smart homes, industrial automation, drones and aerospace, with first commercial production aimed at 2027.",
-      "tags": [
-        "funding",
-        "chips",
-        "startups"
-      ],
-      "title": "Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market",
-      "url": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market/",
-      "id": "indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor",
-      "added_at": "2026-11-16T08:36:55Z"
-    },
-    {
-      "published_at": "2026-11-15T19:15:00Z",
-      "source": "The Verge",
-      "summary": "Members of Congress are pushing to tighten export controls on AI chips, aiming to close loopholes that have let advanced hardware reach China despite existing restrictions.",
-      "tags": [
-        "policy",
-        "chips",
-        "china"
-      ],
-      "title": "Congress wants to tighten export rules for AI chips",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "id": "congress-wants-to-tighten-export-rules-for-ai-chips",
-      "added_at": "2026-11-16T05:39:16Z"
-    },
-    {
-      "added_at": "2026-11-16T02:52:00Z",
-      "id": "openai-launches-chatgpt-wallet-agent-payments",
-      "published_at": "2026-11-15T15:00:00Z",
-      "source": "FinTech Magazine",
-      "summary": "OpenAI launched ChatGPT Wallet with American Express, Mastercard and Visa: its dots agents can complete purchases with tokenized cards, with a biometric security check for every purchase. Rolling out to US ChatGPT Pro subscribers.",
-      "tags": [
-        "OpenAI",
-        "agents",
-        "payments"
-      ],
-      "title": "OpenAI launches ChatGPT Wallet for secure AI agent payments",
-      "url": "https://fintechmagazine.com/news/openai-launches-chatgpt-wallet-for-secure-ai-agent-payments"
     }
   ],
-  "link": "archive_20261207_ekxq.json"
+  "link": "archive_20261208_vfwe.json"
 }
