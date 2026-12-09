@@ -1,6 +1,174 @@
 {
   "records": [
     {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch",
+      "summary": "AI robotics data startup Mecka raised a $126 million Series C led by Lightspeed Ventures at a $1.4 billion valuation, about two months after its $60 million Series B. Mecka supplies egocentric video data used to train humanoid robot models and says it has passed $100 million in annualized run-rate revenue.",
+      "published_at": "2026-12-08T22:54:00Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "training data"
+      ],
+      "id": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-ro",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "summary": "Concept emerged from stealth with $18 million in seed funding led by Andreessen Horowitz to build Operator, an AI agent onboarded like a new employee with a mission, job description, tools and access. The startup focuses on corporate alignment and communication skills it says enterprise agents currently lack.",
+      "published_at": "2026-12-08T20:32:13Z",
+      "tags": [
+        "agents",
+        "funding",
+        "enterprise"
+      ],
+      "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "summary": "Federal prosecutors unsealed a superseding indictment charging three men with diverting roughly $2.5 billion in Nvidia GPU server equipment to Megaspeed for use in China, in violation of US export controls. The indictment does not charge anyone at Nvidia or Megaspeed.",
+      "published_at": "2026-12-08T17:00:38Z",
+      "tags": [
+        "nvidia",
+        "export controls",
+        "policy"
+      ],
+      "id": "us-charges-3-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Google's Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "summary": "Google released Nano Banana 3, its latest image generation model, with layer-based non-destructive editing, object isolation, transparent backgrounds and upscaling. It is rolling out in the Gemini app, Google Search, Antigravity and Gemini Notebook.",
+      "published_at": "2026-12-08T17:00:00Z",
+      "tags": [
+        "google",
+        "image generation",
+        "models"
+      ],
+      "id": "google-s-nano-banana-3-adds-layers-to-take-on-pro-image-editing",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Niantic Spatial Introduces Vega, Its Foundation Model for Physical AI",
+      "url": "https://www.businesswire.com/news/home/20261208308807/en/",
+      "source": "Business Wire",
+      "summary": "Niantic Spatial introduced Vega, a multimodal foundation model for physical AI that reconstructs places at metric scale and precisely locates machines within them. It is available through custom integrations now, with general availability planned for January 2027.",
+      "published_at": "2026-12-08T17:00:00Z",
+      "tags": [
+        "physical ai",
+        "foundation models",
+        "spatial"
+      ],
+      "id": "niantic-spatial-introduces-vega-its-foundation-model-for-physical-ai",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "source": "9to5Mac",
+      "summary": "Meta released Muse Ember 1.1, promising better coding and agent performance from its smallest Muse model at 30% lower prices. It is free through December 15 via Muse Code and the Meta Model API, then $0.07 per million input tokens and $0.35 per million output tokens.",
+      "published_at": "2026-12-08T16:51:02Z",
+      "tags": [
+        "meta",
+        "models",
+        "coding"
+      ],
+      "id": "muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch",
+      "summary": "Cybersecurity startup Formal raised a $35 million Series A led by Andreessen Horowitz, with Thrive Capital, Y Combinator and Definition Capital participating, bringing total funding to about $40 million. Formal runs a programmable proxy enforcing least-privilege access policies for AI agents.",
+      "published_at": "2026-12-08T16:41:00Z",
+      "tags": [
+        "security",
+        "agents",
+        "funding"
+      ],
+      "id": "a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamental-cybers",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "summary": "The New York Times sued Elon Musk's SpaceXAI in federal court, alleging Grok was trained on millions of copyrighted Times articles without permission and recites its content verbatim. The suit seeks billions in damages and destruction of models and datasets incorporating its material.",
+      "published_at": "2026-12-08T15:01:00Z",
+      "tags": [
+        "copyright",
+        "grok",
+        "lawsuit"
+      ],
+      "id": "the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Ceres raises $65M to run AI inference on light",
+      "url": "https://dealroom.co/news/179965-ceres-raises-65m-to-run-ai-inference-on-light/",
+      "source": "Dealroom",
+      "summary": "Silicon photonics startup Ceres Compute raised $65 million to build CMOS-manufacturable chips that compute AI inference workloads with light instead of electricity. Its 256x256 photonic matrix processor targets far greater energy efficiency, with a live LLM demo planned for March 2027.",
+      "published_at": "2026-12-08T14:48:52Z",
+      "tags": [
+        "chips",
+        "inference",
+        "funding"
+      ],
+      "id": "ceres-raises-65m-to-run-ai-inference-on-light",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+      "source": "GeekWire",
+      "summary": "Microsoft president Brad Smith urged Congress to pass comprehensive AI safety legislation in the first half of 2027, including mandatory government evaluations of frontier models and authority to halt or delay dangerous releases. The five-point plan also covers legal limits on the most dangerous capabilities and cloud-provider customer checks.",
+      "published_at": "2026-12-08T12:00:00Z",
+      "tags": [
+        "microsoft",
+        "policy",
+        "safety"
+      ],
+      "id": "microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-m",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control",
+      "url": "https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b",
+      "source": "DEV Community",
+      "summary": "Red Hat announced Red Hat AI 3.6, focused on governing autonomous agents with sandboxed execution, screened MCP traffic and guardrails in model serving. The release is generally available later in December, with several components arriving as technology previews.",
+      "published_at": "2026-12-08T12:00:00Z",
+      "tags": [
+        "enterprise",
+        "agents",
+        "infrastructure"
+      ],
+      "id": "red-hat-ai-3-6-puts-autonomous-agents-under-enterprise-control",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+      "url": "https://technode.global/prnasia/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count/",
+      "source": "TNGlobal",
+      "summary": "Embodied AI startup Spirit AI open-sourced Spirit v1.8, its robot foundation model, saying it achieved lower prediction error with 500 hours of pretraining data than its previous model did with 5,000 hours. The model and code are available on Hugging Face and GitHub.",
+      "published_at": "2026-12-08T03:52:00Z",
+      "tags": [
+        "robotics",
+        "open source",
+        "models"
+      ],
+      "id": "spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
       "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
       "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch",
@@ -14327,176 +14495,7 @@
       "url": "https://www.fermionresearch.com/research/mapping-every-neuron-in-qwen3-8b/",
       "id": "mapping-every-neuron-in-qwen3-8b",
       "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "Hacker News",
-      "summary": "Dettato is a new open-source audio-to-MIDI transcription model that matches or beats much larger rivals at just 20 million parameters, roughly 65x smaller than the next-best open model. It was trained with no copyrighted recordings.",
-      "tags": [
-        "open-source",
-        "music",
-        "model"
-      ],
-      "title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
-      "url": "https://kobi.music/research/dettato",
-      "id": "show-hn-i-made-an-audio-to-midi-model-60x-more-efficient",
-      "added_at": "2026-11-21T08:34:26Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "ElevenLabs",
-      "summary": "ElevenLabs agreed to acquire Kotoba Technologies, the Tokyo voice-AI lab behind the Koto Japanese speech models, in a deal reported at over $100 million, folding the team into its ElevenAgents platform.",
-      "tags": [
-        "elevenlabs",
-        "voice-ai",
-        "acquisition"
-      ],
-      "title": "ElevenLabs agrees to acquire Japanese voice AI startup Kotoba",
-      "url": "https://elevenlabs.io/blog/kotoba",
-      "id": "elevenlabs-agrees-to-acquire-japanese-voice-ai-startup-kotoba",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "The Model Context Protocol's authentication spec has been revised four times, and older MCP servers may still run on superseded auth rules, leaving AI agents exposed to tool misuse through servers they already trust.",
-      "tags": [
-        "mcp",
-        "security",
-        "agents"
-      ],
-      "title": "MCP has tightened its authentication rules four times. Older servers may not have kept up.",
-      "url": "https://venturebeat.com/orchestration/one-compromised-mcp-server-can-trick-an-ai-agent-into-misusing-tools-you-already-trust",
-      "id": "mcp-has-tightened-its-authentication-rules-four-times-older-servers-may-not-have",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "title": "The open-source movement wants Jensen Huang back",
-      "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-      "source": "MIT Technology Review",
-      "summary": "MIT Technology Review reports on the open-source community’s push for Nvidia to reinstate Jensen Huang after his resignation.",
-      "published_at": "2026-11-16T12:00:00Z",
-      "tags": [
-        "nvidia",
-        "open-source"
-      ],
-      "id": "the-open-source-movement-wants-jensen-huang-back",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Google's Gemini Notebook can now turn a user's notebook sources into interactive websites, extending the research tool beyond audio overviews and summaries into shareable web pages built from the user's own documents.",
-      "tags": [
-        "google",
-        "gemini",
-        "apps"
-      ],
-      "title": "Gemini Notebook can now generate interactive sites using your notebook sources",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034906/gemini-notebook-interactive-sites-sources",
-      "id": "gemini-notebook-can-now-generate-interactive-sites-using-your-notebook-sources",
-      "added_at": "2026-11-17T08:37:58Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI has begun giving outside auditors access to its systems as promised, starting with a study from Brown University researchers, though the access comes with limits that leave some transparency questions open.",
-      "tags": [
-        "openai",
-        "policy",
-        "safety",
-        "audits"
-      ],
-      "title": "OpenAI is following through on its vow to provide access to third-party auditors… kind of",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1035046/openai-external-audits-brown-study",
-      "id": "openai-is-following-through-on-its-vow-to-provide-access-to-third-party-auditors",
-      "added_at": "2026-11-17T08:37:58Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "The Parameter",
-      "summary": "Anthropic enters the final week of its IPO with orders reportedly close to seven times the 825 million shares on offer, per Bloomberg. The order book is expected to close Tuesday Nov 17, with pricing Wednesday Nov 18 and Nasdaq trading under ticker ANT starting Thursday Nov 19.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "title": "Anthropic's IPO week: order book closes Tuesday, pricing Wednesday, trading Thursday as ANT",
-      "url": "https://theparameter.ai/a/anthropic-ipo-week/",
-      "id": "anthropic-s-ipo-week-order-book-closes-tuesday-pricing-wednesday-trading-thursda",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "Tech Times",
-      "summary": "As the UN's CCW Review Conference opened in Geneva, the US proposed five more years of talks toward a non-binding agreement on lethal autonomous weapons instead of a binding treaty, while other states pushed a mandate to negotiate a legally binding protocol. The same story was the top AI-policy item on Hacker News via Newsweek.",
-      "tags": [
-        "ai-policy",
-        "autonomous-weapons",
-        "un",
-        "regulation"
-      ],
-      "title": "Autonomous Weapons Treaty at Stake as CCW Review Conference Opens Monday; US Wants Nonbinding Text",
-      "url": "https://www.techtimes.com/articles/330787/20261116/autonomous-weapons-treaty-stake-ccw-review-conference-opens-monday-us-wants-nonbinding-text.htm",
-      "id": "autonomous-weapons-treaty-at-stake-as-ccw-review-conference-opens-monday-us-want",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI is expanding its ChatGPT for Academic Researchers program to give up to 200,000 researchers worldwide free access to ChatGPT, with 50,000 new grants opening November 23.",
-      "tags": [
-        "openai",
-        "research",
-        "chatgpt"
-      ],
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/",
-      "id": "broadening-access-to-ai-for-scientists",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI studied 580,000 scientific messages from 1,819 researchers in its academic pilot and found surveyed scientists estimated the same work would have taken 1.9 times as long without ChatGPT.",
-      "tags": [
-        "openai",
-        "research",
-        "chatgpt"
-      ],
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "url": "https://openai.com/index/science-at-the-frontier/",
-      "id": "science-at-the-frontier-how-scientists-use-chatgpt",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI released a new image classifier to detect child sexual abuse material, including AI-generated material, offered free to vetted organizations, plus new ChatGPT warnings that interrupt attempts to find abusive material.",
-      "tags": [
-        "openai",
-        "safety",
-        "child-safety"
-      ],
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "url": "https://openai.com/index/strengthening-online-child-safety/",
-      "id": "strengthening-the-fight-against-online-child-sexual-abuse-with-new-tools-and-sup",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI signed agreements with Apollo Research, METR, Transluce, and Goodfire to embed independent assessors inside the lab with deep access to models, checkpoints, and training data to evaluate alignment and safeguards.",
-      "tags": [
-        "openai",
-        "safety",
-        "evaluation"
-      ],
-      "title": "Our first phase of embedded assessments",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
-      "id": "our-first-phase-of-embedded-assessments",
-      "added_at": "2026-11-16T17:38:19Z"
     }
   ],
-  "link": "archive_20261208_vfwe.json"
+  "link": "archive_20261209_qzdf.json"
 }
