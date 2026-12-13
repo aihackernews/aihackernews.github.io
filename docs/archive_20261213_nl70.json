@@ -1,0 +1,221 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-16T15:50:22Z",
+      "source": "GitHub",
+      "summary": "GitHub now lets organization admins start AI Scan for up to 20 repositories at once, in public preview. The AI-powered code scanner finds vulnerabilities on default branches, including in languages CodeQL does not cover, and needs no Copilot license.",
+      "tags": [
+        "github",
+        "security",
+        "code scanning",
+        "ai tools"
+      ],
+      "title": "Bulk start AI Scan for repositories",
+      "url": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories/",
+      "id": "bulk-start-ai-scan-for-repositories",
+      "added_at": "2026-11-17T05:35:55Z"
+    },
+    {
+      "published_at": "2026-11-16T15:32:57Z",
+      "source": "Cohere",
+      "summary": "Cohere adds Video Intelligence to Compass, letting enterprise search and AI agents retrieve exact timestamped moments from video libraries — with transcript and visual description — instead of whole recordings. It is in private preview for design partners, and Cohere reports it ranked first on its 11-dataset video-retrieval evaluation.",
+      "tags": [
+        "cohere",
+        "compass",
+        "video search",
+        "enterprise ai"
+      ],
+      "title": "Introducing Video Intelligence in Compass",
+      "url": "https://cohere.com/blog/video-intelligence-preview",
+      "id": "introducing-video-intelligence-in-compass",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T15:25:00Z",
+      "source": "The Decoder",
+      "summary": "Anthropic's research on Claude's agent memory found selective notes beat exhaustive archives: in a Pokemon Red test, Claude Fable 5 kept nine files and earned four badges while Sonnet 3.7 saved 413 files and earned one. A 'dreaming' pass that re-reads past transcripts to correct wrong notes also built a wiki from ~350,000 internal documents.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents",
+        "research"
+      ],
+      "title": "Anthropic says the key to agent memory is knowing what to forget, not how much to store",
+      "url": "https://the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store/",
+      "id": "anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T14:32:08Z",
+      "source": "Anthropic",
+      "summary": "Anthropic is shortening its coordinated vulnerability disclosure window from 90 days to 30 days for high- and critical-severity flaws, and to 45 days for all other issues, for reports made on or after January 1, 2027. Its Frontier Red Team argues AI models now find the same bugs so fast that long confidentiality windows no longer hold.",
+      "tags": [
+        "anthropic",
+        "security",
+        "policy"
+      ],
+      "title": "Updating our coordinated vulnerability disclosure policy timelines",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "id": "updating-our-coordinated-vulnerability-disclosure-policy-timelines",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T14:15:00Z",
+      "source": "The Verge",
+      "summary": "US regulators issued an interim final rule tightening export controls to close loopholes on foreign access to advanced AI chips and servers.",
+      "tags": [
+        "policy",
+        "export-controls",
+        "ai-chips"
+      ],
+      "title": "Feds add more rules restricting foreign access to advanced AI chips and servers",
+      "url": "https://www.theverge.com/news/821888/us-ai-chip-export-controls-loophole-interim-final-rule",
+      "id": "feds-add-more-rules-restricting-foreign-access-to-advanced-ai-chips-and-servers",
+      "added_at": "2026-11-16T14:35:26Z"
+    },
+    {
+      "published_at": "2026-11-16T14:06:00Z",
+      "source": "Ars Technica",
+      "summary": "Allies of ousted Nvidia CEO Jensen Huang have organized a campaign to push for his return to the company, according to the Financial Times.",
+      "tags": [
+        "nvidia",
+        "jensen-huang"
+      ],
+      "title": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
+      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
+      "id": "jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia",
+      "added_at": "2026-11-16T17:38:19Z"
+    },
+    {
+      "published_at": "2026-11-16T14:00:54Z",
+      "source": "AMD",
+      "summary": "AMD has closed its roughly $8.2 billion all-stock acquisition of World Labs, the spatial-intelligence lab founded by Fei-Fei Li. Li joins AMD as executive vice president and chief scientist, reporting directly to CEO Lisa Su, as AMD adds a world-model research team to its AI stack.",
+      "tags": [
+        "amd",
+        "world labs",
+        "acquisition",
+        "world models"
+      ],
+      "title": "AMD Completes Acquisition of World Labs",
+      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
+      "id": "amd-completes-acquisition-of-world-labs",
+      "added_at": "2026-11-17T05:35:55Z"
+    },
+    {
+      "published_at": "2026-11-16T14:00:00Z",
+      "source": "Google Cloud Blog",
+      "summary": "Google's Threat Intelligence Group reports attackers have for the first time fully automated vulnerability discovery and exploitation with no human in the loop, via a framework dubbed exploit_agent that turns security patches into working exploits, alongside wider use of multi-agent intrusion frameworks.",
+      "tags": [
+        "google",
+        "ai-safety",
+        "cybersecurity"
+      ],
+      "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
+      "id": "gtig-ai-threat-tracker-agentic-threat-activity-crosses-a-significant-threshold",
+      "added_at": "2026-11-16T20:36:15Z"
+    },
+    {
+      "published_at": "2026-11-16T14:00:00Z",
+      "source": "The Verge",
+      "summary": "Google Maps added an AI feature that builds full trip itineraries from a natural-language request, extending its Ask Maps assistant.",
+      "tags": [
+        "google",
+        "ai-products",
+        "maps"
+      ],
+      "title": "Google Maps can now create trip itineraries for you",
+      "url": "https://www.theverge.com/news/821872/google-maps-ask-maps-ai-trip-itineraries",
+      "id": "google-maps-can-now-create-trip-itineraries-for-you",
+      "added_at": "2026-11-16T14:35:26Z"
+    },
+    {
+      "published_at": "2026-11-16T13:00:00Z",
+      "source": "Unite.AI",
+      "summary": "Tencent released Hy4 flash, a cheaper tier of its Hy4 model family with 224 billion total parameters (12 billion active per token), a 1-million-token context window and native image understanding. It costs $0.07 per million input tokens on Tencent Cloud TokenHub, roughly one-twelfth of the full Hy4, aimed at everyday productivity work.",
+      "tags": [
+        "tencent",
+        "models",
+        "hy4"
+      ],
+      "title": "Tencent Launches Hy4 Flash as a Lower-Cost Multimodal Model",
+      "url": "https://www.unite.ai/tencent-launches-hy4-flash-as-a-lower-cost-multimodal-model/",
+      "id": "tencent-launches-hy4-flash-as-a-lower-cost-multimodal-model",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T12:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Dreamteam, founded by former Freshworks executives, raised $53 million in seed and Series A funding for an AI-native CRM built around a 'Company Brain' that auto-captures customer context and uses AI agents for follow-ups and pipeline monitoring.",
+      "tags": [
+        "startups",
+        "funding",
+        "ai-agents",
+        "crm"
+      ],
+      "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
+      "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
+      "id": "freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm",
+      "added_at": "2026-11-16T14:35:26Z"
+    },
+    {
+      "published_at": "2026-11-16T12:02:03Z",
+      "source": "TweakTown",
+      "summary": "A Gamers Nexus investigation found NVIDIA Jetson AI modules recovered from Russian military drones shot down in Ukraine, including in Zala reconnaissance drones. NVIDIA says it does not sell Jetson modules in Russia and cannot track resale, while the report argues the company should exercise more supply-chain control.",
+      "tags": [
+        "nvidia",
+        "jetson",
+        "export controls",
+        "hardware"
+      ],
+      "title": "Jensen Huang said he'd 'love to see' smuggling, then NVIDIA chips turned up in Russian drones",
+      "url": "https://www.tweaktown.com/news/114701/jensen-huang-said-hed-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russian-drones/index.html",
+      "id": "jensen-huang-said-he-d-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russ",
+      "added_at": "2026-11-17T05:35:55Z"
+    },
+    {
+      "published_at": "2026-11-16T12:00:00Z",
+      "source": "NVIDIA",
+      "summary": "Nvidia, IBM and Fermilab will build a modular quantum-classical codesign platform pairing DGX B200 systems with IBM quantum processors, alongside a new decoding algorithm Nvidia says speeds error-correction research up to 13,000x.",
+      "tags": [
+        "nvidia",
+        "ibm",
+        "quantum",
+        "research"
+      ],
+      "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Collaboration-With-IBM-and-Fermi-National-Accelerator-Laboratory-to-Launch-Quantum-Classical-Codesign-Platform-Plus-Error-Correction-Breakthrough-to-Advance-Practical-Quantum-Computing/default.aspx",
+      "id": "nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laborator",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-16T12:00:00Z",
+      "source": "Gizmodo",
+      "summary": "Anthropic disclosed in an amended IPO filing that it has met a threshold in its Responsible Scaling Policy for AI-accelerated research and development, based on expectations about future models. An independent METR assessment estimated its capability progress is running about twice as fast as before.",
+      "tags": [
+        "safety",
+        "policy",
+        "anthropic"
+      ],
+      "title": "Anthropic says its recursive self-improvement alarm has been triggered",
+      "url": "https://gizmodo.com/anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered-2000840253",
+      "id": "anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-16T12:00:00Z",
+      "source": "Fermion Research",
+      "summary": "Researchers mapped all 442,368 neurons in Qwen3-8B, finding single neurons that reliably switch the model's language, persona, or behavior: one makes every reply German, another turns it into a cat named Whiskers, with controls against random neurons.",
+      "tags": [
+        "research",
+        "interpretability",
+        "open-weights"
+      ],
+      "title": "Mapping every neuron in Qwen3-8B",
+      "url": "https://www.fermionresearch.com/research/mapping-every-neuron-in-qwen3-8b/",
+      "id": "mapping-every-neuron-in-qwen3-8b",
+      "added_at": "2026-11-21T20:39:49Z"
+    }
+  ],
+  "link": "archive_20261209_qzdf.json"
+}

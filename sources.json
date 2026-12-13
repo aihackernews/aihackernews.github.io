@@ -14,7 +14,8 @@
     {
       "kind": "lab blog",
       "name": "Google DeepMind Blog",
-      "url": "https://deepmind.google/discover/blog/"
+      "url": "https://deepmind.google/blog/",
+      "notes": "URL moved from /discover/blog/ to /blog/ \u2014 updated Dec 13, 2026 (Sunday review)."
     },
     {
       "kind": "lab blog",
@@ -25,7 +26,8 @@
     {
       "kind": "lab blog",
       "name": "Meta AI Blog",
-      "url": "https://ai.meta.com/blog/"
+      "url": "https://ai.meta.com/blog/",
+      "notes": "Blog index stale at Dec 13, 2026 Sunday review (newest shown Jul 27, 2026) \u2014 not dead; watch, supplement with search."
     },
     {
       "kind": "lab blog",
@@ -137,6 +139,6 @@
       "url": "https://the-decoder.com/"
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "version": 1
 }

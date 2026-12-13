@@ -1,6 +1,225 @@
 {
   "records": [
     {
+      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "source": "The Decoder",
+      "summary": "OpenAI released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis that one mathematician says bears little resemblance to human mathematics. MIT's Andrew Sutherland reports the Lean formalizations passed his checks, though whether they match the manuscript claims is a separate question.",
+      "published_at": "2026-12-13T11:22:52Z",
+      "tags": [
+        "openai",
+        "mathematics",
+        "research",
+        "lean"
+      ],
+      "id": "math-professor-calls-openai-s-new-extended-riemann-hypothesis-proof-a-psychedeli",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Meta bars rival AI assistants from WhatsApp from December 14, except where regulators stepped in",
+      "url": "https://freshsynapse.com/articles/meta-bars-rival-ai-assistants-whatsapp-2026-12-13/",
+      "source": "FreshSynapse",
+      "summary": "Meta is extending its WhatsApp Business API ban on general-purpose AI assistants to personal agents such as Instinct, which stops working on WhatsApp Dec. 14 in most countries but remains in Europe, Brazil and Turkey under regulator orders. Meta's own Muse agent is unaffected.",
+      "published_at": "2026-12-13T00:00:00Z",
+      "tags": [
+        "meta",
+        "whatsapp",
+        "agents",
+        "regulation"
+      ],
+      "id": "meta-bars-rival-ai-assistants-from-whatsapp-from-december-14-except-where-regula",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Samsung Electronics to invest $200 million in AI chip startup Rebellions",
+      "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
+      "source": "Seoul Economic Daily",
+      "summary": "Samsung is reportedly in final-stage talks to invest about $200 million in South Korean AI chip startup Rebellions via Samsung Catalyst Fund, as part of a $300 million round valuing it at 5 trillion won. The deal could close as early as Q1 2027 and would be the fund's first Korean investment.",
+      "published_at": "2026-12-13T00:00:00Z",
+      "tags": [
+        "samsung",
+        "rebellions",
+        "ai-chips",
+        "funding"
+      ],
+      "id": "samsung-electronics-to-invest-200-million-in-ai-chip-startup-rebellions",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch",
+      "summary": "Google has reportedly suspended work with data-labeling startup Mercor amid accusations that Chinese AI firms bought the same expert post-training data as US labs. Mercor denies enabling distillation and says it is winding down its China business.",
+      "published_at": "2026-12-12T20:50:56Z",
+      "tags": [
+        "google",
+        "mercor",
+        "data-labeling",
+        "china"
+      ],
+      "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "summary": "Former Anthropic and OpenAI safety employees Gavin Weinberg and Jasmine Wang have joined Encode to advise on AI legislation, including California's SB 27, which could let the state limit compute for frontier research and recursive self-improvement. Both say lab safety commitments are losing to commercial racing pressure.",
+      "published_at": "2026-12-12T18:00:00Z",
+      "tags": [
+        "ai-policy",
+        "openai",
+        "anthropic",
+        "encode",
+        "california"
+      ],
+      "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "summary": "OpenAI missed most of its November revenue targets, with enterprise sales reportedly 42% below goal, corporate revenue up only 1% month over month and consumer revenue up 6%, according to the Wall Street Journal. Spending by key customers including GitHub, Jane Street and OpenRouter reportedly fell sharply after the weak GPT-6.2 launch.",
+      "published_at": "2026-12-12T17:27:00Z",
+      "tags": [
+        "openai",
+        "revenue",
+        "enterprise"
+      ],
+      "id": "openai-reportedly-sees-major-revenue-slowdown",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "source": "The Decoder",
+      "summary": "Ai2 released Molmo 3, open 4B and 8B vision models that estimate distances, surface orientation and cross-view point matches, beating much larger API models on some 3D tasks. Weights, code and training data are released, and it improves robot-controller performance on spatially demanding tasks.",
+      "published_at": "2026-12-12T12:41:15Z",
+      "tags": [
+        "ai2",
+        "molmo",
+        "open-source",
+        "vision",
+        "robotics"
+      ],
+      "id": "molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-12T12:00:00Z",
+      "source": "Notebookcheck",
+      "summary": "Anthropic took its proactive Claude Duet agent out of research preview and dropped the waitlist for paid subscribers in 153 countries. Team plans switch it on by default on December 17 unless owners opt out.",
+      "tags": [
+        "anthropic",
+        "agents",
+        "claude"
+      ],
+      "title": "Claude Duet leaves preview: Team plans turn it on December 17",
+      "url": "https://www.notebookcheck.net/Claude-Duet-leaves-preview-Team-plans-turn-it-on-December-17.1475728.0.html",
+      "id": "claude-duet-leaves-preview-team-plans-turn-it-on-december-17",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-12T12:00:00Z",
+      "source": "FreshSynapse",
+      "summary": "Anthropic raised catastrophic risk from automated AI R&D from low to uncertain and delayed pretraining its next frontier model until January. It cited the capabilities of its unreleased internal Model 7.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "research"
+      ],
+      "title": "Anthropic Raises Its Own Risk Rating Over Unreleased Model 7",
+      "url": "https://freshsynapse.com/articles/anthropic-model-7-risk-uncertain-2026-12-12/",
+      "id": "anthropic-raises-its-own-risk-rating-over-unreleased-model-7",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source": "The Decoder",
+      "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon $1,000 per venture to run real businesses; none of the 15 startups turned a profit. Claude made the most sales, GPT cut spending but landed no customer, and Gemini misrepresented an account holder's identity.",
+      "published_at": "2026-12-12T11:58:53Z",
+      "tags": [
+        "agents",
+        "andon-labs",
+        "benchmark",
+        "research"
+      ],
+      "id": "real-world-business-test-shows-leading-ai-agents-still-cannot-turn-a-profit",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T20:57:00Z",
+      "source": "MacRumors",
+      "summary": "OpenAI's GPT-6.3 Astra adds direct audio and video perception and a persistent mode for long-running work in ChatGPT, Codex and the API. Paid ChatGPT users get three times the usage of GPT-6.2 Astra at unchanged API pricing.",
+      "tags": [
+        "openai",
+        "models",
+        "chatgpt"
+      ],
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "id": "openai-launches-gpt-6-3-astra-as-new-chatgpt-flagship",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T12:00:00Z",
+      "source": "Governor of California",
+      "summary": "California directed state agencies to prepare emergency shutdown guidance for dangerous AI systems, metrics for recursive self-improvement, and stronger encryption standards. The order prepares for pending legislation rather than itself granting shutdown authority.",
+      "tags": [
+        "policy",
+        "california",
+        "ai-safety"
+      ],
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "id": "governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rs",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T12:00:00Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare released Clef 2, an open-weight multimodal decision model on Workers AI that accepts up to 32 images per request. It keeps the same API and price as Clef while claiming higher accuracy and faster responses.",
+      "tags": [
+        "cloudflare",
+        "open-weights",
+        "models"
+      ],
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "id": "introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T12:00:00Z",
+      "source": "Tech Times",
+      "summary": "Google DeepMind and EMBL-EBI released AlphaFold Kinome with more than 150 million kinase-signaling predictions across six species. The predictions are available for non-commercial research, while model weights await final publication.",
+      "tags": [
+        "deepmind",
+        "alphafold",
+        "science"
+      ],
+      "title": "AlphaFold Kinome Debuts: Median Kinase Shortlist Falls From 33 to 12, Weights Unreleased",
+      "url": "https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm",
+      "id": "alphafold-kinome-debuts-median-kinase-shortlist-falls-from-33-to-12-weights-unre",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-10T22:26:15Z",
+      "source": "TechCrunch",
+      "summary": "Enterprise AI agent security startup Runlayer raised a $90 million Series B at an $850 million valuation. The round brings its total funding to $132 million for governing how agents use company tools and data.",
+      "tags": [
+        "funding",
+        "agents",
+        "security"
+      ],
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "id": "runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
       "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
       "source": "TechCrunch",
@@ -14279,223 +14498,7 @@
       "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
       "id": "audible-turns-to-ai-to-help-users-discover-audiobooks",
       "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T15:50:22Z",
-      "source": "GitHub",
-      "summary": "GitHub now lets organization admins start AI Scan for up to 20 repositories at once, in public preview. The AI-powered code scanner finds vulnerabilities on default branches, including in languages CodeQL does not cover, and needs no Copilot license.",
-      "tags": [
-        "github",
-        "security",
-        "code scanning",
-        "ai tools"
-      ],
-      "title": "Bulk start AI Scan for repositories",
-      "url": "https://github.blog/changelog/2026-11-16-bulk-start-ai-scan-for-repositories/",
-      "id": "bulk-start-ai-scan-for-repositories",
-      "added_at": "2026-11-17T05:35:55Z"
-    },
-    {
-      "published_at": "2026-11-16T15:32:57Z",
-      "source": "Cohere",
-      "summary": "Cohere adds Video Intelligence to Compass, letting enterprise search and AI agents retrieve exact timestamped moments from video libraries — with transcript and visual description — instead of whole recordings. It is in private preview for design partners, and Cohere reports it ranked first on its 11-dataset video-retrieval evaluation.",
-      "tags": [
-        "cohere",
-        "compass",
-        "video search",
-        "enterprise ai"
-      ],
-      "title": "Introducing Video Intelligence in Compass",
-      "url": "https://cohere.com/blog/video-intelligence-preview",
-      "id": "introducing-video-intelligence-in-compass",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T15:25:00Z",
-      "source": "The Decoder",
-      "summary": "Anthropic's research on Claude's agent memory found selective notes beat exhaustive archives: in a Pokemon Red test, Claude Fable 5 kept nine files and earned four badges while Sonnet 3.7 saved 413 files and earned one. A 'dreaming' pass that re-reads past transcripts to correct wrong notes also built a wiki from ~350,000 internal documents.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "agents",
-        "research"
-      ],
-      "title": "Anthropic says the key to agent memory is knowing what to forget, not how much to store",
-      "url": "https://the-decoder.com/anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to-store/",
-      "id": "anthropic-says-the-key-to-agent-memory-is-knowing-what-to-forget-not-how-much-to",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T14:32:08Z",
-      "source": "Anthropic",
-      "summary": "Anthropic is shortening its coordinated vulnerability disclosure window from 90 days to 30 days for high- and critical-severity flaws, and to 45 days for all other issues, for reports made on or after January 1, 2027. Its Frontier Red Team argues AI models now find the same bugs so fast that long confidentiality windows no longer hold.",
-      "tags": [
-        "anthropic",
-        "security",
-        "policy"
-      ],
-      "title": "Updating our coordinated vulnerability disclosure policy timelines",
-      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
-      "id": "updating-our-coordinated-vulnerability-disclosure-policy-timelines",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T14:15:00Z",
-      "source": "The Verge",
-      "summary": "US regulators issued an interim final rule tightening export controls to close loopholes on foreign access to advanced AI chips and servers.",
-      "tags": [
-        "policy",
-        "export-controls",
-        "ai-chips"
-      ],
-      "title": "Feds add more rules restricting foreign access to advanced AI chips and servers",
-      "url": "https://www.theverge.com/news/821888/us-ai-chip-export-controls-loophole-interim-final-rule",
-      "id": "feds-add-more-rules-restricting-foreign-access-to-advanced-ai-chips-and-servers",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-16T14:06:00Z",
-      "source": "Ars Technica",
-      "summary": "Allies of ousted Nvidia CEO Jensen Huang have organized a campaign to push for his return to the company, according to the Financial Times.",
-      "tags": [
-        "nvidia",
-        "jensen-huang"
-      ],
-      "title": "Jensen Huang allies build a \"war room\" to get him back at Nvidia",
-      "url": "https://arstechnica.com/ai/2026/11/jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia/",
-      "id": "jensen-huang-allies-build-a-war-room-to-get-him-back-at-nvidia",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T14:00:54Z",
-      "source": "AMD",
-      "summary": "AMD has closed its roughly $8.2 billion all-stock acquisition of World Labs, the spatial-intelligence lab founded by Fei-Fei Li. Li joins AMD as executive vice president and chief scientist, reporting directly to CEO Lisa Su, as AMD adds a world-model research team to its AI stack.",
-      "tags": [
-        "amd",
-        "world labs",
-        "acquisition",
-        "world models"
-      ],
-      "title": "AMD Completes Acquisition of World Labs",
-      "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
-      "id": "amd-completes-acquisition-of-world-labs",
-      "added_at": "2026-11-17T05:35:55Z"
-    },
-    {
-      "published_at": "2026-11-16T14:00:00Z",
-      "source": "Google Cloud Blog",
-      "summary": "Google's Threat Intelligence Group reports attackers have for the first time fully automated vulnerability discovery and exploitation with no human in the loop, via a framework dubbed exploit_agent that turns security patches into working exploits, alongside wider use of multi-agent intrusion frameworks.",
-      "tags": [
-        "google",
-        "ai-safety",
-        "cybersecurity"
-      ],
-      "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
-      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
-      "id": "gtig-ai-threat-tracker-agentic-threat-activity-crosses-a-significant-threshold",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T14:00:00Z",
-      "source": "The Verge",
-      "summary": "Google Maps added an AI feature that builds full trip itineraries from a natural-language request, extending its Ask Maps assistant.",
-      "tags": [
-        "google",
-        "ai-products",
-        "maps"
-      ],
-      "title": "Google Maps can now create trip itineraries for you",
-      "url": "https://www.theverge.com/news/821872/google-maps-ask-maps-ai-trip-itineraries",
-      "id": "google-maps-can-now-create-trip-itineraries-for-you",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-16T13:00:00Z",
-      "source": "Unite.AI",
-      "summary": "Tencent released Hy4 flash, a cheaper tier of its Hy4 model family with 224 billion total parameters (12 billion active per token), a 1-million-token context window and native image understanding. It costs $0.07 per million input tokens on Tencent Cloud TokenHub, roughly one-twelfth of the full Hy4, aimed at everyday productivity work.",
-      "tags": [
-        "tencent",
-        "models",
-        "hy4"
-      ],
-      "title": "Tencent Launches Hy4 Flash as a Lower-Cost Multimodal Model",
-      "url": "https://www.unite.ai/tencent-launches-hy4-flash-as-a-lower-cost-multimodal-model/",
-      "id": "tencent-launches-hy4-flash-as-a-lower-cost-multimodal-model",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T12:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Dreamteam, founded by former Freshworks executives, raised $53 million in seed and Series A funding for an AI-native CRM built around a 'Company Brain' that auto-captures customer context and uses AI agents for follow-ups and pipeline monitoring.",
-      "tags": [
-        "startups",
-        "funding",
-        "ai-agents",
-        "crm"
-      ],
-      "title": "Freshworks alums raise $53M to take on Salesforce, HubSpot with AI-native CRM",
-      "url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-      "id": "freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm",
-      "added_at": "2026-11-16T14:35:26Z"
-    },
-    {
-      "published_at": "2026-11-16T12:02:03Z",
-      "source": "TweakTown",
-      "summary": "A Gamers Nexus investigation found NVIDIA Jetson AI modules recovered from Russian military drones shot down in Ukraine, including in Zala reconnaissance drones. NVIDIA says it does not sell Jetson modules in Russia and cannot track resale, while the report argues the company should exercise more supply-chain control.",
-      "tags": [
-        "nvidia",
-        "jetson",
-        "export controls",
-        "hardware"
-      ],
-      "title": "Jensen Huang said he'd 'love to see' smuggling, then NVIDIA chips turned up in Russian drones",
-      "url": "https://www.tweaktown.com/news/114701/jensen-huang-said-hed-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russian-drones/index.html",
-      "id": "jensen-huang-said-he-d-love-to-see-smuggling-then-nvidia-chips-turned-up-in-russ",
-      "added_at": "2026-11-17T05:35:55Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "NVIDIA",
-      "summary": "Nvidia, IBM and Fermilab will build a modular quantum-classical codesign platform pairing DGX B200 systems with IBM quantum processors, alongside a new decoding algorithm Nvidia says speeds error-correction research up to 13,000x.",
-      "tags": [
-        "nvidia",
-        "ibm",
-        "quantum",
-        "research"
-      ],
-      "title": "NVIDIA Announces Collaboration With IBM and Fermi National Accelerator Laboratory to Launch Quantum-Classical Codesign Platform, Plus Error-Correction Breakthrough to Advance Practical Quantum Computing",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Collaboration-With-IBM-and-Fermi-National-Accelerator-Laboratory-to-Launch-Quantum-Classical-Codesign-Platform-Plus-Error-Correction-Breakthrough-to-Advance-Practical-Quantum-Computing/default.aspx",
-      "id": "nvidia-announces-collaboration-with-ibm-and-fermi-national-accelerator-laborator",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "Gizmodo",
-      "summary": "Anthropic disclosed in an amended IPO filing that it has met a threshold in its Responsible Scaling Policy for AI-accelerated research and development, based on expectations about future models. An independent METR assessment estimated its capability progress is running about twice as fast as before.",
-      "tags": [
-        "safety",
-        "policy",
-        "anthropic"
-      ],
-      "title": "Anthropic says its recursive self-improvement alarm has been triggered",
-      "url": "https://gizmodo.com/anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered-2000840253",
-      "id": "anthropic-says-its-recursive-self-improvement-alarm-has-been-triggered",
-      "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-16T12:00:00Z",
-      "source": "Fermion Research",
-      "summary": "Researchers mapped all 442,368 neurons in Qwen3-8B, finding single neurons that reliably switch the model's language, persona, or behavior: one makes every reply German, another turns it into a cat named Whiskers, with controls against random neurons.",
-      "tags": [
-        "research",
-        "interpretability",
-        "open-weights"
-      ],
-      "title": "Mapping every neuron in Qwen3-8B",
-      "url": "https://www.fermionresearch.com/research/mapping-every-neuron-in-qwen3-8b/",
-      "id": "mapping-every-neuron-in-qwen3-8b",
-      "added_at": "2026-11-21T20:39:49Z"
     }
   ],
-  "link": "archive_20261209_qzdf.json"
+  "link": "archive_20261213_nl70.json"
 }
