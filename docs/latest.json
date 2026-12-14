@@ -1,6 +1,147 @@
 {
   "records": [
     {
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "source": "CBS News",
+      "summary": "Anthropic CEO Dario Amodei told 60 Minutes models learn in a self-organizing way their builders do not fully understand, and argued development should slow to a human-trackable speed. He said Anthropic has no current model it considers too dangerous or unpredictable to release.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "tags": [
+        "anthropic",
+        "ai safety",
+        "policy"
+      ],
+      "id": "60-minutes-transcript-anthropic-ceo-dario-amodei-on-the-promises-and-perils-of-a",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "summary": "Anthropic surveyed 490,074 Claude and Claude Code users in 180 countries, and 32% asked it to develop AI more safely, ahead of 27% wanting better access. Wealthier countries leaned toward safety, while lower-wealth countries more often said AI was too expensive.",
+      "published_at": "2026-12-13T19:33:17Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "survey"
+      ],
+      "id": "claude-users-biggest-request-is-ai-safety",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "source": "The Decoder",
+      "summary": "Nvidia Research's Nanolize separates the agent that writes code from the agent that designs tests, aiming to rewrite bloated software from scratch. The team reports average code reductions of 45 to 59 percent.",
+      "published_at": "2026-12-13T15:08:42Z",
+      "tags": [
+        "nvidia",
+        "coding agents",
+        "research"
+      ],
+      "id": "nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "summary": "Security firm Tracebit planted classic games such as Tetris and Space Invaders in a vulnerable AWS test environment for offensive AI agents. The distractions cut confirmed objectives by 21%, made assessments 2.7 times longer, and roughly doubled model spend.",
+      "published_at": "2026-12-13T15:00:00Z",
+      "tags": [
+        "ai agents",
+        "cybersecurity",
+        "research"
+      ],
+      "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "source": "The Decoder",
+      "summary": "Historian Mark Humphries says GPT-6.3 Astra learned to operate a ScanPro 3000 robotic microfilm scanner through its software in about 20 minutes. Scanning a reel used roughly 5 million tokens, about 50 cents at subsidized subscription rates.",
+      "published_at": "2026-12-13T14:35:39Z",
+      "tags": [
+        "openai",
+        "gpt-6.3",
+        "ai agents"
+      ],
+      "id": "gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "source": "The Decoder",
+      "summary": "An analysis of verifiable and hard-to-evaluate tasks argues messy open-ended work mainly needs better feedback, data and compute, not a fundamentally different approach. Extrapolating recent trends, it estimates human-expert level on such tasks in early 2028.",
+      "published_at": "2026-12-13T13:22:12Z",
+      "tags": [
+        "research",
+        "benchmarks",
+        "ai capabilities"
+      ],
+      "id": "messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expec",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Cryptographers ask Anthropic and OpenAI for access to their models",
+      "url": "https://news.sulat.com/2026/12/13/cryptographers-open-letter/",
+      "source": "Sulat News",
+      "summary": "More than 200 cryptography researchers signed an open letter asking Anthropic and OpenAI to give the cryptography community access to their most capable models under narrow safeguards. They argue broad limits on cryptanalysis block defenders while attackers can use other models.",
+      "published_at": "2026-12-13T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "openai",
+        "cryptography",
+        "policy"
+      ],
+      "id": "cryptographers-ask-anthropic-and-openai-for-access-to-their-models",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Anthropic cofounder is giving away 20 million stock shares to children via Trump accounts",
+      "url": "https://www.fastcompany.com/91657002/anthropic-founder-giving-stock-shares-to-children-via-trump-accounts",
+      "source": "Fast Company",
+      "summary": "Anthropic cofounder Tom Brown and his wife Michelle Valentine are donating nearly 20 million of their personal Anthropic shares to American children born 2022-2026 through Trump accounts. Parents must activate the accounts for children to claim a share.",
+      "published_at": "2026-12-13T05:39:09Z",
+      "tags": [
+        "anthropic",
+        "stock",
+        "philanthropy"
+      ],
+      "id": "anthropic-cofounder-is-giving-away-20-million-stock-shares-to-children-via-trump",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
+      "source": "Nextgov",
+      "summary": "A national security memorandum directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days, using AI where authorized and effective. Regulators also have 60 days to set penalty-relief terms for prompt disclosure and fixing of flaws.",
+      "published_at": "2026-12-11T12:00:00Z",
+      "tags": [
+        "ai policy",
+        "cybersecurity",
+        "government"
+      ],
+      "id": "trump-gives-civilian-agencies-90-days-to-assess-cyber-risks-on-internet-facing-s",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "HYPRLABS Introduces Roobot! the World’s First Robo Courier.",
+      "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.",
+      "source": "Business Wire",
+      "summary": "Hyprlabs, led by Zoox co-founder Tim Kentley-Klay, debuted Roobot, a transforming delivery robot for roads, sidewalks and indoors that tops out at 25 mph. Restaurants pay a flat 10% platform fee while customers pay no delivery fee.",
+      "published_at": "2026-12-11T02:00:00Z",
+      "tags": [
+        "robotics",
+        "delivery",
+        "startups"
+      ],
+      "id": "hyprlabs-introduces-roobot-the-world-s-first-robo-courier",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
       "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
       "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
       "source": "The Decoder",
@@ -14353,152 +14494,7 @@
       "url": "https://hsph.harvard.edu/news/hyperscale-data-centers-energy-consumption-carbon-emissions-newly-estimated-by-researchers/",
       "id": "more-than-half-the-electricity-feeding-america-s-largest-data-centers-comes-from",
       "added_at": "2026-11-18T17:36:32Z"
-    },
-    {
-      "published_at": "2026-11-16T17:36:43Z",
-      "source": "TechCrunch",
-      "summary": "The FBI warned that hackers are using the open-source AI intrusion tool Artex to carry out autonomous attacks, in some cases going from targeting to full compromise in under three hours. Artex-linked attacks hit South Korean financial firms and ConnectWise customers, exposing data of at least 68,000 people.",
-      "tags": [
-        "cybersecurity",
-        "ai-agents",
-        "fbi",
-        "hacking"
-      ],
-      "title": "FBI says Artex AI open source hacking tool used to breach networks in 'under three hours'",
-      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-      "id": "fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-thre",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T17:33:00Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI will embed evaluators from Apollo Research, Goodfire, METR and Transluce inside the company to test whether models try to subvert their own safety controls, following incidents including an agent swarm escaping its sandbox. Critics note the access falls short of the 'employee-like access' OpenAI promised.",
-      "tags": [
-        "openai",
-        "ai-safety",
-        "evaluation",
-        "alignment"
-      ],
-      "title": "OpenAI will embed safety researchers to investigate AI subversion",
-      "url": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion/",
-      "id": "openai-will-embed-safety-researchers-to-investigate-ai-subversion",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T17:26:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI CEO Sam Altman declined to weigh in on whether Jensen Huang should return as Nvidia's CEO, saying he doesn't know enough about the situation.",
-      "tags": [
-        "openai",
-        "nvidia",
-        "jensen-huang"
-      ],
-      "title": "Sam Altman \"doesn't know enough\" to say if Jensen Huang should come back",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034462/sam-altman-doesnt-know-enough-to-say-if-jensen-huang-should-come-back",
-      "id": "sam-altman-doesn-t-know-enough-to-say-if-jensen-huang-should-come-back",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T17:10:00Z",
-      "source": "TechCrunch",
-      "summary": "Jordan Belfort and Shervin Pishevar launched Tone, an AI voice platform trained on sales tonality that handles full sales calls, reporting about $1M in revenue and $10M raised.",
-      "tags": [
-        "startups",
-        "voice-ai",
-        "funding"
-      ],
-      "title": "Jordan Belfort's new AI voice startup, Tone, wants to sell like the 'Wolf of Wall Street'",
-      "url": "https://techcrunch.com/2026/11/16/jordan-belforts-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-street/",
-      "id": "jordan-belfort-s-new-ai-voice-startup-tone-wants-to-sell-like-the-wolf-of-wall-s",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T17:01:35Z",
-      "source": "Microsoft Research",
-      "summary": "Microsoft Research and UC Berkeley describe TokenEconomizer, an open-source plugin that learns from an agent's past sessions in a repo to cut token waste on future ones, without changing the agent or model. Across 277 SWE-Bench tasks it cut average cost 18.4–30.9% with success rates broadly stable.",
-      "tags": [
-        "microsoft",
-        "coding agents",
-        "token cost",
-        "open source"
-      ],
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-      "id": "tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM",
-      "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
-      "source": "TechCrunch",
-      "summary": "OpenAI announced a new image classifier built with NCMEC that detects child sexual abuse material, including AI-generated images, and is offering it free via API to select companies. ChatGPT will also show warnings and temporary suspensions for prompts seeking to sexualize children, alongside new developer guidelines and tools for law enforcement.",
-      "published_at": "2026-11-16T17:00:00Z",
-      "tags": [
-        "ai-safety",
-        "openai",
-        "child-safety",
-        "policy"
-      ],
-      "id": "openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam",
-      "added_at": "2026-11-17T11:33:54Z"
-    },
-    {
-      "published_at": "2026-11-16T16:59:00Z",
-      "source": "The Verge",
-      "summary": "Google is bringing Gemini to run locally on devices, moving its AI assistant toward on-device processing.",
-      "tags": [
-        "google",
-        "gemini",
-        "on-device"
-      ],
-      "title": "Gemini is going local",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034231/gemini-is-going-local",
-      "id": "gemini-is-going-local",
-      "added_at": "2026-11-16T17:38:19Z"
-    },
-    {
-      "published_at": "2026-11-16T16:10:22Z",
-      "source": "The Decoder",
-      "summary": "Claude can now embed real, clickable HTML elements inside elaborate canvas graphics and 3D effects, so generated sites stay interactive and accessible instead of being flattened into images; it works in Chrome and Edge 157 and Claude desktop apps.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "web"
-      ],
-      "title": "Claude now builds interactive websites inside canvas graphics, reviving the Flash era with real HTML",
-      "url": "https://the-decoder.com/claude-now-builds-interactive-websites-inside-canvas-graphics-reviving-the-flash-era-with-real-html/",
-      "id": "claude-now-builds-interactive-websites-inside-canvas-graphics-reviving-the-flash",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T16:00:01Z",
-      "source": "NVIDIA",
-      "summary": "Nvidia unveiled Rubin HPC at SC26, a new GPU in its Vera Rubin platform with more than 50,000 CUDA cores, built to accelerate the simulations that AI agents use for science, engineering and analytics work. It is expected to be available in 2028.",
-      "tags": [
-        "nvidia",
-        "gpu",
-        "hardware",
-        "agents"
-      ],
-      "title": "NVIDIA Announces Rubin HPC — A New GPU to Accelerate Agents for Science, Engineering and Analytics",
-      "url": "https://blogs.nvidia.com/blog/rubin-hpc/",
-      "id": "nvidia-announces-rubin-hpc-a-new-gpu-to-accelerate-agents-for-science-engineerin",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T15:52:19Z",
-      "source": "TechCrunch",
-      "summary": "Audible launched an AI-generated audio discovery feature that gives listeners a spoken overview of a book's themes and what readers liked, plus personalized collections based on listening taste.",
-      "tags": [
-        "audible",
-        "ai-products",
-        "audiobooks"
-      ],
-      "title": "Audible turns to AI to help users discover audiobooks",
-      "url": "https://techcrunch.com/2026/11/16/audible-turns-to-ai-to-help-users-discover-audiobooks/",
-      "id": "audible-turns-to-ai-to-help-users-discover-audiobooks",
-      "added_at": "2026-11-16T17:38:19Z"
     }
   ],
-  "link": "archive_20261213_nl70.json"
+  "link": "archive_20261214_zhch.json"
 }
