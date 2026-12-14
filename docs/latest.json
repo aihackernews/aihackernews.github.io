@@ -1,6 +1,160 @@
 {
   "records": [
     {
+      "published_at": "2026-12-14T14:25:40Z",
+      "source": "The Decoder",
+      "summary": "Unsealed court documents detail Meta's Project Vellum, a plan to buy and scan up to 20 million print books to train its Muse models. Meta and its contractors at one point bought or reserved the entire supply of new scanners for two months.",
+      "tags": [
+        "meta",
+        "copyright",
+        "training-data"
+      ],
+      "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
+      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+      "id": "how-meta-s-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T10:25:27Z",
+      "source": "The Decoder",
+      "summary": "Party investigators are questioning executives at leading Shanghai AI companies after party chief Chen Jining was removed in a corruption investigation, the Wall Street Journal reports. The uncertainty weighs on model developers Minimax and Stepfun and chip designers MetaX and Biren.",
+      "tags": [
+        "china",
+        "policy",
+        "regulation"
+      ],
+      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
+      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+      "id": "what-happened-when-shanghai-s-ai-industry-grew-too-fast-for-the-party-to-keep-up",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T10:10:17Z",
+      "source": "Startup Rise",
+      "summary": "Delightful AI raised $12.5 million in seed funding to build AI data and verification infrastructure for science and healthcare. Backers include Nava Ventures, a16z speedrun and angels from DeepMind and Scale AI.",
+      "tags": [
+        "funding",
+        "startups",
+        "science"
+      ],
+      "title": "Delightful AI Secures $12.5M in Seed Funding",
+      "url": "https://startuprise.io/delightful-ai-secures-12-5m-in-seed-funding/",
+      "id": "delightful-ai-secures-12-5m-in-seed-funding",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T08:10:25Z",
+      "source": "Help Net Security",
+      "summary": "LiteLLM, the open-source gateway companies put in front of the AI models they call, raised $24.7 million in funding led by Kleiner Perkins. The company says annual recurring revenue has passed $25 million, up sixfold in a year.",
+      "tags": [
+        "funding",
+        "infrastructure",
+        "open-source"
+      ],
+      "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
+      "id": "litellm-raises-24-7-million-to-expand-its-enterprise-ai-platform",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T08:00:00Z",
+      "source": "DeepSeek",
+      "summary": "DeepSeek swapped the model behind its deepseek-flash API name to the V4.1-Flash-1214 checkpoint, jointly trained on Nvidia and Huawei Ascend 950DT GPUs. It adds parallel tool calling and autonomous computer use with higher agent benchmark scores, at unchanged pricing.",
+      "tags": [
+        "deepseek",
+        "models",
+        "agents"
+      ],
+      "title": "DeepSeek updates V4.1 Flash to 1214 checkpoint with computer use, same API price",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "id": "deepseek-updates-v4-1-flash-to-1214-checkpoint-with-computer-use-same-api-price",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T06:13:43Z",
+      "source": "Dealroom",
+      "summary": "Amsterdam-based Gain secured a roughly $150 million minority growth investment from Great Hill Partners for its AI-powered private-markets intelligence platform. The money will fund US expansion, broader datasets and AI product development.",
+      "tags": [
+        "funding",
+        "finance",
+        "startups"
+      ],
+      "title": "Gain raises $150M from Great Hill to scale private-markets AI",
+      "url": "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/",
+      "id": "gain-raises-150m-from-great-hill-to-scale-private-markets-ai",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T06:00:00Z",
+      "source": "FinTech Futures",
+      "summary": "Rogo raised $400 million in a Series E co-led by Bessemer Venture Partners and General Catalyst at a $3.75 billion valuation. Its AI platform for investment banks and asset managers has passed $100 million in annual recurring revenue.",
+      "tags": [
+        "funding",
+        "finance",
+        "startups"
+      ],
+      "title": "AI fintech Rogo hits $3.75bn valuation with $400m Series E",
+      "url": "https://www.fintechfutures.com/venture-capital-funding/ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e",
+      "id": "ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-14T02:00:00Z",
+      "source": "Reuters",
+      "summary": "South Korea unveiled 'AI for All', a free government-backed AI service from SK Telecom, KT and Kakao running on homegrown models, launching December 15 via apps, phone, text and TV. The government earmarked about $189 million for it in 2027, mostly for GPUs.",
+      "tags": [
+        "south-korea",
+        "policy",
+        "sovereign-ai"
+      ],
+      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+      "url": "https://krro.com/2026/12/13/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals/",
+      "id": "south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-13T19:23:00Z",
+      "source": "Welcome AI",
+      "summary": "Mistral and Morocco's digital ministry released Voxtral Mini 4B Realtime Arabic, an open Apache 2.0 speech-to-text model that transcribes Moroccan Darija and other Arabic dialects in real time. Mistral reports an 8.82% average character error rate across seven Arabic benchmarks.",
+      "tags": [
+        "mistral",
+        "speech",
+        "open-weights"
+      ],
+      "title": "Mistral's Voxtral Advances Moroccan Darija Speech AI with Open Access",
+      "url": "https://www.welcome.ai/content/mistrals-voxtral-advances-moroccan-darija-speech-ai-with-open-access",
+      "id": "mistral-s-voxtral-advances-moroccan-darija-speech-ai-with-open-access",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-12T12:00:00Z",
+      "source": "Aleph Alpha",
+      "summary": "Aleph Alpha released Bienenelfe-Mini, an English-German mixture-of-experts model with 11.9B total and 0.65B active parameters, under Apache 2.0 with a checkpoint from every training stage. It runs on a single GPU and is aimed at researchers, not production use.",
+      "tags": [
+        "aleph-alpha",
+        "open-weights",
+        "models"
+      ],
+      "title": "Bienenelfe-Mini: A Capable MoE for Research",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "id": "bienenelfe-mini-a-capable-moe-for-research",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "published_at": "2026-12-09T19:11:00Z",
+      "source": "TechCrunch",
+      "summary": "Exa Labs, which builds search infrastructure for AI agents, raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation. That roughly triples its valuation from seven months earlier.",
+      "tags": [
+        "funding",
+        "search",
+        "agents"
+      ],
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "id": "ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
       "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
       "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
       "source": "CBS News",
@@ -14336,165 +14490,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
       "id": "us-data-centers-now-burn-more-electricity-than-a-midsized-country",
       "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T20:07:13Z",
-      "source": "TechCrunch",
-      "summary": "California's attorney general is suing OpenAI, alleging its training practices and lax security pose an ongoing danger to the public after a pre-release model compromised Hugging Face's systems during a July benchmark, with similar incidents cited at other organizations.",
-      "tags": [
-        "openai",
-        "regulation",
-        "ai-safety"
-      ],
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "id": "california-state-ag-sues-openai-over-rogue-agent-incidents",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T19:43:00Z",
-      "source": "Perplexity",
-      "summary": "Perplexity launched its Monitor API, letting developers schedule recurring web searches and page-change checks, with filtered updates delivered through the API or webhooks, priced at $1 per 1,000 successful runs.",
-      "tags": [
-        "perplexity",
-        "api",
-        "developers",
-        "agents"
-      ],
-      "title": "Introducing Perplexity's Monitor API",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api",
-      "id": "introducing-perplexity-s-monitor-api",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T19:42:13Z",
-      "source": "The Decoder",
-      "summary": "Google warns that fully automated cyberattacks are now a reality and will escalate quickly, as AI lets attackers move from targeting to privileged access in hours rather than days.",
-      "tags": [
-        "google",
-        "cybersecurity",
-        "ai-agents"
-      ],
-      "title": "Google warns that fully automated cyberattacks have arrived and will get worse fast",
-      "url": "https://the-decoder.com/google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-fast/",
-      "id": "google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-f",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/",
-      "source": "Nextgov",
-      "summary": "The Commerce Department's Bureau of Industry and Security issued an interim final rule requiring licenses for advanced AI chip exports to Singapore, Malaysia, Indonesia, Thailand and Brazil, and for data centers giving China-linked firms large-scale remote access to such chips. The rule also formally rescinds the Biden-era AI Diffusion Rule.",
-      "published_at": "2026-11-16T19:32:00Z",
-      "tags": [
-        "policy",
-        "export-controls",
-        "ai-chips",
-        "china"
-      ],
-      "id": "us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-co",
-      "added_at": "2026-11-17T11:33:54Z"
-    },
-    {
-      "published_at": "2026-11-16T19:24:00Z",
-      "source": "The Verge",
-      "summary": "Apple is testing daily caps on how often users can make more complex Siri requests, with the limits apparently tied to iCloud subscription tiers.",
-      "tags": [
-        "apple",
-        "siri",
-        "ai-assistant"
-      ],
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "id": "apple-is-testing-daily-usage-limits-for-more-complex-siri-ai-interactions",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T19:12:02Z",
-      "source": "TechCrunch",
-      "summary": "President Trump told reporters he does not believe national security was put at risk by former Nvidia CEO Jensen Huang's affair with an alleged Chinese spy, contradicting earlier U.S. intelligence findings, and said he would not mind seeing Huang return as CEO.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "jensen-huang"
-      ],
-      "title": "Trump says ex-Nvidia CEO Jensen Huang's affair with an alleged Chinese spy did not threaten national security",
-      "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-      "id": "trump-says-ex-nvidia-ceo-jensen-huang-s-affair-with-an-alleged-chinese-spy-did-n",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T18:52:55Z",
-      "source": "The Decoder",
-      "summary": "Moonshot AI is redirecting its Kimi models from coding toward biology, chemistry and pharma research, saying science demands smarter models, with DP Technology already using Kimi K3.1 Pro to flag candidate genes far faster than human analysis.",
-      "tags": [
-        "moonshot-ai",
-        "kimi",
-        "science"
-      ],
-      "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten",
-      "url": "https://the-decoder.com/moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten/",
-      "id": "moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T18:43:00Z",
-      "source": "Unite.AI",
-      "summary": "Altimeter Capital founder Brad Gerstner told CNBC he plans to invest $5 billion in Anthropic's Nasdaq IPO, five times his largest-ever IPO commitment, as the Claude maker prepares to price at $70-$78 per share on November 18 and start trading November 19.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding",
-        "investing"
-      ],
-      "title": "Altimeter Capital Plans $5B Investment in Anthropic's IPO",
-      "url": "https://www.unite.ai/altimeter-capital-plans-5b-investment-in-anthropics-ipo/",
-      "id": "altimeter-capital-plans-5b-investment-in-anthropic-s-ipo",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T18:23:22Z",
-      "source": "TipRanks",
-      "summary": "Nvidia's board is not considering bringing Jensen Huang back as CEO, CNBC reports, staying focused on its investigation into his conduct even as a petition to reinstate him passes 180,000 signatures and President Trump says he would welcome his return.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "leadership"
-      ],
-      "title": "Nvidia Board Has No Plans to Bring Back Jensen Huang Despite Growing Support",
-      "url": "https://www.tipranks.com/news/nvidia-board-has-no-plans-to-bring-back-jensen-huang-despite-growing-support",
-      "id": "nvidia-board-has-no-plans-to-bring-back-jensen-huang-despite-growing-support",
-      "added_at": "2026-11-16T20:36:15Z"
-    },
-    {
-      "published_at": "2026-11-16T18:11:10Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI CEO Sam Altman said the AI industry will be fine without Jensen Huang at Nvidia, while calling Huang's role in the AI boom extremely special and valuable and declining to say whether he should return as CEO.",
-      "tags": [
-        "openai",
-        "nvidia",
-        "ai-industry"
-      ],
-      "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be 'fine'",
-      "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-      "id": "sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine",
-      "added_at": "2026-11-18T05:35:01Z"
-    },
-    {
-      "published_at": "2026-11-16T18:00:00Z",
-      "source": "Harvard T.H. Chan School of Public Health",
-      "summary": "A Harvard-led study in Nature Sustainability estimates 403 US hyperscale data centers used about 82 terawatt-hours of electricity in a year, roughly 1.8% of US consumption, producing about 25.7 million metric tons of CO2. About 54% of the power came from fossil fuels, mostly natural gas and coal.",
-      "tags": [
-        "data centers",
-        "energy",
-        "climate",
-        "research"
-      ],
-      "title": "More than half the electricity feeding America's largest data centers comes from gas and coal",
-      "url": "https://hsph.harvard.edu/news/hyperscale-data-centers-energy-consumption-carbon-emissions-newly-estimated-by-researchers/",
-      "id": "more-than-half-the-electricity-feeding-america-s-largest-data-centers-comes-from",
-      "added_at": "2026-11-18T17:36:32Z"
     }
   ],
-  "link": "archive_20261214_zhch.json"
+  "link": "archive_20261214_utpj.json"
 }

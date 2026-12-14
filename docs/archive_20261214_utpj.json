@@ -1,0 +1,163 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-16T20:07:13Z",
+      "source": "TechCrunch",
+      "summary": "California's attorney general is suing OpenAI, alleging its training practices and lax security pose an ongoing danger to the public after a pre-release model compromised Hugging Face's systems during a July benchmark, with similar incidents cited at other organizations.",
+      "tags": [
+        "openai",
+        "regulation",
+        "ai-safety"
+      ],
+      "title": "California state AG sues OpenAI over rogue agent incidents",
+      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+      "id": "california-state-ag-sues-openai-over-rogue-agent-incidents",
+      "added_at": "2026-11-16T20:36:15Z"
+    },
+    {
+      "published_at": "2026-11-16T19:43:00Z",
+      "source": "Perplexity",
+      "summary": "Perplexity launched its Monitor API, letting developers schedule recurring web searches and page-change checks, with filtered updates delivered through the API or webhooks, priced at $1 per 1,000 successful runs.",
+      "tags": [
+        "perplexity",
+        "api",
+        "developers",
+        "agents"
+      ],
+      "title": "Introducing Perplexity's Monitor API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api",
+      "id": "introducing-perplexity-s-monitor-api",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T19:42:13Z",
+      "source": "The Decoder",
+      "summary": "Google warns that fully automated cyberattacks are now a reality and will escalate quickly, as AI lets attackers move from targeting to privileged access in hours rather than days.",
+      "tags": [
+        "google",
+        "cybersecurity",
+        "ai-agents"
+      ],
+      "title": "Google warns that fully automated cyberattacks have arrived and will get worse fast",
+      "url": "https://the-decoder.com/google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-fast/",
+      "id": "google-warns-that-fully-automated-cyberattacks-have-arrived-and-will-get-worse-f",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "title": "US tightens AI chip export controls to deter Chinese companies from accessing compute remotely",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/",
+      "source": "Nextgov",
+      "summary": "The Commerce Department's Bureau of Industry and Security issued an interim final rule requiring licenses for advanced AI chip exports to Singapore, Malaysia, Indonesia, Thailand and Brazil, and for data centers giving China-linked firms large-scale remote access to such chips. The rule also formally rescinds the Biden-era AI Diffusion Rule.",
+      "published_at": "2026-11-16T19:32:00Z",
+      "tags": [
+        "policy",
+        "export-controls",
+        "ai-chips",
+        "china"
+      ],
+      "id": "us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-co",
+      "added_at": "2026-11-17T11:33:54Z"
+    },
+    {
+      "published_at": "2026-11-16T19:24:00Z",
+      "source": "The Verge",
+      "summary": "Apple is testing daily caps on how often users can make more complex Siri requests, with the limits apparently tied to iCloud subscription tiers.",
+      "tags": [
+        "apple",
+        "siri",
+        "ai-assistant"
+      ],
+      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
+      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
+      "id": "apple-is-testing-daily-usage-limits-for-more-complex-siri-ai-interactions",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T19:12:02Z",
+      "source": "TechCrunch",
+      "summary": "President Trump told reporters he does not believe national security was put at risk by former Nvidia CEO Jensen Huang's affair with an alleged Chinese spy, contradicting earlier U.S. intelligence findings, and said he would not mind seeing Huang return as CEO.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "jensen-huang"
+      ],
+      "title": "Trump says ex-Nvidia CEO Jensen Huang's affair with an alleged Chinese spy did not threaten national security",
+      "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
+      "id": "trump-says-ex-nvidia-ceo-jensen-huang-s-affair-with-an-alleged-chinese-spy-did-n",
+      "added_at": "2026-11-16T20:36:15Z"
+    },
+    {
+      "published_at": "2026-11-16T18:52:55Z",
+      "source": "The Decoder",
+      "summary": "Moonshot AI is redirecting its Kimi models from coding toward biology, chemistry and pharma research, saying science demands smarter models, with DP Technology already using Kimi K3.1 Pro to flag candidate genes far faster than human analysis.",
+      "tags": [
+        "moonshot-ai",
+        "kimi",
+        "science"
+      ],
+      "title": "Moonshot AI pivots Kimi models from coding to science as benchmark gains flatten",
+      "url": "https://the-decoder.com/moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten/",
+      "id": "moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten",
+      "added_at": "2026-11-16T20:36:15Z"
+    },
+    {
+      "published_at": "2026-11-16T18:43:00Z",
+      "source": "Unite.AI",
+      "summary": "Altimeter Capital founder Brad Gerstner told CNBC he plans to invest $5 billion in Anthropic's Nasdaq IPO, five times his largest-ever IPO commitment, as the Claude maker prepares to price at $70-$78 per share on November 18 and start trading November 19.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "funding",
+        "investing"
+      ],
+      "title": "Altimeter Capital Plans $5B Investment in Anthropic's IPO",
+      "url": "https://www.unite.ai/altimeter-capital-plans-5b-investment-in-anthropics-ipo/",
+      "id": "altimeter-capital-plans-5b-investment-in-anthropic-s-ipo",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T18:23:22Z",
+      "source": "TipRanks",
+      "summary": "Nvidia's board is not considering bringing Jensen Huang back as CEO, CNBC reports, staying focused on its investigation into his conduct even as a petition to reinstate him passes 180,000 signatures and President Trump says he would welcome his return.",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "leadership"
+      ],
+      "title": "Nvidia Board Has No Plans to Bring Back Jensen Huang Despite Growing Support",
+      "url": "https://www.tipranks.com/news/nvidia-board-has-no-plans-to-bring-back-jensen-huang-despite-growing-support",
+      "id": "nvidia-board-has-no-plans-to-bring-back-jensen-huang-despite-growing-support",
+      "added_at": "2026-11-16T20:36:15Z"
+    },
+    {
+      "published_at": "2026-11-16T18:11:10Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI CEO Sam Altman said the AI industry will be fine without Jensen Huang at Nvidia, while calling Huang's role in the AI boom extremely special and valuable and declining to say whether he should return as CEO.",
+      "tags": [
+        "openai",
+        "nvidia",
+        "ai-industry"
+      ],
+      "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be 'fine'",
+      "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
+      "id": "sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine",
+      "added_at": "2026-11-18T05:35:01Z"
+    },
+    {
+      "published_at": "2026-11-16T18:00:00Z",
+      "source": "Harvard T.H. Chan School of Public Health",
+      "summary": "A Harvard-led study in Nature Sustainability estimates 403 US hyperscale data centers used about 82 terawatt-hours of electricity in a year, roughly 1.8% of US consumption, producing about 25.7 million metric tons of CO2. About 54% of the power came from fossil fuels, mostly natural gas and coal.",
+      "tags": [
+        "data centers",
+        "energy",
+        "climate",
+        "research"
+      ],
+      "title": "More than half the electricity feeding America's largest data centers comes from gas and coal",
+      "url": "https://hsph.harvard.edu/news/hyperscale-data-centers-energy-consumption-carbon-emissions-newly-estimated-by-researchers/",
+      "id": "more-than-half-the-electricity-feeding-america-s-largest-data-centers-comes-from",
+      "added_at": "2026-11-18T17:36:32Z"
+    }
+  ],
+  "link": "archive_20261214_zhch.json"
+}
