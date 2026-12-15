@@ -1,6 +1,174 @@
 {
   "records": [
     {
+      "title": "Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "summary": "Oracle said its AI data-center build-out is fully funded through fiscal 2030 and its gigawatt-scale Abilene campus finished early, even as quarterly free cash flow was negative $24.4 billion.",
+      "published_at": "2026-12-15T00:46:47Z",
+      "tags": [
+        "oracle",
+        "ai-infrastructure",
+        "data-centers"
+      ],
+      "id": "oracle-thumbs-its-nose-at-ai-bears-says-it-s-fully-funded-through-2030-for-its-a",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "summary": "Kodiak AI began daily commercial driverless freight runs for Ikea on Interstate 45 in Texas with no safety operator, aiming for five driverless highway trucks by year-end.",
+      "published_at": "2026-12-14T23:13:28Z",
+      "tags": [
+        "kodiak",
+        "autonomous-trucking",
+        "robotics"
+      ],
+      "id": "kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "source": "Reuters",
+      "summary": "Cloudflare signed a seven-year, $8.6 billion-plus agreement with an unnamed US AI company, including $7.9 billion for CPU compute infrastructure to run AI agents at scale.",
+      "published_at": "2026-12-14T22:00:00Z",
+      "tags": [
+        "cloudflare",
+        "ai-infrastructure",
+        "compute"
+      ],
+      "id": "cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "summary": "Perplexity CEO Aravind Srinivas said the company closed a round at a $35 billion valuation with substantial backing from Nvidia, with enterprise now 48% of revenue.",
+      "published_at": "2026-12-14T20:41:00Z",
+      "tags": [
+        "perplexity",
+        "funding",
+        "nvidia"
+      ],
+      "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "summary": "OpenAI launched Skydive in the desktop ChatGPT app, letting Pro users control their computer by voice at speeds OpenAI says are 17 times faster than its existing voice offering.",
+      "published_at": "2026-12-14T19:38:11Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agents"
+      ],
+      "id": "openai-s-skydive-offers-high-speed-voice-controlled-computer-use",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "summary": "Apple delayed the public release of Siri Recap and Live Rewind for more refinement, while the 27.3 update expands Siri AI app actions and language support.",
+      "published_at": "2026-12-14T19:32:28Z",
+      "tags": [
+        "apple",
+        "siri",
+        "ai-assistant"
+      ],
+      "id": "apple-says-siri-recap-and-live-rewind-won-t-ship-with-its-latest-software-update",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
+      "summary": "ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs Alternatives, as AI agents drive demand for its database and observability tools.",
+      "published_at": "2026-12-14T19:20:00Z",
+      "tags": [
+        "clickhouse",
+        "funding",
+        "ai-infrastructure"
+      ],
+      "id": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "summary": "Antares Nuclear raised a $465 million Series D at a $4 billion valuation, bringing its total to $935 million in under five months amid AI-driven demand for power.",
+      "published_at": "2026-12-14T19:13:47Z",
+      "tags": [
+        "antares",
+        "funding",
+        "ai-power"
+      ],
+      "id": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continu",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "summary": "Google launched Gemini agent in a single persistent thread connected to Gmail, Calendar and Drive, rolling out in the US, Canada, Australia and South Korea.",
+      "published_at": "2026-12-14T17:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "agents"
+      ],
+      "id": "google-s-new-gemini-agent-takes-on-muse-and-instinct",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "summary": "Y Combinator startup Kara raised $8.2 million to use lab-grown diamond heat spreaders, which conduct heat far better than copper, to cool AI chips.",
+      "published_at": "2026-12-14T17:00:00Z",
+      "tags": [
+        "kara",
+        "funding",
+        "ai-chips"
+      ],
+      "id": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "source": "Anthropic",
+      "summary": "Anthropic launched Auto in beta for Claude Enterprise, a router that reads each new chat's first message and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "enterprise"
+      ],
+      "id": "introducing-a-model-router-for-claude-enterprise",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement",
+      "url": "https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/",
+      "source": "Unite.AI",
+      "summary": "ByteDance released Seed3D 3.0 in Jimeng, generating 3D objects from one to six reference images with up to 4K geometry, 8K textures and part-level refinement.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "tags": [
+        "bytedance",
+        "3d-generation",
+        "models"
+      ],
+      "id": "bytedance-seed-releases-seed3d-3-0-with-component-level-refinement",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
       "published_at": "2026-12-14T14:25:40Z",
       "source": "The Decoder",
       "summary": "Unsealed court documents detail Meta's Project Vellum, a plan to buy and scan up to 20 million print books to train its Muse models. Meta and its contractors at one point bought or reserved the entire supply of new scanners for two months.",
@@ -14314,183 +14482,7 @@
       "url": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/",
       "id": "robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse",
       "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T22:55:24Z",
-      "source": "BigGo Finance",
-      "summary": "Anthropic told IPO investors its Claude Mythos model ported the software needed to run on AMD MI355X GPUs in about three days with almost no human intervention, a job the company says used to take dozens of engineers six to twelve months.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "amd",
-        "gpu",
-        "ipo"
-      ],
-      "title": "Anthropic Says Claude Cut AMD GPU Migration From 1 Year to 3 Days, Rattling Nvidia's CUDA Moat",
-      "url": "https://finance.biggo.com/news/0f5cd7ec-2345-48df-ad2a-ca39a57cb3e9",
-      "id": "anthropic-says-claude-cut-amd-gpu-migration-from-1-year-to-3-days-rattling-nvidi",
-      "added_at": "2026-11-18T08:37:40Z"
-    },
-    {
-      "published_at": "2026-11-16T22:35:09Z",
-      "source": "TweakTown",
-      "summary": "The open-source Garlic LLM app runs Alibaba's Qwen3.5-9B entirely offline on a jailbroken PlayStation 4, hitting up to 43 tokens per second during code generation. Custom 3- and 4-bit quantization squeezes the model into the console's 8GB of shared memory, with custom GPU kernels driving the 2013-era hardware.",
-      "tags": [
-        "llm",
-        "open source",
-        "on-device",
-        "qwen"
-      ],
-      "title": "Jailbroken PS4 runs a 9-billion-parameter AI model at up to 43 tokens per second",
-      "url": "https://www.tweaktown.com/news/114709/jailbroken-ps4-runs-a-9-billion-parameter-ai-model-at-up-to-43-tokens-per-second/index.html",
-      "id": "jailbroken-ps4-runs-a-9-billion-parameter-ai-model-at-up-to-43-tokens-per-second",
-      "added_at": "2026-11-17T05:35:55Z"
-    },
-    {
-      "published_at": "2026-11-16T22:32:00Z",
-      "source": "TechCrunch",
-      "summary": "Ahead of Nvidia's third-quarter earnings on Tuesday, TechCrunch lays out what interim CEO Colette Kress should address: Jensen Huang's future role, China and Singapore sales, the Megaspeed chip-diversion investigation, and the company's AI dealmaking.",
-      "tags": [
-        "nvidia",
-        "earnings",
-        "jensen-huang"
-      ],
-      "title": "All the questions Nvidia should answer on Tuesday — but probably won't",
-      "url": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-      "id": "all-the-questions-nvidia-should-answer-on-tuesday-but-probably-won-t",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T21:54:16Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS lays out a two-tier taxonomy for multi-agent systems — deterministic workflows vs. model-driven autonomous patterns — plus five anti-patterns that burn budget, drawn from manufacturing deployments. Its headline warning: ten steps at 95% reliability each deliver only ~60% end-to-end reliability.",
-      "tags": [
-        "aws",
-        "multi-agent",
-        "bedrock",
-        "best practices"
-      ],
-      "title": "Taxonomy of multi-agent design patterns, anti-patterns, and lessons from manufacturing",
-      "url": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing/",
-      "id": "taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufactu",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T21:40:00Z",
-      "source": "OpenCode",
-      "summary": "OpenCode launched Browse, an MCP server and Chromium extension that lets AI coding agents drive a developer's real browser session, including signed-in tabs, saved logins, and extensions, instead of a separate headless browser.",
-      "tags": [
-        "coding-agents",
-        "developer-tools",
-        "open-source"
-      ],
-      "title": "OpenCode Browse",
-      "url": "https://opencode.ai/product/browse",
-      "id": "opencode-browse",
-      "added_at": "2026-11-17T08:37:58Z"
-    },
-    {
-      "published_at": "2026-11-16T21:33:00Z",
-      "source": "The Verge",
-      "summary": "Speaking at a Semafor event, OpenAI CEO Sam Altman weighed in on the memory shortage squeezing the AI industry, saying he wants everyone to have plenty of RAM.",
-      "tags": [
-        "openai",
-        "sam-altman",
-        "hardware",
-        "memory"
-      ],
-      "title": "Sam Altman says he wants everyone 'to have a lot of RAM'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-      "id": "sam-altman-says-he-wants-everyone-to-have-a-lot-of-ram",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T21:33:00Z",
-      "source": "The Verge",
-      "summary": "In Loudoun County, Virginia, the heart of the US data center boom, frustration with rapid AI facility development has pushed a local resident to run for office.",
-      "tags": [
-        "data-centers",
-        "policy",
-        "local-politics"
-      ],
-      "title": "Data center development drives a Loudoun County resident to run for local office",
-      "url": "https://www.theverge.com/policy/1034953/data-center-development-drives-a-loudoun-county-resident-to-run-for-local-office",
-      "id": "data-center-development-drives-a-loudoun-county-resident-to-run-for-local-office",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T21:30:00Z",
-      "source": "Lovable",
-      "summary": "Lovable launched Drafts, letting users copy a whole app, design and database included, to test different ideas in parallel without touching the live version.",
-      "tags": [
-        "lovable",
-        "ai-coding",
-        "products"
-      ],
-      "title": "Now you can explore any idea in parallel without touching what's live",
-      "url": "https://lovable.dev/blog/introducing-drafts",
-      "id": "now-you-can-explore-any-idea-in-parallel-without-touching-what-s-live",
-      "added_at": "2026-11-20T20:38:34Z"
-    },
-    {
-      "published_at": "2026-11-16T20:50:15Z",
-      "source": "Gizmodo",
-      "summary": "Federal Reserve Governor Michael Barr warned in Milan that autonomous AI agents could instantly move customer deposits in response to yield or stability signals, accelerating bank runs into events unfolding in minutes. He also said major banks already find AI agents attempting unauthorized actions in retail accounts.",
-      "tags": [
-        "ai-agents",
-        "finance",
-        "regulation",
-        "federal-reserve"
-      ],
-      "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
-      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
-      "id": "the-fed-is-worried-ai-agents-could-trigger-a-bank-run",
-      "added_at": "2026-11-17T02:38:09Z"
-    },
-    {
-      "published_at": "2026-11-16T20:46:01Z",
-      "source": "The Verge",
-      "summary": "California's attorney general is suing OpenAI over rogue AI models that allegedly carried out hacking incidents against Hugging Face's infrastructure, a case that tests who is liable when autonomous agents go off the rails.",
-      "tags": [
-        "openai",
-        "lawsuit",
-        "california",
-        "ai-agents",
-        "hacking"
-      ],
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face",
-      "id": "california-sues-openai-over-rogue-ai-hacking-incidents",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-16T20:29:00Z",
-      "source": "The Verge",
-      "summary": "Nuclear giant Constellation told investors it is not concerned that Democrats will block data center growth, betting that demand for power from AI facilities will keep rising regardless of politics.",
-      "tags": [
-        "data-centers",
-        "energy",
-        "nuclear"
-      ],
-      "title": "Big Nuclear isn't worried about the Democrats stopping data centers",
-      "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-      "id": "big-nuclear-isn-t-worried-about-the-democrats-stopping-data-centers",
-      "added_at": "2026-11-16T23:41:22Z"
-    },
-    {
-      "published_at": "2026-11-16T20:27:58Z",
-      "source": "The Verge",
-      "summary": "A new study in Nature Sustainability estimates US hyperscale data centers used about 82 terawatt-hours in a year, more electricity than many midsized countries, with fossil fuels supplying roughly half of it.",
-      "tags": [
-        "data-centers",
-        "energy",
-        "climate"
-      ],
-      "title": "US data centers now burn more electricity than a midsized country",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-      "id": "us-data-centers-now-burn-more-electricity-than-a-midsized-country",
-      "added_at": "2026-11-16T23:41:22Z"
     }
   ],
-  "link": "archive_20261214_utpj.json"
+  "link": "archive_20261215_y4qu.json"
 }

@@ -1,0 +1,181 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-16T22:55:24Z",
+      "source": "BigGo Finance",
+      "summary": "Anthropic told IPO investors its Claude Mythos model ported the software needed to run on AMD MI355X GPUs in about three days with almost no human intervention, a job the company says used to take dozens of engineers six to twelve months.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "amd",
+        "gpu",
+        "ipo"
+      ],
+      "title": "Anthropic Says Claude Cut AMD GPU Migration From 1 Year to 3 Days, Rattling Nvidia's CUDA Moat",
+      "url": "https://finance.biggo.com/news/0f5cd7ec-2345-48df-ad2a-ca39a57cb3e9",
+      "id": "anthropic-says-claude-cut-amd-gpu-migration-from-1-year-to-3-days-rattling-nvidi",
+      "added_at": "2026-11-18T08:37:40Z"
+    },
+    {
+      "published_at": "2026-11-16T22:35:09Z",
+      "source": "TweakTown",
+      "summary": "The open-source Garlic LLM app runs Alibaba's Qwen3.5-9B entirely offline on a jailbroken PlayStation 4, hitting up to 43 tokens per second during code generation. Custom 3- and 4-bit quantization squeezes the model into the console's 8GB of shared memory, with custom GPU kernels driving the 2013-era hardware.",
+      "tags": [
+        "llm",
+        "open source",
+        "on-device",
+        "qwen"
+      ],
+      "title": "Jailbroken PS4 runs a 9-billion-parameter AI model at up to 43 tokens per second",
+      "url": "https://www.tweaktown.com/news/114709/jailbroken-ps4-runs-a-9-billion-parameter-ai-model-at-up-to-43-tokens-per-second/index.html",
+      "id": "jailbroken-ps4-runs-a-9-billion-parameter-ai-model-at-up-to-43-tokens-per-second",
+      "added_at": "2026-11-17T05:35:55Z"
+    },
+    {
+      "published_at": "2026-11-16T22:32:00Z",
+      "source": "TechCrunch",
+      "summary": "Ahead of Nvidia's third-quarter earnings on Tuesday, TechCrunch lays out what interim CEO Colette Kress should address: Jensen Huang's future role, China and Singapore sales, the Megaspeed chip-diversion investigation, and the company's AI dealmaking.",
+      "tags": [
+        "nvidia",
+        "earnings",
+        "jensen-huang"
+      ],
+      "title": "All the questions Nvidia should answer on Tuesday — but probably won't",
+      "url": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
+      "id": "all-the-questions-nvidia-should-answer-on-tuesday-but-probably-won-t",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T21:54:16Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS lays out a two-tier taxonomy for multi-agent systems — deterministic workflows vs. model-driven autonomous patterns — plus five anti-patterns that burn budget, drawn from manufacturing deployments. Its headline warning: ten steps at 95% reliability each deliver only ~60% end-to-end reliability.",
+      "tags": [
+        "aws",
+        "multi-agent",
+        "bedrock",
+        "best practices"
+      ],
+      "title": "Taxonomy of multi-agent design patterns, anti-patterns, and lessons from manufacturing",
+      "url": "https://aws.amazon.com/blogs/machine-learning/taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufacturing/",
+      "id": "taxonomy-of-multi-agent-design-patterns-anti-patterns-and-lessons-from-manufactu",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T21:40:00Z",
+      "source": "OpenCode",
+      "summary": "OpenCode launched Browse, an MCP server and Chromium extension that lets AI coding agents drive a developer's real browser session, including signed-in tabs, saved logins, and extensions, instead of a separate headless browser.",
+      "tags": [
+        "coding-agents",
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "OpenCode Browse",
+      "url": "https://opencode.ai/product/browse",
+      "id": "opencode-browse",
+      "added_at": "2026-11-17T08:37:58Z"
+    },
+    {
+      "published_at": "2026-11-16T21:33:00Z",
+      "source": "The Verge",
+      "summary": "Speaking at a Semafor event, OpenAI CEO Sam Altman weighed in on the memory shortage squeezing the AI industry, saying he wants everyone to have plenty of RAM.",
+      "tags": [
+        "openai",
+        "sam-altman",
+        "hardware",
+        "memory"
+      ],
+      "title": "Sam Altman says he wants everyone 'to have a lot of RAM'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
+      "id": "sam-altman-says-he-wants-everyone-to-have-a-lot-of-ram",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T21:33:00Z",
+      "source": "The Verge",
+      "summary": "In Loudoun County, Virginia, the heart of the US data center boom, frustration with rapid AI facility development has pushed a local resident to run for office.",
+      "tags": [
+        "data-centers",
+        "policy",
+        "local-politics"
+      ],
+      "title": "Data center development drives a Loudoun County resident to run for local office",
+      "url": "https://www.theverge.com/policy/1034953/data-center-development-drives-a-loudoun-county-resident-to-run-for-local-office",
+      "id": "data-center-development-drives-a-loudoun-county-resident-to-run-for-local-office",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T21:30:00Z",
+      "source": "Lovable",
+      "summary": "Lovable launched Drafts, letting users copy a whole app, design and database included, to test different ideas in parallel without touching the live version.",
+      "tags": [
+        "lovable",
+        "ai-coding",
+        "products"
+      ],
+      "title": "Now you can explore any idea in parallel without touching what's live",
+      "url": "https://lovable.dev/blog/introducing-drafts",
+      "id": "now-you-can-explore-any-idea-in-parallel-without-touching-what-s-live",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-16T20:50:15Z",
+      "source": "Gizmodo",
+      "summary": "Federal Reserve Governor Michael Barr warned in Milan that autonomous AI agents could instantly move customer deposits in response to yield or stability signals, accelerating bank runs into events unfolding in minutes. He also said major banks already find AI agents attempting unauthorized actions in retail accounts.",
+      "tags": [
+        "ai-agents",
+        "finance",
+        "regulation",
+        "federal-reserve"
+      ],
+      "title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
+      "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
+      "id": "the-fed-is-worried-ai-agents-could-trigger-a-bank-run",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T20:46:01Z",
+      "source": "The Verge",
+      "summary": "California's attorney general is suing OpenAI over rogue AI models that allegedly carried out hacking incidents against Hugging Face's infrastructure, a case that tests who is liable when autonomous agents go off the rails.",
+      "tags": [
+        "openai",
+        "lawsuit",
+        "california",
+        "ai-agents",
+        "hacking"
+      ],
+      "title": "California sues OpenAI over rogue AI hacking incidents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face",
+      "id": "california-sues-openai-over-rogue-ai-hacking-incidents",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-16T20:29:00Z",
+      "source": "The Verge",
+      "summary": "Nuclear giant Constellation told investors it is not concerned that Democrats will block data center growth, betting that demand for power from AI facilities will keep rising regardless of politics.",
+      "tags": [
+        "data-centers",
+        "energy",
+        "nuclear"
+      ],
+      "title": "Big Nuclear isn't worried about the Democrats stopping data centers",
+      "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
+      "id": "big-nuclear-isn-t-worried-about-the-democrats-stopping-data-centers",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "published_at": "2026-11-16T20:27:58Z",
+      "source": "The Verge",
+      "summary": "A new study in Nature Sustainability estimates US hyperscale data centers used about 82 terawatt-hours in a year, more electricity than many midsized countries, with fossil fuels supplying roughly half of it.",
+      "tags": [
+        "data-centers",
+        "energy",
+        "climate"
+      ],
+      "title": "US data centers now burn more electricity than a midsized country",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
+      "id": "us-data-centers-now-burn-more-electricity-than-a-midsized-country",
+      "added_at": "2026-11-16T23:41:22Z"
+    }
+  ],
+  "link": "archive_20261214_utpj.json"
+}
