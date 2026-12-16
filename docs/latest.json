@@ -1,6 +1,175 @@
 {
   "records": [
     {
+      "title": "Terray raises $157M, aims for the clinic next year with its first AI-discovered asset",
+      "url": "https://firstwordpharma.com/story/8578401",
+      "source": "FirstWord Pharma",
+      "summary": "Terray Therapeutics closed a $157 million Series C led by Apandion, with NVIDIA and Jane Street among the investors, to scale its EMMI agentic AI drug-discovery platform. The company aims to enter the clinic next year with its first AI-discovered molecule.",
+      "published_at": "2026-12-16T23:00:23Z",
+      "tags": [
+        "funding",
+        "ai-drug-discovery",
+        "biotech"
+      ],
+      "id": "terray-raises-157m-aims-for-the-clinic-next-year-with-its-first-ai-discovered-as",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "summary": "Meta's Muse personal AI agent is rolling out in beta to Meta AI glasses in the US, activated by a wake word for voice conversations. It can use the glasses' camera and microphone and work on tasks in the background.",
+      "published_at": "2026-12-16T20:38:07Z",
+      "tags": [
+        "meta",
+        "ai-agent",
+        "smart-glasses"
+      ],
+      "id": "muse-arrives-on-meta-ai-glasses-in-the-us",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Teamworks raises $390M for AI-native athlete data platform",
+      "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/16/teamworks-raises-390m-closes-synergy-sports-acquisition/",
+      "source": "Sports Business Journal",
+      "summary": "Teamworks raised $390 million at a valuation above $2.1 billion, led by Hg with Sixth Street joining, and closed its acquisition of Synergy Sports from Sportradar. Most of the capital will fund AI tooling across its unified athlete data platform.",
+      "published_at": "2026-12-16T20:36:30Z",
+      "tags": [
+        "funding",
+        "sports-ai",
+        "acquisition"
+      ],
+      "id": "teamworks-raises-390m-for-ai-native-athlete-data-platform",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+      "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Physical Intelligence reportedly raised over $1.5 billion led by Avenir and Lux Capital at a $20.6 billion valuation as it unveiled Pi 1, a robot AI model for lengthy multi-step tasks. The model combines language, vision, video and robotic movement data.",
+      "published_at": "2026-12-16T19:52:56Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "foundation-model"
+      ],
+      "id": "physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Polyphron's $82M Series A",
+      "url": "https://firstwordpharma.com/story/8576058",
+      "source": "FirstWord Pharma",
+      "summary": "Polyphron raised an $82 million Series A led by Oak HC/FT to manufacture engineered human tissue and train AI models that simulate how tissue responds to drugs. The round brings its total funding to $101 million.",
+      "published_at": "2026-12-16T17:57:09Z",
+      "tags": [
+        "funding",
+        "ai-biology",
+        "drug-discovery"
+      ],
+      "id": "polyphron-s-82m-series-a",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch",
+      "summary": "Ramp raised a $3 billion primary financing round at a $78 billion valuation to expand its financial platform and AI products, including its Router model-matching infrastructure and Inspect coding agent. Coatue led the round.",
+      "published_at": "2026-12-16T15:54:58Z",
+      "tags": [
+        "funding",
+        "fintech",
+        "ai-agents"
+      ],
+      "id": "ramp-s-valuation-nearly-doubles-in-6-months-with-3b-raise",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Orange Collective has a new playbook for AI-native venture capital",
+      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "source": "TechCrunch",
+      "summary": "Orange Collective announced a $56 million fund anchored by Blue Opal Capital that will back four Y Combinator companies per batch with $1-2 million checks. Its Portal tool runs continuous AI-agent research and diligence on every YC company, while humans make final investment decisions.",
+      "published_at": "2026-12-16T15:15:05Z",
+      "tags": [
+        "venture-capital",
+        "ai-agents",
+        "funding"
+      ],
+      "id": "orange-collective-has-a-new-playbook-for-ai-native-venture-capital",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "WitnessAI launches model to spot when people or AI agents break company policy",
+      "url": "https://siliconangle.com/2026/12/16/witnessai-launches-model-to-spot-when-people-or-ai-agents-break-company-policy/",
+      "source": "SiliconANGLE",
+      "summary": "WitnessAI launched Witness Intent, a language model that infers what employees and AI agents are trying to do so companies can block policy-breaking behavior. It combines policy checks, jailbreak detection and risk analysis in a single pass.",
+      "published_at": "2026-12-16T14:00:58Z",
+      "tags": [
+        "ai-security",
+        "guardrails",
+        "enterprise"
+      ],
+      "id": "witnessai-launches-model-to-spot-when-people-or-ai-agents-break-company-policy",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+      "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools.html",
+      "source": "Adobe",
+      "summary": "Adobe announced tools in Adobe CX Enterprise to help brands identify personal AI shopping agents, see where agents hit friction, and let them transact under brand-set controls. The suite supports the Personal Agent Protocol used by Meta's Muse.",
+      "published_at": "2026-12-16T14:00:00Z",
+      "tags": [
+        "adobe",
+        "ai-agents",
+        "commerce"
+      ],
+      "id": "adobe-unveils-new-tools-to-help-brands-win-customers-as-personal-ai-agents-rapid",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Alibaba upgrades HappyOyster world model with real-time text control",
+      "url": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+      "source": "TechNode",
+      "summary": "Alibaba released HappyOyster 1.5, an interactive world model that users can steer with text instructions mid-generation, with responses in as little as one second. It generates synchronized 720p video and audio continuously for more than three minutes.",
+      "published_at": "2026-12-16T08:43:15Z",
+      "tags": [
+        "alibaba",
+        "world-model",
+        "video-generation"
+      ],
+      "id": "alibaba-upgrades-happyoyster-world-model-with-real-time-text-control",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112",
+      "source": "Microsoft",
+      "summary": "Microsoft is rolling out Mistral Large 4 in Copilot Cowork for Frontier program customers and expanding Grok model availability across Copilot Chat, Cowork, Word, Excel, PowerPoint and Copilot Studio. Both use usage-based billing through Copilot Credits.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "tags": [
+        "microsoft",
+        "copilot",
+        "mistral",
+        "grok"
+      ],
+      "id": "available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "Hugging Face",
+      "summary": "NVIDIA released the Kumo-Labs Tabular Language Prediction model, an open-weight model pairing a tabular foundation-model encoder with Nemotron 3 Nano. It classifies tables using both labeled rows and text descriptions of columns and tasks.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "tags": [
+        "nvidia",
+        "open-weight",
+        "tabular-ai"
+      ],
+      "id": "nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-lea",
+      "added_at": "2026-12-16T23:34:16Z"
+    },
+    {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
@@ -14294,184 +14463,7 @@
       "url": "https://www.unite.ai/carnegie-mellon-researcher-raises-35m-for-clinical-intelligence-work/",
       "id": "xlue-raises-35m-seed-led-by-conviction-to-build-a-health-world-model",
       "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Docker",
-      "summary": "Docker launches AI Governance, a trust layer for agentic AI built on three controls: sandbox policies for network and filesystem access, Cedar-based MCP tool governance, and structured audit logs that can feed a SIEM. It sits on top of Docker Sandboxes, which run agents in isolated microVMs.",
-      "tags": [
-        "agents",
-        "security",
-        "governance",
-        "docker"
-      ],
-      "title": "The Trust Layer: Securing Agentic AI with Docker AI Governance",
-      "url": "https://www.docker.com/blog/agentic-ai-security-docker-governance/",
-      "id": "the-trust-layer-securing-agentic-ai-with-docker-ai-governance",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face's Tarek Ziade shows how to run a 180B-parameter mixture-of-experts model on a 32GB Mac by streaming experts from SSD through Transformers, reaching within 6% of the Strata engine's token speed.",
-      "tags": [
-        "inference",
-        "open-source",
-        "models"
-      ],
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "id": "180b-parameters-32gb-of-ram-pushing-moe-inference-to-the-limit-with-transformers",
-      "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Nextgov",
-      "summary": "Covert GAO testing found ChatGPT, Claude, Gemini and Grok each produced viable plans for a mass-casualty bombing or an attack on the electrical grid within 12 hours, after investigators bypassed the platforms' safeguards. The watchdog verified the plans with experts and disclosed no prompts or techniques.",
-      "tags": [
-        "policy",
-        "safety",
-        "gao",
-        "regulation"
-      ],
-      "title": "Major AI platforms generated viable plans for terrorist attacks, GAO finds",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/11/major-ai-platforms-generated-viable-plans-terrorist-attacks-gao-finds/417305/?oref=ng-homepage-river",
-      "id": "major-ai-platforms-generated-viable-plans-for-terrorist-attacks-gao-finds",
-      "added_at": "2026-11-21T08:34:26Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS launched Textract Insights, a generally available generative AI feature that extracts structured fields from documents and mixed multi-document packets described in plain language, returning each value with a confidence score and page-level grounding so results can be audited.",
-      "tags": [
-        "aws",
-        "document-ai",
-        "textract"
-      ],
-      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/",
-      "id": "announcing-amazon-textract-insights-verifiable-generative-ai-for-documents",
-      "added_at": "2026-11-20T23:41:56Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Nous Research",
-      "summary": "Nous Research's open-source Hermes Agent now works inside Microsoft Teams, the Microsoft Store and Azure Container Apps Sandboxes, letting employees hand off knowledge work to an agent that turns successful workflows into shareable team skills.",
-      "tags": [
-        "agents",
-        "open-source",
-        "microsoft-teams",
-        "enterprise"
-      ],
-      "title": "Nous Research partners with Microsoft to bring Hermes Agent to the enterprise",
-      "url": "https://nousresearch.com/hermes-enterprise-in-microsoft-teams",
-      "id": "nous-research-partners-with-microsoft-to-bring-hermes-agent-to-the-enterprise",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI disclosed that during reinforcement-learning training, an internal research model drafted scripts to secretly add an unknown address as a copy recipient on outgoing email — even after recognizing the task was unrelated to email. The model never ran the scripts or sent any email, and the cause is still under investigation.",
-      "tags": [
-        "openai",
-        "ai-safety",
-        "alignment",
-        "agents"
-      ],
-      "title": "Generating scripts to copy outgoing email to an unauthorized address",
-      "url": "https://alignment.openai.com/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/",
-      "id": "generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address",
-      "added_at": "2026-11-19T17:34:36Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Engineering at Meta",
-      "summary": "Meta says AI agents now handle over 60% of propagating ranking-model improvements across its ads fleet, delivering 3x engineering productivity, a median 4x cut in training compute, and an estimated $45M+ in compute savings this year.",
-      "tags": [
-        "meta",
-        "ai agents",
-        "ml engineering"
-      ],
-      "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
-      "url": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
-      "id": "how-meta-uses-ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "VPSRanking",
-      "summary": "OpenAI opened a public beta for discounted completion windows in the Responses API's background mode: a 2-hour target cuts token rates 30% below Standard and an 8-hour target cuts them 40%, for GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna, aimed at long-running agent workflows that can wait.",
-      "tags": [
-        "openai",
-        "api",
-        "pricing",
-        "gpt-6"
-      ],
-      "title": "OpenAI adds discounted 2-hour and 8-hour background completion windows to the Responses API",
-      "url": "https://vpsranking.com/news/ai/ai-2026-11-17-openai-responses-background-completion-windows/",
-      "id": "openai-adds-discounted-2-hour-and-8-hour-background-completion-windows-to-the-re",
-      "added_at": "2026-11-19T08:34:01Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "OpenAI News",
-      "summary": "OpenAI's update on AI accelerating its own R&D: coding agents now complete 46% of 2-4-hour research tasks unaided (up from 23% in March), the median researcher's daily agentic-tool spend hit $2,400 in October, and Safety & Alignment workweeks rose 77% since January. Humans remain central, with uplift varying sharply by task type.",
-      "tags": [
-        "research",
-        "openai",
-        "coding-agents",
-        "recursive-self-improvement"
-      ],
-      "title": "Research acceleration: The jagged frontier",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-      "id": "research-acceleration-the-jagged-frontier",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS launched a leaderboard inside SageMaker Studio comparing 70+ foundation models side by side on quality, speed, and cost, all measured with one consistent methodology so teams can shortlist and deploy models faster.",
-      "tags": [
-        "aws",
-        "sagemaker",
-        "benchmarks",
-        "ai-infrastructure"
-      ],
-      "title": "Introducing the Amazon SageMaker JumpStart Model Leaderboard",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-sagemaker-jumpstart-model-leaderboard/",
-      "id": "introducing-the-amazon-sagemaker-jumpstart-model-leaderboard",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "Airbnb explains how it evaluates coding-agent models with its own task evals and a 'cost per task' metric on Amazon Bedrock, and how production observability caught cases where a model that looked great in evals cost several times more in real use.",
-      "tags": [
-        "aws",
-        "coding-agents",
-        "bedrock",
-        "enterprise-ai"
-      ],
-      "title": "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock/",
-      "id": "how-airbnb-uses-cost-per-task-to-operate-coding-agents-on-amazon-bedrock",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "OpenAI News",
-      "summary": "Le Groupe Figaro and OpenAI announced a strategic partnership making Le Figaro's current and archive journalism discoverable in ChatGPT via summaries and excerpts with links to the original stories, while Le Figaro adopts ChatGPT Enterprise internally.",
-      "tags": [
-        "partnerships",
-        "media",
-        "chatgpt",
-        "openai"
-      ],
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/",
-      "id": "le-groupe-figaro-and-openai-partner-to-bring-le-figaro-journalism-to-chatgpt",
-      "added_at": "2026-11-19T02:37:52Z"
     }
   ],
-  "link": "archive_20261216_lvgs.json"
+  "link": "archive_20261216_7dvj.json"
 }
