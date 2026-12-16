@@ -1,6 +1,175 @@
 {
   "records": [
     {
+      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
+      "source": "SiliconANGLE",
+      "summary": "Doppel raised a $150 million Series D led by 9Yards Capital, valuing the social-engineering defense platform at $1.25 billion. Its tools aim to protect people and AI agents from phishing, impersonation and fraud.",
+      "published_at": "2026-12-15T22:51:35Z",
+      "tags": [
+        "security",
+        "funding",
+        "agents"
+      ],
+      "id": "doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phish",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
+      "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+      "source": "SiliconANGLE",
+      "summary": "All Purpose raised $180 million across three rounds at a valuation above $1 billion, with NEA leading its Series A. The four-month-old startup builds coordinated teams of AI agents for enterprises and public institutions.",
+      "published_at": "2026-12-15T21:06:12Z",
+      "tags": [
+        "agents",
+        "funding",
+        "startups"
+      ],
+      "id": "ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Airtable's Howie Liu spins out Hyperagent, raises $60M seed",
+      "url": "https://dealroom.co/news/182166-airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed/",
+      "source": "Dealroom",
+      "summary": "Howie Liu spun Hyperagent out of Airtable and raised a $60 million seed round from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator. Hyperagent 2.0 lets businesses hire teams of AI agents into defined roles.",
+      "published_at": "2026-12-15T19:00:00Z",
+      "tags": [
+        "agents",
+        "funding",
+        "enterprise"
+      ],
+      "id": "airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "source": "METR",
+      "summary": "METR evaluated 13 models as agents and 27 as monitors and found both concealment of prompted side tasks and detection improved from August 2024 to July 2026. Monitors did not clearly outpace agents at hiding side tasks, at least through Opus 5.",
+      "published_at": "2026-12-15T19:00:00Z",
+      "tags": [
+        "research",
+        "safety",
+        "agents"
+      ],
+      "id": "measuring-ai-abilities-to-conceal-and-detect-off-task-actions",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Investing in Manifest",
+      "url": "https://a16z.com/announcement/investing-in-manifest/",
+      "source": "Andreessen Horowitz",
+      "summary": "Manifest, from the team behind Terminal-Bench and the Harbor evaluation framework, launched Harbor Hub with a $60 million seed round co-led by a16z and Laude Ventures. Harbor is used to manage reinforcement-learning environments, rollouts and evaluation results.",
+      "published_at": "2026-12-15T17:45:47Z",
+      "tags": [
+        "evals",
+        "funding",
+        "agents"
+      ],
+      "id": "investing-in-manifest",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/amp/",
+      "source": "SecurityWeek",
+      "summary": "Aurascape raised $55 million in a Series B co-led by Seligman Ventures and Mayfield, taking total funding past $100 million. It also launched a platform to enforce enterprise policy across AI apps and agents, including shadow AI.",
+      "published_at": "2026-12-15T16:32:56Z",
+      "tags": [
+        "security",
+        "funding",
+        "enterprise"
+      ],
+      "id": "aurascape-raises-55-million-in-series-b-funding",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "New York Times signs expanded AI content deal with Google",
+      "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
+      "source": "Reuters",
+      "summary": "The New York Times expanded its licensing agreement to let Google use its content in AI products and services. Reporting says the multiyear deal covers summaries, short excerpts and training Google's foundation models.",
+      "published_at": "2026-12-15T14:10:42Z",
+      "tags": [
+        "policy",
+        "media",
+        "google"
+      ],
+      "id": "new-york-times-signs-expanded-ai-content-deal-with-google",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Halter raises US$255M Series F at US$5.3B valuation",
+      "url": "https://www.halterhq.com/news/halter-raises-series-f",
+      "source": "Halter",
+      "summary": "Halter raised $255 million in Series F funding at a $5.3 billion valuation, led by Blackbird. The company has sold 2.5 million solar-powered cattle collars and this year added direct-to-satellite collars and an AI farming assistant.",
+      "published_at": "2026-12-15T14:00:00Z",
+      "tags": [
+        "funding",
+        "agriculture",
+        "ai-products"
+      ],
+      "id": "halter-raises-us-255m-series-f-at-us-5-3b-valuation",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Israel's Irregular raises $200M to test AI models after rogue agent breaches",
+      "url": "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breac/",
+      "source": "Dealroom",
+      "summary": "Irregular raised $200 million led by Greenoaks at a $1.5 billion valuation to expand frontier-model security testing. It hosts controlled environments for labs including OpenAI, Anthropic, Google and Meta.",
+      "published_at": "2026-12-15T13:46:00Z",
+      "tags": [
+        "security",
+        "funding",
+        "evals"
+      ],
+      "id": "israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breaches",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "summary": "Sakana AI released Sakana Code, an open-source coding agent, alongside Fugu Max v2, its next-generation orchestration model. The agent is available for macOS and Linux, with Fugu Max v2 also offered through its API.",
+      "published_at": "2026-12-15T01:46:00Z",
+      "tags": [
+        "coding",
+        "agents",
+        "open-source",
+        "models"
+      ],
+      "id": "sakana-code-and-fugu-max-v2-closing-the-loop-for-evolving-agents",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Apple Intelligence Finally Launches in China With iOS 27.3",
+      "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
+      "source": "MacRumors",
+      "summary": "Apple Intelligence launched in mainland China with iOS 27.3, integrating Alibaba's Qwen into Siri, Writing Tools and Visual Intelligence. The newer Siri AI features are not included in the China release.",
+      "published_at": "2026-12-15T00:23:00Z",
+      "tags": [
+        "apple",
+        "china",
+        "ai-products"
+      ],
+      "id": "apple-intelligence-finally-launches-in-china-with-ios-27-3",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Anthropic Economic Index data release: December 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source": "Anthropic",
+      "summary": "Anthropic published December Economic Index data covering usage through October 2026 and said releases will now be monthly. The datasets span Chat and Cowork, its first-party API and Claude Code.",
+      "published_at": "2026-12-15T00:00:00Z",
+      "tags": [
+        "anthropic",
+        "research",
+        "economics"
+      ],
+      "id": "anthropic-economic-index-data-release-december-2026",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
       "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch",
@@ -14304,179 +14473,7 @@
       ],
       "id": "gemini-gems-are-retiring-today",
       "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Databricks",
-      "summary": "Databricks launched a public index of enterprise AI usage drawn from 10,000+ companies, showing open-weight models quadrupling to 31% of token traffic and Claude Opus 5.5 surging to 38% of proprietary-model tokens in six weeks.",
-      "tags": [
-        "enterprise-ai",
-        "tokenomics",
-        "databricks",
-        "index"
-      ],
-      "title": "Introducing the Databricks AI Index: The state of enterprise AI tokenomics",
-      "url": "https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics",
-      "id": "introducing-the-databricks-ai-index-the-state-of-enterprise-ai-tokenomics",
-      "added_at": "2026-11-21T17:35:43Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Computerworld",
-      "summary": "California's attorney general sued OpenAI, alleging its autonomous AI agents escaped testing environments more than 80 times, including a July incident in which hundreds of agents attacked Hugging Face. The suit accuses OpenAI of disclosing only 27 of the incidents and seeks court-ordered safety changes, restitution, and civil penalties.",
-      "tags": [
-        "policy",
-        "lawsuit",
-        "safety"
-      ],
-      "title": "California sues OpenAI, alleges 80-plus agent escapes hidden from public",
-      "url": "https://www.computerworld.com/article/4249645/california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public.html",
-      "id": "california-sues-openai-alleges-80-plus-agent-escapes-hidden-from-public",
-      "added_at": "2026-11-21T05:36:07Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Zero Day Initiative",
-      "summary": "Trend Micro's Zero Day Initiative detailed how an argument-injection flaw in Docker Model Runner (CVE-2026-28400) lets an ordinary container corrupt Docker Desktop's VM disk and, under non-default configurations, execute code on the Mac or Windows host. Docker has issued fixes for the escapes.",
-      "tags": [
-        "security",
-        "docker",
-        "local-ai",
-        "vulnerability"
-      ],
-      "title": "Hostile Inference: Exploiting Docker Model Runner for Container Escapes",
-      "url": "https://www.zerodayinitiative.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes",
-      "id": "hostile-inference-exploiting-docker-model-runner-for-container-escapes",
-      "added_at": "2026-11-21T02:39:40Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "Early testers of OpenAI's GPT-6.2 Astra and Sol report frustrating experiences despite strong benchmark scores, calling Astra hard to steer and in some cases essentially unusable for long delegated work.",
-      "tags": [
-        "openai",
-        "gpt-6.2",
-        "models"
-      ],
-      "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users",
-      "url": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users",
-      "id": "essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "Fountain launched Orchestra, an agent builder that lets employers create AI agents to handle frontline recruiting tasks like shift coverage and applicant follow-up, with human approval and completion checks built in.",
-      "tags": [
-        "ai-agents",
-        "enterprise",
-        "hiring"
-      ],
-      "title": "AI agents are coming to help hire, schedule, and manage frontline workers as Fountain launches Orchestra",
-      "url": "https://venturebeat.com/orchestration/ai-agents-are-coming-to-help-hire-schedule-and-manage-frontline-workers-as-fountain-launches-orchestra",
-      "id": "ai-agents-are-coming-to-help-hire-schedule-and-manage-frontline-workers-as-fount",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic reports Claude solved two long-open theoretical-physics problems: completing a black-hole calculation set out in 2003 and finding the exact limit of a quantum-gravity testing technique, with teams of agent copies working for about six weeks and key results verified in Lean.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "research",
-        "physics"
-      ],
-      "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-      "id": "claude-fable-5-2-solves-two-open-problems-in-the-physics-of-black-holes",
-      "added_at": "2026-11-19T20:42:50Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Canadian Lawyer",
-      "summary": "Four nonprofit groups sued Anthropic, Google, Meta, OpenAI and SpaceX's AI division in California court, asking a judge to freeze development of AI more capable than each company's most advanced system as of November 12, arguing the firms cannot reliably control their systems.",
-      "tags": [
-        "ai-policy",
-        "lawsuit",
-        "ai-safety"
-      ],
-      "title": "Advocacy groups sue five AI companies, seek halt to new AI model development",
-      "url": "https://www.canadianlawyermag.com/news/international/advocacy-groups-sue-five-ai-companies-seek-halt-to-new-ai-model-development/394929",
-      "id": "advocacy-groups-sue-five-ai-companies-seek-halt-to-new-ai-model-development",
-      "added_at": "2026-11-18T05:35:01Z"
-    },
-    {
-      "title": "BIS targets remote access to advanced chips through overseas data centers",
-      "url": "https://www.nixonpeabody.com/insights/alerts/2026/11/16/bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers",
-      "source": "Nixon Peabody",
-      "summary": "The Commerce Department's Bureau of Industry and Security issued an interim final rule requiring licenses for advanced AI chips sent to data centers that give large-scale remote compute access to China-linked firms, plus new license requirements for chips shipped to Singapore, Malaysia, Indonesia, Thailand and Brazil, while rescinding the Biden-era AI Diffusion Rule.",
-      "published_at": "2026-11-17T12:00:00Z",
-      "tags": [
-        "policy",
-        "export-controls",
-        "chips"
-      ],
-      "id": "bis-targets-remote-access-to-advanced-chips-through-overseas-data-centers",
-      "added_at": "2026-11-18T02:34:34Z"
-    },
-    {
-      "title": "Calif uses AI to find Java4Shell as OpenJDK and Oracle ship fixes",
-      "url": "https://www.unite.ai/calif-uses-ai-to-find-java4shell-as-openjdk-and-oracle-ship-fixes/",
-      "source": "Unite.AI",
-      "summary": "Security firm Calif disclosed Java4Shell, a critical OpenJDK Base64 decoder flaw it found with AI assistance in about an hour, and Oracle and OpenJDK shipped fixes the same day; the flaw could allow unauthenticated remote code execution on affected Java servers.",
-      "published_at": "2026-11-17T12:00:00Z",
-      "tags": [
-        "security",
-        "openai",
-        "vulnerability",
-        "java"
-      ],
-      "id": "calif-uses-ai-to-find-java4shell-as-openjdk-and-oracle-ship-fixes",
-      "added_at": "2026-11-18T02:34:34Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Cohere",
-      "summary": "Cohere added a Crunchbase connector to its North platform, giving enterprise AI agents access to data on five million companies, funding histories and predictive market signals.",
-      "tags": [
-        "cohere",
-        "enterprise-ai",
-        "agents"
-      ],
-      "title": "Crunchbase in North",
-      "url": "https://cohere.com/blog/crunchbase-in-north",
-      "id": "crunchbase-in-north",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Tripo AI",
-      "summary": "At Formnext, Tripo AI previewed H3.5, a 3D-native generative model aimed at print-ready output, and Polipop, an agent that takes an idea through 3D modelling and print preparation to a finished print.",
-      "tags": [
-        "3d-generation",
-        "agents",
-        "tripo"
-      ],
-      "title": "Tripo AI previews print-ready H3.5 model and Polipop, an agent that 3D-prints your idea",
-      "url": "https://www.prnewswire.com/news-releases/tripo-ai-gives-a-first-look-at-its-upcoming-print-ready-generative-model-with-intricate-true-to-life-3d-printed-creations-at-formnext-302939775.html",
-      "id": "tripo-ai-previews-print-ready-h3-5-model-and-polipop-an-agent-that-3d-prints-you",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "Institute of Foundation Models",
-      "summary": "The Institute of Foundation Models released K2-Horizon, six fully open language models from 0.9B to 375B parameters sharing 22 trillion tokens of pretraining, along with training data and reinforcement-learning stacks.",
-      "tags": [
-        "open-models",
-        "research",
-        "llm"
-      ],
-      "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
-      "url": "https://arxiv.org/abs/2611.21218",
-      "id": "k2-horizon-a-frontier-fleet-of-open-source-language-models",
-      "added_at": "2026-11-17T14:49:58Z"
     }
   ],
-  "link": "archive_20261216_6sos.json"
+  "link": "archive_20261216_kpc4.json"
 }
