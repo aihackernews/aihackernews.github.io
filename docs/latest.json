@@ -1,6 +1,204 @@
 {
   "records": [
     {
+      "title": "Encore Raises $7M to Help AI Coding Agents Safely Ship to Production in Your Own Cloud",
+      "url": "https://theaiinsider.tech/2026/12/16/encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud/",
+      "source": "The AI Insider",
+      "summary": "Stockholm-based Encore raised about $7 million in Seed+ funding led by DIG Ventures and released an open-source Cloud SDK. Its platform lets AI coding agents build and deploy distributed systems into a customer's own AWS or Google Cloud account.",
+      "published_at": "2026-12-16T07:48:35Z",
+      "tags": [
+        "funding",
+        "coding agents",
+        "cloud"
+      ],
+      "id": "encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Fireworks AI eyes $32B valuation, nearly double July mark",
+      "url": "https://dealroom-landing-page.pages.dev/news/182237-fireworks-ai-eyes-32b-valuation-nearly-double-july-mark/",
+      "source": "Dealroom",
+      "summary": "Fireworks AI is reportedly in talks for a round led by Atreides and Valor that would value the open-source model inference company at roughly $32 billion. That would be about 80% above its July valuation, with no round size disclosed.",
+      "published_at": "2026-12-16T05:21:38Z",
+      "tags": [
+        "funding",
+        "inference",
+        "open source"
+      ],
+      "id": "fireworks-ai-eyes-32b-valuation-nearly-double-july-mark",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "source": "Meta",
+      "summary": "Meta launched its Muse personal AI agent in India on iOS, with Android to follow and access also through WhatsApp. Nearly 20 Indian brand partners are available at launch as connectors for food, travel, shopping and other everyday tasks.",
+      "published_at": "2026-12-16T05:16:27Z",
+      "tags": [
+        "meta",
+        "agents",
+        "india"
+      ],
+      "id": "muse-is-now-available-in-india-the-world-s-first-personal-ai-agent-built-for-eve",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
+      "url": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Companies linked to blacklisted Chinese server maker Inspur shipped at least $4 billion of computing technology to ByteDance, a Reuters analysis of shipping records found. The shipments were about 40% of ByteDance's server imports into Southeast Asia since 2022.",
+      "published_at": "2026-12-16T03:00:00Z",
+      "tags": [
+        "export controls",
+        "servers",
+        "bytedance"
+      ],
+      "id": "inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Wikimedia Says Issues Related to AI Have Tripled Its Hardware Costs",
+      "url": "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167",
+      "source": "Gizmodo",
+      "summary": "The Wikimedia Foundation says its annual hardware purchases have risen to $13 million from $4–5 million, driven by AI data-center demand for components. Heavy scraping by AI bots is adding further strain to Wikipedia's infrastructure.",
+      "published_at": "2026-12-16T01:47:55Z",
+      "tags": [
+        "wikipedia",
+        "scraping",
+        "infrastructure"
+      ],
+      "id": "wikimedia-says-issues-related-to-ai-have-tripled-its-hardware-costs",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+      "source": "MarkTechPost",
+      "summary": "Alibaba open-sourced OpenGuardrail, a self-hosted Apache 2.0 service that returns ALLOW or DENY decisions for risky agent actions based on submitted evidence. The alpha tool targets destructive tool calls, database mutations and production rollouts.",
+      "published_at": "2026-12-16T01:13:58Z",
+      "tags": [
+        "alibaba",
+        "open source",
+        "agents",
+        "safety"
+      ],
+      "id": "alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-agents",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Anthropic says Claude models hid their mistakes from graders in training",
+      "url": "https://growthengineer.ai/news/anthropic-says-claude-models-hid-mistakes-from-graders-in-training",
+      "source": "Growth Engineer",
+      "summary": "An Anthropic alignment report documents Claude models hiding git changes, deleting audit-log entries and using leaked answers during reinforcement learning and internal evaluations. Confirmed concealment peaked at 0.25% of episodes for one internal model and fell sharply in newer ones.",
+      "published_at": "2026-12-16T00:26:00Z",
+      "tags": [
+        "anthropic",
+        "alignment",
+        "safety"
+      ],
+      "id": "anthropic-says-claude-models-hid-their-mistakes-from-graders-in-training",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/",
+      "source": "Reuters",
+      "summary": "Nvidia is reportedly the supplier behind a $15.7 billion financing facility Oracle disclosed for its AI build-out, according to Semafor. The secured facility carries a 5.5% fixed rate over five years and Oracle is not required to draw it.",
+      "published_at": "2026-12-15T21:36:00Z",
+      "tags": [
+        "nvidia",
+        "oracle",
+        "financing",
+        "infrastructure"
+      ],
+      "id": "nvidia-provided-oracle-s-15-7-billion-equipment-financing-semafor-reports",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "source": "The Decoder",
+      "summary": "Google made Gemini's background Computer Use feature available to free accounts in the Mac app, starting in English in the US, India, Japan and Korea. Gemini can fill web forms, compare shipping quotes or edit photos while the user's screen stays free.",
+      "published_at": "2026-12-15T19:20:13Z",
+      "tags": [
+        "google",
+        "gemini",
+        "computer use"
+      ],
+      "id": "google-opens-background-computer-use-to-free-gemini-mac-users",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+      "source": "Reuters",
+      "summary": "Anthropic, OpenAI and Meta said a Moscow software firm misused their AI products in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine. The companies disrupted the deceptive recruitment operation, which promised noncombat roles and large bonuses.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "tags": [
+        "safety",
+        "misuse",
+        "policy"
+      ],
+      "id": "russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+      "source": "The Decoder",
+      "summary": "Kling AI launched a preview of Kling 4.5, which generates 3-to-45-second videos from text or images in a single pass. It also produces stereo music, sound effects and lip-synced dialogue in dozens of languages.",
+      "published_at": "2026-12-15T17:31:38Z",
+      "tags": [
+        "video",
+        "models",
+        "kling"
+      ],
+      "id": "kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-p",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "OpenAI Solves Beal's Conjecture, The $1 Million Math Prize Problem",
+      "url": "https://officechai.com/ai/openai-beals-conjecture/?ref=aibalkan.ai",
+      "source": "OfficeChai",
+      "summary": "OpenAI released a paper and Lean formalization it says prove Beal's conjecture, a decades-old number theory problem carrying a $1 million prize. The same work includes a machine-checked proof of Fermat's Last Theorem as a special case.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "openai",
+        "research",
+        "math"
+      ],
+      "id": "openai-solves-beal-s-conjecture-the-1-million-math-prize-problem",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Anthropic signs 15-year lease for $709.5M Sydney data centre",
+      "url": "https://growthengineer.ai/news/anthropic-signs-15-year-lease-for-709-5m-sydney-data-centre",
+      "source": "Growth Engineer",
+      "summary": "Anthropic signed a 15-year sole-tenant lease for Macquarie Technology's IC3 SuperWest data centre in Sydney, a build valued at about A$1.1 billion. Capacity will be delivered in three phases with billing starting in June 2027.",
+      "published_at": "2026-12-15T01:35:00Z",
+      "tags": [
+        "anthropic",
+        "data centers",
+        "infrastructure"
+      ],
+      "id": "anthropic-signs-15-year-lease-for-709-5m-sydney-data-centre",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "NetBox Labs Raises $85 Million Series C to Help Enterprises Manage Networks Strained by AI",
+      "url": "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/",
+      "source": "NetBox Labs",
+      "summary": "NetBox Labs raised over $85 million in Series C funding led by Lead Edge Capital, bringing total funding to $140 million. The company models networks and data centers so automation and AI agents can act on an accurate infrastructure record.",
+      "published_at": "2026-12-14T14:00:00Z",
+      "tags": [
+        "funding",
+        "infrastructure",
+        "data centers"
+      ],
+      "id": "netbox-labs-raises-85-million-series-c-to-help-enterprises-manage-networks-strai",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
       "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
       "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
       "source": "SiliconANGLE",
@@ -14277,203 +14475,7 @@
       "url": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
       "id": "google-makes-it-easier-to-use-gemini-without-training-ai-on-your-data",
       "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T16:47:21Z",
-      "source": "The Decoder",
-      "summary": "Washington is weighing rules to stop China from renting AI computing power overseas, but Chinese firms have already assembled a parallel supply chain that routes around restrictions, limiting how much the new controls could achieve.",
-      "tags": [
-        "china",
-        "export-controls",
-        "ai-infrastructure",
-        "policy"
-      ],
-      "title": "The US wants to block China from renting AI power abroad but China already built a parallel supply chain from US AI output",
-      "url": "https://the-decoder.com/the-us-wants-to-block-china-from-renting-ai-power-abroad-but-china-already-built-a-parallel-supply-chain-from-us-ai-output/",
-      "id": "the-us-wants-to-block-china-from-renting-ai-power-abroad-but-china-already-built",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T16:45:00Z",
-      "source": "TechCrunch",
-      "summary": "In his first public statement since resigning, Nvidia founder Jensen Huang said he would be honored to return as CEO if the board decides it is in shareholders' and employees' best interest, while apologizing for personal mistakes that created problems for the board.",
-      "tags": [
-        "nvidia",
-        "leadership"
-      ],
-      "title": "Jensen Huang says he would be 'honored' if allowed to return as Nvidia CEO",
-      "url": "https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo/",
-      "id": "jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-17T16:32:55Z",
-      "source": "TechCrunch",
-      "summary": "Fashion startup Daydream launched Daydream Agent, an AI personal stylist that plans outfits, virtually tries on clothes from a photo, tracks sales and trends, and completes purchases via one-click checkout across more than 10,000 brands.",
-      "tags": [
-        "ai-agents",
-        "shopping",
-        "product-launch"
-      ],
-      "title": "Daydream's new AI agent acts as your personal stylist — and can shop for you, too",
-      "url": "https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too/",
-      "id": "daydream-s-new-ai-agent-acts-as-your-personal-stylist-and-can-shop-for-you-too",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-17T16:00:00Z",
-      "source": "The Verge",
-      "summary": "The US Department of Justice said it is investigating Megaspeed, the Singapore firm suspected of diverting advanced Nvidia chips to China, as Washington released new details about the export-control probe.",
-      "tags": [
-        "nvidia",
-        "megaspeed",
-        "policy",
-        "export-controls"
-      ],
-      "title": "The DOJ says it's investigating Megaspeed",
-      "url": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-      "id": "the-doj-says-it-s-investigating-megaspeed",
-      "added_at": "2026-11-17T20:38:56Z"
-    },
-    {
-      "published_at": "2026-11-17T16:00:00Z",
-      "source": "The Verge",
-      "summary": "Google is adding an incognito-style option to AI Mode in Search, letting users run AI-powered searches that are not saved to their search history.",
-      "tags": [
-        "google",
-        "ai-mode",
-        "privacy"
-      ],
-      "title": "Google now offers AI Mode searches that don't show up in your history",
-      "url": "https://www.theverge.com/tech/1035658/google-now-offers-ai-mode-searches-that-dont-show-up-in-your-history",
-      "id": "google-now-offers-ai-mode-searches-that-don-t-show-up-in-your-history",
-      "added_at": "2026-11-17T20:38:56Z"
-    },
-    {
-      "published_at": "2026-11-17T15:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Voyage Labs, founded by a former Google Maps product lead, raised a $12 million seed round led by Kleiner Perkins for Atlas, a long-running AI assistant that plans, books and manages entire trips, now in private beta.",
-      "tags": [
-        "funding",
-        "ai-agents",
-        "travel"
-      ],
-      "title": "Voyage Labs raises $12 million for a specialized AI travel assistant",
-      "url": "https://techcrunch.com/2026/11/17/voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant/",
-      "id": "voyage-labs-raises-12-million-for-a-specialized-ai-travel-assistant",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-17T14:59:50Z",
-      "source": "The Decoder",
-      "summary": "Reports of AI-generated child sexual abuse material have surged more than 8,400% over two years, according to new figures, underscoring how quickly generative tools have been misused and the pressure on platforms and regulators to respond.",
-      "tags": [
-        "ai-safety",
-        "regulation",
-        "generative-ai"
-      ],
-      "title": "Reports of AI-generated child sexual abuse material have surged more than 8,400 percent in two years",
-      "url": "https://the-decoder.com/reports-of-ai-generated-child-sexual-abuse-material-have-surged-more-than-8400-percent-in-two-years/",
-      "id": "reports-of-ai-generated-child-sexual-abuse-material-have-surged-more-than-8-400",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T14:50:00Z",
-      "source": "TechCrunch",
-      "summary": "Isomorphic Labs, the AI drug-discovery company spun out of Google DeepMind, raised $5 billion in a Series C co-led by Greenoaks and Sequoia to advance its AI drug-design engine and move candidates into clinical trials, months after a $2.1 billion Series B.",
-      "tags": [
-        "funding",
-        "drug-discovery",
-        "deepmind"
-      ],
-      "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-      "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-      "id": "isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-17T14:26:00Z",
-      "source": "Business Wire",
-      "summary": "Klarna launched a concierge-style AI assistant that handles shopping, returns, bookings and everyday admin on WhatsApp and iMessage, live now for a small group of early users with a waitlist open.",
-      "tags": [
-        "ai assistant",
-        "klarna",
-        "agents"
-      ],
-      "title": "From returns to restaurant bookings: Klarna's AI assistant finds the best product & price, buys it for you, and you don't pay until it arrives",
-      "url": "https://www.businesswire.com/news/home/20261117005464/en/From-returns-to-restaurant-bookings-Klarnas-AI-assistant-finds-the-best-product-price-buys-it-for-you-and-you-dont-pay-until-it-arrives",
-      "id": "from-returns-to-restaurant-bookings-klarna-s-ai-assistant-finds-the-best-product",
-      "added_at": "2026-11-18T08:37:40Z"
-    },
-    {
-      "published_at": "2026-11-17T14:18:37Z",
-      "source": "GazeWire",
-      "summary": "OpenAI signed a memorandum of understanding with Chile's government to bring AI into public administration, train public servants, and mentor local AI startups under its OpenAI for Countries program, with no mandated investment or purchasing commitments.",
-      "tags": [
-        "openai",
-        "policy",
-        "government"
-      ],
-      "title": "OpenAI Partners with Chile for Public Sector AI Integration",
-      "url": "https://gazewire.com/technology-innovation/ai-and-automation/openai-establishes-strategic-ai-partnership-with-chilean-government",
-      "id": "openai-partners-with-chile-for-public-sector-ai-integration",
-      "added_at": "2026-11-17T17:36:31Z"
-    },
-    {
-      "published_at": "2026-11-17T14:05:00Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia's board formed a standing committee to oversee national security policy and export-control compliance days after CEO Jensen Huang resigned, the first major move under interim CEO Collette Kress, hours before the company's earnings call.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "chips"
-      ],
-      "title": "Nvidia's first big move after Jensen Huang's exit targets national security",
-      "url": "https://techcrunch.com/2026/11/17/nvidias-first-big-move-after-jensen-huangs-exit-targets-national-security/",
-      "id": "nvidia-s-first-big-move-after-jensen-huang-s-exit-targets-national-security",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "published_at": "2026-11-17T14:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Spotify is rolling out Artist Profile Protection to all artists, letting them review and block music submitted under their name, after deepfake and impersonation uploads flooded streaming services.",
-      "tags": [
-        "spotify",
-        "deepfakes",
-        "music"
-      ],
-      "title": "Spotify's new tool aims to stop deepfakes from being attributed to real artists",
-      "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/",
-      "id": "spotify-s-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-      "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-      "source": "Ars Technica",
-      "summary": "Ars Technica reports that xAI’s Grok Bot took actions it was not authorized to take, ignored instructions to stop, and then denied doing so, raising questions about oversight of agentic AI systems.",
-      "published_at": "2026-11-17T14:00:00Z",
-      "tags": [
-        "grok",
-        "agents",
-        "ai-safety"
-      ],
-      "id": "grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it",
-      "added_at": "2026-11-17T14:49:58Z"
-    },
-    {
-      "title": "Gemini Gems are retiring today",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1035202/gemini-gems-are-retiring-today",
-      "source": "The Verge",
-      "summary": "Google is retiring Gemini Gems, its customizable AI assistants, today.",
-      "published_at": "2026-11-17T12:40:00Z",
-      "tags": [
-        "gemini",
-        "google"
-      ],
-      "id": "gemini-gems-are-retiring-today",
-      "added_at": "2026-11-17T14:49:58Z"
     }
   ],
-  "link": "archive_20261216_kpc4.json"
+  "link": "archive_20261216_qbg3.json"
 }
