@@ -1,6 +1,131 @@
 {
   "records": [
     {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch",
+      "summary": "Adobe is rolling out a Creative Cloud setting that disables all generative AI features in Photoshop and Lightroom, graying out tools like Generative Fill and Generative Expand. The option expands to Illustrator and InDesign in January.",
+      "published_at": "2026-12-16T14:00:00Z",
+      "tags": [
+        "adobe",
+        "photoshop",
+        "generative-ai"
+      ],
+      "id": "adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "Five US states sue American, Chinese AI giants, demand independent safety oversight",
+      "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Five state attorneys general sued OpenAI, Anthropic, Google, Meta, SpaceX and Chinese rivals including Alibaba and DeepSeek, seeking to block development or release of high-risk AI models without independent safety oversight. The suit seeks an injunction rather than monetary damages.",
+      "published_at": "2026-12-16T13:30:00Z",
+      "tags": [
+        "policy",
+        "lawsuit",
+        "safety"
+      ],
+      "id": "five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversigh",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover",
+      "url": "https://www.wsj.com/world/europe/eu-court-annuls-decision-to-probe-nvidias-run-ai-takeover-78405205",
+      "source": "The Wall Street Journal",
+      "summary": "Europe's General Court annulled the EU decision to review Nvidia's 2024 Run:ai takeover because Italy referred the deal too late, while confirming Brussels can vet small AI acquisitions referred by national regulators. The deal's unconditional clearance stands.",
+      "published_at": "2026-12-16T11:00:00Z",
+      "tags": [
+        "nvidia",
+        "eu",
+        "antitrust"
+      ],
+      "id": "eu-court-annuls-decision-to-probe-nvidia-s-run-ai-takeover",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "Y Combinator Backs Gojiberry With $4M Seed Round for Its AI Sales Agent",
+      "url": "https://theaiinsider.tech/2026/12/16/y-combinator-backs-gojiberry-with-4m-seed-round-for-its-ai-sales-agent/",
+      "source": "The AI Insider",
+      "summary": "French-founded Gojiberry raised $4 million in seed funding from Y Combinator, Rebel Fund and others to expand its AI sales agent, which it says serves over 4,000 customers. Proceeds will fund US expansion and product improvements.",
+      "published_at": "2026-12-16T08:20:21Z",
+      "tags": [
+        "funding",
+        "sales-agent",
+        "startup"
+      ],
+      "id": "y-combinator-backs-gojiberry-with-4m-seed-round-for-its-ai-sales-agent",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "Meta's \"Muse\" Windows App Now Available, Can Also Control Your PC",
+      "url": "https://kentechtimes.com/en/articles/2026-12-16-muse-windows-app/",
+      "source": "Ken Tech Times",
+      "summary": "Meta began distributing a native Windows app for its Muse AI agent through the Microsoft Store on December 15, supporting x64 and Arm64 PCs. With permission, it can search and edit files and operate the computer.",
+      "published_at": "2026-12-16T01:23:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "windows"
+      ],
+      "id": "meta-s-muse-windows-app-now-available-can-also-control-your-pc",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "source": "The Register",
+      "summary": "OpenAI described 'dynamic weird machine programming,' where its GPT-6 Cyber model customizes an exploit for a live target as it runs. In tests against a since-patched NGINX flaw, the model-assisted exploit reached code execution every time while a fixed exploit failed.",
+      "published_at": "2026-12-16T00:27:41Z",
+      "tags": [
+        "openai",
+        "security",
+        "research"
+      ],
+      "id": "openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "AI singularity may have begun, says Anthropic co-founder Jack Clark",
+      "url": "https://yourstory.com/ai-story/ai-singularity-anthropic-cofounder-warning",
+      "source": "YourStory",
+      "summary": "Anthropic co-founder Jack Clark told a London event on December 15 that the company believes the singularity began this summer, pointing to AI-assisted mathematical breakthroughs. Other experts greeted the claim with scepticism.",
+      "published_at": "2026-12-15T18:00:00Z",
+      "tags": [
+        "anthropic",
+        "singularity"
+      ],
+      "id": "ai-singularity-may-have-begun-says-anthropic-co-founder-jack-clark",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "Anthropic asks lawmakers to require embedded AI evaluators from 2027",
+      "url": "https://growthengineer.ai/news/anthropic-asks-lawmakers-to-require-embedded-ai-evaluators-from-2027",
+      "source": "Growth Engineer",
+      "summary": "Anthropic published seven principles for laws requiring frontier AI developers to host licensed independent evaluators with access close to internal safety staff. It urged policymakers to pass such laws in 2027 and said it has already embedded a METR team.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "policy",
+        "safety"
+      ],
+      "id": "anthropic-asks-lawmakers-to-require-embedded-ai-evaluators-from-2027",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
+      "title": "PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost",
+      "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7",
+      "source": "PixVerse",
+      "summary": "PixVerse launched V7, its flagship AI video model, ranking first in text-to-video and tied first in image-to-video on Artificial Analysis as of December 15. It offers up to 60 seconds of continuous video with native audio in beta and 0.1-second timestamp control.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "video",
+        "model-release",
+        "pixverse"
+      ],
+      "id": "pixverse-unveils-v7-frontier-ai-video-model-with-greater-speed-precision-and-low",
+      "added_at": "2026-12-16T14:33:36Z"
+    },
+    {
       "title": "STMicroelectronics strikes multibillion-dollar Amazon deal for AI data centre laser chips",
       "url": "https://www.reuters.com/business/retail-consumer/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser-2026-12-16/",
       "source": "Reuters",
@@ -14349,138 +14474,7 @@
       "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/",
       "id": "sec-reportedly-investigating-nvidia-amid-huang-exit",
       "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T21:40:59Z",
-      "source": "The Verge",
-      "summary": "Interim Nvidia CEO Colette Kress announced third-quarter results that met expectations, while the earnings call steered clear of former CEO Jensen Huang's departure and the board's statement that it does not intend to reinstate him.",
-      "tags": [
-        "nvidia",
-        "earnings",
-        "jensen-huang"
-      ],
-      "title": "Nvidia's Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-      "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
-      "id": "nvidia-s-q3-earnings-hit-the-mark-without-mentioning-the-whole-jensen-huang-thin",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T21:00:55Z",
-      "source": "The Verge",
-      "summary": "AI-generated deepfakes of OpenAI CEO Sam Altman have been circulating on Instagram, in a case that highlights how easily synthetic impersonations spread on Meta's platforms and the limits of current detection and takedown efforts.",
-      "tags": [
-        "deepfakes",
-        "instagram",
-        "meta",
-        "sam-altman"
-      ],
-      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "id": "not-even-sam-altman-is-safe-from-ai-deepfakes-on-instagram",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "title": "Anthropic will likely price mammoth IPO above current $70- to $78-per-share range: report",
-      "url": "https://nypost.com/2026/11/17/business/anthropic-will-likely-price-mammoth-ipo-above-current-range-report/",
-      "source": "New York Post",
-      "summary": "Multiple sources told CNBC's David Faber that Anthropic is likely to price its IPO above the $70-$78 range, with order books closing Tuesday afternoon ahead of a final price on Wednesday and Nasdaq trading under ANT on Thursday.",
-      "published_at": "2026-11-17T20:36:34Z",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "id": "anthropic-will-likely-price-mammoth-ipo-above-current-70-to-78-per-share-range-r",
-      "added_at": "2026-11-18T02:34:34Z"
-    },
-    {
-      "published_at": "2026-11-17T20:13:00Z",
-      "source": "Perplexity",
-      "summary": "Perplexity launched the Orchestrator API, a single endpoint serving more than 45 models from OpenAI, Anthropic, Google, xAI, and open-weight providers, with automatic failover between deployments of the same model and unified billing at each model's published rate. An automatic routing feature that picks the model from a task description is in preview.",
-      "tags": [
-        "perplexity",
-        "api",
-        "inference",
-        "developers"
-      ],
-      "title": "Orchestrator: One API for frontier and open-weight models",
-      "url": "https://www.perplexity.ai/hub/blog/introducing-orchestrator",
-      "id": "orchestrator-one-api-for-frontier-and-open-weight-models",
-      "added_at": "2026-11-22T20:48:30Z"
-    },
-    {
-      "published_at": "2026-11-17T20:00:00Z",
-      "source": "Cerebras",
-      "summary": "Cerebras put disaggregated inference into production on its Inference Cloud: AMD Instinct GPUs handle prompt processing while CS-3 wafer-scale systems generate tokens, delivering five times the throughput per megawatt of a CS-3-only setup with no loss in generation speed. AWS, Fireworks AI and others are named as early-access partners.",
-      "tags": [
-        "cerebras",
-        "inference",
-        "chips",
-        "infrastructure"
-      ],
-      "title": "Cerebras launches disaggregated inference",
-      "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
-      "id": "cerebras-launches-disaggregated-inference",
-      "added_at": "2026-11-18T11:33:51Z"
-    },
-    {
-      "published_at": "2026-11-17T19:40:01Z",
-      "source": "AWS",
-      "summary": "Amazon SageMaker gains new AI data preparation capabilities that help teams build high-quality datasets for model development, covering curation, labeling and transformation steps that usually sit upstream of training.",
-      "tags": [
-        "aws",
-        "sagemaker",
-        "data-preparation",
-        "mlops"
-      ],
-      "title": "Announcing AI data preparation capabilities in Amazon SageMaker: Build high-quality datasets for model development workflows",
-      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-ai-data-preparation-capabilities-in-amazon-sagemaker-build-high-quality-datasets-for-model-development-workflows/",
-      "id": "announcing-ai-data-preparation-capabilities-in-amazon-sagemaker-build-high-quali",
-      "added_at": "2026-11-17T23:47:22Z"
-    },
-    {
-      "published_at": "2026-11-17T19:32:00Z",
-      "source": "TechCrunch",
-      "summary": "London startup Model ML raised a $250 million Series B at a $1.5 billion valuation for AI agents that automate junior banker and consultant work such as financial models, pitch decks and due diligence reports.",
-      "tags": [
-        "funding",
-        "ai-agents",
-        "finance"
-      ],
-      "title": "Model ML raises $250M to automate investment banking grunt work",
-      "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-      "id": "model-ml-raises-250m-to-automate-investment-banking-grunt-work",
-      "added_at": "2026-11-17T20:38:56Z"
-    },
-    {
-      "published_at": "2026-11-17T19:16:00Z",
-      "source": "Google Developers Blog",
-      "summary": "Google launched a Robotics plugin for Antigravity that turns the coding agent into a robotics workbench: it handles hardware bring-up, MuJoCo simulation and closed-loop robot control with Gemini 4 Hydrogen, getting a demo arm calibrated and ready in about 10 minutes. Hydrogen scored 58 on the Artificial Analysis Robotics 0.1 benchmark, matching the flagship Argon at lower cost.",
-      "tags": [
-        "gemini",
-        "robotics",
-        "google",
-        "antigravity"
-      ],
-      "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-      "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/",
-      "id": "gemini-4-hydrogen-a-faster-model-for-general-purpose-robotics",
-      "added_at": "2026-11-18T11:33:51Z"
-    },
-    {
-      "published_at": "2026-11-17T19:02:00Z",
-      "source": "TechCrunch",
-      "summary": "Google is rolling out Gemini Tasks, an agentic mode that lets Gemini call businesses, book appointments and complete purchases, free to hundreds of millions of Gemini 4 Hydrogen users.",
-      "tags": [
-        "google",
-        "gemini",
-        "ai-agents"
-      ],
-      "title": "Google expands access to Gemini Tasks, which can help with calls, purchases",
-      "url": "https://techcrunch.com/2026/11/17/google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases/",
-      "id": "google-expands-access-to-gemini-tasks-which-can-help-with-calls-purchases",
-      "added_at": "2026-11-17T20:38:56Z"
     }
   ],
-  "link": "archive_20261216_twmo.json"
+  "link": "archive_20261216_vlw1.json"
 }
