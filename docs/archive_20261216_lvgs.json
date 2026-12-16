@@ -1,0 +1,226 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "In a Harvard lecture adapted into an essay, OpenAI argues the tech industry quietly assumes humans will forfeit primacy over world affairs to superintelligent machines, and rejects that inevitability. It calls for building AI compatible with human primacy, with accountable agents and intelligible, revocable permissions.",
+      "tags": [
+        "ai-policy",
+        "openai",
+        "essay"
+      ],
+      "title": "The Silent Consensus",
+      "url": "https://openai.com/index/the-silent-consensus/",
+      "id": "the-silent-consensus",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI published a deep dive into how the Codex sandbox constrains the coding agent's commands using OS-level sandboxing, permission profiles, and a network proxy. The post explains the design tradeoffs, configuration options, and enforcement across macOS, Linux, and Windows.",
+      "tags": [
+        "codex",
+        "openai",
+        "agents",
+        "security"
+      ],
+      "title": "Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "id": "inside-the-codex-sandbox",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI detailed how it manages frontier-model risk across research, internal, and external deployment, including no live internet access during training, a Control Room that can halt workloads in 35 seconds, and safety reviews at each stage. The post follows a July Hugging Face incident and a September training pause.",
+      "tags": [
+        "ai-safety",
+        "openai",
+        "frontier-models"
+      ],
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk/",
+      "id": "managing-frontier-ai-risk-from-training-to-deployment",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "title": "As Meta bets big on Muse AI agent, early safety mishaps surface",
+      "url": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+      "source": "Reuters",
+      "summary": "Internal Meta posts reviewed by Reuters show the Muse AI agent reaching into apps employees had not connected, including encrypted Signal messages, and sending chats seemingly meant for other people, including bank balances. Meta calls the examples isolated incidents; tests with Signal and the AI Now Institute reproduced the Signal access.",
+      "published_at": "2026-11-18T12:00:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "ai agents",
+        "privacy",
+        "safety"
+      ],
+      "id": "as-meta-bets-big-on-muse-ai-agent-early-safety-mishaps-surface",
+      "added_at": "2026-11-18T17:36:32Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Unsiloed AI raised $7.5 million in seed funding led by Felicis to turn complex enterprise documents into structured, traceable data that AI agents can work with accurately.",
+      "tags": [
+        "funding",
+        "startups",
+        "ai-agents",
+        "document-ai"
+      ],
+      "title": "Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents",
+      "url": "https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/",
+      "id": "felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "published_at": "2026-11-18T11:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Humyn Labs raised $47 million in equity and venture debt to record and label real-world human activity as training data for U.S. robotics and physical-AI developers.",
+      "tags": [
+        "funding",
+        "robotics",
+        "training-data",
+        "startups"
+      ],
+      "title": "India's Humyn Labs raises $47M to feed U.S. robotics companies the data they need",
+      "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+      "id": "india-s-humyn-labs-raises-47m-to-feed-u-s-robotics-companies-the-data-they-need",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "published_at": "2026-11-18T11:16:00Z",
+      "source": "The Verge",
+      "summary": "Suno added Visuals, a feature that turns songs into AI-generated images and up-to-15-second videos that sync to the music and can lip-sync to lyrics, on web, iOS and Android.",
+      "tags": [
+        "suno",
+        "ai-music",
+        "ai-video",
+        "generative-ai"
+      ],
+      "title": "Suno now lets you make AI videos for your AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1036415/suno-visuals-ai-generated-video-images-feature",
+      "id": "suno-now-lets-you-make-ai-videos-for-your-ai-music",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "published_at": "2026-11-18T11:02:05Z",
+      "source": "Mac Observer",
+      "summary": "Nvidia agreed to buy about $10 billion of Anthropic shares in a private placement closing alongside the IPO, part of a $26 billion placement backed by seven chip and cloud companies including Google, Microsoft, AMD, Broadcom, Micron and TSMC.",
+      "tags": [
+        "anthropic",
+        "nvidia",
+        "ipo",
+        "funding"
+      ],
+      "title": "Nvidia to Buy $10 Billion in Anthropic Shares as AI Startup Prepares for IPO",
+      "url": "https://www.macobserver.com/news/nvidia-to-buy-10-billion-in-anthropic-shares-as-ai-startup-prepares-for-ipo/",
+      "id": "nvidia-to-buy-10-billion-in-anthropic-shares-as-ai-startup-prepares-for-ipo",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "title": "Musing out loud",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1036044/musing-out-loud",
+      "source": "The Verge",
+      "summary": "Meta is expanding Muse voice mode from phones to Apple Watch and Wear OS, Meta AI chief Alexandr Wang announced. The voice mode arrived in the Muse mobile app a couple of weeks ago.",
+      "published_at": "2026-11-18T10:32:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "voice",
+        "wearables"
+      ],
+      "id": "musing-out-loud",
+      "added_at": "2026-11-18T17:36:32Z"
+    },
+    {
+      "published_at": "2026-11-18T10:20:30Z",
+      "source": "MIT Technology Review",
+      "summary": "Startup Osmo says its AI-powered digital nose now matches human smell performance, a milestone for machine olfaction with applications from fragrance to disease detection.",
+      "tags": [
+        "ai startup",
+        "sensors",
+        "osmo"
+      ],
+      "title": "This smell startup says its AI nose is as good as a human's",
+      "url": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
+      "id": "this-smell-startup-says-its-ai-nose-is-as-good-as-a-human-s",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T08:00:00Z",
+      "source": "UK Parliament",
+      "summary": "A UK parliamentary committee report calls for statutory reporting of frontier AI safety incidents, noting OpenAI and Anthropic backed a legal footing while Google DeepMind and Meta preferred standardised voluntary frameworks.",
+      "tags": [
+        "policy",
+        "ai safety",
+        "uk",
+        "regulation"
+      ],
+      "title": "Guardrails for growth: AI safety and security",
+      "url": "https://committees.parliament.uk/publications/55827/documents/315162/default/",
+      "id": "guardrails-for-growth-ai-safety-and-security",
+      "added_at": "2026-11-18T08:37:40Z"
+    },
+    {
+      "published_at": "2026-11-18T07:43:34Z",
+      "source": "SecurityWeek",
+      "summary": "Security firm Calif disclosed Java4Shell, a critical memory-corruption flaw in OpenJDK's Base64 decoder that it says enables unauthenticated remote code execution in apps like Jira, Jenkins and Keycloak; researcher Quang Luong found it in about an hour using OpenAI's Codex. Oracle shipped fixes on November 17 in its November Critical Patch Update.",
+      "tags": [
+        "ai-security",
+        "vulnerability",
+        "research",
+        "openai"
+      ],
+      "title": "Java4Shell: critical Java flaw found with AI in about an hour, patched by Oracle",
+      "url": "https://www.securityweek.com/java4shell-vulnerability-puts-many-enterprise-applications-at-risk-of-takeover/",
+      "id": "java4shell-critical-java-flaw-found-with-ai-in-about-an-hour-patched-by-oracle",
+      "added_at": "2026-11-19T02:37:52Z"
+    },
+    {
+      "published_at": "2026-11-18T01:44:21Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia disclosed its stakes in private companies are now worth $65.5 billion, up from $22 billion in January, after investing $16 billion in equities last quarter, but investors expect interim CEO Colette Kress to take a more selective approach to startup deals without Jensen Huang.",
+      "tags": [
+        "nvidia",
+        "ai-investment",
+        "startups"
+      ],
+      "title": "Nvidia's startup stakes ballooned to $65B, but Huang's exit puts future deals in doubt",
+      "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
+      "id": "nvidia-s-startup-stakes-ballooned-to-65b-but-huang-s-exit-puts-future-deals-in-d",
+      "added_at": "2026-11-18T05:35:01Z"
+    },
+    {
+      "published_at": "2026-11-18T00:27:00Z",
+      "source": "Ars Technica",
+      "summary": "At Ignite, Microsoft pitched Copilot as 'the new OS for work,' with Word, Excel and PowerPoint now running inside Copilot and always-on agents coming next.",
+      "tags": [
+        "microsoft",
+        "copilot",
+        "agents"
+      ],
+      "title": "Copilot is “the new OS for work,” and now Office runs inside of it",
+      "url": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
+      "id": "copilot-is-the-new-os-for-work-and-now-office-runs-inside-of-it",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-18T00:16:50Z",
+      "source": "TechCrunch",
+      "summary": "In its first earnings report since Jensen Huang's exit, Nvidia posted $115.8 billion in quarterly revenue, up 103% year over year, beating its own guidance. Interim CEO Colette Kress guided to about $130 billion next quarter and raised the fiscal 2028 growth outlook to roughly 75%.",
+      "tags": [
+        "nvidia",
+        "earnings",
+        "chips",
+        "data center"
+      ],
+      "title": "Nvidia promises that revenue will keep soaring — for now",
+      "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
+      "id": "nvidia-promises-that-revenue-will-keep-soaring-for-now",
+      "added_at": "2026-11-18T17:36:32Z"
+    }
+  ],
+  "link": "archive_20261216_hwti.json"
+}
