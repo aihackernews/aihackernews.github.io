@@ -1,0 +1,221 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-17T09:03:35Z",
+      "source": "WiseVoter",
+      "summary": "Jasjit Sekhon, Google DeepMind's chief strategy officer, has left to join Anthropic, where he says he will work on ensuring Claude practices and values epistemic rigor, as the Claude maker prepares for its Nasdaq debut this week.",
+      "tags": [
+        "anthropic",
+        "deepmind",
+        "hiring"
+      ],
+      "title": "Google DeepMind Strategy Chief Joins Anthropic",
+      "url": "https://wisevoter.com/world/2026/11/17/deepmind-strategy-chief-sekhon-joins-anthropic",
+      "id": "google-deepmind-strategy-chief-joins-anthropic",
+      "added_at": "2026-11-17T17:36:31Z"
+    },
+    {
+      "published_at": "2026-11-17T08:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI launched ChatGPT for Sales, a version of its assistant tailored to sales teams, with tools for prospecting, preparing for meetings and following up with customers.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "sales",
+        "agents"
+      ],
+      "title": "Introducing ChatGPT for Sales",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "id": "introducing-chatgpt-for-sales",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-17T07:34:27Z",
+      "source": "TechBooky",
+      "summary": "OpenAI doubled its ChatGPT for Academic Researchers program to a goal of 200,000 scientists, with 50,000 new grants opening November 23 on a first-come, first-served basis, each covering free ChatGPT Plus for the recipient and up to two collaborators for 12 months.",
+      "tags": [
+        "openai",
+        "research",
+        "education"
+      ],
+      "title": "OpenAI doubles free ChatGPT access for academic researchers to 200,000",
+      "url": "https://www.techbooky.com/openai-opens-50000-new-chatgpt-grants-for-academic-researchers/",
+      "id": "openai-doubles-free-chatgpt-access-for-academic-researchers-to-200-000",
+      "added_at": "2026-11-17T17:36:31Z"
+    },
+    {
+      "published_at": "2026-11-17T07:18:24Z",
+      "source": "Reuters",
+      "summary": "Speaking at the APEC CEO Summit in Shenzhen, Baidu CEO Robin Li warned that AI bubble fears could become reality if heavy investment fails to translate into profits, saying value ultimately has to be captured at the application layer; Baidu also launched a token exchange to ease compute shortages.",
+      "tags": [
+        "ai-bubble",
+        "china",
+        "industry"
+      ],
+      "title": "Baidu CEO says AI investment must deliver profits to avoid bubble",
+      "url": "https://985theriver.com/2026/11/17/baidu-ceo-says-ai-investment-must-deliver-profits-to-avoid-bubble/",
+      "id": "baidu-ceo-says-ai-investment-must-deliver-profits-to-avoid-bubble",
+      "added_at": "2026-11-17T17:36:31Z"
+    },
+    {
+      "published_at": "2026-11-17T06:40:49Z",
+      "source": "The Investor",
+      "summary": "Hyundai Motor Group bought out SoftBank's remaining 9.65% stake in Boston Dynamics, taking full ownership as it pushes to mass-produce the Atlas humanoid robot, targeting 30,000 units a year by 2028.",
+      "tags": [
+        "hyundai",
+        "boston dynamics",
+        "robotics",
+        "atlas"
+      ],
+      "title": "Hyundai Motor takes full ownership of Boston Dynamics",
+      "url": "https://www.theinvestor.co.kr/article/10940058",
+      "id": "hyundai-motor-takes-full-ownership-of-boston-dynamics",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "title": "Google spots the first hacker AI system that finds and exploits flaws autonomously",
+      "url": "https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html",
+      "source": "CSO Online",
+      "summary": "Google Threat Intelligence Group says it found a multi-agent framework dubbed exploit_agent that turns security patches into working exploits with no human in the loop, the first time researchers have seen vulnerability discovery and exploitation fully automated by threat actors.",
+      "published_at": "2026-11-17T05:17:12Z",
+      "tags": [
+        "google",
+        "security",
+        "agents",
+        "research"
+      ],
+      "id": "google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomous",
+      "added_at": "2026-11-18T02:34:34Z"
+    },
+    {
+      "published_at": "2026-11-17T02:13:41Z",
+      "source": "Mem",
+      "summary": "AI note-taking app Mem announced it will shut down on January 15, 2027, with notes becoming read-only on December 18, 2026. The company has paused all billing and is urging users to export their notes before the shutdown.",
+      "tags": [
+        "ai-startups",
+        "apps",
+        "note-taking"
+      ],
+      "title": "Mem Is Shutting Down",
+      "url": "https://get.mem.ai/blog/mem-is-shutting-down",
+      "id": "mem-is-shutting-down",
+      "added_at": "2026-11-17T08:37:58Z"
+    },
+    {
+      "published_at": "2026-11-17T01:27:49Z",
+      "source": "Memeburn",
+      "summary": "Anthropic's IPO drew orders for nearly seven times the shares on offer ahead of pricing on November 18 and a Nasdaq debut as ANT on November 19, while $26 billion of the proceeds would come from its own suppliers, including Google and Nvidia at about $10 billion each.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "funding"
+      ],
+      "title": "Anthropic's IPO Is 7x Oversubscribed, but Its Record Depends on $26 Billion From Its Own Suppliers",
+      "url": "https://memeburn.com/anthropics-ipo-is-7x-oversubscribed-but-its-record-depends-on-26-billion/",
+      "id": "anthropic-s-ipo-is-7x-oversubscribed-but-its-record-depends-on-26-billion-from-i",
+      "added_at": "2026-11-17T17:36:31Z"
+    },
+    {
+      "published_at": "2026-11-17T00:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI is opening its cybersecurity tool Daybreak to NATO and European governments, expanding access to AI defenses that help allied cyber teams detect and respond to threats.",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "nato",
+        "daybreak"
+      ],
+      "title": "Strengthening NATO and allied cyber defenses with AI",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "id": "strengthening-nato-and-allied-cyber-defenses-with-ai",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-16T23:45:51Z",
+      "source": "SiliconANGLE",
+      "summary": "Noeri, a startup founded by Stanford AI professors Yejin Choi and Carlos Guestrin, launched with $110 million in funding led by Menlo Ventures. The company builds enterprise AI systems that keep improving by studying a company's data and workflows and proposing changes to instructions, tools, and models.",
+      "tags": [
+        "startups",
+        "funding",
+        "enterprise-ai"
+      ],
+      "title": "Noeri raises $110M to help companies build living AI systems that self-improve over time",
+      "url": "https://siliconangle.com/2026/11/16/noeri-raises-110m-to-help-companies-build-living-ai-systems-that-self-improve-over-time/",
+      "id": "noeri-raises-110m-to-help-companies-build-living-ai-systems-that-self-improve-ov",
+      "added_at": "2026-11-17T08:37:58Z"
+    },
+    {
+      "published_at": "2026-11-16T23:32:00Z",
+      "source": "TechCrunch",
+      "summary": "Three months after launching, AI cybersecurity startup Corma raised a $125M Series A led by NEA at a $1B valuation, bringing its total raised to $185M. Demand surged after an October 21 wave of disclosed flaws in PHP, Node.js and LiteLLM sent CISOs scrambling for AI-driven defense.",
+      "tags": [
+        "cybersecurity",
+        "funding",
+        "ai-agents",
+        "startups"
+      ],
+      "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
+      "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
+      "id": "cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T23:30:00Z",
+      "source": "Xusheng Li",
+      "summary": "Reverse engineering found a Windows 11 component, MissionControlAggregator, recording which coding agents (Codex, Claude, Copilot, Cursor) and developer tools are used and reporting it via Windows Diagnostics, uploaded to Microsoft unless optional diagnostic data is turned off. The finding was trending on Hacker News.",
+      "tags": [
+        "privacy",
+        "windows",
+        "coding-agents",
+        "telemetry"
+      ],
+      "title": "Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use",
+      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+      "id": "windows-11-is-collecting-data-on-which-coding-agents-and-developer-tools-you-use",
+      "added_at": "2026-11-17T02:38:09Z"
+    },
+    {
+      "published_at": "2026-11-16T23:16:00Z",
+      "source": "The Verge",
+      "summary": "Prominent tech figures including David Sacks, Tim Sweeney and Replit's Amjad Masad are questioning the circumstances of Jensen Huang's resignation, with a theory spreading in Silicon Valley that the scandal was a coordinated plot against the former Nvidia CEO.",
+      "tags": [
+        "nvidia",
+        "jensen-huang"
+      ],
+      "title": "Tech leaders are convinced that Jensen Huang's exit was a plot against him",
+      "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+      "id": "tech-leaders-are-convinced-that-jensen-huang-s-exit-was-a-plot-against-him",
+      "added_at": "2026-11-16T23:41:22Z"
+    },
+    {
+      "title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
+      "url": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
+      "source": "NVIDIA Blog",
+      "summary": "At SC26, NVIDIA introduced the DGX Spark HPC Developer Kit, a four-node cluster of GB10-powered DGX Spark systems linked in a ring with 512GB of combined memory and 20TB of NVMe storage, aimed at letting researchers run scientific simulations and models up to 700B parameters locally on a desk.",
+      "published_at": "2026-11-16T23:00:05Z",
+      "tags": [
+        "hardware",
+        "nvidia",
+        "hpc",
+        "infrastructure"
+      ],
+      "id": "nvidia-dgx-spark-developer-kit-turns-a-desk-into-a-supercomputing-lab",
+      "added_at": "2026-11-17T11:33:54Z"
+    },
+    {
+      "published_at": "2026-11-16T22:58:00Z",
+      "source": "Ars Technica",
+      "summary": "A robotics startup building soldier robots and backed by Eric Trump has missed payroll and may collapse, a year after its CEO used company funds for a luxury home.",
+      "tags": [
+        "robotics",
+        "startups",
+        "funding"
+      ],
+      "title": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
+      "url": "https://arstechnica.com/ai/2026/11/robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse/",
+      "id": "robo-soldier-startup-backed-by-eric-trump-misses-payroll-may-collapse",
+      "added_at": "2026-11-16T23:41:22Z"
+    }
+  ],
+  "link": "archive_20261215_y4qu.json"
+}
