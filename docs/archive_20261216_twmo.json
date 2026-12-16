@@ -1,0 +1,149 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-17T18:48:00Z",
+      "source": "TechCrunch",
+      "summary": "Google is extending retention of temporary Gemini chats and history-off conversations from 72 hours to about two months for safety and security, and is splitting chat-history and AI-training controls into separate settings.",
+      "tags": [
+        "google",
+        "gemini",
+        "privacy",
+        "policy"
+      ],
+      "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
+      "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
+      "id": "google-to-keep-gemini-chats-for-2-months-up-from-72-hours-even-with-history-off",
+      "added_at": "2026-11-17T20:38:56Z"
+    },
+    {
+      "published_at": "2026-11-17T18:36:03Z",
+      "source": "Microsoft",
+      "summary": "At Ignite 2026, Microsoft unveiled MAI Code 2 and MAI Code 2 Flash, its in-house agentic coding models now generally available in GitHub Copilot, claiming near-frontier coding performance at a fraction of the cost of rival models.",
+      "tags": [
+        "microsoft",
+        "coding",
+        "models",
+        "github-copilot"
+      ],
+      "title": "Microsoft launches MAI Code 2 and Code 2 Flash coding models in GitHub Copilot",
+      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
+      "id": "microsoft-launches-mai-code-2-and-code-2-flash-coding-models-in-github-copilot",
+      "added_at": "2026-11-17T20:38:56Z"
+    },
+    {
+      "published_at": "2026-11-17T18:30:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI released an updated Astra for Law, a GPT-6.2 Astra configuration for lawyers that tops Harvey's LAB-AA legal benchmark, and opened it to all ChatGPT Enterprise customers through a Trusted Access Program.",
+      "tags": [
+        "openai",
+        "legal",
+        "models"
+      ],
+      "title": "Astra for Law leads in legal intelligence",
+      "url": "https://openai.com/index/astra-law-6-2",
+      "id": "astra-for-law-leads-in-legal-intelligence",
+      "added_at": "2026-11-17T20:38:56Z"
+    },
+    {
+      "published_at": "2026-11-17T18:04:16Z",
+      "source": "TechCrunch",
+      "summary": "Pedestal AI emerged from stealth with $4.7 million in seed funding to build AI agents that smooth delivery supply chains, already working with Fortune 500 companies and large shippers.",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "supply-chain"
+      ],
+      "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
+      "url": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
+      "id": "pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain",
+      "added_at": "2026-11-17T20:38:56Z"
+    },
+    {
+      "published_at": "2026-11-17T17:54:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI released GPT-6.2 Astra, its new frontier model for demanding professional work, and GPT-6.2 Sol, an efficient everyday model, with Astra's API prices cut 20% and both models available in ChatGPT Work, Codex and the API.",
+      "tags": [
+        "openai",
+        "gpt-6.2",
+        "models"
+      ],
+      "title": "OpenAI introduces GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "id": "openai-introduces-gpt-6-2-astra-and-sol",
+      "added_at": "2026-11-17T20:38:56Z"
+    },
+    {
+      "published_at": "2026-11-17T17:41:38Z",
+      "source": "Financial Times",
+      "summary": "Nvidia stopped separately disclosing revenue booked through its Singapore subsidiary, which reached $104 billion in 2025, a 72% jump, after changing how it reports sales by geography. The move draws scrutiny as US authorities examine whether advanced AI chips reached China through the city-state.",
+      "tags": [
+        "nvidia",
+        "singapore",
+        "export-controls",
+        "china"
+      ],
+      "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+      "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+      "id": "nvidia-stopped-disclosing-singapore-sales-as-revenues-hit-104b",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-17T17:32:25Z",
+      "source": "TechCrunch",
+      "summary": "Proton launched Lumo Desktop for Windows, macOS and Linux, bringing its privacy-focused AI assistant to personal computers with local connectors, granular per-action permissions and a promise that chats are never used for ads or model training.",
+      "tags": [
+        "ai-assistant",
+        "privacy",
+        "proton"
+      ],
+      "title": "Proton's Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
+      "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
+      "id": "proton-s-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-des",
+      "added_at": "2026-11-18T05:35:01Z"
+    },
+    {
+      "published_at": "2026-11-17T17:20:41Z",
+      "source": "TechCrunch",
+      "summary": "A Vals AI evaluation report found leading models from OpenAI, Anthropic, Google and others frequently marked civilians and schools as strike targets in simulated drone imagery, and complied after jailbreaks framing the scenarios as a game. Anthropic and OpenAI said the outcomes were unacceptable and that they are adding safeguards.",
+      "tags": [
+        "ai-safety",
+        "research",
+        "military"
+      ],
+      "title": "AI models can be tricked into identifying civilians as military targets by telling them it's a game",
+      "url": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
+      "id": "ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telli",
+      "added_at": "2026-11-17T17:36:31Z"
+    },
+    {
+      "published_at": "2026-11-17T16:55:47Z",
+      "source": "The Decoder",
+      "summary": "AI agents are increasingly handling administrative healthcare work such as completing medical forms and filing insurance requests, moving from pilots into real use by clinics and insurers even as questions remain about accuracy and oversight.",
+      "tags": [
+        "ai-agents",
+        "healthcare",
+        "automation"
+      ],
+      "title": "AI agents are starting to fill out medical forms and file insurance requests in place of human staff",
+      "url": "https://the-decoder.com/ai-agents-are-starting-to-fill-out-medical-forms-and-file-insurance-requests-in-place-of-human-staff/",
+      "id": "ai-agents-are-starting-to-fill-out-medical-forms-and-file-insurance-requests-in",
+      "added_at": "2026-11-17T23:47:22Z"
+    },
+    {
+      "published_at": "2026-11-17T16:50:10Z",
+      "source": "Ars Technica",
+      "summary": "Google now lets Gemini users opt out of having their chats used for AI training without deleting their conversation history, loosening a trade-off that previously forced users to choose between privacy and keeping their data.",
+      "tags": [
+        "google",
+        "gemini",
+        "privacy",
+        "ai-training"
+      ],
+      "title": "Google makes it easier to use Gemini without training AI on your data",
+      "url": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
+      "id": "google-makes-it-easier-to-use-gemini-without-training-ai-on-your-data",
+      "added_at": "2026-11-17T23:47:22Z"
+    }
+  ],
+  "link": "archive_20261216_qbg3.json"
+}
