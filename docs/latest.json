@@ -1,6 +1,160 @@
 {
   "records": [
     {
+      "title": "Meadowport raises $3.5M to automate NetSuite rollouts",
+      "url": "https://dealroom-landing-page.pages.dev/news/182873-meadowport-raises-3-5m-to-automate-netsuite-rollouts/",
+      "source": "Dealroom",
+      "summary": "Meadowport raised $3.5 million in seed funding backed by Emergence Capital, Founder Collective, FJ Labs and Future Back Ventures. Its Loam platform automates more than 40% of NetSuite implementation hours, with a goal of reaching 80%.",
+      "published_at": "2026-12-17T13:22:00Z",
+      "tags": [
+        "funding",
+        "enterprise-ai",
+        "erp"
+      ],
+      "id": "meadowport-raises-3-5m-to-automate-netsuite-rollouts",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "China's Qunxiang AI raises $16.4M Series A for compute marketplace",
+      "url": "https://dealroom-landing-page.pages.dev/news/182862-china-s-qunxiang-ai-raises-16-4m-series-a-for-compute-marketplace/",
+      "source": "Dealroom",
+      "summary": "Qunxiang AI closed a 110 million yuan Series A, about $16.4 million, without disclosing investors. It connects computing clusters and hardware holders with enterprise AI applications through its cloud computing marketplace.",
+      "published_at": "2026-12-17T13:01:59Z",
+      "tags": [
+        "funding",
+        "ai-infrastructure",
+        "china"
+      ],
+      "id": "china-s-qunxiang-ai-raises-16-4m-series-a-for-compute-marketplace",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Case45 Emerges from Stealth with More Than $8 Million to Pioneer Zero-Shot AI in Precision Oncology",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423452/0/en/case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in-precision-oncology.html",
+      "source": "GlobeNewswire",
+      "summary": "Case45 emerged from stealth with more than $8 million including a $7.4 million seed led by Modi Ventures. Its zero-shot model analyzes routine tumor tissue to predict cancer progression and treatment response across solid tumors.",
+      "published_at": "2026-12-17T13:00:00Z",
+      "tags": [
+        "funding",
+        "health-ai",
+        "oncology"
+      ],
+      "id": "case45-emerges-from-stealth-with-more-than-8-million-to-pioneer-zero-shot-ai-in",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "brightplace Raises $2M Pre-Seed as Renters and AI Agents Drive Rapid Adoption",
+      "url": "https://www.einpresswire.com/article/963196636/brightplace-raises-2m-pre-seed-as-renters-and-ai-agents-drive-rapid-adoption",
+      "source": "EIN Presswire",
+      "summary": "AI-native rental platform brightplace raised $2 million pre-seed from Communitas Capital, RET Ventures, Ciao Capital and Lettermark. AI tools now drive a third of its traffic, and ChatGPT referrals book tours at seven times the rate of traditional search.",
+      "published_at": "2026-12-17T13:00:00Z",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "real-estate"
+      ],
+      "id": "brightplace-raises-2m-pre-seed-as-renters-and-ai-agents-drive-rapid-adoption",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Solid Raises $6M Seed to Deliver Autonomous Business Operations",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html",
+      "source": "GlobeNewswire",
+      "summary": "Solid raised a $6 million seed co-led by Glasswing Ventures and Runa Capital, with angels from OpenAI and Nvidia. Each of its autonomous agents gets its own machine, accounts and approved budget to run business operations end to end.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "enterprise-ai"
+      ],
+      "id": "solid-raises-6m-seed-to-deliver-autonomous-business-operations",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Woodchuck Launches AI Platform for Construction Waste Tracking",
+      "url": "https://www.constructionowners.com/press-release/woodchuck-introduces-chucktrace-tm-an-ai-platform-for-construction-material-recovery-and-sustainability-intelligence",
+      "source": "Construction Owners",
+      "summary": "Woodchuck launched ChuckTrace, combining AI, computer vision and digital twins to track construction materials from origin through recovery. The platform aims to give builders and data center operators verifiable sustainability reporting.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "ai-products",
+        "construction",
+        "sustainability"
+      ],
+      "id": "woodchuck-launches-ai-platform-for-construction-waste-tracking",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+      "url": "https://www.reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Foxconn said it reported irregularities to police and dismissed staff after a report that nearly 100 Nvidia chips were stolen from a subsidiary factory and sold to Hong Kong and China. At least 10 people were suspected of involvement, according to TVBS.",
+      "published_at": "2026-12-17T11:30:00Z",
+      "tags": [
+        "nvidia",
+        "ai-chips",
+        "taiwan"
+      ],
+      "id": "foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-in-taiwan",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Senators to press Commerce Secretary over Nvidia chip smuggling",
+      "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Commerce Secretary Howard Lutnick faces public questioning by senators over Nvidia AI chip smuggling to China and whether his agency did enough to stop it. The hearing follows investigations into former Nvidia customer Megaspeed.",
+      "published_at": "2026-12-17T11:00:00Z",
+      "tags": [
+        "nvidia",
+        "ai-policy",
+        "export-controls"
+      ],
+      "id": "senators-to-press-commerce-secretary-over-nvidia-chip-smuggling",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
+      "url": "https://www.reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Senate Banking Committee leaders will ask Nvidia's board chair and three directors overseeing export controls to testify publicly. The bipartisan request also seeks testimony from Nvidia's general counsel and a Commerce export-controls official.",
+      "published_at": "2026-12-17T11:00:00Z",
+      "tags": [
+        "nvidia",
+        "ai-policy",
+        "export-controls"
+      ],
+      "id": "us-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says",
+      "url": "https://www.reuters.com/legal/government/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Treasury Secretary Scott Bessent said the US will not sell China AI chips more advanced than Nvidia's H200, though that ceiling should rise as newer generations arrive. He said Trump drew a hard line at the H200.",
+      "published_at": "2026-12-17T09:30:00Z",
+      "tags": [
+        "nvidia",
+        "ai-chips",
+        "export-controls"
+      ],
+      "id": "nvidia-s-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-be",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
+      "title": "Danish startup KIME raises $6.2M to bring AI agents and paid AI ads together",
+      "url": "https://techfundingnews.com/danish-startup-kime-raises-6-3m-to-bring-ai-agents-and-paid-ai-ads-together/",
+      "source": "Tech Funding News",
+      "summary": "Copenhagen startup KIME raised a $6.2 million seed led by Seed Capital and claims more than 400 customers in over 25 markets. Its agents track how AI assistants recommend brands and act to improve that visibility.",
+      "published_at": "2026-12-17T09:00:00Z",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "marketing"
+      ],
+      "id": "danish-startup-kime-raises-6-2m-to-bring-ai-agents-and-paid-ai-ads-together",
+      "added_at": "2026-12-17T14:33:45Z"
+    },
+    {
       "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
       "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
       "source": "The Decoder",
@@ -14295,164 +14449,7 @@
       "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
       "id": "amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructu",
       "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T23:25:00Z",
-      "source": "TechCrunch",
-      "summary": "At the NYT DealBook Summit, Elon Musk said Nvidia's board made a poor decision ousting Jensen Huang, calling him irreplaceable and saying he would hire him. Musk also signed a petition with over 200,000 others urging Nvidia to reinstate its former CEO.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "industry"
-      ],
-      "title": "Elon Musk says ousting Jensen Huang is like 'kicking Michael Jordan off your team'",
-      "url": "https://techcrunch.com/2026/11/18/elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team/",
-      "id": "elon-musk-says-ousting-jensen-huang-is-like-kicking-michael-jordan-off-your-team",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T23:24:00Z",
-      "source": "The Verge",
-      "summary": "New York City, Los Angeles and Chicago school districts are weighing alternatives to Google Search after Google said schools that opt out of its Gemini-powered AI features will lose Search access too, since the two are deeply integrated.",
-      "tags": [
-        "google",
-        "gemini",
-        "education",
-        "ai-policy"
-      ],
-      "title": "The nation's largest school districts consider ditching Google Search",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037047/nations-largest-school-districts-consider-ditching-google-search",
-      "id": "the-nation-s-largest-school-districts-consider-ditching-google-search",
-      "added_at": "2026-11-19T11:34:33Z"
-    },
-    {
-      "published_at": "2026-11-18T23:17:28Z",
-      "source": "TechCrunch",
-      "summary": "Speaking at the DealBook Summit, Nadella said he retains confidence in Nvidia's team under interim CEO Colette Kress after Jensen Huang's resignation, calling the departure 'pretty tragic.'",
-      "tags": [
-        "nvidia",
-        "microsoft",
-        "leadership"
-      ],
-      "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang's exit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
-      "id": "microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huang-s-exit",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-18T23:17:00Z",
-      "source": "The Verge",
-      "summary": "The nation's largest school districts are moving away from Google's tools in favor of AI-powered alternatives. The shift marks a significant change in how schools choose classroom technology as AI products gain ground in education.",
-      "tags": [
-        "education",
-        "google",
-        "ai-products"
-      ],
-      "title": "The nation's largest school districts are ditching Google for AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-      "id": "the-nation-s-largest-school-districts-are-ditching-google-for-ai",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T22:58:00Z",
-      "source": "TechCrunch",
-      "summary": "Microsoft CEO Satya Nadella said the rise of AI agents will reshape the internet's economics, forcing ad-based aggregators to rethink their business models as agents, not humans, browse and transact. He warned companies that block agents risk losing out to rivals that embrace them.",
-      "tags": [
-        "ai-agents",
-        "microsoft",
-        "web"
-      ],
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "id": "satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T22:56:00Z",
-      "source": "The Verge",
-      "summary": "Musk said Jensen Huang's departure from xAI's board was 'a no-brainer' following Huang's resignation as Nvidia CEO.",
-      "tags": [
-        "xai",
-        "nvidia",
-        "elon-musk"
-      ],
-      "title": "Elon Musk on Jensen Huang's departure from xAI's board: 'It's a no-brainer.'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037171/elon-musk-jensen-huang-xai-board-nvidia-grok",
-      "id": "elon-musk-on-jensen-huang-s-departure-from-xai-s-board-it-s-a-no-brainer",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-18T22:35:00Z",
-      "source": "The Verge",
-      "summary": "Microsoft CEO Satya Nadella said he does not know when the rush to patch vulnerabilities discovered by AI will end, as organizations scramble to fix flaws found by frontier models. The comments came at the NYT DealBook Summit amid a wave of AI-discovered critical bugs.",
-      "tags": [
-        "cybersecurity",
-        "microsoft",
-        "ai-safety"
-      ],
-      "title": "Microsoft CEO Satya Nadella doesn't know when the rush to patch AI-discovered bugs will end",
-      "url": "https://www.theverge.com/tech/1037140/microsoft-satya-nadella-ai-bug-bounty",
-      "id": "microsoft-ceo-satya-nadella-doesn-t-know-when-the-rush-to-patch-ai-discovered-bu",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T22:35:00Z",
-      "source": "The Verge",
-      "summary": "Anthropic priced its initial public offering at $83 per share, above its $70-to-$78 range, ahead of its Nasdaq debut as ANT on Thursday. The pricing caps a record-breaking offering for the first major pure-play AI company to go public.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "title": "Anthropic priced its initial public offering at $83 per share",
-      "url": "https://www.theverge.com/tech/1037128/anthropic-ipo-share-price",
-      "id": "anthropic-priced-its-initial-public-offering-at-83-per-share",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T22:01:00Z",
-      "source": "Runtime Wire",
-      "summary": "OpenAI launched ChatGPT for Accounting, a dedicated plugin plus partner connectors for QuickBooks, Xero, Oracle NetSuite, BILL, FreshBooks, Rillet and Campfire, to handle invoices, bank reconciliation, month-end reports and audit prep, with humans approving entries before they post.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "accounting",
-        "product"
-      ],
-      "title": "OpenAI launches ChatGPT for Accounting across QuickBooks, Xero and NetSuite",
-      "url": "https://runtimewire.com/article/openai-launches-chatgpt-for-accounting-across-quickbooks-xero-and-netsuite",
-      "id": "openai-launches-chatgpt-for-accounting-across-quickbooks-xero-and-netsuite",
-      "added_at": "2026-11-19T08:34:01Z"
-    },
-    {
-      "published_at": "2026-11-18T22:00:00Z",
-      "source": "Cloudflare Blog",
-      "summary": "Cloudflare released open weights for its redesigned 27B-parameter Clairic and a new 9B Clairic-flash, models that turn unstructured text, images and PDFs into typed values and forecasts, hosted on Workers AI and Hugging Face. The release also introduces the Workers AI Superintelligence team, Cloudflare's frontier AI research group.",
-      "tags": [
-        "models",
-        "open-weight",
-        "cloudflare",
-        "data-extraction"
-      ],
-      "title": "Cloudflare open-weights Clairic and Clairic-flash for data extraction",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "id": "cloudflare-open-weights-clairic-and-clairic-flash-for-data-extraction",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T21:57:40Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia said it will file its quarterly 10-Q in the coming weeks rather than on earnings day as usual, offering no reason. Management told an analyst the delay relates to whether the filing must disclose more about the ongoing investigation into Jensen Huang.",
-      "tags": [
-        "nvidia",
-        "sec",
-        "earnings"
-      ],
-      "title": "Nvidia created a weird bit of intrigue by not filing a routine SEC report",
-      "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
-      "id": "nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report",
-      "added_at": "2026-11-18T23:39:55Z"
     }
   ],
-  "link": "archive_20261217_0rxv.json"
+  "link": "archive_20261217_min0.json"
 }
