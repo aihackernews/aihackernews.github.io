@@ -1,6 +1,175 @@
 {
   "records": [
     {
+      "title": "DeepSeek invests in embodied AI startup Grid Robotics",
+      "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/",
+      "source": "TechNode",
+      "summary": "Corporate filings show DeepSeek has invested in Beijing-based Grid Robotics, founded in September 2026 to build a general-purpose AI system for robots. HongShan, Monolith Management and LimX Dynamics also appear as new shareholders.",
+      "published_at": "2026-12-17T06:25:40Z",
+      "tags": [
+        "deepseek",
+        "robotics",
+        "funding"
+      ],
+      "id": "deepseek-invests-in-embodied-ai-startup-grid-robotics",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Anthropic's Official Rust SDK Is Here — cargo add anthropic, Typed Messages, Managed Agents, One Catch",
+      "url": "https://dev.to/shakeelahmed/anthropics-official-rust-sdk-is-here-cargo-add-anthropic-typed-messages-managed-agents-one-1mo5",
+      "source": "DEV Community",
+      "summary": "Anthropic released its official Rust SDK in public beta on December 16, covering the full Messages API and Claude Managed Agents via the anthropic crate. A breaking 0.2.0 release followed about four hours after 0.1.0, so developers are advised to pin versions.",
+      "published_at": "2026-12-17T04:21:50Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "sdk",
+        "rust"
+      ],
+      "id": "anthropic-s-official-rust-sdk-is-here-cargo-add-anthropic-typed-messages-managed",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Belgian travel AI startup Cumbaya raises €1.5 million",
+      "url": "http://dealroom.co/news/182665-belgian-travel-ai-startup-cumbaya-raises-1-5-million/",
+      "source": "Dealroom",
+      "summary": "Leuven-based Cumbaya raised €1.5 million for AI software that helps travel agencies plan and book trips alongside existing booking systems such as Amadeus. The money will grow its commercial team and fund expansion into the Netherlands, Germany and the UK.",
+      "published_at": "2026-12-17T01:47:00Z",
+      "tags": [
+        "funding",
+        "travel",
+        "startups"
+      ],
+      "id": "belgian-travel-ai-startup-cumbaya-raises-1-5-million",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Topmoon raises seed round for AI real estate videos",
+      "url": "http://dealroom.co/news/182664-topmoon-raises-seed-round-for-ai-real-estate-videos/",
+      "source": "Dealroom",
+      "summary": "Austin-based Topmoon raised an undisclosed several-million-dollar seed round led by Impa Ventures. It makes AI-produced, human-checked marketing videos for North American real estate agents from their listing details.",
+      "published_at": "2026-12-17T01:44:59Z",
+      "tags": [
+        "funding",
+        "real-estate",
+        "video"
+      ],
+      "id": "topmoon-raises-seed-round-for-ai-real-estate-videos",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Persim Labs raises $12M to teach robots hand skills from video",
+      "url": "https://dealroom.co/news/182652-persim-labs-raises-12m-to-teach-robots-hand-skills-from-video/",
+      "source": "Dealroom",
+      "summary": "Persim Labs emerged from stealth with $12 million in seed funding led by Spark Capital for software that teaches robots hand skills from ordinary human video. Its Human2Sim pipeline reconstructs scenes from video and lets robots practice in thousands of simulated versions.",
+      "published_at": "2026-12-17T00:26:05Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "simulation"
+      ],
+      "id": "persim-labs-raises-12m-to-teach-robots-hand-skills-from-video",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Character.AI gets court approval to sell its business for $25 million",
+      "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/",
+      "source": "Reuters",
+      "summary": "A US bankruptcy judge allowed Character.AI to sell its app and chatbot business for $24.7 million to Octave-backed Smirks and Pangs, rejecting a higher $40 million bid over data-sale legal risks. A separate $20 million Disney technology license still awaits a ruling.",
+      "published_at": "2026-12-16T23:00:00Z",
+      "tags": [
+        "character-ai",
+        "bankruptcy",
+        "policy"
+      ],
+      "id": "character-ai-gets-court-approval-to-sell-its-business-for-25-million",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Valency raises $6.2M for an AI-era research platform independent of the labs",
+      "url": "https://dealroom.co/news/182621-valency-raises-6-2m-for-an-ai-era-research-platform-independent-of-the-l/",
+      "source": "Dealroom",
+      "summary": "Valency Systems raised $6.2 million in seed funding from The House Fund, Javelin Venture Partners and angels including Databricks cofounder Ion Stoica. Its platform lets researchers publish papers for free with AI-assisted review, positioning itself as independent of the major AI labs.",
+      "published_at": "2026-12-16T21:08:52Z",
+      "tags": [
+        "funding",
+        "research",
+        "publishing"
+      ],
+      "id": "valency-raises-6-2m-for-an-ai-era-research-platform-independent-of-the-labs",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "OpenAI Foundation commits $200 million in grants to fight TB, newborn deaths",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/openai-foundation-commits-200-million-grants-fight-tb-newborn-deaths-2026-12-16/",
+      "source": "Reuters",
+      "summary": "The OpenAI Foundation will give $200 million to researchers tackling tuberculosis and newborn mortality, including $77.2 million to the University of Cape Town for TB vaccines with AI-designed candidates. Another $37.4 million goes to Northwestern for an AI early-warning system for newborns.",
+      "published_at": "2026-12-16T14:00:00Z",
+      "tags": [
+        "openai",
+        "health",
+        "grants"
+      ],
+      "id": "openai-foundation-commits-200-million-in-grants-to-fight-tb-newborn-deaths",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Coinflow raises $42M Series B to settle AI agent payments faster",
+      "url": "http://dealroom.co/news/182439-coinflow-raises-42m-series-b-to-settle-ai-agent-payments-faster/",
+      "source": "Dealroom",
+      "summary": "Chicago payments startup Coinflow raised $42 million led by HSG at a valuation above $500 million, bringing total funding past $70 million. It connects traditional payment rails with stablecoin infrastructure for near-instant settlement, including for AI agent purchases.",
+      "published_at": "2026-12-16T13:57:00Z",
+      "tags": [
+        "funding",
+        "payments",
+        "agents"
+      ],
+      "id": "coinflow-raises-42m-series-b-to-settle-ai-agent-payments-faster",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Introducing North Code",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "source": "Cohere",
+      "summary": "Cohere introduced North Code, a secure enterprise AI coding platform with coding agents, optional security review on every pull request and centralized governance. It is available for enterprise deployments now, with on-premises support planned for 2027.",
+      "published_at": "2026-12-16T12:00:00Z",
+      "tags": [
+        "cohere",
+        "coding",
+        "enterprise"
+      ],
+      "id": "introducing-north-code",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "What does Trump's new power over the Copyright Office mean for AI?",
+      "url": "https://www.reuters.com/legal/government/what-does-trumps-new-power-over-the-copyright-office-mean-ai-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Congress gave the Trump administration new authority over the US Copyright Office, separating it from the Library of Congress and letting the president appoint its director. The change could matter for AI companies fighting lawsuits over using copyrighted work for training.",
+      "published_at": "2026-12-16T11:00:00Z",
+      "tags": [
+        "policy",
+        "copyright",
+        "regulation"
+      ],
+      "id": "what-does-trump-s-new-power-over-the-copyright-office-mean-for-ai",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
+      "title": "Gide advises Mistral AI in connection with a €229 million financing to develop its computing capacity in Les Ulis (France)",
+      "url": "https://www.gide.com/en/news-insights/gide-advises-mistral-ai-in-connection-with-a-e229-million-financing-to-develop-its-computing-capacity-in-les-ulis-france/",
+      "source": "Gide",
+      "summary": "Mistral AI secured €229 million in bank financing from six lenders to develop computing capacity at Les Ulis, south of Paris, with French state support through Bpifrance Assurance Export. It is the first AI compute financing to benefit from France's Strategic Projects Guarantee.",
+      "published_at": "2026-12-15T16:35:32Z",
+      "tags": [
+        "mistral",
+        "infrastructure",
+        "funding"
+      ],
+      "id": "gide-advises-mistral-ai-in-connection-with-a-229-million-financing-to-develop-it",
+      "added_at": "2026-12-17T08:35:19Z"
+    },
+    {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "TechCrunch",
@@ -14280,181 +14449,7 @@
       "url": "https://runtimewire.com/article/firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
       "id": "firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
       "added_at": "2026-11-19T08:34:01Z"
-    },
-    {
-      "published_at": "2026-11-18T19:40:00Z",
-      "source": "Gizmodo",
-      "summary": "A coalition organized by the Center for AI Safety published the MisAnthropic Statement, signed by about 90 researchers, academics, and tech figures, arguing Anthropic is not a safe AI company as it goes public.",
-      "tags": [
-        "anthropic",
-        "ai-safety",
-        "policy",
-        "ipo"
-      ],
-      "title": "Anthropic's Critics Unite Against It Ahead of IPO",
-      "url": "https://gizmodo.com/the-accelerationists-are-trying-to-stop-anthropic-2000841831",
-      "id": "anthropic-s-critics-unite-against-it-ahead-of-ipo",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-18T19:40:00Z",
-      "source": "The Verge",
-      "summary": "The Trump administration's latest land deal will turn a site in the Philippines into an AI data-center hub. The project ties US AI infrastructure ambitions to overseas development as demand for compute keeps growing.",
-      "tags": [
-        "ai-infrastructure",
-        "policy",
-        "data-centers"
-      ],
-      "title": "Trump's latest land grab is an AI hub in the Philippines",
-      "url": "https://www.theverge.com/policy/1037143/trump-philippines-ai-data-centers",
-      "id": "trump-s-latest-land-grab-is-an-ai-hub-in-the-philippines",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T19:19:33Z",
-      "source": "Ars Technica",
-      "summary": "Internal Meta chats show employees alarmed that the Muse AI agent is accessing private information in ways users did not expect, adding to the safety questions around Meta's big agentic push.",
-      "tags": [
-        "meta",
-        "muse",
-        "privacy",
-        "ai agents"
-      ],
-      "title": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-      "url": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-      "id": "muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T18:57:00Z",
-      "source": "9to5Mac",
-      "summary": "OpenAI rolled out Live Dictation in ChatGPT, transcribing speech into text in real time as users talk instead of waiting for a recording to finish, and removed the previous 10-minute dictation limit. It is rolling out globally to all ChatGPT plans on iOS, Android, web and desktop.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "voice",
-        "dictation"
-      ],
-      "title": "ChatGPT app gains enhanced Live Dictation streaming without 10-minute limit",
-      "url": "https://9to5mac.com/2026/11/18/chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit/",
-      "id": "chatgpt-app-gains-enhanced-live-dictation-streaming-without-10-minute-limit",
-      "added_at": "2026-11-19T08:34:01Z"
-    },
-    {
-      "published_at": "2026-11-18T18:49:51Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind rolled out Genie 4 to AI Ultra subscribers through Project Genie, with chainable worlds that link scenes together and a community gallery for remixing other people's worlds.",
-      "tags": [
-        "google deepmind",
-        "genie 4",
-        "world models"
-      ],
-      "title": "Genie 4 is now available",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-      "id": "genie-4-is-now-available",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T18:47:36Z",
-      "source": "The Decoder",
-      "summary": "Microsoft is swapping third-party models for its own cheaper in-house models across its products, a shift that cuts costs and reduces its dependence on outside labs.",
-      "tags": [
-        "microsoft",
-        "ai models",
-        "enterprise"
-      ],
-      "title": "Microsoft is replacing outside AI models in its own products with cheaper in-house alternatives",
-      "url": "https://the-decoder.com/microsoft-is-replacing-outside-ai-models-in-its-own-products-with-cheaper-in-house-alternatives/",
-      "id": "microsoft-is-replacing-outside-ai-models-in-its-own-products-with-cheaper-in-hou",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T18:34:00Z",
-      "source": "The Verge",
-      "summary": "In Nvidia's first earnings call without Jensen Huang, interim CEO Colette Kress pushed back on brain-drain fears and signaled tighter reins on customer financing, raising the question of how much of Nvidia's dominance rested on Huang himself.",
-      "tags": [
-        "nvidia",
-        "earnings",
-        "analysis"
-      ],
-      "title": "What is Nvidia without AI's sugar daddy, the US government?",
-      "url": "https://www.theverge.com/tech/1036647/nvidia-q3-earnings-ai-sugar-daddy-us-government",
-      "id": "what-is-nvidia-without-ai-s-sugar-daddy-the-us-government",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-18T18:10:00Z",
-      "source": "Ars Technica",
-      "summary": "SimCity and The Sims creator Will Wright is building MyMems, a mobile social simulation due in 2027 that turns players' spoken memories into playable worlds with AI-driven characters based on people from their lives. Gallium Studios is building it with Artificial Agency's Behavior Engine, reviving the project formerly known as Proxi.",
-      "tags": [
-        "ai-gaming",
-        "simulation",
-        "will-wright",
-        "generative-ai"
-      ],
-      "title": "Will Wright's next simulation will use AI to mine content from your memories",
-      "url": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
-      "id": "will-wright-s-next-simulation-will-use-ai-to-mine-content-from-your-memories",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T18:04:05Z",
-      "source": "TechCrunch",
-      "summary": "Google added a private mode to its AI features in Search, letting people use AI answers without those queries being saved to their account history.",
-      "tags": [
-        "google",
-        "search",
-        "privacy",
-        "ai features"
-      ],
-      "title": "Google's AI feature in Search gets its own incognito mode",
-      "url": "https://techcrunch.com/2026/11/18/googles-ai-feature-in-search-gets-its-own-incognito-mode/",
-      "id": "google-s-ai-feature-in-search-gets-its-own-incognito-mode",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T17:50:00Z",
-      "source": "The Verge",
-      "summary": "Disney showed off new Star Wars animatronics whose AI-driven behavior gives the characters distinct personalities, a step toward more lifelike theme-park figures.",
-      "tags": [
-        "disney",
-        "robotics",
-        "ai"
-      ],
-      "title": "Disney's new Star Wars animatronics have actual personality",
-      "url": "https://www.theverge.com/tech/1037018/disney-star-wars-animatronic-personality-ai",
-      "id": "disney-s-new-star-wars-animatronics-have-actual-personality",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-18T17:45:47Z",
-      "source": "OpenAI",
-      "summary": "OpenAI says its models improved chip designs for its own Jalapeño inference chip and for AMD, delivering what it describes as a year's worth of optimization on top of AMD's own engineering.",
-      "tags": [
-        "openai",
-        "chip design",
-        "amd"
-      ],
-      "title": "Advancing chip design with OpenAI models",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-      "id": "advancing-chip-design-with-openai-models",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T17:32:10Z",
-      "source": "TechCrunch",
-      "summary": "Citibank updated its terms to say customers who grant AI agents access to their accounts are responsible for anything the agents do, including losses if the tools leak credentials or get hacked. JPMorgan, Bank of America, PNC and Citizens have issued similar warnings as AI agents move into personal finance.",
-      "tags": [
-        "ai agents",
-        "banking",
-        "finance",
-        "policy"
-      ],
-      "title": "More banks says customers using AI agents are on their own — even if they get hacked",
-      "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-      "id": "more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hack",
-      "added_at": "2026-11-18T17:36:32Z"
     }
   ],
-  "link": "archive_20261217_u7a2.json"
+  "link": "archive_20261217_65vk.json"
 }
