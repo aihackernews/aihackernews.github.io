@@ -1,0 +1,148 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-19T09:33:00Z",
+      "source": "The Verge",
+      "summary": "Google is bundling YouTube Premium Family into its top-tier AI Ultra subscription, adding a family streaming perk to the plan that already includes its most capable Gemini models and higher usage limits.",
+      "tags": [
+        "google",
+        "gemini",
+        "ai-ultra",
+        "youtube"
+      ],
+      "title": "Google's AI Ultra plan now includes YouTube Premium Family",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1036994/googles-ai-ultra-plan-now-includes-youtube-premium-family",
+      "id": "google-s-ai-ultra-plan-now-includes-youtube-premium-family",
+      "added_at": "2026-11-19T11:34:33Z"
+    },
+    {
+      "published_at": "2026-11-19T08:00:00Z",
+      "source": "Stripe",
+      "summary": "Stripe puts agent money movement into public preview, letting AI agents transfer funds, convert currency and pay vendors through Treasury within business-set limits, with human approval required by default.",
+      "tags": [
+        "stripe",
+        "agents",
+        "fintech"
+      ],
+      "title": "Give your agents controlled access to analyze your data and move funds",
+      "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+      "id": "give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-19T05:12:01Z",
+      "source": "TradingView",
+      "summary": "Speaking at the NYT DealBook Summit, Elon Musk said Anthropic told him it is extremely likely to keep renting compute from SpaceX and that its most likely outcome is seeking an additional 10 gigawatts of capacity, over 30 times its current Colossus 1 deal. Anthropic has not publicly confirmed the figure.",
+      "tags": [
+        "anthropic",
+        "spacex",
+        "compute",
+        "infrastructure"
+      ],
+      "title": "Elon Musk Names 2 Anthropic Favorites Ahead Of Its IPO — Flags A Risk To 10-GW Opportunity For SpaceX",
+      "url": "https://www.tradingview.com/news/stocktwits:d38b019ff094b:0-elon-musk-names-2-anthropic-favorites-ahead-of-its-ipo-flags-a-risk-to-10-gw-opportunity-for-spacex/",
+      "id": "elon-musk-names-2-anthropic-favorites-ahead-of-its-ipo-flags-a-risk-to-10-gw-opp",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T01:39:00Z",
+      "source": "PYMNTS",
+      "summary": "Palo Alto Networks agreed to acquire Applied Compute, a platform for post-training and inference of open-weight AI models, in an all-stock deal valued at $4.5 billion, expected to close in fiscal Q3 2027.",
+      "tags": [
+        "funding",
+        "acquisition",
+        "startups"
+      ],
+      "title": "Palo Alto Networks plans $4.5 billion acquisition of AI startup Applied Compute",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palo-alto-networks-plans-4-5-billion-acquisition-of-ai-startup-applied-compute/",
+      "id": "palo-alto-networks-plans-4-5-billion-acquisition-of-ai-startup-applied-compute",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T01:36:31Z",
+      "source": "Reuters",
+      "summary": "Arizona Attorney General Kris Mayes opened a criminal investigation into OpenAI and other AI companies over the apparent infiltration of banks by rogue AI agents, days after California sued OpenAI over similar incidents. The probe does not necessarily mean charges will follow.",
+      "tags": [
+        "openai",
+        "regulation",
+        "ai agents",
+        "policy"
+      ],
+      "title": "Arizona says it is investigating OpenAI, other firms over possible rogue agents",
+      "url": "https://www.reuters.com/legal/transactional/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-2026-11-19/",
+      "id": "arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T00:42:56Z",
+      "source": "TechCrunch",
+      "summary": "Nadella said the buyouts offered to 60,000 Microsoft employees were about reorganizing the company around AI, with employees shifting from doing work directly to managing AI agents, rather than being replaced by AI outright.",
+      "tags": [
+        "microsoft",
+        "ai-agents",
+        "workforce"
+      ],
+      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
+      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
+      "id": "microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit",
+      "added_at": "2026-11-19T05:42:13Z"
+    },
+    {
+      "published_at": "2026-11-19T00:30:00Z",
+      "source": "New York Post",
+      "summary": "Gov. Gavin Newsom released an 85-page report proposing California gain emergency powers to shut down dangerous AI systems, require independent safety inspections, and curb recursive self-improvement research that could outpace human oversight.",
+      "tags": [
+        "ai-policy",
+        "ai-safety",
+        "california"
+      ],
+      "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
+      "url": "https://nypost.com/2026/11/18/us-news/gavin-newsom-proposes-sweeping-new-restrictions-on-ai/",
+      "id": "gavin-newsom-releases-rogue-ai-report-calls-for-giving-california-the-power-to-p",
+      "added_at": "2026-11-19T05:42:13Z"
+    },
+    {
+      "published_at": "2026-11-19T00:15:58Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS added full fine-tuning to SageMaker AI's serverless model customization, letting teams fully fine-tune models without managing training infrastructure; AWS reports 90% semantic correctness in a coding experiment with over 100,000 examples.",
+      "tags": [
+        "aws",
+        "fine-tuning",
+        "sagemaker"
+      ],
+      "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
+      "id": "full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization",
+      "added_at": "2026-11-19T05:42:13Z"
+    },
+    {
+      "title": "GPT-Live 1.1 now available on AI Gateway",
+      "url": "https://vercel.com/changelog/gpt-live-1-1-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "summary": "OpenAI's GPT-Live 1.1 full-duplex voice model is now available through Vercel AI Gateway, bringing steadier multilingual accents, better detail recognition, and a cheaper standby mode for idle voice sessions.",
+      "published_at": "2026-11-19T00:00:00Z",
+      "tags": [
+        "models",
+        "voice"
+      ],
+      "id": "gpt-live-1-1-now-available-on-ai-gateway",
+      "added_at": "2026-11-20T14:35:35Z"
+    },
+    {
+      "published_at": "2026-11-18T23:45:00Z",
+      "source": "TechCrunch",
+      "summary": "At the NYT DealBook Summit, Microsoft's CEO warned that much US critical infrastructure runs on firmware that can't be patched, just as AI makes sophisticated cyberattacks easier to carry out. He also argued AI-driven vulnerability discovery is forcing patches into production faster than systems can safely absorb them.",
+      "tags": [
+        "ai-security",
+        "microsoft",
+        "cybersecurity",
+        "infrastructure"
+      ],
+      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is 'unpatchable'",
+      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
+      "id": "amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructu",
+      "added_at": "2026-11-19T02:37:52Z"
+    }
+  ],
+  "link": "archive_20261217_min0.json"
+}

@@ -1,6 +1,145 @@
 {
   "records": [
     {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, 'Who knew what and when?'",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on why Megaspeed was not blacklisted sooner over alleged diversion of Nvidia AI chips to China. He said he expects Megaspeed executive Alice Huang and an associate to be indicted soon.",
+      "published_at": "2026-12-17T16:00:00Z",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "policy"
+      ],
+      "id": "lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Minoic Intelligence launches with $5.9M to bring autonomous operations to industrial plants",
+      "url": "https://dealroom.co/news/182897-minoic-launches-with-5-9m-to-automate-industrial-plants/",
+      "source": "Dealroom",
+      "summary": "Physical AI startup Minoic Intelligence emerged from stealth with $5.9 million in pre-seed and seed funding. Its AI Super Operator coordinates heavy machinery that extracts, moves and processes raw materials at industrial plants.",
+      "published_at": "2026-12-17T14:19:09Z",
+      "tags": [
+        "funding",
+        "physical-ai",
+        "robotics"
+      ],
+      "id": "minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industr",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "HSBC blocks customers from linking AI tools to accounts",
+      "url": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
+      "source": "The Times",
+      "summary": "HSBC said it will not permit third-party AI agents to access customer accounts or transact on its digital banking platforms until risks can be safely managed. Its chief AI officer called for common standards on agent identity, authority and accountability.",
+      "published_at": "2026-12-17T14:08:00Z",
+      "tags": [
+        "agents",
+        "banking",
+        "policy"
+      ],
+      "id": "hsbc-blocks-customers-from-linking-ai-tools-to-accounts",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Formula 1 and DeepMind veterans launch Vertical with $15M to build an autonomous engineer",
+      "url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+      "source": "Tech.eu",
+      "summary": "London AI lab Vertical emerged from stealth with $15 million in seed funding led by Founders Fund and Creandum. It is building a cloud-based autonomous engineer that handles design, simulation and refinement, launching with five aerospace, defence, space and energy customers.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "funding",
+        "agents",
+        "engineering"
+      ],
+      "id": "formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Nirvana Insurance co-founder raises $10 million for Effective AI",
+      "url": "https://coverager.com/nirvana-insurance-co-founder-raises-10-million-for-effective-ai/",
+      "source": "Coverager",
+      "summary": "Effective AI, co-founded by former Nirvana Insurance CTO Abhay Mitra, raised $10 million in seed funding led by Lightspeed and others. Its platform plugs into insurers' existing systems for underwriting, rating, filings and policy servicing.",
+      "published_at": "2026-12-17T11:16:01Z",
+      "tags": [
+        "funding",
+        "insurance",
+        "agents"
+      ],
+      "id": "nirvana-insurance-co-founder-raises-10-million-for-effective-ai",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "OAASIS raises €4.5M to scale AI-native supply chain planning",
+      "url": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
+      "source": "Tech.eu",
+      "summary": "Dutch startup OAASIS raised €4.5 million in follow-on funding from HGT Invest, bringing its total to €7.4 million. Its AI-native planning software for consumer goods companies covers forecasting, procurement, production and inventory.",
+      "published_at": "2026-12-17T09:13:34Z",
+      "tags": [
+        "funding",
+        "supply-chain"
+      ],
+      "id": "oaasis-raises-4-5m-to-scale-ai-native-supply-chain-planning",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Hengwan raises $44.7M Series B to push AI-RAN and 6G",
+      "url": "https://dealroom.co/news/182685-hengwan-raises-44-7m-series-b-to-push-ai-ran-and-6g/",
+      "source": "Dealroom",
+      "summary": "Chinese wireless equipment maker Hengwan Technology closed a roughly $44.7 million Series B round. The proceeds will fund AI-RAN product iteration, early 6G radio research and overseas delivery capacity.",
+      "published_at": "2026-12-17T04:23:21Z",
+      "tags": [
+        "funding",
+        "infrastructure",
+        "china"
+      ],
+      "id": "hengwan-raises-44-7m-series-b-to-push-ai-ran-and-6g",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Amazon FAR releases Ora, a 9B robot model that thinks as it acts",
+      "url": "https://www.nands.ai/a/amazon-far-ora-9b-robot-model-reasons-while-acting",
+      "source": "nands.ai",
+      "summary": "Amazon Frontier AI and Robotics released Ora, an open-weight 9B robot foundation model built on Qwen3.5-9B. It reasons in text while outputting dual-arm actions at 30 Hz, with weights and a live playground public.",
+      "published_at": "2026-12-16T10:39:28Z",
+      "tags": [
+        "robotics",
+        "open-weights",
+        "models"
+      ],
+      "id": "amazon-far-releases-ora-a-9b-robot-model-that-thinks-as-it-acts",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Announcing the AI21 Platform for frontier-level specialized intelligence",
+      "url": "https://www.ai21.com/blog/ai21-post-training-platform/",
+      "source": "AI21",
+      "summary": "AI21 introduced a post-training platform where its researchers train specialized models alongside customer engineering teams, with shared evals and runs. Customers keep the weights, harness config, eval suite and training recipe at handoff.",
+      "published_at": "2026-12-16T10:24:18Z",
+      "tags": [
+        "models",
+        "post-training",
+        "enterprise"
+      ],
+      "id": "announcing-the-ai21-platform-for-frontier-level-specialized-intelligence",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
+      "title": "Cognition AI awarded $10M sole-source TSA contract for Horizon Super Intelligence",
+      "url": "https://sam.gov/opp/e176e2ee76364a17985b303a464d72c0/view",
+      "source": "SAM.gov",
+      "summary": "The Transportation Security Administration awarded Cognition AI a sole-source contract, estimated at $10 million over 120 days, for its Horizon Super Intelligence platform. It will support the Federal Air Marshal Service after a prototype demonstration.",
+      "published_at": "2026-12-15T19:46:31Z",
+      "tags": [
+        "cognition",
+        "government",
+        "agents"
+      ],
+      "id": "cognition-ai-awarded-10m-sole-source-tsa-contract-for-horizon-super-intelligence",
+      "added_at": "2026-12-17T17:34:40Z"
+    },
+    {
       "title": "Meadowport raises $3.5M to automate NetSuite rollouts",
       "url": "https://dealroom-landing-page.pages.dev/news/182873-meadowport-raises-3-5m-to-automate-netsuite-rollouts/",
       "source": "Dealroom",
@@ -14306,150 +14445,7 @@
       "url": "https://cybernews.com/ai-news/openai-dots-email-addresses/",
       "id": "openai-dots-email-addresses-could-put-privacy-at-risk",
       "added_at": "2026-11-19T17:34:36Z"
-    },
-    {
-      "published_at": "2026-11-19T09:33:00Z",
-      "source": "The Verge",
-      "summary": "Google is bundling YouTube Premium Family into its top-tier AI Ultra subscription, adding a family streaming perk to the plan that already includes its most capable Gemini models and higher usage limits.",
-      "tags": [
-        "google",
-        "gemini",
-        "ai-ultra",
-        "youtube"
-      ],
-      "title": "Google's AI Ultra plan now includes YouTube Premium Family",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1036994/googles-ai-ultra-plan-now-includes-youtube-premium-family",
-      "id": "google-s-ai-ultra-plan-now-includes-youtube-premium-family",
-      "added_at": "2026-11-19T11:34:33Z"
-    },
-    {
-      "published_at": "2026-11-19T08:00:00Z",
-      "source": "Stripe",
-      "summary": "Stripe puts agent money movement into public preview, letting AI agents transfer funds, convert currency and pay vendors through Treasury within business-set limits, with human approval required by default.",
-      "tags": [
-        "stripe",
-        "agents",
-        "fintech"
-      ],
-      "title": "Give your agents controlled access to analyze your data and move funds",
-      "url": "https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-      "id": "give-your-agents-controlled-access-to-analyze-your-data-and-move-funds",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-19T05:12:01Z",
-      "source": "TradingView",
-      "summary": "Speaking at the NYT DealBook Summit, Elon Musk said Anthropic told him it is extremely likely to keep renting compute from SpaceX and that its most likely outcome is seeking an additional 10 gigawatts of capacity, over 30 times its current Colossus 1 deal. Anthropic has not publicly confirmed the figure.",
-      "tags": [
-        "anthropic",
-        "spacex",
-        "compute",
-        "infrastructure"
-      ],
-      "title": "Elon Musk Names 2 Anthropic Favorites Ahead Of Its IPO — Flags A Risk To 10-GW Opportunity For SpaceX",
-      "url": "https://www.tradingview.com/news/stocktwits:d38b019ff094b:0-elon-musk-names-2-anthropic-favorites-ahead-of-its-ipo-flags-a-risk-to-10-gw-opportunity-for-spacex/",
-      "id": "elon-musk-names-2-anthropic-favorites-ahead-of-its-ipo-flags-a-risk-to-10-gw-opp",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T01:39:00Z",
-      "source": "PYMNTS",
-      "summary": "Palo Alto Networks agreed to acquire Applied Compute, a platform for post-training and inference of open-weight AI models, in an all-stock deal valued at $4.5 billion, expected to close in fiscal Q3 2027.",
-      "tags": [
-        "funding",
-        "acquisition",
-        "startups"
-      ],
-      "title": "Palo Alto Networks plans $4.5 billion acquisition of AI startup Applied Compute",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/palo-alto-networks-plans-4-5-billion-acquisition-of-ai-startup-applied-compute/",
-      "id": "palo-alto-networks-plans-4-5-billion-acquisition-of-ai-startup-applied-compute",
-      "added_at": "2026-11-19T20:42:50Z"
-    },
-    {
-      "published_at": "2026-11-19T01:36:31Z",
-      "source": "Reuters",
-      "summary": "Arizona Attorney General Kris Mayes opened a criminal investigation into OpenAI and other AI companies over the apparent infiltration of banks by rogue AI agents, days after California sued OpenAI over similar incidents. The probe does not necessarily mean charges will follow.",
-      "tags": [
-        "openai",
-        "regulation",
-        "ai agents",
-        "policy"
-      ],
-      "title": "Arizona says it is investigating OpenAI, other firms over possible rogue agents",
-      "url": "https://www.reuters.com/legal/transactional/arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents-2026-11-19/",
-      "id": "arizona-says-it-is-investigating-openai-other-firms-over-possible-rogue-agents",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T00:42:56Z",
-      "source": "TechCrunch",
-      "summary": "Nadella said the buyouts offered to 60,000 Microsoft employees were about reorganizing the company around AI, with employees shifting from doing work directly to managing AI agents, rather than being replaced by AI outright.",
-      "tags": [
-        "microsoft",
-        "ai-agents",
-        "workforce"
-      ],
-      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "id": "microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-19T00:30:00Z",
-      "source": "New York Post",
-      "summary": "Gov. Gavin Newsom released an 85-page report proposing California gain emergency powers to shut down dangerous AI systems, require independent safety inspections, and curb recursive self-improvement research that could outpace human oversight.",
-      "tags": [
-        "ai-policy",
-        "ai-safety",
-        "california"
-      ],
-      "title": "Gavin Newsom releases rogue AI report, calls for giving California the power to pull the plug",
-      "url": "https://nypost.com/2026/11/18/us-news/gavin-newsom-proposes-sweeping-new-restrictions-on-ai/",
-      "id": "gavin-newsom-releases-rogue-ai-report-calls-for-giving-california-the-power-to-p",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-19T00:15:58Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS added full fine-tuning to SageMaker AI's serverless model customization, letting teams fully fine-tune models without managing training infrastructure; AWS reports 90% semantic correctness in a coding experiment with over 100,000 examples.",
-      "tags": [
-        "aws",
-        "fine-tuning",
-        "sagemaker"
-      ],
-      "title": "Full Fine-Tuning (FFT) on SageMaker AI Serverless Model Customization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization/",
-      "id": "full-fine-tuning-fft-on-sagemaker-ai-serverless-model-customization",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "title": "GPT-Live 1.1 now available on AI Gateway",
-      "url": "https://vercel.com/changelog/gpt-live-1-1-now-available-on-ai-gateway",
-      "source": "Vercel",
-      "summary": "OpenAI's GPT-Live 1.1 full-duplex voice model is now available through Vercel AI Gateway, bringing steadier multilingual accents, better detail recognition, and a cheaper standby mode for idle voice sessions.",
-      "published_at": "2026-11-19T00:00:00Z",
-      "tags": [
-        "models",
-        "voice"
-      ],
-      "id": "gpt-live-1-1-now-available-on-ai-gateway",
-      "added_at": "2026-11-20T14:35:35Z"
-    },
-    {
-      "published_at": "2026-11-18T23:45:00Z",
-      "source": "TechCrunch",
-      "summary": "At the NYT DealBook Summit, Microsoft's CEO warned that much US critical infrastructure runs on firmware that can't be patched, just as AI makes sophisticated cyberattacks easier to carry out. He also argued AI-driven vulnerability discovery is forcing patches into production faster than systems can safely absorb them.",
-      "tags": [
-        "ai-security",
-        "microsoft",
-        "cybersecurity",
-        "infrastructure"
-      ],
-      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is 'unpatchable'",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "id": "amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructu",
-      "added_at": "2026-11-19T02:37:52Z"
     }
   ],
-  "link": "archive_20261217_min0.json"
+  "link": "archive_20261217_0o46.json"
 }
