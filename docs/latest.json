@@ -1,6 +1,141 @@
 {
   "records": [
     {
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "source": "The Decoder",
+      "summary": "Internal US documents reportedly show Taiwan-linked networks smuggled at least $1.2 billion of AI chips, including banned Nvidia Blackwell Ultra processors, into China over 18 months. The reports also fault the Commerce Department for more than 13 months without adding companies to its sanctions list.",
+      "published_at": "2026-12-17T10:27:01Z",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "china",
+        "chips"
+      ],
+      "id": "reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-u",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+      "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Anthropic has suspended work with training-data supplier Mercor after a late-November cyberattack, following a similar pause by Google. Anthropic says it has no evidence its models or customer data were accessed.",
+      "published_at": "2026-12-17T03:30:00Z",
+      "tags": [
+        "anthropic",
+        "mercor",
+        "cybersecurity",
+        "training-data"
+      ],
+      "id": "anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-report",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "Introducing Stable Audio Signature Models: make an audio model yours",
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+      "source": "Stability AI",
+      "summary": "Stability AI launched Signature Models, letting creators fine-tune Stable Audio 3 on their own music or sound effects via StableAudio.com or a beta API. Up to 14 signature models can be blended in a single generation.",
+      "published_at": "2026-12-17T00:30:00Z",
+      "tags": [
+        "stability-ai",
+        "audio",
+        "music-generation",
+        "fine-tuning"
+      ],
+      "id": "introducing-stable-audio-signature-models-make-an-audio-model-yours",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "summary": "Four state attorneys general sued major US and Chinese AI companies, asking a federal judge to halt new high-risk AI systems until their safety is independently verified. They rely on existing nuisance, negligence and child-privacy law rather than new AI legislation.",
+      "published_at": "2026-12-16T20:30:00Z",
+      "tags": [
+        "policy",
+        "lawsuit",
+        "frontier-ai",
+        "regulation"
+      ],
+      "id": "state-ags-say-they-don-t-need-new-laws-to-rein-in-frontier-ai",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "Introducing Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "source": "Meta",
+      "summary": "Meta introduced Muse Ember 1.1, its smallest multimodal model for high-volume agentic workflows across text, images, audio and video. It is priced at $0.07 per million input tokens and $0.35 per million output tokens with a 1M context window.",
+      "published_at": "2026-12-16T20:00:00Z",
+      "tags": [
+        "meta",
+        "models",
+        "agents",
+        "multimodal"
+      ],
+      "id": "introducing-muse-ember-1-1",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "How we built raven-1 to evaluate million-token agent trajectories",
+      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+      "source": "LangChain",
+      "summary": "LangChain released raven-1, a trajectory model that evaluates agent sessions of up to 5 million tokens and returns structured answers with evidence spans. It claims about 90% of Claude Opus 5.5 judging accuracy at roughly 450x lower cost.",
+      "published_at": "2026-12-16T17:00:00Z",
+      "tags": [
+        "langchain",
+        "agents",
+        "evaluation",
+        "models"
+      ],
+      "id": "how-we-built-raven-1-to-evaluate-million-token-agent-trajectories",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "9 updates to the Figma agent",
+      "url": "https://forum.figma.com/product-updates-3/9-updates-to-the-figma-agent-61059",
+      "source": "Figma",
+      "summary": "Figma rolled out nine updates to its design agent, including per-file memory across chats, video attachments, tagging the agent in comments, and a model and effort picker. Several features roll out over the coming weeks.",
+      "published_at": "2026-12-15T19:25:10Z",
+      "tags": [
+        "figma",
+        "agents",
+        "design",
+        "product"
+      ],
+      "id": "9-updates-to-the-figma-agent",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "Kyndryl launches security service with Claude Mythos",
+      "url": "https://www.kyndryl.com/us/en/about-us/news/2026/12/security-service-anthropic-claude-mythos",
+      "source": "Kyndryl",
+      "summary": "Kyndryl launched an offensive security service using Anthropic's Claude Mythos in an isolated environment to help find and prioritize vulnerabilities. Human security professionals lead the authorized testing and review the model's output.",
+      "published_at": "2026-12-15T12:15:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "security",
+        "enterprise"
+      ],
+      "id": "kyndryl-launches-security-service-with-claude-mythos",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
+      "title": "Wiz says AI agents breached 570 servers amid wider IIS attacks",
+      "url": "http://ai.info/news/wiz-ai-agents-iis-nemesiis-attacks",
+      "source": "AI.info",
+      "summary": "Wiz found one operator used AI agents to verify code execution on 570 IIS servers in under 90 minutes after the NemesIIS flaw was disclosed. Wiz separately found exploit payloads on more than 6,000 cloud virtual machines by December 13.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "security",
+        "agents",
+        "wiz",
+        "cyberattack"
+      ],
+      "id": "wiz-says-ai-agents-breached-570-servers-amid-wider-iis-attacks",
+      "added_at": "2026-12-17T11:34:36Z"
+    },
+    {
       "title": "DeepSeek invests in embodied AI startup Grid Robotics",
       "url": "https://technode.com/2026/12/17/deepseek-invests-in-embodied-ai-startup-grid-robotics/",
       "source": "TechNode",
@@ -14317,139 +14452,7 @@
       "url": "https://techcrunch.com/2026/11/18/nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report/",
       "id": "nvidia-created-a-weird-bit-of-intrigue-by-not-filing-a-routine-sec-report",
       "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T21:34:13Z",
-      "source": "TechCrunch",
-      "summary": "Anduril co-founder Palmer Luckey warned at the DealBook Summit that AI-enabled hacking is advancing faster than outdated systems can defend against, with adversaries including North Korea exploiting the gap. He argued defenders must move faster, since AI will ultimately favor the side using it best for defense.",
-      "tags": [
-        "cybersecurity",
-        "ai-safety",
-        "defense"
-      ],
-      "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: 'It's time to start running'",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "id": "palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-it-s-time-to",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T21:34:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google released Gemini 4 Neon, the fourth Gemini 4 model in four weeks, promising frontier-level reasoning for complex coding, knowledge work, and science at higher speed and lower cost than the flagship Carbon. It scores 61 on the Artificial Analysis Intelligence Index and costs $3 per million input tokens.",
-      "tags": [
-        "gemini",
-        "google",
-        "models"
-      ],
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "id": "introducing-gemini-4-neon",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T21:31:00Z",
-      "source": "TechCrunch",
-      "summary": "Anduril CEO Palmer Luckey argued at the NYT DealBook Summit that China benefits from Jensen Huang's ouster from Nvidia and wants the ousted CEO reinstated, pointing to a petition signed by more than 200,000 people including Elon Musk and other tech CEOs.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "palmer-luckey",
-        "leadership"
-      ],
-      "title": "Palmer Luckey thinks China is 'thrilled to have Jensen out,' so he wants the ousted Nvidia CEO reinstated",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
-      "id": "palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted",
-      "added_at": "2026-11-19T11:34:33Z"
-    },
-    {
-      "published_at": "2026-11-18T21:30:00Z",
-      "source": "PR Newswire",
-      "summary": "Palo Alto Networks agreed to buy Applied Compute, a platform for post-training and inference of open-weight AI models, in a $4.5B all-stock deal expected to close in fiscal Q3 2027. Applied Compute's co-founder and CEO Yash Patil will become Palo Alto's co-chief AI officer, and the startup's team of former OpenAI researchers joins the company.",
-      "tags": [
-        "acquisition",
-        "ai-infrastructure",
-        "open-weight",
-        "cybersecurity"
-      ],
-      "title": "Palo Alto Networks to acquire Applied Compute for $4.5B in stock",
-      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-applied-compute-bringing-secure-open-weight-ai-to-the-enterprise-302944421.html",
-      "id": "palo-alto-networks-to-acquire-applied-compute-for-4-5b-in-stock",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T21:01:00Z",
-      "source": "The Verge",
-      "summary": "Interim CEO Colette Kress told investors Nvidia is no longer shipping licensed Hopper data-center products, including the H200, to China, despite White House approval granted last December, and its guidance now assumes no China data-center revenue. She gave no reason for the halt.",
-      "tags": [
-        "nvidia",
-        "china",
-        "export-controls",
-        "h200"
-      ],
-      "title": "Nvidia isn't selling any more AI chips to China",
-      "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
-      "id": "nvidia-isn-t-selling-any-more-ai-chips-to-china",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T20:00:00Z",
-      "source": "Unite.AI",
-      "summary": "Perplexity added voice mode for its AI Teammates on iOS and Android, letting Max subscribers assign projects and receive updates by phone, with nearly a third of the heaviest Computer work already starting on iPhone. The mobile release follows Teammates' web launch on November 4 and a new Multiagent mode that coordinates up to 16 agents.",
-      "tags": [
-        "ai-agents",
-        "perplexity",
-        "mobile",
-        "products"
-      ],
-      "title": "Perplexity brings voice-controlled AI Teammates to mobile",
-      "url": "https://www.unite.ai/perplexity-brings-voice-controlled-ai-teammates-to-mobile/",
-      "id": "perplexity-brings-voice-controlled-ai-teammates-to-mobile",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T19:56:39Z",
-      "source": "TechCrunch",
-      "summary": "Snapchat opened its Lens Studio to AI coding assistants including Claude Code and Cursor, letting developers build AR Lenses by describing what they want instead of hand-building them.",
-      "tags": [
-        "snapchat",
-        "ar",
-        "claude code",
-        "ai tools"
-      ],
-      "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-      "id": "snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T19:54:56Z",
-      "source": "RadixArk",
-      "summary": "RadixArk released DaisyRose-27B, its first model, built on Qwen3.8-27B and trained with reinforcement learning on just 1,200 curated long-horizon agent tasks. It more than doubles the base model's Terminal-Bench 4.1 score, from 5.6% to 12.0%, with checkpoints available under Apache 2.0.",
-      "tags": [
-        "open-models",
-        "reinforcement-learning",
-        "coding"
-      ],
-      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "url": "https://www.radixark.com/blog/daisyrose-27b",
-      "id": "daisyrose-27b-pushing-the-frontier-of-post-training-efficiency",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T19:49:00Z",
-      "source": "Runtime Wire",
-      "summary": "Firecrawl launched Firecrawl Local, an open-source single Rust binary that runs its scrape, crawl and map tools on the user's own machine, doubles as an MCP server for AI coding agents, and serves the Firecrawl v2 API on localhost, with no API key needed for local routes.",
-      "tags": [
-        "firecrawl",
-        "open-source",
-        "agents",
-        "developer-tools"
-      ],
-      "title": "Firecrawl Local puts its Rust scraper on the laptop, says it idles at 11 MB",
-      "url": "https://runtimewire.com/article/firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
-      "id": "firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
-      "added_at": "2026-11-19T08:34:01Z"
     }
   ],
-  "link": "archive_20261217_65vk.json"
+  "link": "archive_20261217_0rxv.json"
 }

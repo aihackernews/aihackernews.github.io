@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-18T21:34:13Z",
+      "source": "TechCrunch",
+      "summary": "Anduril co-founder Palmer Luckey warned at the DealBook Summit that AI-enabled hacking is advancing faster than outdated systems can defend against, with adversaries including North Korea exploiting the gap. He argued defenders must move faster, since AI will ultimately favor the side using it best for defense.",
+      "tags": [
+        "cybersecurity",
+        "ai-safety",
+        "defense"
+      ],
+      "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: 'It's time to start running'",
+      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
+      "id": "palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-it-s-time-to",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T21:34:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google released Gemini 4 Neon, the fourth Gemini 4 model in four weeks, promising frontier-level reasoning for complex coding, knowledge work, and science at higher speed and lower cost than the flagship Carbon. It scores 61 on the Artificial Analysis Intelligence Index and costs $3 per million input tokens.",
+      "tags": [
+        "gemini",
+        "google",
+        "models"
+      ],
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "id": "introducing-gemini-4-neon",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T21:31:00Z",
+      "source": "TechCrunch",
+      "summary": "Anduril CEO Palmer Luckey argued at the NYT DealBook Summit that China benefits from Jensen Huang's ouster from Nvidia and wants the ousted CEO reinstated, pointing to a petition signed by more than 200,000 people including Elon Musk and other tech CEOs.",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "palmer-luckey",
+        "leadership"
+      ],
+      "title": "Palmer Luckey thinks China is 'thrilled to have Jensen out,' so he wants the ousted Nvidia CEO reinstated",
+      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted-nvidia-ceo-reinstated/",
+      "id": "palmer-luckey-thinks-china-is-thrilled-to-have-jensen-out-so-he-wants-the-ousted",
+      "added_at": "2026-11-19T11:34:33Z"
+    },
+    {
+      "published_at": "2026-11-18T21:30:00Z",
+      "source": "PR Newswire",
+      "summary": "Palo Alto Networks agreed to buy Applied Compute, a platform for post-training and inference of open-weight AI models, in a $4.5B all-stock deal expected to close in fiscal Q3 2027. Applied Compute's co-founder and CEO Yash Patil will become Palo Alto's co-chief AI officer, and the startup's team of former OpenAI researchers joins the company.",
+      "tags": [
+        "acquisition",
+        "ai-infrastructure",
+        "open-weight",
+        "cybersecurity"
+      ],
+      "title": "Palo Alto Networks to acquire Applied Compute for $4.5B in stock",
+      "url": "https://www.prnewswire.com/news-releases/palo-alto-networks-to-acquire-applied-compute-bringing-secure-open-weight-ai-to-the-enterprise-302944421.html",
+      "id": "palo-alto-networks-to-acquire-applied-compute-for-4-5b-in-stock",
+      "added_at": "2026-11-19T02:37:52Z"
+    },
+    {
+      "published_at": "2026-11-18T21:01:00Z",
+      "source": "The Verge",
+      "summary": "Interim CEO Colette Kress told investors Nvidia is no longer shipping licensed Hopper data-center products, including the H200, to China, despite White House approval granted last December, and its guidance now assumes no China data-center revenue. She gave no reason for the halt.",
+      "tags": [
+        "nvidia",
+        "china",
+        "export-controls",
+        "h200"
+      ],
+      "title": "Nvidia isn't selling any more AI chips to China",
+      "url": "https://www.theverge.com/tech/1036445/nvidia-h200-ai-chips-china-stop-selling",
+      "id": "nvidia-isn-t-selling-any-more-ai-chips-to-china",
+      "added_at": "2026-11-19T02:37:52Z"
+    },
+    {
+      "published_at": "2026-11-18T20:00:00Z",
+      "source": "Unite.AI",
+      "summary": "Perplexity added voice mode for its AI Teammates on iOS and Android, letting Max subscribers assign projects and receive updates by phone, with nearly a third of the heaviest Computer work already starting on iPhone. The mobile release follows Teammates' web launch on November 4 and a new Multiagent mode that coordinates up to 16 agents.",
+      "tags": [
+        "ai-agents",
+        "perplexity",
+        "mobile",
+        "products"
+      ],
+      "title": "Perplexity brings voice-controlled AI Teammates to mobile",
+      "url": "https://www.unite.ai/perplexity-brings-voice-controlled-ai-teammates-to-mobile/",
+      "id": "perplexity-brings-voice-controlled-ai-teammates-to-mobile",
+      "added_at": "2026-11-19T02:37:52Z"
+    },
+    {
+      "published_at": "2026-11-18T19:56:39Z",
+      "source": "TechCrunch",
+      "summary": "Snapchat opened its Lens Studio to AI coding assistants including Claude Code and Cursor, letting developers build AR Lenses by describing what they want instead of hand-building them.",
+      "tags": [
+        "snapchat",
+        "ar",
+        "claude code",
+        "ai tools"
+      ],
+      "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
+      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
+      "id": "snapchat-now-lets-developers-build-ar-lenses-with-ai-assistants-like-claude-code",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T19:54:56Z",
+      "source": "RadixArk",
+      "summary": "RadixArk released DaisyRose-27B, its first model, built on Qwen3.8-27B and trained with reinforcement learning on just 1,200 curated long-horizon agent tasks. It more than doubles the base model's Terminal-Bench 4.1 score, from 5.6% to 12.0%, with checkpoints available under Apache 2.0.",
+      "tags": [
+        "open-models",
+        "reinforcement-learning",
+        "coding"
+      ],
+      "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+      "url": "https://www.radixark.com/blog/daisyrose-27b",
+      "id": "daisyrose-27b-pushing-the-frontier-of-post-training-efficiency",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T19:49:00Z",
+      "source": "Runtime Wire",
+      "summary": "Firecrawl launched Firecrawl Local, an open-source single Rust binary that runs its scrape, crawl and map tools on the user's own machine, doubles as an MCP server for AI coding agents, and serves the Firecrawl v2 API on localhost, with no API key needed for local routes.",
+      "tags": [
+        "firecrawl",
+        "open-source",
+        "agents",
+        "developer-tools"
+      ],
+      "title": "Firecrawl Local puts its Rust scraper on the laptop, says it idles at 11 MB",
+      "url": "https://runtimewire.com/article/firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
+      "id": "firecrawl-local-puts-its-rust-scraper-on-the-laptop-says-it-idles-at-11-mb",
+      "added_at": "2026-11-19T08:34:01Z"
+    }
+  ],
+  "link": "archive_20261217_65vk.json"
+}
