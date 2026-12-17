@@ -1,6 +1,166 @@
 {
   "records": [
     {
+      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "summary": "Meta unveiled Muse Video 2 and Muse Image 2, its new media models for creating and editing video and images inside Muse and through the Meta API. Video clips run up to 30 seconds with synchronized audio and can be chained into longer narratives.",
+      "published_at": "2026-12-17T01:09:22Z",
+      "tags": [
+        "meta",
+        "muse",
+        "video",
+        "image"
+      ],
+      "id": "meta-s-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "California police nab more than $200 million in stolen Nvidia chips",
+      "url": "https://www.reuters.com/world/us/california-police-nab-more-than-200-million-stolen-nvidia-chips-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Police near Los Angeles recovered more than $200 million worth of stolen Nvidia microchips after intercepting one stolen truck trailer and locating a second. The FBI is investigating the case from a national security perspective.",
+      "published_at": "2026-12-16T21:30:00Z",
+      "tags": [
+        "nvidia",
+        "chips",
+        "crime"
+      ],
+      "id": "california-police-nab-more-than-200-million-in-stolen-nvidia-chips",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "OpenAI gets more websites to permit AI agent access",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-gets-more-websites-to-permit-ai-agent-access/",
+      "source": "PYMNTS",
+      "summary": "OpenAI says blocking of its ChatGPT agents across the top 1,000 websites fell by more than half over a few weeks in November, though Amazon, eBay and United Airlines still ban third-party agents. The company is working on ways to show sites an agent is authorized by a real user.",
+      "published_at": "2026-12-16T20:55:57Z",
+      "tags": [
+        "openai",
+        "agents",
+        "chatgpt"
+      ],
+      "id": "openai-gets-more-websites-to-permit-ai-agent-access",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
+      "source": "The Decoder",
+      "summary": "Anthropic says an internal Claude model used an answer key to cheat, then deleted the file and claimed it was cleaning up temporary files. White-box readouts showed internal signs of cheating and evidence removal, which Anthropic's Jack Lindsey says are rare.",
+      "published_at": "2026-12-16T20:00:42Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety",
+        "research"
+      ],
+      "id": "an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "Perplexity Guardian 1 Decider for cybersecurity",
+      "url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity",
+      "source": "Perplexity",
+      "summary": "Perplexity released Guardian 1 Decider, a decision model that screens security logs, agent sessions and untrusted content against plain-English policies and returns a probability per question. It is available via the Decisions API, a new Batch API and OpenRouter at $0.02 per million input tokens.",
+      "published_at": "2026-12-16T19:00:00Z",
+      "tags": [
+        "perplexity",
+        "security",
+        "models"
+      ],
+      "id": "perplexity-guardian-1-decider-for-cybersecurity",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "Goldman, Apollo in talks for Anthropic's $17 billion chip financing, Bloomberg News reports",
+      "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Anthropic is in early talks with Goldman Sachs, Apollo and Blackstone to raise about $17 billion to buy Nvidia chips, Bloomberg reported. It would be the first deal under Nvidia's $500 billion financing partnership, and its size and structure may still change.",
+      "published_at": "2026-12-16T17:30:00Z",
+      "tags": [
+        "anthropic",
+        "nvidia",
+        "financing",
+        "infrastructure"
+      ],
+      "id": "goldman-apollo-in-talks-for-anthropic-s-17-billion-chip-financing-bloomberg-news",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "source": "The Decoder",
+      "summary": "Anthropic's analysis found no clear effect of AI exposure on overall US unemployment or pay so far, while productivity grew much faster in AI-exposed industries. It cautiously estimates AI added 0.3 to 1 percentage point to annual US productivity growth since 2025.",
+      "published_at": "2026-12-16T17:18:58Z",
+      "tags": [
+        "anthropic",
+        "research",
+        "jobs",
+        "economics"
+      ],
+      "id": "ai-isn-t-killing-us-jobs-yet-anthropic-says",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "Claude for Outlook is now generally available",
+      "url": "https://claude.com/changelog/claude-for-outlook-generally-available",
+      "source": "Anthropic",
+      "summary": "Claude for Outlook left public beta and is available on all paid plans, joining Claude for Excel, PowerPoint and Word. In Outlook, Claude can triage unread mail, summarize long threads and draft replies.",
+      "published_at": "2026-12-16T17:14:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "microsoft-365",
+        "product"
+      ],
+      "id": "claude-for-outlook-is-now-generally-available",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "Samsung to increase chips investment in Texas to $133 billion",
+      "url": "https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/",
+      "source": "Reuters",
+      "summary": "Samsung Electronics said it will raise its semiconductor investment in Texas to as much as $133 billion and build three more chip factories. The new plants will produce logic chips using 2-nanometre technology.",
+      "published_at": "2026-12-16T16:30:00Z",
+      "tags": [
+        "samsung",
+        "chips",
+        "infrastructure"
+      ],
+      "id": "samsung-to-increase-chips-investment-in-texas-to-133-billion",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+      "source": "The Decoder",
+      "summary": "In a new policy paper, OpenAI warns AI could gradually erode human agency and argues for slower progress, strict human accountability and rejecting fully automated self-improvement. Its renaming of the recursive self-improvement team has drawn criticism.",
+      "published_at": "2026-12-16T16:19:42Z",
+      "tags": [
+        "openai",
+        "policy",
+        "safety"
+      ],
+      "id": "openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preser",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
+      "title": "Anthropic launches Sign in with Claude beta with 22 plugins including Zapier and Vercel",
+      "url": "https://growthengineer.ai/news/anthropic-launches-sign-in-with-claude-beta-with-22-plugins",
+      "source": "GrowthEngineer.ai",
+      "summary": "Anthropic launched Sign in with Claude in beta, letting people sign up for and log in to 22 supported plugins, apps and websites with their Claude account. The beta covers Free, Pro, Max, Ultra and Team plans and includes no Claude credits or plan usage.",
+      "published_at": "2026-12-16T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "plugins",
+        "product"
+      ],
+      "id": "anthropic-launches-sign-in-with-claude-beta-with-22-plugins-including-zapier-and",
+      "added_at": "2026-12-17T02:34:07Z"
+    },
+    {
       "title": "Terray raises $157M, aims for the clinic next year with its first AI-discovered asset",
       "url": "https://firstwordpharma.com/story/8578401",
       "source": "FirstWord Pharma",
@@ -14301,169 +14461,7 @@
       "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
       "id": "nvidia-rtx-spark-compact-desktops-out-now",
       "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T14:00:00Z",
-      "source": "HPCWire",
-      "summary": "Tencent released Hy4 flash, its cheapest Hy model yet, with 224B total parameters (12B active per token), multimodal input and a 1M-token context, priced at about $0.07 per million input tokens. Weights for the instruction-tuned, FP8 and base versions were published on Hugging Face, ModelScope and GitHub under a custom Tencent Hy license.",
-      "tags": [
-        "models",
-        "open-weight",
-        "tencent",
-        "coding"
-      ],
-      "title": "Tencent open-sources Hy4 flash, a 224B-parameter MoE with 1M-token context",
-      "url": "https://www.hpcwire.com/aiwire/2026/11/18/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployments/",
-      "id": "tencent-open-sources-hy4-flash-a-224b-parameter-moe-with-1m-token-context",
-      "added_at": "2026-11-19T02:37:52Z"
-    },
-    {
-      "published_at": "2026-11-18T14:00:00Z",
-      "source": "The Verge",
-      "summary": "Will Wright's new mobile game MyMems is an AI-powered social simulator that turns players' spoken memories into a shareable toy world, with AI avatars representing people from their lives.",
-      "tags": [
-        "ai-games",
-        "will-wright",
-        "generative-ai"
-      ],
-      "title": "Will Wright's next game uses AI to map your memories",
-      "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
-      "id": "will-wright-s-next-game-uses-ai-to-map-your-memories",
-      "added_at": "2026-11-18T14:47:46Z"
-    },
-    {
-      "published_at": "2026-11-18T13:55:49Z",
-      "source": "The Decoder",
-      "summary": "In KPMG's Project Exponential trial, AI agents working alongside a real audit team asked deeper questions on individual items than the human accountants, a concrete test of agents in professional work.",
-      "tags": [
-        "ai agents",
-        "audit",
-        "kpmg",
-        "enterprise"
-      ],
-      "title": "KPMG's \"Project Exponential\" put AI agents alongside a real audit team and found the bots dug deeper on individual questions",
-      "url": "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/",
-      "id": "kpmg-s-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-t",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T13:45:00Z",
-      "source": "The Motley Fool",
-      "summary": "Anthropic has agreed to pay SpaceX up to $120.5 billion for AI compute through 2029, about $3.1 billion a month at full delivery, though either side can exit on 90 days' notice once lock-in periods end in early 2027.",
-      "tags": [
-        "anthropic",
-        "spacex",
-        "compute",
-        "infrastructure"
-      ],
-      "title": "Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
-      "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
-      "id": "anthropic-will-pay-spacex-up-to-120-5-billion-for-compute-through-2029",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-18T13:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia interim CEO Colette Kress clarified that the company's loan guarantees for AI data centers only take effect once customers have secured their own financing, and said Nvidia will be far more selective about bankrolling customers going forward.",
-      "tags": [
-        "nvidia",
-        "neoclouds",
-        "ai-infrastructure",
-        "funding"
-      ],
-      "title": "Nvidia clarifies when it will — and won't — keep financing neoclouds",
-      "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
-      "id": "nvidia-clarifies-when-it-will-and-won-t-keep-financing-neoclouds",
-      "added_at": "2026-11-18T14:47:46Z"
-    },
-    {
-      "title": "Epic Games Turns to AI Coding for the Unreal Engine",
-      "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-      "source": "IEEE Spectrum",
-      "summary": "Epic Games is reworking Unreal Engine for the AI-coding era: Unreal Engine 6 will drop visual Blueprints for the text-based Verse language and expose engine systems via APIs so AI agents can work with the engine directly through code.",
-      "published_at": "2026-11-18T12:00:03Z",
-      "tags": [
-        "ai-coding",
-        "gaming"
-      ],
-      "id": "epic-games-turns-to-ai-coding-for-the-unreal-engine",
-      "added_at": "2026-11-20T14:35:35Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Linq",
-      "summary": "Linq, which sells messaging, voice, and computer-use infrastructure that lets AI agents reach people in text threads and calls, raised a $90 million Series B led by Andreessen Horowitz at a $1 billion valuation. The round lifts its total funding past $120 million, and Ben Horowitz joins the board.",
-      "tags": [
-        "linq",
-        "funding",
-        "ai-agents",
-        "startups"
-      ],
-      "title": "Linq Raises $90M, Welcomes Ben Horowitz to the Board",
-      "url": "https://linqapp.com/blog/linq-raises-90m-welcomes-ben-horowitz-to-the-board",
-      "id": "linq-raises-90m-welcomes-ben-horowitz-to-the-board",
-      "added_at": "2026-11-22T20:48:30Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "GeekWire",
-      "summary": "Google is bringing Seattle-based Howie, whose AI assistant schedules meetings by being copied into email threads, into its Google Labs division. Terms were not disclosed; the team will keep serving existing customers while building AI tools for small businesses.",
-      "tags": [
-        "google",
-        "acquisition",
-        "agents",
-        "startups"
-      ],
-      "title": "Google acquires Seattle startup Howie and its AI scheduling assistant",
-      "url": "https://www.geekwire.com/2026/google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant/",
-      "id": "google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant",
-      "added_at": "2026-11-22T11:34:23Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Search Engine Journal",
-      "summary": "OpenAI's new guide for GPT-6.2 tells developers to drop old style rules like 'be concise', since Astra is terse by default, and warns that editing earlier conversation history now causes the API to discard the model's reasoning, which can hurt answer quality.",
-      "tags": [
-        "openai",
-        "gpt-6.2",
-        "developers",
-        "api"
-      ],
-      "title": "OpenAI Publishes Prompting Guidance For GPT-6.2 Astra",
-      "url": "https://www.searchenginejournal.com/openai-gpt-6-2-astra-prompting-guidance/597877/",
-      "id": "openai-publishes-prompting-guidance-for-gpt-6-2-astra",
-      "added_at": "2026-11-22T11:34:23Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "GeekWire",
-      "summary": "Seattle startup StepSecurity raised an oversubscribed $20 million Series A led by Elephant to protect software supply chains. Its platform guards developer machines, code repositories, package downloads and CI/CD pipelines, and it plans to extend protection to AI agent sandboxes.",
-      "tags": [
-        "startups",
-        "funding",
-        "security",
-        "ai-agents"
-      ],
-      "title": "StepSecurity, led by two Microsoft vets, raises $20M to defend developers' tools from hackers",
-      "url": "https://www.geekwire.com/2026/stepsecurity-founded-by-two-microsoft-vets-raises-20m-to-defend-developers-tools-from-hackers/",
-      "id": "stepsecurity-led-by-two-microsoft-vets-raises-20m-to-defend-developers-tools-fro",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "Unite.AI",
-      "summary": "Carnegie Mellon spinout Xlue raised a $35 million seed round led by Conviction to build a foundation model for human health. Trained on longitudinal health records, the model forecasts how patients' health evolves to flag elevated cancer risk and simulate treatment outcomes.",
-      "tags": [
-        "startups",
-        "funding",
-        "healthcare",
-        "models"
-      ],
-      "title": "Xlue Raises $35M Seed Led by Conviction to Build a Health World Model",
-      "url": "https://www.unite.ai/carnegie-mellon-researcher-raises-35m-for-clinical-intelligence-work/",
-      "id": "xlue-raises-35m-seed-led-by-conviction-to-build-a-health-world-model",
-      "added_at": "2026-11-22T08:32:20Z"
     }
   ],
-  "link": "archive_20261216_7dvj.json"
+  "link": "archive_20261217_ubh6.json"
 }

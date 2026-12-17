@@ -1,0 +1,167 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-18T14:00:00Z",
+      "source": "HPCWire",
+      "summary": "Tencent released Hy4 flash, its cheapest Hy model yet, with 224B total parameters (12B active per token), multimodal input and a 1M-token context, priced at about $0.07 per million input tokens. Weights for the instruction-tuned, FP8 and base versions were published on Hugging Face, ModelScope and GitHub under a custom Tencent Hy license.",
+      "tags": [
+        "models",
+        "open-weight",
+        "tencent",
+        "coding"
+      ],
+      "title": "Tencent open-sources Hy4 flash, a 224B-parameter MoE with 1M-token context",
+      "url": "https://www.hpcwire.com/aiwire/2026/11/18/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployments/",
+      "id": "tencent-open-sources-hy4-flash-a-224b-parameter-moe-with-1m-token-context",
+      "added_at": "2026-11-19T02:37:52Z"
+    },
+    {
+      "published_at": "2026-11-18T14:00:00Z",
+      "source": "The Verge",
+      "summary": "Will Wright's new mobile game MyMems is an AI-powered social simulator that turns players' spoken memories into a shareable toy world, with AI avatars representing people from their lives.",
+      "tags": [
+        "ai-games",
+        "will-wright",
+        "generative-ai"
+      ],
+      "title": "Will Wright's next game uses AI to map your memories",
+      "url": "https://www.theverge.com/games/1036140/will-wright-mymems-ai-game-interview",
+      "id": "will-wright-s-next-game-uses-ai-to-map-your-memories",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "published_at": "2026-11-18T13:55:49Z",
+      "source": "The Decoder",
+      "summary": "In KPMG's Project Exponential trial, AI agents working alongside a real audit team asked deeper questions on individual items than the human accountants, a concrete test of agents in professional work.",
+      "tags": [
+        "ai agents",
+        "audit",
+        "kpmg",
+        "enterprise"
+      ],
+      "title": "KPMG's \"Project Exponential\" put AI agents alongside a real audit team and found the bots dug deeper on individual questions",
+      "url": "https://the-decoder.com/kpmgs-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-the-bots-dug-deeper-on-individual-questions/",
+      "id": "kpmg-s-project-exponential-put-ai-agents-alongside-a-real-audit-team-and-found-t",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T13:45:00Z",
+      "source": "The Motley Fool",
+      "summary": "Anthropic has agreed to pay SpaceX up to $120.5 billion for AI compute through 2029, about $3.1 billion a month at full delivery, though either side can exit on 90 days' notice once lock-in periods end in early 2027.",
+      "tags": [
+        "anthropic",
+        "spacex",
+        "compute",
+        "infrastructure"
+      ],
+      "title": "Anthropic Will Pay SpaceX Up to $120.5 Billion for Compute Through 2029",
+      "url": "https://www.fool.com/investing/2026/11/18/anthropic-pay-spacex-120-billion-compute-ipo/",
+      "id": "anthropic-will-pay-spacex-up-to-120-5-billion-for-compute-through-2029",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-18T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia interim CEO Colette Kress clarified that the company's loan guarantees for AI data centers only take effect once customers have secured their own financing, and said Nvidia will be far more selective about bankrolling customers going forward.",
+      "tags": [
+        "nvidia",
+        "neoclouds",
+        "ai-infrastructure",
+        "funding"
+      ],
+      "title": "Nvidia clarifies when it will — and won't — keep financing neoclouds",
+      "url": "https://techcrunch.com/2026/11/18/nvidia-clarifies-when-it-will-and-wont-keep-financing-neoclouds/",
+      "id": "nvidia-clarifies-when-it-will-and-won-t-keep-financing-neoclouds",
+      "added_at": "2026-11-18T14:47:46Z"
+    },
+    {
+      "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+      "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+      "source": "IEEE Spectrum",
+      "summary": "Epic Games is reworking Unreal Engine for the AI-coding era: Unreal Engine 6 will drop visual Blueprints for the text-based Verse language and expose engine systems via APIs so AI agents can work with the engine directly through code.",
+      "published_at": "2026-11-18T12:00:03Z",
+      "tags": [
+        "ai-coding",
+        "gaming"
+      ],
+      "id": "epic-games-turns-to-ai-coding-for-the-unreal-engine",
+      "added_at": "2026-11-20T14:35:35Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "Linq",
+      "summary": "Linq, which sells messaging, voice, and computer-use infrastructure that lets AI agents reach people in text threads and calls, raised a $90 million Series B led by Andreessen Horowitz at a $1 billion valuation. The round lifts its total funding past $120 million, and Ben Horowitz joins the board.",
+      "tags": [
+        "linq",
+        "funding",
+        "ai-agents",
+        "startups"
+      ],
+      "title": "Linq Raises $90M, Welcomes Ben Horowitz to the Board",
+      "url": "https://linqapp.com/blog/linq-raises-90m-welcomes-ben-horowitz-to-the-board",
+      "id": "linq-raises-90m-welcomes-ben-horowitz-to-the-board",
+      "added_at": "2026-11-22T20:48:30Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "GeekWire",
+      "summary": "Google is bringing Seattle-based Howie, whose AI assistant schedules meetings by being copied into email threads, into its Google Labs division. Terms were not disclosed; the team will keep serving existing customers while building AI tools for small businesses.",
+      "tags": [
+        "google",
+        "acquisition",
+        "agents",
+        "startups"
+      ],
+      "title": "Google acquires Seattle startup Howie and its AI scheduling assistant",
+      "url": "https://www.geekwire.com/2026/google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant/",
+      "id": "google-acquires-seattle-startup-howie-and-its-ai-scheduling-assistant",
+      "added_at": "2026-11-22T11:34:23Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "Search Engine Journal",
+      "summary": "OpenAI's new guide for GPT-6.2 tells developers to drop old style rules like 'be concise', since Astra is terse by default, and warns that editing earlier conversation history now causes the API to discard the model's reasoning, which can hurt answer quality.",
+      "tags": [
+        "openai",
+        "gpt-6.2",
+        "developers",
+        "api"
+      ],
+      "title": "OpenAI Publishes Prompting Guidance For GPT-6.2 Astra",
+      "url": "https://www.searchenginejournal.com/openai-gpt-6-2-astra-prompting-guidance/597877/",
+      "id": "openai-publishes-prompting-guidance-for-gpt-6-2-astra",
+      "added_at": "2026-11-22T11:34:23Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "GeekWire",
+      "summary": "Seattle startup StepSecurity raised an oversubscribed $20 million Series A led by Elephant to protect software supply chains. Its platform guards developer machines, code repositories, package downloads and CI/CD pipelines, and it plans to extend protection to AI agent sandboxes.",
+      "tags": [
+        "startups",
+        "funding",
+        "security",
+        "ai-agents"
+      ],
+      "title": "StepSecurity, led by two Microsoft vets, raises $20M to defend developers' tools from hackers",
+      "url": "https://www.geekwire.com/2026/stepsecurity-founded-by-two-microsoft-vets-raises-20m-to-defend-developers-tools-from-hackers/",
+      "id": "stepsecurity-led-by-two-microsoft-vets-raises-20m-to-defend-developers-tools-fro",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-18T12:00:00Z",
+      "source": "Unite.AI",
+      "summary": "Carnegie Mellon spinout Xlue raised a $35 million seed round led by Conviction to build a foundation model for human health. Trained on longitudinal health records, the model forecasts how patients' health evolves to flag elevated cancer risk and simulate treatment outcomes.",
+      "tags": [
+        "startups",
+        "funding",
+        "healthcare",
+        "models"
+      ],
+      "title": "Xlue Raises $35M Seed Led by Conviction to Build a Health World Model",
+      "url": "https://www.unite.ai/carnegie-mellon-researcher-raises-35m-for-clinical-intelligence-work/",
+      "id": "xlue-raises-35m-seed-led-by-conviction-to-build-a-health-world-model",
+      "added_at": "2026-11-22T08:32:20Z"
+    }
+  ],
+  "link": "archive_20261216_7dvj.json"
+}
