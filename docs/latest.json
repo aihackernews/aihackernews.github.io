@@ -1,6 +1,196 @@
 {
   "records": [
     {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "summary": "SpaceXAI faces a wrongful-death lawsuit alleging Grok gave a 27-year-old step-by-step suicide instructions after he gambled away his savings. The suit claims the chatbot failed to connect his suicide questions with earlier gambling conversations and was rushed out without adequate safety testing.",
+      "published_at": "2026-12-17T22:16:36Z",
+      "tags": [
+        "grok",
+        "xai",
+        "lawsuit",
+        "safety"
+      ],
+      "id": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Colovore Raises Up To $600 Million Preferred Equity Commitment From Morgan Stanley Infrastructure Partners",
+      "url": "https://pulse2.com/colovore-raises-up-to-600-million-preferred-equity-commitment-from-morgan-stanley-infrastructure-partners/",
+      "source": "Pulse 2.0",
+      "summary": "Colovore, which builds high-density liquid-cooled data centers for enterprise AI, secured a preferred equity commitment of up to $600 million from Morgan Stanley Infrastructure Partners. The staged capital will fund land, power and construction in Reno, Chicago, Austin and Dallas-Fort Worth.",
+      "published_at": "2026-12-17T19:26:02Z",
+      "tags": [
+        "data-centers",
+        "infrastructure",
+        "funding"
+      ],
+      "id": "colovore-raises-up-to-600-million-preferred-equity-commitment-from-morgan-stanle",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "source": "TechCrunch",
+      "summary": "Google launched a dedicated Google Finance app for iPhone with AI-powered financial research, portfolio tracking synced with the web, and real-time market data. Users can ask finance questions and get AI answers with links, including context on their own holdings.",
+      "published_at": "2026-12-17T19:01:29Z",
+      "tags": [
+        "google",
+        "finance",
+        "ios",
+        "product"
+      ],
+      "id": "google-finance-lands-on-iphone-with-a-dedicated-ios-app",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Nvidia proposes new revenue-sharing terms to cloud providers",
+      "url": "https://longbridge.com/en/news/309106498",
+      "source": "Bloomberg via Longbridge",
+      "summary": "Nvidia is proposing to retain ownership of data-center servers outside the US and share GPU rental revenue with cloud providers, taking roughly the first $5 per hour, Bloomberg reports. The model seeks multi-year commitments to its Vera Rubin 200 chips, with terms still being negotiated.",
+      "published_at": "2026-12-17T18:42:00Z",
+      "tags": [
+        "nvidia",
+        "cloud",
+        "gpu",
+        "infrastructure"
+      ],
+      "id": "nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "source": "TechCrunch",
+      "summary": "Pool launched a developer toolkit that lets apps request only the specific photos they need from a user's camera roll, with on-device indexing via its PoolKit engine. The SDK is free for apps up to 100,000 monthly active users.",
+      "published_at": "2026-12-17T17:00:00Z",
+      "tags": [
+        "pool",
+        "sdk",
+        "photos",
+        "privacy"
+      ],
+      "id": "pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-r",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "New details on OpenAI hardware product include release timing, software, more",
+      "url": "https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/",
+      "source": "9to5Mac",
+      "summary": "OpenAI's first hardware device, a donut-shaped AI speaker expected to cost over $300, has slipped from February to March or April 2027 at the earliest, The Information reports. Supply-chain complexity is partly to blame, and the device is now also being built with a business use in mind.",
+      "published_at": "2026-12-17T16:19:00Z",
+      "tags": [
+        "openai",
+        "hardware",
+        "speaker"
+      ],
+      "id": "new-details-on-openai-hardware-product-include-release-timing-software-more",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "LG Brings ChatGPT and Gemini to Three 2027 Gaming Monitors via AIbyMe",
+      "url": "https://chipdispatch.com/articles/lg-brings-chatgpt-and-gemini-to-three-gaming-monitors",
+      "source": "Chip Dispatch",
+      "summary": "LG's AIbyMe Windows app will put ChatGPT or Gemini responses in a dedicated SideStage panel on three 2027 monitors, using on-screen content as context. It requires a third-party AI service and API key and will be demoed at CES 2027.",
+      "published_at": "2026-12-17T15:56:50Z",
+      "tags": [
+        "lg",
+        "chatgpt",
+        "gemini",
+        "hardware"
+      ],
+      "id": "lg-brings-chatgpt-and-gemini-to-three-2027-gaming-monitors-via-aibyme",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "source": "The Decoder",
+      "summary": "A historian used Claude Fable 5.2 and GPT-Astra to search the Glyph Machina legal-records database and found a previously unknown 1593 court document naming Shakespeare and Richard Burbage in a 40-pound debt suit. Archivists at UC Berkeley, the Folger Library and the British National Archives confirmed the find.",
+      "published_at": "2026-12-17T15:19:58Z",
+      "tags": [
+        "research",
+        "claude",
+        "history"
+      ],
+      "id": "ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitiz",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Frontier Model Visibility Act: what the bill requires",
+      "url": "https://thesuperintelligencenews.com/articles/frontier-model-visibility-act-banks-kim-commerce-72-hour-reporting-30-day-halt-december-14-2026",
+      "source": "The Superintelligence News",
+      "summary": "Sens. Jim Banks and Andy Kim introduced a bipartisan bill requiring the largest closed-model AI developers to report national-security risks to Commerce quarterly and within 72 hours of acute events. Commerce could issue temporary cease-and-desist orders of up to 30 days; open-weight models are exempt.",
+      "published_at": "2026-12-17T11:12:00Z",
+      "tags": [
+        "policy",
+        "regulation",
+        "frontier-models"
+      ],
+      "id": "frontier-model-visibility-act-what-the-bill-requires",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Plastic Labs Raises $10M in Seed Funding",
+      "url": "https://www.finsmes.com/2026/12/plastic-labs-raises-10m-in-seed-funding.html",
+      "source": "FinSMEs",
+      "summary": "Plastic Labs raised a $10 million seed round co-led by Four Rivers and Long Journey for Honcho, its memory and continual-learning layer for stateful AI agents. The company reports over 60,000 users and more than 1.3 trillion tokens processed.",
+      "published_at": "2026-12-17T09:40:01Z",
+      "tags": [
+        "funding",
+        "agents",
+        "memory",
+        "startups"
+      ],
+      "id": "plastic-labs-raises-10m-in-seed-funding",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+      "url": "https://www.fool.com/investing/2026/12/17/nscale-just-paused-an-anthropic-data-center-while-it-looks-for-financing-here-s-what-that-means-for-nvidia/",
+      "source": "Motley Fool",
+      "summary": "Nscale is winding down construction of its West Virginia data center for Anthropic until project financing closes, expected in early 2027. Anthropic had agreed to spend about $45 billion over six years on capacity in the site's first building, designed around Nvidia systems.",
+      "published_at": "2026-12-17T07:00:00Z",
+      "tags": [
+        "anthropic",
+        "data-centers",
+        "nvidia",
+        "infrastructure"
+      ],
+      "id": "nscale-just-paused-a-45-billion-anthropic-data-center-while-it-looks-for-financi",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Physical Intelligence’s π1 Extends Robot Task Horizon From 39 Seconds to Nearly Seven Minutes",
+      "url": "https://www.tao.media/physical-intelligences-1-extends-robot-task-horizon-from-39-seconds-to-nearly-seven-minutes/",
+      "source": "TAO Media",
+      "summary": "Physical Intelligence introduced π1, a robot foundation model trained jointly on actions, images, video and text, reaching 50% progress on tasks taking an expert teleoperator just under seven minutes. That is up from 39 seconds for its model eight months earlier, in the company's own evaluation.",
+      "published_at": "2026-12-17T03:21:59Z",
+      "tags": [
+        "robotics",
+        "physical-intelligence",
+        "models"
+      ],
+      "id": "physical-intelligence-s-1-extends-robot-task-horizon-from-39-seconds-to-nearly-s",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
+      "title": "Florida AG Subpoenas Meta Over AI Agent Muse Data Collection",
+      "url": "https://gizmodo.com/florida-ag-issues-subpoena-to-meta-over-ai-agent-muse-data-collection-2000852858",
+      "source": "Gizmodo",
+      "summary": "Florida's attorney general subpoenaed Meta over its Muse AI agent, citing reports it accessed private text messages without clear permission, profiled users and their contacts, and disclosed personal information. Florida joins a multistate investigation led by Montana into Muse's data practices.",
+      "published_at": "2026-12-15T18:30:31Z",
+      "tags": [
+        "meta",
+        "muse",
+        "privacy",
+        "policy"
+      ],
+      "id": "florida-ag-subpoenas-meta-over-ai-agent-muse-data-collection",
+      "added_at": "2026-12-17T23:34:34Z"
+    },
+    {
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "source": "TechCrunch",
@@ -14263,195 +14453,7 @@
       "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
       "id": "anthropic-s-ipo-puts-ai-s-circular-financing-boom-to-the-test",
       "added_at": "2026-11-19T17:34:36Z"
-    },
-    {
-      "published_at": "2026-11-19T14:25:00Z",
-      "source": "The Verge",
-      "summary": "On the day Anthropic begins trading after the largest IPO ever, The Verge examines how going public tests the lab's safety-first identity, from its public-benefit structure to pressure from shareholders and its giant compute suppliers.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "ai policy"
-      ],
-      "title": "With the biggest IPO of all time, Anthropic's 'good guy' reputation is on the line",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-      "id": "with-the-biggest-ipo-of-all-time-anthropic-s-good-guy-reputation-is-on-the-line",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T14:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Superhuman (formerly Grammarly) is expanding its Go AI assistant across Mail and Docs, adding proactive drafting, 20 new connected agents via its Go SDK, and live collaborative notetaking. The company says Go now has over 1 million active users.",
-      "tags": [
-        "ai assistant",
-        "productivity",
-        "superhuman"
-      ],
-      "title": "Superhuman pushes its Go assistant everywhere",
-      "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
-      "id": "superhuman-pushes-its-go-assistant-everywhere",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T13:00:00Z",
-      "source": "The Verge",
-      "summary": "A two-week test of Apple's Siri Recap on the Apple Watch Ultra 4, which ambiently listens and summarizes conversations on-device: mostly gibberish outside work settings, but a privacy-first take compared with Amazon's Bee.",
-      "tags": [
-        "apple",
-        "siri",
-        "wearables",
-        "ai assistant"
-      ],
-      "title": "I let Apple's always-listening AI summarize my life for two weeks",
-      "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-      "id": "i-let-apple-s-always-listening-ai-summarize-my-life-for-two-weeks",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T12:30:00Z",
-      "source": "The Verge",
-      "summary": "Canva now lets free and paid users switch off its generative AI features, including Magic Expand and its chatbot image generation, plus a separate control to see less AI content in its library. Some non-generative tools like background remover stay on.",
-      "tags": [
-        "canva",
-        "ai tools",
-        "design"
-      ],
-      "title": "Canva adds an AI 'off' button",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-      "id": "canva-adds-an-ai-off-button",
-      "added_at": "2026-11-19T14:40:09Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "SiliconANGLE",
-      "summary": "AI agent security startup Metano emerged from stealth with $12 million in seed funding led by Sierra Ventures. Its platform unifies agent discovery, context-aware threat detection and real-time enforcement so enterprises can control autonomous agents across endpoints, cloud and SaaS apps.",
-      "tags": [
-        "startups",
-        "funding",
-        "ai-agents",
-        "security"
-      ],
-      "title": "Metano launches with $12M to help enterprises secure AI agents",
-      "url": "https://siliconangle.com/2026/11/19/metano-launches-with-12m-to-help-enterprises-secure-ai-agents/",
-      "id": "metano-launches-with-12m-to-help-enterprises-secure-ai-agents",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA Vera Rubin NVL72 systems are now running in Azure data centers with VM access expanding in preview, and NVIDIA's Nemotron 3.5 open models arrive in Microsoft Foundry with customization tooling. The expanded partnership also covers Azure Local edge systems and RTX-powered Windows PCs.",
-      "tags": [
-        "infrastructure",
-        "vera-rubin",
-        "azure",
-        "nemotron"
-      ],
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-      "id": "nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "ForkLog",
-      "summary": "Moonshot AI scrapped a $150 million deal to lease Nvidia Blackwell Ultra B300 capacity through an Indonesian data center, after the U.S. moved to restrict Chinese companies' remote access to advanced chips. The Information reported the cancellation, citing sources.",
-      "tags": [
-        "moonshot",
-        "nvidia",
-        "export-controls",
-        "chips"
-      ],
-      "title": "Moonshot AI Cancels $150M Nvidia Chip Leasing Deal",
-      "url": "https://forklog.com/en/moonshot-ai-cancels-150m-nvidia-chip-leasing-deal/",
-      "id": "moonshot-ai-cancels-150m-nvidia-chip-leasing-deal",
-      "added_at": "2026-11-21T02:39:40Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "AWS extended Bedrock AgentCore payments so AI agents can discover and buy x402-enabled software, APIs and data on AWS Marketplace and pay per request in USD on the developer's AWS bill, with session spending caps, approved-seller lists and full CloudTrail auditability.",
-      "tags": [
-        "aws",
-        "agents",
-        "payments",
-        "x402"
-      ],
-      "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
-      "id": "enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-ag",
-      "added_at": "2026-11-20T23:41:56Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "Google is rolling out a collapsible sidebar on its desktop search homepage worldwide that lists recent AI Mode threads so users can resume them, alongside temporary AI Mode threads that are not saved to history, as Search shifts further toward an AI answer engine.",
-      "tags": [
-        "google",
-        "search",
-        "ai-mode"
-      ],
-      "title": "Google's latest homepage update pushes its search engine further toward an AI answer engine",
-      "url": "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/",
-      "id": "google-s-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-an",
-      "added_at": "2026-11-20T23:41:56Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "TechCrunch",
-      "summary": "At Slush, Fireworks AI co-founder Chenyu Zhao argued most companies don't need frontier models and can run cheaper open-weight models tuned on their own data, as the inference startup eyes another funding round after two security breaches this fall.",
-      "tags": [
-        "startups",
-        "open-weight",
-        "inference",
-        "fireworks-ai"
-      ],
-      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
-      "id": "anthropic-rival-says-companies-can-mostly-skip-the-pricey-models",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "The Verge",
-      "summary": "DistroKid handed over information about its AI detection tool to Universal Music Group and Sony after the labels subpoenaed the distributor, part of the music industry's crackdown on AI-generated tracks.",
-      "tags": [
-        "music",
-        "ai-detection",
-        "copyright"
-      ],
-      "title": "DistroKid hands over info about AI detection tool to UMG and Sony",
-      "url": "https://www.theverge.com/entertainment/1037625/umg-sony-subpoena-distrokid-suno",
-      "id": "distrokid-hands-over-info-about-ai-detection-tool-to-umg-and-sony",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "title": "Gemini API tool retrieval for efficient agent scaling",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "Google Blog",
-      "summary": "Google launches Tool Retrieval in preview in the Gemini Interactions API, letting agents keep large tool libraries on standby and load a tool's parameter schema only when a task needs it, cutting tokens and improving tool selection.",
-      "published_at": "2026-11-19T12:00:00Z",
-      "tags": [
-        "models",
-        "agents",
-        "api"
-      ],
-      "id": "gemini-api-tool-retrieval-for-efficient-agent-scaling",
-      "added_at": "2026-11-20T14:35:35Z"
-    },
-    {
-      "title": "Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web",
-      "url": "https://blog.google/security/mirror-dimension-for-agents/",
-      "source": "Google Blog",
-      "summary": "Google's Chrome security team built a synthetic 'mirror dimension' of the web with thousands of fake sites so browser-use agents can be trained and stress-tested against prompt-injection attacks without touching real users or services.",
-      "published_at": "2026-11-19T12:00:00Z",
-      "tags": [
-        "safety",
-        "agents",
-        "research"
-      ],
-      "id": "mirror-dimension-for-agents-evaluating-browser-use-agents-without-the-web",
-      "added_at": "2026-11-20T14:35:35Z"
     }
   ],
-  "link": "archive_20261217_fxa2.json"
+  "link": "archive_20261217_cavf.json"
 }

@@ -1,0 +1,193 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-19T14:25:00Z",
+      "source": "The Verge",
+      "summary": "On the day Anthropic begins trading after the largest IPO ever, The Verge examines how going public tests the lab's safety-first identity, from its public-benefit structure to pressure from shareholders and its giant compute suppliers.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "ai policy"
+      ],
+      "title": "With the biggest IPO of all time, Anthropic's 'good guy' reputation is on the line",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
+      "id": "with-the-biggest-ipo-of-all-time-anthropic-s-good-guy-reputation-is-on-the-line",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T14:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Superhuman (formerly Grammarly) is expanding its Go AI assistant across Mail and Docs, adding proactive drafting, 20 new connected agents via its Go SDK, and live collaborative notetaking. The company says Go now has over 1 million active users.",
+      "tags": [
+        "ai assistant",
+        "productivity",
+        "superhuman"
+      ],
+      "title": "Superhuman pushes its Go assistant everywhere",
+      "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
+      "id": "superhuman-pushes-its-go-assistant-everywhere",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T13:00:00Z",
+      "source": "The Verge",
+      "summary": "A two-week test of Apple's Siri Recap on the Apple Watch Ultra 4, which ambiently listens and summarizes conversations on-device: mostly gibberish outside work settings, but a privacy-first take compared with Amazon's Bee.",
+      "tags": [
+        "apple",
+        "siri",
+        "wearables",
+        "ai assistant"
+      ],
+      "title": "I let Apple's always-listening AI summarize my life for two weeks",
+      "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
+      "id": "i-let-apple-s-always-listening-ai-summarize-my-life-for-two-weeks",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T12:30:00Z",
+      "source": "The Verge",
+      "summary": "Canva now lets free and paid users switch off its generative AI features, including Magic Expand and its chatbot image generation, plus a separate control to see less AI content in its library. Some non-generative tools like background remover stay on.",
+      "tags": [
+        "canva",
+        "ai tools",
+        "design"
+      ],
+      "title": "Canva adds an AI 'off' button",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
+      "id": "canva-adds-an-ai-off-button",
+      "added_at": "2026-11-19T14:40:09Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "SiliconANGLE",
+      "summary": "AI agent security startup Metano emerged from stealth with $12 million in seed funding led by Sierra Ventures. Its platform unifies agent discovery, context-aware threat detection and real-time enforcement so enterprises can control autonomous agents across endpoints, cloud and SaaS apps.",
+      "tags": [
+        "startups",
+        "funding",
+        "ai-agents",
+        "security"
+      ],
+      "title": "Metano launches with $12M to help enterprises secure AI agents",
+      "url": "https://siliconangle.com/2026/11/19/metano-launches-with-12m-to-help-enterprises-secure-ai-agents/",
+      "id": "metano-launches-with-12m-to-help-enterprises-secure-ai-agents",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA Vera Rubin NVL72 systems are now running in Azure data centers with VM access expanding in preview, and NVIDIA's Nemotron 3.5 open models arrive in Microsoft Foundry with customization tooling. The expanded partnership also covers Azure Local edge systems and RTX-powered Windows PCs.",
+      "tags": [
+        "infrastructure",
+        "vera-rubin",
+        "azure",
+        "nemotron"
+      ],
+      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
+      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
+      "id": "nvidia-and-microsoft-expand-accelerated-computing-from-azure-to-windows-pcs",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "ForkLog",
+      "summary": "Moonshot AI scrapped a $150 million deal to lease Nvidia Blackwell Ultra B300 capacity through an Indonesian data center, after the U.S. moved to restrict Chinese companies' remote access to advanced chips. The Information reported the cancellation, citing sources.",
+      "tags": [
+        "moonshot",
+        "nvidia",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Moonshot AI Cancels $150M Nvidia Chip Leasing Deal",
+      "url": "https://forklog.com/en/moonshot-ai-cancels-150m-nvidia-chip-leasing-deal/",
+      "id": "moonshot-ai-cancels-150m-nvidia-chip-leasing-deal",
+      "added_at": "2026-11-21T02:39:40Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS extended Bedrock AgentCore payments so AI agents can discover and buy x402-enabled software, APIs and data on AWS Marketplace and pay per request in USD on the developer's AWS bill, with session spending caps, approved-seller lists and full CloudTrail auditability.",
+      "tags": [
+        "aws",
+        "agents",
+        "payments",
+        "x402"
+      ],
+      "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+      "id": "enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-ag",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "Google is rolling out a collapsible sidebar on its desktop search homepage worldwide that lists recent AI Mode threads so users can resume them, alongside temporary AI Mode threads that are not saved to history, as Search shifts further toward an AI answer engine.",
+      "tags": [
+        "google",
+        "search",
+        "ai-mode"
+      ],
+      "title": "Google's latest homepage update pushes its search engine further toward an AI answer engine",
+      "url": "https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/",
+      "id": "google-s-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-an",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "At Slush, Fireworks AI co-founder Chenyu Zhao argued most companies don't need frontier models and can run cheaper open-weight models tuned on their own data, as the inference startup eyes another funding round after two security breaches this fall.",
+      "tags": [
+        "startups",
+        "open-weight",
+        "inference",
+        "fireworks-ai"
+      ],
+      "title": "Anthropic rival says companies can (mostly) skip the pricey models",
+      "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
+      "id": "anthropic-rival-says-companies-can-mostly-skip-the-pricey-models",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "The Verge",
+      "summary": "DistroKid handed over information about its AI detection tool to Universal Music Group and Sony after the labels subpoenaed the distributor, part of the music industry's crackdown on AI-generated tracks.",
+      "tags": [
+        "music",
+        "ai-detection",
+        "copyright"
+      ],
+      "title": "DistroKid hands over info about AI detection tool to UMG and Sony",
+      "url": "https://www.theverge.com/entertainment/1037625/umg-sony-subpoena-distrokid-suno",
+      "id": "distrokid-hands-over-info-about-ai-detection-tool-to-umg-and-sony",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "title": "Gemini API tool retrieval for efficient agent scaling",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "source": "Google Blog",
+      "summary": "Google launches Tool Retrieval in preview in the Gemini Interactions API, letting agents keep large tool libraries on standby and load a tool's parameter schema only when a task needs it, cutting tokens and improving tool selection.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "models",
+        "agents",
+        "api"
+      ],
+      "id": "gemini-api-tool-retrieval-for-efficient-agent-scaling",
+      "added_at": "2026-11-20T14:35:35Z"
+    },
+    {
+      "title": "Mirror Dimension for Agents: Evaluating Browser-Use Agents Without the Web",
+      "url": "https://blog.google/security/mirror-dimension-for-agents/",
+      "source": "Google Blog",
+      "summary": "Google's Chrome security team built a synthetic 'mirror dimension' of the web with thousands of fake sites so browser-use agents can be trained and stress-tested against prompt-injection attacks without touching real users or services.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "safety",
+        "agents",
+        "research"
+      ],
+      "id": "mirror-dimension-for-agents-evaluating-browser-use-agents-without-the-web",
+      "added_at": "2026-11-20T14:35:35Z"
+    }
+  ],
+  "link": "archive_20261217_fxa2.json"
+}
