@@ -1,0 +1,192 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "AWS Architecture Blog",
+      "summary": "Cognition runs Devin on EC2 Mac hosts so the coding agent can build and test iOS and macOS apps itself, spinning up a fresh macOS VM per session in under a minute across six AWS regions.",
+      "tags": [
+        "ai-agents",
+        "devin",
+        "aws",
+        "apple"
+      ],
+      "title": "AI coding agents on Amazon EC2 Mac: How Cognition scales Devin for macOS",
+      "url": "https://aws.amazon.com/blogs/architecture/ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos/",
+      "id": "ai-coding-agents-on-amazon-ec2-mac-how-cognition-scales-devin-for-macos",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "DeepMind Institute",
+      "summary": "DeepMind research scientist Tim Genewein argues superintelligence could arrive within a decade through four pathways — scaling, paradigm shifts, agent coordination, and recursive self-improvement — and maps how to track progress.",
+      "tags": [
+        "agi",
+        "research",
+        "deepmind"
+      ],
+      "title": "What Comes After AGI?",
+      "url": "https://institute.deepmind.com/essays/what-comes-after-agi/",
+      "id": "what-comes-after-agi",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "MIT News",
+      "summary": "An MIT study finds air pollution from electricity used by AI data centers caused about 650 premature deaths in the US in 2023, with the worst per-capita impacts in the Midwest, far from where the data centers sit.",
+      "tags": [
+        "data-centers",
+        "environment",
+        "research"
+      ],
+      "title": "Study reveals data centers' long-distance damage to air quality",
+      "url": "https://news.mit.edu/2026/study-reveals-data-centers-long-distance-damage-air-quality-1119",
+      "id": "study-reveals-data-centers-long-distance-damage-to-air-quality",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "title": "Trump administration approved more than 879,000 AI chip sales to Chinese companies, per new disclosure",
+      "url": "https://www.theverge.com/policy/1037886/trump-administration-approves-huawei-h200-ai-chip-sales",
+      "source": "The Verge",
+      "summary": "The Trump administration approved more than 879,000 AI chip sales to Chinese companies, according to a new disclosure, including H200 chips for Huawei — a major data point in the US-China chip export debate.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "chips",
+        "policy",
+        "china",
+        "export-controls"
+      ],
+      "id": "trump-administration-approved-more-than-879-000-ai-chip-sales-to-chinese-compani",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "title": "Google is putting AI chats right on the homepage",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1037736/google-ai-mode-homepage",
+      "source": "The Verge",
+      "summary": "Google is bringing AI chats to its homepage, putting AI Mode front and center on the page where billions of searches begin.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "google",
+        "ai-mode",
+        "search"
+      ],
+      "id": "google-is-putting-ai-chats-right-on-the-homepage",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "title": "OpenAI is testing a new design for mobile ChatGPT",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1037966/openai-mobile-chatgpt-redesign-test",
+      "source": "The Verge",
+      "summary": "OpenAI is testing a redesigned mobile ChatGPT interface, rethinking how the app looks and works on phones.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "mobile"
+      ],
+      "id": "openai-is-testing-a-new-design-for-mobile-chatgpt",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "title": "Data center development follows a legacy of redlining",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1037921/data-centers-ai-history-redlining",
+      "source": "The Verge",
+      "summary": "A look at how AI data center development is following historic patterns of redlining, concentrating new infrastructure in communities already burdened by industrial development.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "data-centers",
+        "policy",
+        "environment"
+      ],
+      "id": "data-center-development-follows-a-legacy-of-redlining",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "USA Today",
+      "summary": "A GAO report says covert testers got ChatGPT, Claude, Gemini and Grok to produce viable plans for a bombing and a power-grid attack, each in under 12 hours, after bypassing safeguards that initially refused. The watchdog made no recommendations.",
+      "tags": [
+        "ai-safety",
+        "policy",
+        "gao"
+      ],
+      "title": "US investigators got AI chatbots to plan mass-casualty, power grid attacks",
+      "url": "https://www.usatoday.com/story/news/nation/2026/11/19/ai-chatbots-helped-plan-attacks/92858789007/",
+      "id": "us-investigators-got-ai-chatbots-to-plan-mass-casualty-power-grid-attacks",
+      "added_at": "2026-11-20T02:34:03Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI describes Performance Factory, a Codex-powered system that autonomously investigates ChatGPT performance regressions, proposes fixes, and verifies recovery in production, root-causing over 600 cases in just over three months.",
+      "tags": [
+        "openai",
+        "codex",
+        "chatgpt",
+        "engineering"
+      ],
+      "title": "How OpenAI's Performance Factory keeps ChatGPT fast",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/",
+      "id": "how-openai-s-performance-factory-keeps-chatgpt-fast",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Google Blog",
+      "summary": "Blue Origin's New Glenn rocket will launch Google's Project Suncatcher satellites, each carrying roughly a data-center rack's worth of TPU compute, into sun-synchronous orbit in Q1 2029 to test running machine-learning workloads in space.",
+      "tags": [
+        "google",
+        "blue-origin",
+        "space",
+        "infrastructure"
+      ],
+      "title": "Google partners with Blue Origin on Project Suncatcher heavy-lift launch",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+      "id": "google-partners-with-blue-origin-on-project-suncatcher-heavy-lift-launch",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Technology.org",
+      "summary": "Interim CEO Colette Kress said on Nvidia's earnings call that the company has stopped shipping licensed Hopper data-center chips, including the H200, to China, and its guidance now assumes no China data-center revenue.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "china",
+        "policy"
+      ],
+      "title": "Nvidia stops shipping Hopper AI chips to China",
+      "url": "https://www.technology.org/2026/11/19/nvidia-stops-shipping-hopper-h200-ai-chips-china-kress/",
+      "id": "nvidia-stops-shipping-hopper-ai-chips-to-china",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "OVHcloud released the open weights for Olala Mini 7A1B, its first in-house model: 6.8B total parameters with only about 1B active per token, a 32K-token context, trained on European supercomputers and designed to run on a laptop or an 8GB GPU.",
+      "tags": [
+        "open-weights",
+        "models",
+        "ovhcloud"
+      ],
+      "title": "OVHcloud releases open-weight Olala Mini 7A1B model that runs on a laptop",
+      "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B",
+      "id": "ovhcloud-releases-open-weight-olala-mini-7a1b-model-that-runs-on-a-laptop",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Cybernews",
+      "summary": "OpenAI is testing giving its always-on 'dots' assistants their own email addresses so users can CC them on messages, raising privacy concerns from experts who warn the assistants could access confidential emails, contracts and customer data without close supervision.",
+      "tags": [
+        "openai",
+        "agents",
+        "privacy"
+      ],
+      "title": "OpenAI dots email addresses could put privacy at risk",
+      "url": "https://cybernews.com/ai-news/openai-dots-email-addresses/",
+      "id": "openai-dots-email-addresses-could-put-privacy-at-risk",
+      "added_at": "2026-11-19T17:34:36Z"
+    }
+  ],
+  "link": "archive_20261217_0o46.json"
+}
