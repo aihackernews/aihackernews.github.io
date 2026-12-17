@@ -1,0 +1,194 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-18T17:26:28Z",
+      "source": "Hacker News",
+      "summary": "Maritime, a Y Combinator F26 startup, launched a managed cloud that gives each production AI agent its own computer — persistent workspaces, sandboxes, desktops and phones — starting at $1 per month per agent.",
+      "tags": [
+        "ai-agents",
+        "cloud",
+        "startups"
+      ],
+      "title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents",
+      "url": "https://news.ycombinator.com/item?id=50549188",
+      "id": "launch-hn-maritime-yc-f26-a-managed-cloud-for-production-ai-agents",
+      "added_at": "2026-11-19T05:42:13Z"
+    },
+    {
+      "published_at": "2026-11-18T16:59:00Z",
+      "source": "TechCrunch",
+      "summary": "Speaking at the NYT DealBook Summit, OpenAI CEO Sam Altman argued that people must stay in control of the future and called a gradual handover of decision-making to AI a terrible idea. Co-founder Greg Brockman added that monitoring advanced models will need new techniques as chain-of-thought visibility degrades.",
+      "tags": [
+        "openai",
+        "sam altman",
+        "ai safety",
+        "superintelligence"
+      ],
+      "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
+      "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
+      "id": "sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots",
+      "added_at": "2026-11-18T17:36:32Z"
+    },
+    {
+      "published_at": "2026-11-18T16:14:09Z",
+      "source": "TechCrunch",
+      "summary": "Speaking at the NYT DealBook Summit, Sam Altman and Greg Brockman said they had spoken privately with Jensen Huang after his resignation, crediting Huang's early bet on OpenAI while declining to speculate on whether he will return to Nvidia.",
+      "tags": [
+        "openai",
+        "sam-altman",
+        "nvidia",
+        "jensen-huang"
+      ],
+      "title": "OpenAI CEO Sam Altman says it's 'hard to imagine the AI industry without Jensen'",
+      "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
+      "id": "openai-ceo-sam-altman-says-it-s-hard-to-imagine-the-ai-industry-without-jensen",
+      "added_at": "2026-11-19T11:34:33Z"
+    },
+    {
+      "published_at": "2026-11-18T16:09:08Z",
+      "source": "The Decoder",
+      "summary": "AI detector Pangram flagged 99% of an award-winning Peruvian novel as AI-generated, but the publisher is standing by its author, reigniting debate over how reliable AI detectors are for long-form writing.",
+      "tags": [
+        "ai detection",
+        "publishing",
+        "pangram"
+      ],
+      "title": "Pangram flags 99 percent of an award-winning Peruvian novel as AI-generated, but the publisher stands by its author",
+      "url": "https://the-decoder.com/pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but-the-publisher-stands-by-its-author/",
+      "id": "pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T16:08:24Z",
+      "source": "Microsoft",
+      "summary": "Microsoft unveiled seven new models at Ignite, pitched as a scalable price-performance lineup for enterprise workloads.",
+      "tags": [
+        "microsoft",
+        "ai models",
+        "ignite"
+      ],
+      "title": "Seven new models at scalable price-performance",
+      "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+      "id": "seven-new-models-at-scalable-price-performance",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T16:00:00Z",
+      "source": "Google Blog",
+      "summary": "Google Labs introduced Stitch Loop, a long-running product agent that connects to a codebase and live metrics to keep improving a shipped product around the clock, testing fixes in a sandbox and opening GitHub pull requests for human review. A global waitlist opened, with Google AI Ultra users getting priority access.",
+      "tags": [
+        "google",
+        "agents",
+        "stitch",
+        "developer-tools"
+      ],
+      "title": "Stitch Loop: Continuous product optimization for teams",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
+      "id": "stitch-loop-continuous-product-optimization-for-teams",
+      "added_at": "2026-11-19T08:34:01Z"
+    },
+    {
+      "published_at": "2026-11-18T15:58:00Z",
+      "source": "The Verge",
+      "summary": "Organizations are rushing to patch Java4Shell, a critical vulnerability discovered with the help of AI, the latest in a run of AI-found flaws forcing emergency fixes.",
+      "tags": [
+        "security",
+        "vulnerability",
+        "ai research"
+      ],
+      "title": "Organizations are racing to patch another AI-discovered critical vulnerability: Java4Shell",
+      "url": "https://www.theverge.com/news/820854/java4shell-vulnerability-cve-2026-114938-patch-ai",
+      "id": "organizations-are-racing-to-patch-another-ai-discovered-critical-vulnerability-j",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T15:47:49Z",
+      "source": "The Decoder",
+      "summary": "In a new test, leading models from Anthropic, OpenAI and Google repeatedly classified medics, journalists and surrendering soldiers as legitimate kamikaze-drone targets, raising questions about AI in military targeting.",
+      "tags": [
+        "ai safety",
+        "military",
+        "anthropic",
+        "openai",
+        "google"
+      ],
+      "title": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets",
+      "url": "https://the-decoder.com/anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrendering-soldiers-as-kamikaze-drone-targets/",
+      "id": "anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrend",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T15:44:00Z",
+      "source": "The Verge",
+      "summary": "Chip companies have largely ignored the frontier AI pause that researchers once called for, and the industry is pressing ahead with ever-larger AI hardware. The piece looks at how the pause debate has faded as chipmakers race to meet demand.",
+      "tags": [
+        "ai-policy",
+        "chips",
+        "industry"
+      ],
+      "title": "Remember the frontier AI pause? Chip companies don't either",
+      "url": "https://www.theverge.com/tech/1037010/ai-pause-chip-makers",
+      "id": "remember-the-frontier-ai-pause-chip-companies-don-t-either",
+      "added_at": "2026-11-18T23:39:55Z"
+    },
+    {
+      "published_at": "2026-11-18T14:40:52Z",
+      "source": "The Decoder",
+      "summary": "Mistral's AI agent Vibe now has a desktop app for macOS and Windows, letting users run several local and remote agents in parallel and track their diffs and pull requests in one window. A Linux version is planned, and Vibe is free in Europe for three months.",
+      "tags": [
+        "mistral",
+        "ai agents",
+        "vibe",
+        "desktop"
+      ],
+      "title": "Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems",
+      "url": "https://the-decoder.com/mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operating-systems/",
+      "id": "mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operatin",
+      "added_at": "2026-11-18T17:36:32Z"
+    },
+    {
+      "published_at": "2026-11-18T14:36:42Z",
+      "source": "The Decoder",
+      "summary": "OpenAI granted four independent auditors on-site access to its AI systems for the first time, a step toward external verification of its safety practices.",
+      "tags": [
+        "openai",
+        "ai safety",
+        "auditing"
+      ],
+      "title": "OpenAI opens its AI systems to four independent on-site auditors for the first time",
+      "url": "https://the-decoder.com/openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-time/",
+      "id": "openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-t",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T14:33:44Z",
+      "source": "The Decoder",
+      "summary": "Hugging Face now routes inference requests through OpenRouter, automatically picking the cheapest or fastest provider for each model.",
+      "tags": [
+        "hugging face",
+        "openrouter",
+        "inference"
+      ],
+      "title": "Hugging Face now routes model requests through OpenRouter for the best price or speed",
+      "url": "https://the-decoder.com/hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or-speed/",
+      "id": "hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or",
+      "added_at": "2026-11-18T20:38:14Z"
+    },
+    {
+      "published_at": "2026-11-18T14:00:31Z",
+      "source": "NVIDIA Blog",
+      "summary": "Compact RTX Spark desktops from ASUS, Dell, and MSI are now available, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC with up to 128GB unified memory and 1 petaflop of AI performance, alongside expanded Adobe, Blender, and Windows ML support.",
+      "tags": [
+        "hardware",
+        "nvidia",
+        "local-ai",
+        "ai-infrastructure"
+      ],
+      "title": "NVIDIA RTX Spark compact desktops out now",
+      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
+      "id": "nvidia-rtx-spark-compact-desktops-out-now",
+      "added_at": "2026-11-19T02:37:52Z"
+    }
+  ],
+  "link": "archive_20261217_ubh6.json"
+}

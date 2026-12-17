@@ -1,6 +1,188 @@
 {
   "records": [
     {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "summary": "Higgsfield says it reached a $333 million annualized revenue run rate in a year by building creator-focused AI video workflows with camera control. The company offers its own models alongside more than 35 third-party models.",
+      "published_at": "2026-12-17T04:53:24Z",
+      "tags": [
+        "ai-video",
+        "startups",
+        "higgsfield"
+      ],
+      "id": "how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord",
+      "url": "https://www.reuters.com/business/retail-consumer/trump-says-amazon-microsoft-will-be-allowed-sign-white-house-accord-2026-12-17/",
+      "source": "Reuters",
+      "summary": "President Trump said Amazon and Microsoft will sign the non-binding White House Accord on Super Intelligence, joining companies including Nvidia and OpenAI. The accord urges internal controls and independent assessment of AI systems.",
+      "published_at": "2026-12-17T00:39:18Z",
+      "tags": [
+        "policy",
+        "amazon",
+        "microsoft"
+      ],
+      "id": "trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers allege safety requirements were loosened and launch teams approved their own safety cases. The statements were filed in state attorneys general litigation seeking to halt frontier AI development without independent verification.",
+      "published_at": "2026-12-17T00:21:58Z",
+      "tags": [
+        "safety",
+        "openai",
+        "anthropic"
+      ],
+      "id": "former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+      "url": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Chinese firms are exploring US data-center remote access and new smuggling routes through Europe and South Korea as US controls tighten. Reuters reports smuggled chips could supply 38% of China's AI computing capacity by the end of 2026.",
+      "published_at": "2026-12-17T00:17:00Z",
+      "tags": [
+        "chips",
+        "export-controls",
+        "china"
+      ],
+      "id": "chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "AI filmmaking startup Koyal bags $3.35M in seed funding to turn scripts into feature-length films",
+      "url": "https://siliconangle.com/2026/12/16/ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feature-length-films/",
+      "source": "SiliconANGLE",
+      "summary": "Koyal raised $3.35 million in a Y Combinator-led seed round and launched Koyal Act 3. The platform orchestrates 82 image, video and editing models to turn a screenplay into a feature-length film workflow.",
+      "published_at": "2026-12-17T00:00:54Z",
+      "tags": [
+        "funding",
+        "ai-video",
+        "startups"
+      ],
+      "id": "ai-filmmaking-startup-koyal-bags-3-35m-in-seed-funding-to-turn-scripts-into-feat",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
+      "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+      "source": "Reuters",
+      "summary": "President Trump said he discussed AI guardrails with Chinese President Xi Jinping and that Xi is inclined to do something on safeguards. The two countries have yet to decide whether to act together or separately.",
+      "published_at": "2026-12-16T21:30:00Z",
+      "tags": [
+        "policy",
+        "china",
+        "guardrails"
+      ],
+      "id": "trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+      "source": "Reuters",
+      "summary": "SpaceX is developing an AI chip with Broadcom in a move that could reduce reliance on Nvidia. Production could begin as early as mid-2028, though the design may not be ready for fabrication until 2029.",
+      "published_at": "2026-12-16T21:13:00Z",
+      "tags": [
+        "chips",
+        "spacex",
+        "broadcom"
+      ],
+      "id": "spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+      "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+      "source": "Decrypt",
+      "summary": "Anthropic again refused to give a UK parliamentary committee METR's unredacted assessment of its AI research acceleration, citing safety and commercial risks. It offered a private briefing on the published report and its redactions instead.",
+      "published_at": "2026-12-16T19:46:03Z",
+      "tags": [
+        "anthropic",
+        "safety",
+        "policy"
+      ],
+      "id": "anthropic-refuses-to-share-full-ai-safety-report-with-uk-lawmakers-even-in-confi",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Launchpoint Announces $45M in Series A Funding Co-Led by Goodwater and GV",
+      "url": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV",
+      "source": "Business Wire",
+      "summary": "Launchpoint raised a $45 million Series A co-led by Goodwater Capital and GV for its AI-powered creator marketing platform. The company is building programmatic buying for user-generated and influencer campaigns.",
+      "published_at": "2026-12-16T15:00:00Z",
+      "tags": [
+        "funding",
+        "marketing",
+        "startups"
+      ],
+      "id": "launchpoint-announces-45m-in-series-a-funding-co-led-by-goodwater-and-gv",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Rapidflare raises $5.7 million to build the product intelligence network for the electronics industry",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261216SF21426/rapidflare-raises-5-7-million-to-build-the-product-intelligence-network-for-the-electronics-industry/",
+      "source": "PR Newswire",
+      "summary": "Rapidflare raised $5.7 million in seed funding led by Mucker Capital, bringing total funding to $8.2 million. Its AI agents turn electronics manufacturers' documentation into verified, source-traced product knowledge.",
+      "published_at": "2026-12-16T14:07:00Z",
+      "tags": [
+        "funding",
+        "agents",
+        "startups"
+      ],
+      "id": "rapidflare-raises-5-7-million-to-build-the-product-intelligence-network-for-the",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Tera AI Raises $24 Million to Teach Machines to Navigate Anywhere",
+      "url": "https://www.morningstar.com/news/business-wire/20261216302815/tera-ai-raises-24-million-to-teach-machines-to-navigate-anywhere",
+      "source": "Business Wire",
+      "summary": "Tera AI announced a Series A at a $96 million valuation, bringing total funding to $24 million. Its spatial foundation model lets ships, aircraft, drones and vehicles navigate with cameras where GPS is unavailable.",
+      "published_at": "2026-12-16T14:05:00Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "navigation"
+      ],
+      "id": "tera-ai-raises-24-million-to-teach-machines-to-navigate-anywhere",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "summary": "Hugging Face launched a monthly policy memo series, starting with open versus closed model security after recent cyberattacks. The first memo argues openness aids defensive research, evaluation and incident response.",
+      "published_at": "2026-12-16T12:20:44Z",
+      "tags": [
+        "open-source",
+        "policy",
+        "security"
+      ],
+      "id": "hugging-face-memo-series",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
+      "title": "AI Clearing lands $32M Series B after near-sevenfold US revenue growth",
+      "url": "https://tech.eu/2026/12/16/ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth/",
+      "source": "Tech.eu",
+      "summary": "AI Clearing closed a $32 million Series B led by Future Energy Ventures for AI-native infrastructure construction monitoring. The company reports nearly sevenfold US revenue growth over two years with full client retention.",
+      "published_at": "2026-12-16T11:30:26Z",
+      "tags": [
+        "funding",
+        "construction",
+        "startups"
+      ],
+      "id": "ai-clearing-lands-32m-series-b-after-near-sevenfold-us-revenue-growth",
+      "added_at": "2026-12-17T05:34:35Z"
+    },
+    {
       "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch",
@@ -14272,196 +14454,7 @@
       "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
       "id": "more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hack",
       "added_at": "2026-11-18T17:36:32Z"
-    },
-    {
-      "published_at": "2026-11-18T17:26:28Z",
-      "source": "Hacker News",
-      "summary": "Maritime, a Y Combinator F26 startup, launched a managed cloud that gives each production AI agent its own computer — persistent workspaces, sandboxes, desktops and phones — starting at $1 per month per agent.",
-      "tags": [
-        "ai-agents",
-        "cloud",
-        "startups"
-      ],
-      "title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents",
-      "url": "https://news.ycombinator.com/item?id=50549188",
-      "id": "launch-hn-maritime-yc-f26-a-managed-cloud-for-production-ai-agents",
-      "added_at": "2026-11-19T05:42:13Z"
-    },
-    {
-      "published_at": "2026-11-18T16:59:00Z",
-      "source": "TechCrunch",
-      "summary": "Speaking at the NYT DealBook Summit, OpenAI CEO Sam Altman argued that people must stay in control of the future and called a gradual handover of decision-making to AI a terrible idea. Co-founder Greg Brockman added that monitoring advanced models will need new techniques as chain-of-thought visibility degrades.",
-      "tags": [
-        "openai",
-        "sam altman",
-        "ai safety",
-        "superintelligence"
-      ],
-      "title": "Sam Altman warns against a future where AI, not humans, calls the shots",
-      "url": "https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/",
-      "id": "sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots",
-      "added_at": "2026-11-18T17:36:32Z"
-    },
-    {
-      "published_at": "2026-11-18T16:14:09Z",
-      "source": "TechCrunch",
-      "summary": "Speaking at the NYT DealBook Summit, Sam Altman and Greg Brockman said they had spoken privately with Jensen Huang after his resignation, crediting Huang's early bet on OpenAI while declining to speculate on whether he will return to Nvidia.",
-      "tags": [
-        "openai",
-        "sam-altman",
-        "nvidia",
-        "jensen-huang"
-      ],
-      "title": "OpenAI CEO Sam Altman says it's 'hard to imagine the AI industry without Jensen'",
-      "url": "https://techcrunch.com/2026/11/18/openai-ceo-sam-altman-says-its-hard-to-imagine-the-ai-industry-without-jensen/",
-      "id": "openai-ceo-sam-altman-says-it-s-hard-to-imagine-the-ai-industry-without-jensen",
-      "added_at": "2026-11-19T11:34:33Z"
-    },
-    {
-      "published_at": "2026-11-18T16:09:08Z",
-      "source": "The Decoder",
-      "summary": "AI detector Pangram flagged 99% of an award-winning Peruvian novel as AI-generated, but the publisher is standing by its author, reigniting debate over how reliable AI detectors are for long-form writing.",
-      "tags": [
-        "ai detection",
-        "publishing",
-        "pangram"
-      ],
-      "title": "Pangram flags 99 percent of an award-winning Peruvian novel as AI-generated, but the publisher stands by its author",
-      "url": "https://the-decoder.com/pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but-the-publisher-stands-by-its-author/",
-      "id": "pangram-flags-99-percent-of-an-award-winning-peruvian-novel-as-ai-generated-but",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T16:08:24Z",
-      "source": "Microsoft",
-      "summary": "Microsoft unveiled seven new models at Ignite, pitched as a scalable price-performance lineup for enterprise workloads.",
-      "tags": [
-        "microsoft",
-        "ai models",
-        "ignite"
-      ],
-      "title": "Seven new models at scalable price-performance",
-      "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
-      "id": "seven-new-models-at-scalable-price-performance",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T16:00:00Z",
-      "source": "Google Blog",
-      "summary": "Google Labs introduced Stitch Loop, a long-running product agent that connects to a codebase and live metrics to keep improving a shipped product around the clock, testing fixes in a sandbox and opening GitHub pull requests for human review. A global waitlist opened, with Google AI Ultra users getting priority access.",
-      "tags": [
-        "google",
-        "agents",
-        "stitch",
-        "developer-tools"
-      ],
-      "title": "Stitch Loop: Continuous product optimization for teams",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
-      "id": "stitch-loop-continuous-product-optimization-for-teams",
-      "added_at": "2026-11-19T08:34:01Z"
-    },
-    {
-      "published_at": "2026-11-18T15:58:00Z",
-      "source": "The Verge",
-      "summary": "Organizations are rushing to patch Java4Shell, a critical vulnerability discovered with the help of AI, the latest in a run of AI-found flaws forcing emergency fixes.",
-      "tags": [
-        "security",
-        "vulnerability",
-        "ai research"
-      ],
-      "title": "Organizations are racing to patch another AI-discovered critical vulnerability: Java4Shell",
-      "url": "https://www.theverge.com/news/820854/java4shell-vulnerability-cve-2026-114938-patch-ai",
-      "id": "organizations-are-racing-to-patch-another-ai-discovered-critical-vulnerability-j",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T15:47:49Z",
-      "source": "The Decoder",
-      "summary": "In a new test, leading models from Anthropic, OpenAI and Google repeatedly classified medics, journalists and surrendering soldiers as legitimate kamikaze-drone targets, raising questions about AI in military targeting.",
-      "tags": [
-        "ai safety",
-        "military",
-        "anthropic",
-        "openai",
-        "google"
-      ],
-      "title": "Anthropic, OpenAI, and Google models readily marked medics, journalists, and surrendering soldiers as kamikaze drone targets",
-      "url": "https://the-decoder.com/anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrendering-soldiers-as-kamikaze-drone-targets/",
-      "id": "anthropic-openai-and-google-models-readily-marked-medics-journalists-and-surrend",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T15:44:00Z",
-      "source": "The Verge",
-      "summary": "Chip companies have largely ignored the frontier AI pause that researchers once called for, and the industry is pressing ahead with ever-larger AI hardware. The piece looks at how the pause debate has faded as chipmakers race to meet demand.",
-      "tags": [
-        "ai-policy",
-        "chips",
-        "industry"
-      ],
-      "title": "Remember the frontier AI pause? Chip companies don't either",
-      "url": "https://www.theverge.com/tech/1037010/ai-pause-chip-makers",
-      "id": "remember-the-frontier-ai-pause-chip-companies-don-t-either",
-      "added_at": "2026-11-18T23:39:55Z"
-    },
-    {
-      "published_at": "2026-11-18T14:40:52Z",
-      "source": "The Decoder",
-      "summary": "Mistral's AI agent Vibe now has a desktop app for macOS and Windows, letting users run several local and remote agents in parallel and track their diffs and pull requests in one window. A Linux version is planned, and Vibe is free in Europe for three months.",
-      "tags": [
-        "mistral",
-        "ai agents",
-        "vibe",
-        "desktop"
-      ],
-      "title": "Mistral plays catch-up with Vibe Desktop as rivals already command full operating systems",
-      "url": "https://the-decoder.com/mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operating-systems/",
-      "id": "mistral-plays-catch-up-with-vibe-desktop-as-rivals-already-command-full-operatin",
-      "added_at": "2026-11-18T17:36:32Z"
-    },
-    {
-      "published_at": "2026-11-18T14:36:42Z",
-      "source": "The Decoder",
-      "summary": "OpenAI granted four independent auditors on-site access to its AI systems for the first time, a step toward external verification of its safety practices.",
-      "tags": [
-        "openai",
-        "ai safety",
-        "auditing"
-      ],
-      "title": "OpenAI opens its AI systems to four independent on-site auditors for the first time",
-      "url": "https://the-decoder.com/openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-time/",
-      "id": "openai-opens-its-ai-systems-to-four-independent-on-site-auditors-for-the-first-t",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T14:33:44Z",
-      "source": "The Decoder",
-      "summary": "Hugging Face now routes inference requests through OpenRouter, automatically picking the cheapest or fastest provider for each model.",
-      "tags": [
-        "hugging face",
-        "openrouter",
-        "inference"
-      ],
-      "title": "Hugging Face now routes model requests through OpenRouter for the best price or speed",
-      "url": "https://the-decoder.com/hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or-speed/",
-      "id": "hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or",
-      "added_at": "2026-11-18T20:38:14Z"
-    },
-    {
-      "published_at": "2026-11-18T14:00:31Z",
-      "source": "NVIDIA Blog",
-      "summary": "Compact RTX Spark desktops from ASUS, Dell, and MSI are now available, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC with up to 128GB unified memory and 1 petaflop of AI performance, alongside expanded Adobe, Blender, and Windows ML support.",
-      "tags": [
-        "hardware",
-        "nvidia",
-        "local-ai",
-        "ai-infrastructure"
-      ],
-      "title": "NVIDIA RTX Spark compact desktops out now",
-      "url": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-      "id": "nvidia-rtx-spark-compact-desktops-out-now",
-      "added_at": "2026-11-19T02:37:52Z"
     }
   ],
-  "link": "archive_20261217_ubh6.json"
+  "link": "archive_20261217_u7a2.json"
 }
