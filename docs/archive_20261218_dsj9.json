@@ -1,0 +1,205 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-20T08:50:00Z",
+      "source": "The Verge",
+      "summary": "OpenAI is starting to roll out Dots, its personal AI agent, to ChatGPT Plus subscribers after an earlier limited launch.",
+      "tags": [
+        "openai",
+        "agents",
+        "chatgpt"
+      ],
+      "title": "OpenAI is starting to bring Dots to Plus tier subscribers",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1038370/openai-is-starting-to-bring-dots-to-plus-tier-subscribers",
+      "id": "openai-is-starting-to-bring-dots-to-plus-tier-subscribers",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T00:56:01Z",
+      "source": "TechCrunch",
+      "summary": "A Bloomberg-spotted Apple job listing describes an AI agent that can use a computer like a person, browsing the web, working across apps, running commands and writing code. Apple is reportedly also tightening macOS controls on third-party agents.",
+      "tags": [
+        "apple",
+        "ai-agents",
+        "mac"
+      ],
+      "title": "Apple may be developing its own AI agent that runs your Mac",
+      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
+      "id": "apple-may-be-developing-its-own-ai-agent-that-runs-your-mac",
+      "added_at": "2026-11-20T02:34:03Z"
+    },
+    {
+      "published_at": "2026-11-20T00:43:50Z",
+      "source": "TechCrunch",
+      "summary": "Anthropic's seven founders sold about $1.95 billion of stock in the record $81.3B IPO, roughly $280 million each at the $83 share price, while pledging most of their remaining equity to philanthropy.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "funding"
+      ],
+      "title": "Anthropic's 7 founders cashed out nearly $2B in record-breaking IPO",
+      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+      "id": "anthropic-s-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-20T00:30:00Z",
+      "source": "Hugging Face Blog",
+      "summary": "Thinking Machines Lab released Inkling 2 Mini, a small multimodal mixture-of-experts model built for local setups that loops its middle layers three times to act larger than its 26B parameters, with a 1M-token context and image input.",
+      "tags": [
+        "thinking-machines",
+        "open-weights",
+        "models"
+      ],
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "id": "welcome-inkling-2-mini-cutting-edge-performance-for-your-local-setup",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T00:30:00Z",
+      "source": "Gizmodo",
+      "summary": "More than 500 Google workers signed a petition asking the company to let schools use Google Search without its AI features, after Google said schools that ban AI would lose Search access.",
+      "tags": [
+        "google",
+        "education",
+        "policy"
+      ],
+      "title": "Google Employees Petition to Let Schools Use Search Without AI",
+      "url": "https://gizmodo.com/google-employees-petition-to-let-schools-use-search-without-ai-2000842549",
+      "id": "google-employees-petition-to-let-schools-use-search-without-ai",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T00:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic formally closed its IPO with underwriters exercising their full option, bringing the public sale to 1.127 billion shares and $93.5 billion gross. A concurrent $26 billion private placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC lifts the total raised to about $119.5 billion.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "funding"
+      ],
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares, and closing of concurrent private placement",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "id": "anthropic-announces-closing-of-initial-public-offering-including-full-exercise-o",
+      "added_at": "2026-11-21T08:34:26Z"
+    },
+    {
+      "published_at": "2026-11-19T22:30:00Z",
+      "source": "The Decoder",
+      "summary": "Nvidia is reportedly in advanced talks to acquire Inception, a startup building diffusion-based language models, for at least $500 million plus earnouts, aiming to bolster its open-source Nemotron models. Neither company has confirmed the deal.",
+      "tags": [
+        "nvidia",
+        "acquisition",
+        "diffusion-models",
+        "startups"
+      ],
+      "title": "Nvidia bets at least $500 million on Inception's diffusion models to strengthen its open-source Nemotron lineup",
+      "url": "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/",
+      "id": "nvidia-bets-at-least-500-million-on-inception-s-diffusion-models-to-strengthen-i",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-19T21:42:31Z",
+      "source": "TechCrunch",
+      "summary": "A wave of outages at airlines, banks, and Microsoft is being linked by security experts to AI tools surfacing software flaws faster than ever, forcing rushed patching that disrupts legacy systems.",
+      "tags": [
+        "ai-agents",
+        "cybersecurity",
+        "outages"
+      ],
+      "title": "These tech outages are giving Y2K, AI agent style",
+      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
+      "id": "these-tech-outages-are-giving-y2k-ai-agent-style",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T21:30:00Z",
+      "source": "Databricks",
+      "summary": "Databricks opens its Genie ZeroOps agent to public beta; it watches jobs, pipelines and tables, investigates failures and proposes fixes as pull requests for human approval, drawing on 80,000 pipeline issues seen in private preview.",
+      "tags": [
+        "databricks",
+        "agents",
+        "data",
+        "enterprise"
+      ],
+      "title": "Genie ZeroOps, now in public beta: An autonomous agent that fixes data pipelines, with lessons from 80,000 customer issues",
+      "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer",
+      "id": "genie-zeroops-now-in-public-beta-an-autonomous-agent-that-fixes-data-pipelines-w",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
+      "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
+      "source": "Ars Technica",
+      "summary": "Two teenagers are suing their school and police after a bag of Doritos set off an AI gun-detection system, the latest lawsuit over a false positive from school surveillance AI.",
+      "published_at": "2026-11-19T20:19:28Z",
+      "tags": [
+        "ai-safety",
+        "surveillance",
+        "policy"
+      ],
+      "id": "traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T20:13:00Z",
+      "source": "Reuters",
+      "summary": "Meta plans to price its pocket-sized Muse Charm AI device at $300 and bundle up to 12 months of free Verizon 5G data, ahead of a planned holiday-season launch in December.",
+      "tags": [
+        "meta",
+        "hardware",
+        "ai-devices"
+      ],
+      "title": "Meta to price Muse Charm gadget at $300, The Information reports",
+      "url": "https://www.reuters.com/business/media-telecom/meta-price-muse-charm-gadget-300-information-reports-2026-11-19/",
+      "id": "meta-to-price-muse-charm-gadget-at-300-the-information-reports",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T19:58:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "Amazon Polly now offers voice cloning as a gated generally available release: a few minutes of recordings from a consenting speaker produce a custom generative voice in seven languages, with consent confirmation, watermarking and account-scoped access controls.",
+      "tags": [
+        "aws",
+        "voice",
+        "text-to-speech"
+      ],
+      "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
+      "id": "amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T19:10:45Z",
+      "source": "TechCrunch",
+      "summary": "Anthropic's record IPO could channel about $156 billion to philanthropy through its Public Benefit Fund endowment, employee share pledges and company matches, equal to roughly a quarter of all US charitable giving last year.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "philanthropy"
+      ],
+      "title": "Anthropic's IPO could deliver $156B to charity",
+      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
+      "id": "anthropic-s-ipo-could-deliver-156b-to-charity",
+      "added_at": "2026-11-20T02:34:03Z"
+    },
+    {
+      "published_at": "2026-11-19T18:59:00Z",
+      "source": "U.S. Senate",
+      "summary": "Four senators introduced the AUDIT AI Act, which would require publicly traded companies to disclose their AI governance, financing arrangements, and material AI risks. The bill follows Anthropic's record IPO and growing concern about the financial system's exposure to AI investment.",
+      "tags": [
+        "policy",
+        "regulation",
+        "senate",
+        "ai-investment",
+        "disclosure"
+      ],
+      "title": "Warner, Kennedy, Alsobrooks, Rounds Introduce Bipartisan Legislation to Increase Transparency and Oversight of AI Investments",
+      "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-kennedy-alsobrooks-rounds-introduce-bipartisan-legislation-to-increase-transparency-and-oversight-of-ai-investments/",
+      "id": "warner-kennedy-alsobrooks-rounds-introduce-bipartisan-legislation-to-increase-tr",
+      "added_at": "2026-11-21T02:39:40Z"
+    }
+  ],
+  "link": "archive_20261218_7zw3.json"
+}

@@ -1,6 +1,214 @@
 {
   "records": [
     {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "summary": "India's deep tech funding hit a record $3.1 billion in 2026, but first-time funded startups fell 53% as capital concentrated in large rounds. Bengaluru AI circuit-board startup Copperhead is incorporating in the US after struggling to raise from Indian VCs.",
+      "published_at": "2026-12-18T01:02:00Z",
+      "tags": [
+        "india",
+        "deep-tech",
+        "funding",
+        "startups"
+      ],
+      "id": "india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Gemini API launches hosted agents, enabling a Linux sandbox to be started with a single call",
+      "url": "https://thinkai.news/en/news/212546997959245824",
+      "source": "ThinkAI",
+      "summary": "Google AI Studio launched Managed Agents on the Gemini API, letting one API call provision a hosted Linux sandbox where agents write and run code, manage files, search the web and run on schedules, with observation in AI Studio.",
+      "published_at": "2026-12-17T21:25:53Z",
+      "tags": [
+        "google",
+        "gemini",
+        "agents",
+        "developers"
+      ],
+      "id": "gemini-api-launches-hosted-agents-enabling-a-linux-sandbox-to-be-started-with-a",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "summary": "Commerce Secretary Howard Lutnick told senators he knows of no way Nvidia CEO Jensen Huang put national security at risk amid the Megaspeed chip-smuggling scandal, while refusing a yes-or-no answer and saying Huang should be investigated.",
+      "published_at": "2026-12-17T20:52:00Z",
+      "tags": [
+        "nvidia",
+        "policy",
+        "chips",
+        "china"
+      ],
+      "id": "lutnick-stands-by-embattled-nvidia-ceo-jensen-huang",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "OpenAI banned nearly 10,000 accounts over election interference attempts",
+      "url": "https://www.europes.run/article/331788/openai-banned-nearly-10-000-accounts-over-election-interference-attempts",
+      "source": "Europes.run",
+      "summary": "OpenAI's 2026 global post-election report says attempts to use its products for election interference or related cyber activity led to nearly 10,000 account bans worldwide, most outside the US. It says it saw no credible compromise of election infrastructure in the US or Brazil.",
+      "published_at": "2026-12-17T19:49:52Z",
+      "tags": [
+        "openai",
+        "elections",
+        "policy",
+        "safety"
+      ],
+      "id": "openai-banned-nearly-10-000-accounts-over-election-interference-attempts",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch",
+      "summary": "Autofac emerged from stealth with $4.5 million led by Root Ventures to build an automated fluid-line factory for aerospace, defense, energy and data-center cooling. It is focusing on automating inspection, which it says takes about 80% of cycle time.",
+      "published_at": "2026-12-17T19:30:32Z",
+      "tags": [
+        "robotics",
+        "manufacturing",
+        "funding",
+        "infrastructure"
+      ],
+      "id": "small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+      "source": "The Decoder",
+      "summary": "Allstate blamed weeks of disruption on suspected AI-powered attacks, while the US State Department took systems offline over a potential security incident. Reuters reports around 80 agencies were hit via a Microsoft IIS vulnerability disclosed December 9.",
+      "published_at": "2026-12-17T19:25:53Z",
+      "tags": [
+        "cybersecurity",
+        "government",
+        "agents"
+      ],
+      "id": "suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-gove",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "summary": "IBM retrained Granite Switch's Decision adapter for Granite 4.1 8B and 30B, lifting its Jev Decision Index score to 67.6 on the 30B LoRA, and shipped agent adapter functions as an MCP server any tool-calling model can use.",
+      "published_at": "2026-12-17T17:52:43Z",
+      "tags": [
+        "ibm",
+        "granite",
+        "agents",
+        "open-source"
+      ],
+      "id": "granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://forums.developer.nvidia.com/t/ground-agents-in-business-context-with-nvidia-auto-ontology/392685/1",
+      "source": "NVIDIA",
+      "summary": "NVIDIA introduced Auto-Ontology, four open toolkits that draft business ontologies from database metadata for expert review and serve shared definitions to analytics agents over MCP or REST. Paired with Claude Opus 5.5 it scored 24.9% on BIRD-Interact.",
+      "published_at": "2026-12-17T17:00:00Z",
+      "tags": [
+        "nvidia",
+        "agents",
+        "enterprise",
+        "data"
+      ],
+      "id": "ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Verdane joins Oxa cap table via bp stake buy, after $103M Series D",
+      "url": "https://dealroom.co/news/182959-verdane-joins-oxa-cap-table-via-bp-stake-buy-after-103m-series-d/",
+      "source": "Dealroom",
+      "summary": "European growth investor Verdane joined autonomous-vehicle company Oxa's shareholder base by acquiring minority stakes from bp, on undisclosed terms. Oxa is rolling out industrial autonomy across ports, airports and manufacturing sites.",
+      "published_at": "2026-12-17T16:54:39Z",
+      "tags": [
+        "oxa",
+        "autonomous-vehicles",
+        "funding",
+        "robotics"
+      ],
+      "id": "verdane-joins-oxa-cap-table-via-bp-stake-buy-after-103m-series-d",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "summary": "Hugging Face open-sourced SmolSwarm, a recipe that fine-tunes Qwen3.5-9B on its own successful multi-agent collaborations. Four trained agents matched sixteen base-model agents on math benchmarks while using substantially fewer tokens.",
+      "published_at": "2026-12-17T14:30:00Z",
+      "tags": [
+        "hugging-face",
+        "agents",
+        "open-source",
+        "research"
+      ],
+      "id": "smolswarm-learning-to-collaborate-through-self-distillation",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "source": "The Decoder",
+      "summary": "Tsinghua mathematician Kaiyi Zhang says he used GPT-6.3 Astra in Codex to develop a classical algorithm for the elliptic curve discrete logarithm problem. He says it is still too slow for real-world attacks on 256-bit curves.",
+      "published_at": "2026-12-17T12:47:00Z",
+      "tags": [
+        "openai",
+        "cryptography",
+        "research",
+        "security"
+      ],
+      "id": "gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-u",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Maincode splices two Qwen 27Bs into Matilda Quokka 1, a 40B open-weight reasoner built in about 8,800 MI355X hours",
+      "url": "https://gpujournal.ai/story/maincode-matilda-quokka-1-open-weights-dec-17",
+      "source": "GPUJournal",
+      "summary": "Melbourne lab Maincode released Matilda Quokka 1, a 39.1B Apache 2.0 reasoning model assembled from layers of two Qwen 27B models joined by a new relay layer, then further trained. Maincode says the build took about 8,800 GPU-hours.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "maincode",
+        "open-weights",
+        "models",
+        "qwen"
+      ],
+      "id": "maincode-splices-two-qwen-27bs-into-matilda-quokka-1-a-40b-open-weight-reasoner",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Tencent Hunyuan launches Hy Image 3.5, a professional image generation model for agentic creation",
+      "url": "https://ainewscove.com/news/19351/",
+      "source": "AI NewsCove",
+      "summary": "Tencent Hunyuan released the official Hy Image 3.5 image model, adding transparent-background output, matching image sets and visual pointing edits at up to 2K resolution. Tencent Cloud prices a 2K image at 0.20 yuan via its API.",
+      "published_at": "2026-12-17T03:06:40Z",
+      "tags": [
+        "tencent",
+        "image-generation",
+        "models"
+      ],
+      "id": "tencent-hunyuan-launches-hy-image-3-5-a-professional-image-generation-model-for",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
+      "title": "Perplexity releases Hydra 1 Flash: a 321B open-weight model trained on 1,000 GB300s to work as a team of research agents",
+      "url": "https://gpujournal.ai/story/perplexity-hydra-1-flash-open-weights-dec-16",
+      "source": "GPUJournal",
+      "summary": "Perplexity released Hydra 1 Flash, its first open-weight model under MIT, post-trained from GLM-5.3-Flash with pure reinforcement learning so copies of the model split web research and check each other's sources. It ranked first among open-weight models on Vals AI's Legal Research Bench v2.",
+      "published_at": "2026-12-16T12:00:00Z",
+      "tags": [
+        "perplexity",
+        "open-weights",
+        "agents",
+        "models"
+      ],
+      "id": "perplexity-releases-hydra-1-flash-a-321b-open-weight-model-trained-on-1-000-gb30",
+      "added_at": "2026-12-18T05:35:06Z"
+    },
+    {
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
@@ -14245,207 +14453,7 @@
       ],
       "id": "frostbite-a-new-cpu-architecture-discovered-designed-and-verified-end-to-end-by",
       "added_at": "2026-11-20T14:35:35Z"
-    },
-    {
-      "published_at": "2026-11-20T08:50:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI is starting to roll out Dots, its personal AI agent, to ChatGPT Plus subscribers after an earlier limited launch.",
-      "tags": [
-        "openai",
-        "agents",
-        "chatgpt"
-      ],
-      "title": "OpenAI is starting to bring Dots to Plus tier subscribers",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038370/openai-is-starting-to-bring-dots-to-plus-tier-subscribers",
-      "id": "openai-is-starting-to-bring-dots-to-plus-tier-subscribers",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T00:56:01Z",
-      "source": "TechCrunch",
-      "summary": "A Bloomberg-spotted Apple job listing describes an AI agent that can use a computer like a person, browsing the web, working across apps, running commands and writing code. Apple is reportedly also tightening macOS controls on third-party agents.",
-      "tags": [
-        "apple",
-        "ai-agents",
-        "mac"
-      ],
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "id": "apple-may-be-developing-its-own-ai-agent-that-runs-your-mac",
-      "added_at": "2026-11-20T02:34:03Z"
-    },
-    {
-      "published_at": "2026-11-20T00:43:50Z",
-      "source": "TechCrunch",
-      "summary": "Anthropic's seven founders sold about $1.95 billion of stock in the record $81.3B IPO, roughly $280 million each at the $83 share price, while pledging most of their remaining equity to philanthropy.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "title": "Anthropic's 7 founders cashed out nearly $2B in record-breaking IPO",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "id": "anthropic-s-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-20T00:30:00Z",
-      "source": "Hugging Face Blog",
-      "summary": "Thinking Machines Lab released Inkling 2 Mini, a small multimodal mixture-of-experts model built for local setups that loops its middle layers three times to act larger than its 26B parameters, with a 1M-token context and image input.",
-      "tags": [
-        "thinking-machines",
-        "open-weights",
-        "models"
-      ],
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "id": "welcome-inkling-2-mini-cutting-edge-performance-for-your-local-setup",
-      "added_at": "2026-11-20T20:38:34Z"
-    },
-    {
-      "published_at": "2026-11-20T00:30:00Z",
-      "source": "Gizmodo",
-      "summary": "More than 500 Google workers signed a petition asking the company to let schools use Google Search without its AI features, after Google said schools that ban AI would lose Search access.",
-      "tags": [
-        "google",
-        "education",
-        "policy"
-      ],
-      "title": "Google Employees Petition to Let Schools Use Search Without AI",
-      "url": "https://gizmodo.com/google-employees-petition-to-let-schools-use-search-without-ai-2000842549",
-      "id": "google-employees-petition-to-let-schools-use-search-without-ai",
-      "added_at": "2026-11-20T20:38:34Z"
-    },
-    {
-      "published_at": "2026-11-20T00:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic formally closed its IPO with underwriters exercising their full option, bringing the public sale to 1.127 billion shares and $93.5 billion gross. A concurrent $26 billion private placement to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC lifts the total raised to about $119.5 billion.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "funding"
-      ],
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares, and closing of concurrent private placement",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "id": "anthropic-announces-closing-of-initial-public-offering-including-full-exercise-o",
-      "added_at": "2026-11-21T08:34:26Z"
-    },
-    {
-      "published_at": "2026-11-19T22:30:00Z",
-      "source": "The Decoder",
-      "summary": "Nvidia is reportedly in advanced talks to acquire Inception, a startup building diffusion-based language models, for at least $500 million plus earnouts, aiming to bolster its open-source Nemotron models. Neither company has confirmed the deal.",
-      "tags": [
-        "nvidia",
-        "acquisition",
-        "diffusion-models",
-        "startups"
-      ],
-      "title": "Nvidia bets at least $500 million on Inception's diffusion models to strengthen its open-source Nemotron lineup",
-      "url": "https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/",
-      "id": "nvidia-bets-at-least-500-million-on-inception-s-diffusion-models-to-strengthen-i",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-19T21:42:31Z",
-      "source": "TechCrunch",
-      "summary": "A wave of outages at airlines, banks, and Microsoft is being linked by security experts to AI tools surfacing software flaws faster than ever, forcing rushed patching that disrupts legacy systems.",
-      "tags": [
-        "ai-agents",
-        "cybersecurity",
-        "outages"
-      ],
-      "title": "These tech outages are giving Y2K, AI agent style",
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "id": "these-tech-outages-are-giving-y2k-ai-agent-style",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-19T21:30:00Z",
-      "source": "Databricks",
-      "summary": "Databricks opens its Genie ZeroOps agent to public beta; it watches jobs, pipelines and tables, investigates failures and proposes fixes as pull requests for human approval, drawing on 80,000 pipeline issues seen in private preview.",
-      "tags": [
-        "databricks",
-        "agents",
-        "data",
-        "enterprise"
-      ],
-      "title": "Genie ZeroOps, now in public beta: An autonomous agent that fixes data pipelines, with lessons from 80,000 customer issues",
-      "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer",
-      "id": "genie-zeroops-now-in-public-beta-an-autonomous-agent-that-fixes-data-pipelines-w",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "title": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-      "url": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-      "source": "Ars Technica",
-      "summary": "Two teenagers are suing their school and police after a bag of Doritos set off an AI gun-detection system, the latest lawsuit over a false positive from school surveillance AI.",
-      "published_at": "2026-11-19T20:19:28Z",
-      "tags": [
-        "ai-safety",
-        "surveillance",
-        "policy"
-      ],
-      "id": "traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert",
-      "added_at": "2026-11-20T08:38:49Z"
-    },
-    {
-      "published_at": "2026-11-19T20:13:00Z",
-      "source": "Reuters",
-      "summary": "Meta plans to price its pocket-sized Muse Charm AI device at $300 and bundle up to 12 months of free Verizon 5G data, ahead of a planned holiday-season launch in December.",
-      "tags": [
-        "meta",
-        "hardware",
-        "ai-devices"
-      ],
-      "title": "Meta to price Muse Charm gadget at $300, The Information reports",
-      "url": "https://www.reuters.com/business/media-telecom/meta-price-muse-charm-gadget-300-information-reports-2026-11-19/",
-      "id": "meta-to-price-muse-charm-gadget-at-300-the-information-reports",
-      "added_at": "2026-11-19T20:42:50Z"
-    },
-    {
-      "published_at": "2026-11-19T19:58:00Z",
-      "source": "AWS Machine Learning Blog",
-      "summary": "Amazon Polly now offers voice cloning as a gated generally available release: a few minutes of recordings from a consenting speaker produce a custom generative voice in seven languages, with consent confirmation, watermarking and account-scoped access controls.",
-      "tags": [
-        "aws",
-        "voice",
-        "text-to-speech"
-      ],
-      "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand/",
-      "id": "amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand",
-      "added_at": "2026-11-19T20:42:50Z"
-    },
-    {
-      "published_at": "2026-11-19T19:10:45Z",
-      "source": "TechCrunch",
-      "summary": "Anthropic's record IPO could channel about $156 billion to philanthropy through its Public Benefit Fund endowment, employee share pledges and company matches, equal to roughly a quarter of all US charitable giving last year.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "philanthropy"
-      ],
-      "title": "Anthropic's IPO could deliver $156B to charity",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-      "id": "anthropic-s-ipo-could-deliver-156b-to-charity",
-      "added_at": "2026-11-20T02:34:03Z"
-    },
-    {
-      "published_at": "2026-11-19T18:59:00Z",
-      "source": "U.S. Senate",
-      "summary": "Four senators introduced the AUDIT AI Act, which would require publicly traded companies to disclose their AI governance, financing arrangements, and material AI risks. The bill follows Anthropic's record IPO and growing concern about the financial system's exposure to AI investment.",
-      "tags": [
-        "policy",
-        "regulation",
-        "senate",
-        "ai-investment",
-        "disclosure"
-      ],
-      "title": "Warner, Kennedy, Alsobrooks, Rounds Introduce Bipartisan Legislation to Increase Transparency and Oversight of AI Investments",
-      "url": "https://www.warner.senate.gov/newsroom/press-releases/warner-kennedy-alsobrooks-rounds-introduce-bipartisan-legislation-to-increase-transparency-and-oversight-of-ai-investments/",
-      "id": "warner-kennedy-alsobrooks-rounds-introduce-bipartisan-legislation-to-increase-tr",
-      "added_at": "2026-11-21T02:39:40Z"
     }
   ],
-  "link": "archive_20261218_7zw3.json"
+  "link": "archive_20261218_dsj9.json"
 }
