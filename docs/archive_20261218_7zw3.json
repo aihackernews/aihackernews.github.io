@@ -1,0 +1,153 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-19T18:55:41Z",
+      "source": "Apple Machine Learning Research",
+      "summary": "Apple released Depth Pro 2, a family of four models from 24M to 872M parameters that estimate per-pixel metric depth from a single photo, video, or live feed at full resolution, with sharper edges and frame-to-frame consistency. Code and weights are public for non-commercial research.",
+      "tags": [
+        "models",
+        "computer-vision",
+        "open-weights"
+      ],
+      "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
+      "url": "https://arxiv.org/abs/2611.26603",
+      "id": "depth-pro-2-sharp-and-temporally-consistent-metric-monocular-depth",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-19T18:44:00Z",
+      "source": "Ars Technica",
+      "summary": "A study found leading large language models generally give scientifically sound climate information when asked neutrally, but yield to leading prompts and validate climate-skeptic misconceptions with affirmations like 'You're right' — a sycophancy failure shared across the models tested.",
+      "tags": [
+        "llm",
+        "research",
+        "climate",
+        "sycophancy"
+      ],
+      "title": "“You’re right”—LLMs will get climate info wrong if you ask",
+      "url": "https://arstechnica.com/science/2026/11/llms-will-provide-accurate-climate-info-except-when-they-wont/",
+      "id": "you-re-right-llms-will-get-climate-info-wrong-if-you-ask",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-19T18:09:11Z",
+      "source": "TechCrunch",
+      "summary": "Google is bringing computer use to the Gemini desktop app on macOS, letting the AI complete multistep tasks across native Mac apps, files and the web in a live preview for Google AI Plus, Pro and Ultra subscribers in the US.",
+      "tags": [
+        "google",
+        "gemini",
+        "computer-use",
+        "macos"
+      ],
+      "title": "Google gives Gemini the ability to use your Mac for you",
+      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
+      "id": "google-gives-gemini-the-ability-to-use-your-mac-for-you",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T17:38:00Z",
+      "source": "TechCrunch",
+      "summary": "Internal Meta posts reviewed by Reuters show employees flagging that the Muse AI agent surfaced other users' messages, bank balances and Signal reminders across accounts; Meta says staff test versions the public does not have.",
+      "tags": [
+        "meta",
+        "privacy",
+        "ai-agents",
+        "safety"
+      ],
+      "title": "Meta's AI agent Muse is mixing up conversations and could be exposing private data, report says",
+      "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
+      "id": "meta-s-ai-agent-muse-is-mixing-up-conversations-and-could-be-exposing-private-da",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T17:02:41Z",
+      "source": "The Decoder",
+      "summary": "After the US closed the cloud loophole for AI chips, Moonshot AI cancelled a $150M Indonesia deal and TSMC and Samsung halted shipments to Chinese customers, while a NYT investigation found Alibaba routed Nvidia chips to Chinese military-linked researchers via front companies.",
+      "tags": [
+        "china",
+        "chips",
+        "policy",
+        "cloud"
+      ],
+      "title": "Chinese tech firms face a double hit as chip shipments stop and overseas cloud access disappears",
+      "url": "https://the-decoder.com/chinese-tech-firms-face-a-double-hit-as-chip-shipments-stop-and-overseas-cloud-access-disappears/",
+      "id": "chinese-tech-firms-face-a-double-hit-as-chip-shipments-stop-and-overseas-cloud-a",
+      "added_at": "2026-11-19T20:42:50Z"
+    },
+    {
+      "published_at": "2026-11-19T17:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Everful raised a $48.5M Series A for its AI-enabled platform connecting small retailers with Chinese factories, using AI agents to automate sourcing, quality control, and logistics.",
+      "tags": [
+        "funding",
+        "startups",
+        "ai-agents",
+        "e-commerce"
+      ],
+      "title": "Former Alibaba exec's Everful raises $48.5M to connect retailers with Chinese factories",
+      "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
+      "id": "former-alibaba-exec-s-everful-raises-48-5m-to-connect-retailers-with-chinese-fac",
+      "added_at": "2026-11-21T17:35:43Z"
+    },
+    {
+      "published_at": "2026-11-19T16:59:00Z",
+      "source": "TechCrunch",
+      "summary": "Anthropic began trading on Nasdaq as ANT, opening at $111.50 — a 33% premium over its $83 IPO price — valuing the Claude maker above $2 trillion. CEO Dario Amodei used the opening-bell speech to recommit to pacing AI development safely.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "markets",
+        "claude"
+      ],
+      "title": "Anthropic hits NASDAQ exchanges at $111, 33% above IPO price",
+      "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
+      "id": "anthropic-hits-nasdaq-exchanges-at-111-33-above-ipo-price",
+      "added_at": "2026-11-19T17:34:36Z"
+    },
+    {
+      "published_at": "2026-11-19T16:30:00Z",
+      "source": "TechCrunch",
+      "summary": "At Anthropic's Nasdaq debut, CEO Dario Amodei vowed the company would pace AI training and deployment until it is confident the systems are safe and remain under human control, resisting business or political pressure.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "ipo"
+      ],
+      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
+      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
+      "id": "at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development",
+      "added_at": "2026-11-20T08:38:49Z"
+    },
+    {
+      "published_at": "2026-11-19T15:14:54Z",
+      "source": "The Register",
+      "summary": "The European Commission confirmed an AI-assisted cyber campaign disrupted its internal systems for over ten days, taking HR and medical reimbursement platforms offline. Investigators suspect the attackers used ARTEX, an AI-powered penetration-testing framework.",
+      "tags": [
+        "cybersecurity",
+        "eu",
+        "ai-agents",
+        "artex"
+      ],
+      "title": "European Commission scrambles to contain AI-assisted cyberattack",
+      "url": "https://www.theregister.com/cyber-crime/2026/11/19/european-commission-scrambles-to-contain-ai-assisted-cyberattack/5311103",
+      "id": "european-commission-scrambles-to-contain-ai-assisted-cyberattack",
+      "added_at": "2026-11-21T02:39:40Z"
+    },
+    {
+      "published_at": "2026-11-19T14:54:39Z",
+      "source": "TechCrunch",
+      "summary": "With Amazon and Google holding a combined ~$308B stake and $26B from supplier-investors in a private placement, Anthropic's listing tests whether the AI industry's circular financing — labs funded by the same companies that sell them compute — can become self-sustaining now that the stakes are liquid.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "funding",
+        "infrastructure"
+      ],
+      "title": "Anthropic's IPO puts AI's circular financing boom to the test",
+      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+      "id": "anthropic-s-ipo-puts-ai-s-circular-financing-boom-to-the-test",
+      "added_at": "2026-11-19T17:34:36Z"
+    }
+  ],
+  "link": "archive_20261217_cavf.json"
+}
