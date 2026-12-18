@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-20T23:05:00Z",
+      "source": "The Wall Street Journal",
+      "summary": "Databricks is in early talks to raise several billion dollars in a new round that would value the data and AI software company at about $225 billion, the Wall Street Journal reported. The figure would top the $190 billion valuation from its $5 billion round in August.",
+      "tags": [
+        "funding",
+        "databricks",
+        "valuation"
+      ],
+      "title": "Databricks In Early Talks To Raise Funds At $225 Billion Valuation",
+      "url": "https://www.wsj.com/tech/ai/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-e593b1de",
+      "id": "databricks-in-early-talks-to-raise-funds-at-225-billion-valuation",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-20T22:50:00Z",
+      "source": "The Verge",
+      "summary": "Etsy said it will revise its new AI policy after sellers pushed back against its rules around AI-generated listings. The marketplace is reworking the policy in response to the backlash from its seller community.",
+      "tags": [
+        "policy",
+        "platforms"
+      ],
+      "title": "Etsy says it will revise its new AI policy after backlash from sellers",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1039304/etsy-says-it-will-revise-its-new-ai-policy-after-backlash-from-sellers",
+      "id": "etsy-says-it-will-revise-its-new-ai-policy-after-backlash-from-sellers",
+      "added_at": "2026-11-21T05:36:07Z"
+    },
+    {
+      "published_at": "2026-11-20T22:35:24Z",
+      "source": "AWS",
+      "summary": "AWS launched SageMaker HyperPod Global Inference Gateway, letting companies serve AI models from a single endpoint spanning multiple regions and clusters. The service aims to simplify large-scale, low-latency model inference across geographies.",
+      "tags": [
+        "infrastructure",
+        "inference"
+      ],
+      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
+      "id": "introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-acro",
+      "added_at": "2026-11-21T05:36:07Z"
+    },
+    {
+      "title": "Google rolls out new search homepage with AI chat history and no search button",
+      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
+      "source": "Ars Technica",
+      "summary": "Google is rolling out a redesigned search homepage centered on AI chat history, dropping the traditional search button and adding an AI sidebar.",
+      "published_at": "2026-11-20T21:58:29Z",
+      "tags": [
+        "google",
+        "search",
+        "products"
+      ],
+      "id": "google-rolls-out-new-search-homepage-with-ai-chat-history-and-no-search-button",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-20T21:47:00Z",
+      "source": "Ars Technica",
+      "summary": "Meta is re-evaluating its 2030 net-zero goal as emissions from its AI data centers reach record levels, raising the question of whether other tech giants will follow.",
+      "tags": [
+        "meta",
+        "data-centers",
+        "emissions",
+        "sustainability"
+      ],
+      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
+      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
+      "id": "meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-20T21:42:00Z",
+      "source": "The Verge",
+      "summary": "Anthropic rolled out a redesigned Claude mobile app, refreshing its look and navigation. The update follows the recent desktop redesign of the AI assistant.",
+      "tags": [
+        "anthropic",
+        "product",
+        "mobile"
+      ],
+      "title": "Claude has a new mobile design, too",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1039188/claude-has-a-new-mobile-design-too",
+      "id": "claude-has-a-new-mobile-design-too",
+      "added_at": "2026-11-21T05:36:07Z"
+    },
+    {
+      "published_at": "2026-11-20T21:30:00Z",
+      "source": "CNN",
+      "summary": "U.S. stocks plunged Friday as the AI sell-off deepened: the Nasdaq fell 5.3%, wiping out all its 2026 gains, while Anthropic slid 8.5% on its second day of trading and Nvidia dropped 14%, its worst day in almost two years.",
+      "tags": [
+        "markets",
+        "anthropic",
+        "nvidia",
+        "ai-bubble"
+      ],
+      "title": "Nasdaq wipes out gains for the year as Anthropic IPO fails to quell AI nerves",
+      "url": "https://www.cnn.com/2026/11/20/investing/us-stocks-anthropic-ai?cid=external-feeds_iluminar_meta",
+      "id": "nasdaq-wipes-out-gains-for-the-year-as-anthropic-ipo-fails-to-quell-ai-nerves",
+      "added_at": "2026-11-21T08:34:26Z"
+    },
+    {
+      "published_at": "2026-11-20T20:59:00Z",
+      "source": "Ars Technica",
+      "summary": "A researcher planted two million unique canary secrets into the AI data supply chain and found them resurfacing in model outputs and datasets, showing that secret user data leaks through training-data pipelines at an alarming rate.",
+      "tags": [
+        "privacy",
+        "research",
+        "data",
+        "supply-chain"
+      ],
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "id": "researcher-plants-2m-canaries-into-the-ai-supply-chain-a-privacy-disaster-surfac",
+      "added_at": "2026-11-20T23:41:56Z"
+    }
+  ],
+  "link": "archive_20261218_qtr6.json"
+}

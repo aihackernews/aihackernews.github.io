@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "title": "Google announces Gemini Helium to replace Hydrogen",
+      "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+      "source": "9to5Google",
+      "summary": "Google launched Gemini Helium, a faster and more efficient model replacing the month-old Gemini 4 Hydrogen, with a 1 million-token context window at $1.50 per million input tokens. It is rolling out in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search for Pro and Ultra subscribers.",
+      "published_at": "2026-12-18T16:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "models"
+      ],
+      "id": "google-announces-gemini-helium-to-replace-hydrogen",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "source": "The Decoder",
+      "summary": "UK lawmakers called Anthropic back to testify on February 2, 2027 and asked to review the unredacted METR safety report in a secure reading room. Anthropic had previously refused to share the full report even in confidence.",
+      "published_at": "2026-12-18T15:10:36Z",
+      "tags": [
+        "anthropic",
+        "policy",
+        "safety"
+      ],
+      "id": "uk-parliament-isn-t-letting-anthropic-off-the-hook-over-that-redacted-metr-repor",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Wolters Kluwer buys Dutch legal AI startup Zeno for up to €30M",
+      "url": "https://dealroom.co/news/183361-wolters-kluwer-buys-dutch-legal-ai-startup-zeno-for-up-to-30m/",
+      "source": "Dealroom",
+      "summary": "Wolters Kluwer acquired Rotterdam-based legal AI startup Zeno for up to €30 million, with €20 million upfront. Zeno serves over 200 Dutch law firms and all 34 employees will join Wolters Kluwer.",
+      "published_at": "2026-12-18T14:22:38Z",
+      "tags": [
+        "legal-ai",
+        "acquisition",
+        "startups"
+      ],
+      "id": "wolters-kluwer-buys-dutch-legal-ai-startup-zeno-for-up-to-30m",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+      "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/",
+      "source": "SiliconANGLE",
+      "summary": "Savitar Enterprises raised $45 million from RMB Capitalworks to expand its AI operating system for inspecting, maintaining and protecting energy and utility infrastructure internationally.",
+      "published_at": "2026-12-18T14:00:26Z",
+      "tags": [
+        "funding",
+        "energy",
+        "infrastructure"
+      ],
+      "id": "savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilit",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261218cn23883/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield",
+      "source": "PR Newswire",
+      "summary": "Neocloud Sharon AI secured a $400 million GPU-backed debt facility from Brookfield and said it has deployed an 8,000-GPU Nvidia B300 cluster in Sydney. The facility supports a planned rollout of over 68,000 Nvidia GPUs through 2027.",
+      "published_at": "2026-12-18T12:01:18Z",
+      "tags": [
+        "infrastructure",
+        "gpu",
+        "funding"
+      ],
+      "id": "sharon-ai-secures-us-400-million-gpu-backed-debt-facility-with-brookfield",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Truecaller enters into an agreement to acquire TaskGenie Pvt. Ltd / hiRobin, the personal AI agent for your calls",
+      "url": "https://mfn.se/cis/a/truecaller/truecaller-ab-truecaller-enters-into-an-agreement-to-acquire-taskgenie-pvt-ltd-hirobin-the-personal-ai-agent-for-your-calls-6c501b76",
+      "source": "Truecaller",
+      "summary": "Truecaller agreed to acquire India's TaskGenie, maker of the hiRobin AI phone assistant that handles inbound and outbound calls, for an undisclosed sum. The deal is expected to close in early 2027 and hiRobin has passed one million downloads.",
+      "published_at": "2026-12-18T07:00:00Z",
+      "tags": [
+        "acquisition",
+        "voice-ai",
+        "agents"
+      ],
+      "id": "truecaller-enters-into-an-agreement-to-acquire-taskgenie-pvt-ltd-hirobin-the-per",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "source": "The Decoder",
+      "summary": "Anthropic launched Quick Write in beta, letting Claude desktop users dictate or draft text directly in almost any app on Mac, Windows and Linux via a keyboard shortcut. Dictation now supports 60 languages and live translation is in beta on mobile.",
+      "published_at": "2026-12-17T20:02:05Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "voice"
+      ],
+      "id": "claude-s-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
+      "title": "Accurx buys British AI scribe Tortus to own NHS documentation end to end",
+      "url": "https://dealroom.co/news/182812-accurx-buys-british-ai-scribe-tortus-to-own-nhs-documentation-end-to-end/",
+      "source": "Dealroom",
+      "summary": "UK healthtech company Accurx acquired Tortus, whose ambient voice technology drafts clinical notes from NHS consultations, on undisclosed terms. The move gives Accurx its own AI scribe engine instead of relying on a partner.",
+      "published_at": "2026-12-17T10:46:34Z",
+      "tags": [
+        "healthcare",
+        "acquisition",
+        "voice-ai"
+      ],
+      "id": "accurx-buys-british-ai-scribe-tortus-to-own-nhs-documentation-end-to-end",
+      "added_at": "2026-12-18T17:34:35Z"
+    },
+    {
       "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
       "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
       "source": "The Decoder",
@@ -14344,120 +14456,7 @@
       "url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists",
       "id": "a-society-of-ai-scientists",
       "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-20T23:05:00Z",
-      "source": "The Wall Street Journal",
-      "summary": "Databricks is in early talks to raise several billion dollars in a new round that would value the data and AI software company at about $225 billion, the Wall Street Journal reported. The figure would top the $190 billion valuation from its $5 billion round in August.",
-      "tags": [
-        "funding",
-        "databricks",
-        "valuation"
-      ],
-      "title": "Databricks In Early Talks To Raise Funds At $225 Billion Valuation",
-      "url": "https://www.wsj.com/tech/ai/databricks-in-early-talks-to-raise-funds-at-225-billion-valuation-e593b1de",
-      "id": "databricks-in-early-talks-to-raise-funds-at-225-billion-valuation",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-20T22:50:00Z",
-      "source": "The Verge",
-      "summary": "Etsy said it will revise its new AI policy after sellers pushed back against its rules around AI-generated listings. The marketplace is reworking the policy in response to the backlash from its seller community.",
-      "tags": [
-        "policy",
-        "platforms"
-      ],
-      "title": "Etsy says it will revise its new AI policy after backlash from sellers",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039304/etsy-says-it-will-revise-its-new-ai-policy-after-backlash-from-sellers",
-      "id": "etsy-says-it-will-revise-its-new-ai-policy-after-backlash-from-sellers",
-      "added_at": "2026-11-21T05:36:07Z"
-    },
-    {
-      "published_at": "2026-11-20T22:35:24Z",
-      "source": "AWS",
-      "summary": "AWS launched SageMaker HyperPod Global Inference Gateway, letting companies serve AI models from a single endpoint spanning multiple regions and clusters. The service aims to simplify large-scale, low-latency model inference across geographies.",
-      "tags": [
-        "infrastructure",
-        "inference"
-      ],
-      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters/",
-      "id": "introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-acro",
-      "added_at": "2026-11-21T05:36:07Z"
-    },
-    {
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica",
-      "summary": "Google is rolling out a redesigned search homepage centered on AI chat history, dropping the traditional search button and adding an AI sidebar.",
-      "published_at": "2026-11-20T21:58:29Z",
-      "tags": [
-        "google",
-        "search",
-        "products"
-      ],
-      "id": "google-rolls-out-new-search-homepage-with-ai-chat-history-and-no-search-button",
-      "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-20T21:47:00Z",
-      "source": "Ars Technica",
-      "summary": "Meta is re-evaluating its 2030 net-zero goal as emissions from its AI data centers reach record levels, raising the question of whether other tech giants will follow.",
-      "tags": [
-        "meta",
-        "data-centers",
-        "emissions",
-        "sustainability"
-      ],
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "id": "meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers",
-      "added_at": "2026-11-20T23:41:56Z"
-    },
-    {
-      "published_at": "2026-11-20T21:42:00Z",
-      "source": "The Verge",
-      "summary": "Anthropic rolled out a redesigned Claude mobile app, refreshing its look and navigation. The update follows the recent desktop redesign of the AI assistant.",
-      "tags": [
-        "anthropic",
-        "product",
-        "mobile"
-      ],
-      "title": "Claude has a new mobile design, too",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039188/claude-has-a-new-mobile-design-too",
-      "id": "claude-has-a-new-mobile-design-too",
-      "added_at": "2026-11-21T05:36:07Z"
-    },
-    {
-      "published_at": "2026-11-20T21:30:00Z",
-      "source": "CNN",
-      "summary": "U.S. stocks plunged Friday as the AI sell-off deepened: the Nasdaq fell 5.3%, wiping out all its 2026 gains, while Anthropic slid 8.5% on its second day of trading and Nvidia dropped 14%, its worst day in almost two years.",
-      "tags": [
-        "markets",
-        "anthropic",
-        "nvidia",
-        "ai-bubble"
-      ],
-      "title": "Nasdaq wipes out gains for the year as Anthropic IPO fails to quell AI nerves",
-      "url": "https://www.cnn.com/2026/11/20/investing/us-stocks-anthropic-ai?cid=external-feeds_iluminar_meta",
-      "id": "nasdaq-wipes-out-gains-for-the-year-as-anthropic-ipo-fails-to-quell-ai-nerves",
-      "added_at": "2026-11-21T08:34:26Z"
-    },
-    {
-      "published_at": "2026-11-20T20:59:00Z",
-      "source": "Ars Technica",
-      "summary": "A researcher planted two million unique canary secrets into the AI data supply chain and found them resurfacing in model outputs and datasets, showing that secret user data leaks through training-data pipelines at an alarming rate.",
-      "tags": [
-        "privacy",
-        "research",
-        "data",
-        "supply-chain"
-      ],
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "id": "researcher-plants-2m-canaries-into-the-ai-supply-chain-a-privacy-disaster-surfac",
-      "added_at": "2026-11-20T23:41:56Z"
     }
   ],
-  "link": "archive_20261218_qtr6.json"
+  "link": "archive_20261218_9y9f.json"
 }
