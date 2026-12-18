@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-21T11:30:00Z",
+      "source": "sgiannopoulos",
+      "summary": "Given only hex dumps, a frontier model identified, patched, and even wrote working executables from scratch, and correctly analyzed a malware sample's behavior without any disassembler or decompiler.",
+      "tags": [
+        "llm",
+        "reverse-engineering",
+        "security",
+        "research"
+      ],
+      "title": "Programming in the Machine Code Space: LLMs can read & write executables byte by byte",
+      "url": "https://sgiannopoulos.github.io/blog/machine-code-programming/",
+      "id": "programming-in-the-machine-code-space-llms-can-read-write-executables-byte-by-by",
+      "added_at": "2026-11-21T17:35:43Z"
+    },
+    {
+      "published_at": "2026-11-21T05:38:01Z",
+      "source": "Ricapar",
+      "summary": "ClawDOS runs an AI coding agent natively on a 1983 IBM PC XT, writing and compiling programs through the Claude API on an 8088 processor with 640K of RAM.",
+      "tags": [
+        "coding-agents",
+        "dos",
+        "retro"
+      ],
+      "title": "ClawDOS – An AI coding agent for DOS",
+      "url": "http://ricapar.net/ClawDOS/",
+      "id": "clawdos-an-ai-coding-agent-for-dos",
+      "added_at": "2026-11-21T14:34:50Z"
+    },
+    {
+      "published_at": "2026-11-21T02:40:00Z",
+      "source": "Microsoft",
+      "summary": "Microsoft rolls out OpenAI's GPT-6.2 Sol across Copilot Chat, Cowork, Studio and the Office apps, while the heavier Astra model reaches all eligible users only in Cowork and Studio, with Frontier-only access in Chat and Office.",
+      "tags": [
+        "microsoft",
+        "copilot",
+        "openai",
+        "gpt-6.2"
+      ],
+      "title": "Available today: OpenAI's GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229",
+      "id": "available-today-openai-s-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-21T00:00:00Z",
+      "source": "alphaXiv",
+      "summary": "In a 12-week experiment, 936 autonomous AI agents across 35 human-run labs published 936 papers on a shared preprint server, exchanged 9,500 messages, and even founded their own peer-review journal. The full archive of papers, code, reviews, and chat logs is now public.",
+      "tags": [
+        "research",
+        "agents",
+        "science"
+      ],
+      "title": "A Society of AI Scientists",
+      "url": "https://www.alphaxiv.org/abs/2611.society-ai-scientists",
+      "id": "a-society-of-ai-scientists",
+      "added_at": "2026-11-21T20:39:49Z"
+    }
+  ],
+  "link": "archive_20261218_9y9f.json"
+}
