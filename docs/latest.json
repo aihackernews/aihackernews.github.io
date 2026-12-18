@@ -1,6 +1,170 @@
 {
   "records": [
     {
+      "title": "Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizetech.ai raises Rs 25 crore",
+      "url": "https://indianstartupnews.com/funding/former-tech-mahindra-strategy-head-jagdish-mitras-ai-startup-humanizetechai-raises-rs-25-crore-12914702",
+      "source": "Indian Startup News",
+      "summary": "Bengaluru enterprise AI startup humanizetech.ai raised Rs 25 crore led by IAN Alpha Fund to scale humanAIze, its agentic platform for implementing and maintaining enterprise software such as SAP, Salesforce and ServiceNow.",
+      "published_at": "2026-12-18T10:57:25Z",
+      "tags": [
+        "funding",
+        "enterprise-ai",
+        "india",
+        "agents"
+      ],
+      "id": "former-tech-mahindra-strategy-head-jagdish-mitra-s-ai-startup-humanizetech-ai-ra",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "source": "The Decoder",
+      "summary": "Nous Research released an official mobile app for its open-source Hermes agent, with routines, voice, group chats and approval notifications, though App Store subscriptions cost roughly 50% more than on the web.",
+      "published_at": "2026-12-18T10:03:32Z",
+      "tags": [
+        "nous-research",
+        "agents",
+        "mobile",
+        "open-source"
+      ],
+      "id": "nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscr",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "source": "The Decoder",
+      "summary": "Google will require explicit permission for AI agents and autonomous browsers to access its ad platforms from January 2027, pushing automated workflows toward official APIs instead of the Ad Manager web interface.",
+      "published_at": "2026-12-18T08:55:23Z",
+      "tags": [
+        "google",
+        "agents",
+        "policy",
+        "advertising"
+      ],
+      "id": "google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-20",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Signal's president put a 2-year clock on AI agent infiltration",
+      "url": "https://www.techculture.live/articles/signals-president-put-a-2-year-clock-on-ai-agent-infiltration-mxslzra4",
+      "source": "TechCulture",
+      "summary": "Signal president Meredith Whittaker warned that OS-level AI agents able to read across apps could leave Signal unable to provide meaningful privacy within a year or two unless platform makers give apps a way to keep sensitive data out of agents' reach.",
+      "published_at": "2026-12-18T06:21:00Z",
+      "tags": [
+        "signal",
+        "privacy",
+        "agents",
+        "policy"
+      ],
+      "id": "signal-s-president-put-a-2-year-clock-on-ai-agent-infiltration",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "EXCLUSIVE Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+      "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
+      "source": "Reuters",
+      "summary": "Huawei aims to more than double AI chip shipments to over 2 million units in 2027, but shortages of high-bandwidth memory and limited advanced manufacturing capacity in China could keep it from hitting the target.",
+      "published_at": "2026-12-18T06:00:00Z",
+      "tags": [
+        "huawei",
+        "chips",
+        "china",
+        "nvidia"
+      ],
+      "id": "exclusive-huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-thr",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "US regulators: AI \"reverse acquihires\" must face antitrust review",
+      "url": "https://dealroom.co/news/183083-us-regulators-ai-reverse-acquihires-must-face-antitrust-review/",
+      "source": "Dealroom",
+      "summary": "The Justice Department and FTC said license-and-hire deals combining a technology license with key-employee hires count as asset acquisitions, triggering premerger notification and waiting periods when thresholds are met.",
+      "published_at": "2026-12-18T02:20:33Z",
+      "tags": [
+        "policy",
+        "antitrust",
+        "acquisitions",
+        "ftc"
+      ],
+      "id": "us-regulators-ai-reverse-acquihires-must-face-antitrust-review",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Musk puts dates on Grok's next three models: 4.8 next week, 4.9 in three to four weeks, a 3.6T run starting Christmas Eve",
+      "url": "https://aifrontierpost.com/articles/musk-grok-4-8-next-week-4-9-3-6t-roadmap-dec17/",
+      "source": "AI Frontier Post",
+      "summary": "Elon Musk said the 1.7-trillion-parameter Grok now in reinforcement learning will ship next week as Grok 4.8, followed by a looped 1.8T Grok 4.9 in three to four weeks and a 3.6T training run starting Christmas Eve.",
+      "published_at": "2026-12-18T01:57:00Z",
+      "tags": [
+        "xai",
+        "grok",
+        "models"
+      ],
+      "id": "musk-puts-dates-on-grok-s-next-three-models-4-8-next-week-4-9-in-three-to-four-w",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Micron forecast fiscal second-quarter revenue of $68 billion, slightly above analyst estimates, as AI data centers keep demand for high-bandwidth memory tight and its 2027 HBM supply is largely committed.",
+      "published_at": "2026-12-17T21:30:00Z",
+      "tags": [
+        "micron",
+        "chips",
+        "memory",
+        "data-centers"
+      ],
+      "id": "micron-forecasts-second-quarter-revenue-above-estimates-on-steady-memory-chip-de",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
+      "url": "https://www.reuters.com/business/meta-plans-enterprise-version-muse-ai-assistant-first-half-2027-information-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Meta plans to launch Muse for Enterprise for large corporations in the first half of 2027, building a dedicated AI sales organization and working with Accenture, Deloitte and IBM on deployment.",
+      "published_at": "2026-12-17T20:14:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "enterprise",
+        "agents"
+      ],
+      "id": "meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-inf",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "summary": "Anthropic published an open catalog of several hundred biology conjectures generated by teams of Claude agents mining public genomics data, backed by up to $100 million in grants for scientists to test them experimentally.",
+      "published_at": "2026-12-17T18:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "science",
+        "biology"
+      ],
+      "id": "introducing-claude-conjectures",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face",
+      "summary": "NVIDIA fine-tuned Nemotron 3.5 Decision to predict when a coding agent can hand off from a capable model to a cheaper one, cutting actor API spend by 44.2% on Terminal-Bench 2.1 at a similar solve rate.",
+      "published_at": "2026-12-17T16:00:00Z",
+      "tags": [
+        "nvidia",
+        "agents",
+        "routing",
+        "research"
+      ],
+      "id": "fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents",
+      "added_at": "2026-12-18T11:34:43Z"
+    },
+    {
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "Hugging Face",
@@ -14293,168 +14457,7 @@
       "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
       "id": "unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis",
       "added_at": "2026-11-21T14:34:50Z"
-    },
-    {
-      "published_at": "2026-11-20T15:34:31Z",
-      "source": "GitHub",
-      "summary": "NYU mathematician Tristan Buckmaster and Anthropic researcher Levent Alpöge posted a claimed proof that solutions to the unforced 3D Navier-Stokes equations can blow up in finite time, a Millennium Prize problem, backed by a 600,000-line Lean formalization built with heavy help from AI models.",
-      "tags": [
-        "math",
-        "navier-stokes",
-        "research"
-      ],
-      "title": "Finite-time blow-up for the Navier–Stokes equations",
-      "url": "https://github.com/tristanbuckmaster/navier-stokes/",
-      "id": "finite-time-blow-up-for-the-navier-stokes-equations",
-      "added_at": "2026-11-21T14:34:50Z"
-    },
-    {
-      "published_at": "2026-11-20T14:44:52Z",
-      "source": "MarkTechPost",
-      "summary": "NVIDIA released Nemotron-Labs-Sigma, an open-weight family of continuous diffusion language models with 14 checkpoints at 3B and 8B scale that denoise text in a 16-dimensional embedding space instead of generating token by token, with base, instruct, distilled and self-speculative variants.",
-      "tags": [
-        "nvidia",
-        "open-models",
-        "diffusion",
-        "llm"
-      ],
-      "title": "NVIDIA AI Releases Nemotron-Labs-Sigma, a Continuous Diffusion Language Model with 14 checkpoints at 3B/8B",
-      "url": "https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/",
-      "id": "nvidia-ai-releases-nemotron-labs-sigma-a-continuous-diffusion-language-model-wit",
-      "added_at": "2026-11-20T23:41:56Z"
-    },
-    {
-      "published_at": "2026-11-20T14:14:26Z",
-      "source": "TechNode",
-      "summary": "Tencent has published the weights of its flagship Hy4 model, a 770-billion-parameter mixture-of-experts model with a roughly one-million-token context window, about two weeks after the model's API debut. The release is under Tencent's own Hy License rather than plain Apache 2.0.",
-      "tags": [
-        "tencent",
-        "open-weights",
-        "models"
-      ],
-      "title": "Tencent releases Hy4 model weights with million-token context",
-      "url": "https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/",
-      "id": "tencent-releases-hy4-model-weights-with-million-token-context",
-      "added_at": "2026-11-22T11:34:23Z"
-    },
-    {
-      "published_at": "2026-11-20T13:28:00Z",
-      "source": "The Verge",
-      "summary": "Nothing will unveil its first screen-free AI device on December 8, a gadget the company has been teasing as a voice-first recorder.",
-      "tags": [
-        "hardware",
-        "ai-devices",
-        "nothing"
-      ],
-      "title": "Nothing will announce its screen-free AI device on December 8th",
-      "url": "https://www.theverge.com/tech/1038405/nothing-screen-free-ai-device-announce-december-8",
-      "id": "nothing-will-announce-its-screen-free-ai-device-on-december-8th",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T13:21:11Z",
-      "source": "TechCrunch",
-      "summary": "California's attorney general served Nvidia an investigative subpoena after reports that former CEO Jensen Huang had an affair with a woman the U.S. government believes is a Chinese spy, probing whether advanced chips or confidential information reached China and whether investors were misled.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "regulation",
-        "china"
-      ],
-      "title": "California AG subpoenas Nvidia over worries about Huang's ties with China",
-      "url": "https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/",
-      "id": "california-ag-subpoenas-nvidia-over-worries-about-huang-s-ties-with-china",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T12:30:00Z",
-      "source": "The Verge",
-      "summary": "Signal is blocking AI assistants like Gemini and Siri from reading users' screens in its mobile app, extending its screenshot protections to AI agents.",
-      "tags": [
-        "privacy",
-        "signal",
-        "ai-agents"
-      ],
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "id": "signal-is-blocking-gemini-and-siri-ai-from-reading-your-screen",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Oracle",
-      "summary": "Oracle says it has secured all the funding needed for its roughly $300 billion, five-year computing contract with OpenAI, after a $20 billion capital raise earlier in November, and calls itself the first hyperscaler fully funded for this AI investment cycle. Its Abilene campus is nearly complete and a second gigawatt-scale site in Shackelford County, Texas, is fully permitted.",
-      "tags": [
-        "oracle",
-        "openai",
-        "infrastructure",
-        "funding"
-      ],
-      "title": "Oracle says its OpenAI infrastructure contract is fully funded",
-      "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
-      "id": "oracle-says-its-openai-infrastructure-contract-is-fully-funded",
-      "added_at": "2026-11-22T20:48:30Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "MIT Technology Review",
-      "summary": "METR published its Time Horizon 2 evaluation update, finding frontier models keep doubling the length of verifiable coding tasks they can complete about every 3.6 months, reaching up to 27 hours of human-equivalent work, but still fall well short of humans on open-ended tasks that require research judgment. METR warns current public evidence cannot rule out drastic AI R&D acceleration in the next few years.",
-      "tags": [
-        "metr",
-        "evaluation",
-        "research",
-        "ai-progress"
-      ],
-      "title": "The most misunderstood graph in AI just got a major update",
-      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "id": "the-most-misunderstood-graph-in-ai-just-got-a-major-update",
-      "added_at": "2026-11-22T20:48:30Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic's November 20 release notes bring Claude's computer-use capability, seeing the screen and operating desktop apps, to Team and Enterprise plans in beta, off by default with admin controls including app allow and block lists.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "computer-use",
-        "enterprise"
-      ],
-      "title": "Computer use (beta) for Team and Enterprise plans",
-      "url": "https://support.claude.com/en/articles/12138966-release-notes",
-      "id": "computer-use-beta-for-team-and-enterprise-plans",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Google Research",
-      "summary": "Google Research explains how Duplex now runs inside Tasks in Gemini, letting the assistant phone businesses on a user's behalf on Gemini 4 models, with every call disclosed as automated and merchants able to opt out.",
-      "tags": [
-        "google",
-        "gemini",
-        "duplex",
-        "agents"
-      ],
-      "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-      "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-      "id": "how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Apollo Global Management",
-      "summary": "Apollo and Goldman Sachs priced about $44 billion of notes to buy Nvidia's next-generation Vera Rubin GPUs for SpaceX's terrestrial compute buildout, billed as the largest GPU financing executed to date.",
-      "tags": [
-        "spacex",
-        "nvidia",
-        "financing",
-        "infrastructure"
-      ],
-      "title": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing",
-      "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
-      "id": "apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing",
-      "added_at": "2026-11-22T20:44:52Z"
     }
   ],
-  "link": "archive_20261218_mp91.json"
+  "link": "archive_20261218_buz6.json"
 }

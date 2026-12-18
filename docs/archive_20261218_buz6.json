@@ -1,0 +1,166 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-20T15:34:31Z",
+      "source": "GitHub",
+      "summary": "NYU mathematician Tristan Buckmaster and Anthropic researcher Levent Alpöge posted a claimed proof that solutions to the unforced 3D Navier-Stokes equations can blow up in finite time, a Millennium Prize problem, backed by a 600,000-line Lean formalization built with heavy help from AI models.",
+      "tags": [
+        "math",
+        "navier-stokes",
+        "research"
+      ],
+      "title": "Finite-time blow-up for the Navier–Stokes equations",
+      "url": "https://github.com/tristanbuckmaster/navier-stokes/",
+      "id": "finite-time-blow-up-for-the-navier-stokes-equations",
+      "added_at": "2026-11-21T14:34:50Z"
+    },
+    {
+      "published_at": "2026-11-20T14:44:52Z",
+      "source": "MarkTechPost",
+      "summary": "NVIDIA released Nemotron-Labs-Sigma, an open-weight family of continuous diffusion language models with 14 checkpoints at 3B and 8B scale that denoise text in a 16-dimensional embedding space instead of generating token by token, with base, instruct, distilled and self-speculative variants.",
+      "tags": [
+        "nvidia",
+        "open-models",
+        "diffusion",
+        "llm"
+      ],
+      "title": "NVIDIA AI Releases Nemotron-Labs-Sigma, a Continuous Diffusion Language Model with 14 checkpoints at 3B/8B",
+      "url": "https://www.marktechpost.com/2026/11/20/nvidia-nemotron-labs-sigma-continuous-diffusion-language-model/",
+      "id": "nvidia-ai-releases-nemotron-labs-sigma-a-continuous-diffusion-language-model-wit",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-20T14:14:26Z",
+      "source": "TechNode",
+      "summary": "Tencent has published the weights of its flagship Hy4 model, a 770-billion-parameter mixture-of-experts model with a roughly one-million-token context window, about two weeks after the model's API debut. The release is under Tencent's own Hy License rather than plain Apache 2.0.",
+      "tags": [
+        "tencent",
+        "open-weights",
+        "models"
+      ],
+      "title": "Tencent releases Hy4 model weights with million-token context",
+      "url": "https://technode.com/2026/11/20/tencent-releases-hy4-model-weights-with-million-token-context/",
+      "id": "tencent-releases-hy4-model-weights-with-million-token-context",
+      "added_at": "2026-11-22T11:34:23Z"
+    },
+    {
+      "published_at": "2026-11-20T13:28:00Z",
+      "source": "The Verge",
+      "summary": "Nothing will unveil its first screen-free AI device on December 8, a gadget the company has been teasing as a voice-first recorder.",
+      "tags": [
+        "hardware",
+        "ai-devices",
+        "nothing"
+      ],
+      "title": "Nothing will announce its screen-free AI device on December 8th",
+      "url": "https://www.theverge.com/tech/1038405/nothing-screen-free-ai-device-announce-december-8",
+      "id": "nothing-will-announce-its-screen-free-ai-device-on-december-8th",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T13:21:11Z",
+      "source": "TechCrunch",
+      "summary": "California's attorney general served Nvidia an investigative subpoena after reports that former CEO Jensen Huang had an affair with a woman the U.S. government believes is a Chinese spy, probing whether advanced chips or confidential information reached China and whether investors were misled.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "regulation",
+        "china"
+      ],
+      "title": "California AG subpoenas Nvidia over worries about Huang's ties with China",
+      "url": "https://techcrunch.com/2026/11/20/california-ag-subpoenas-nvidia-over-worries-about-huangs-ties-with-china/",
+      "id": "california-ag-subpoenas-nvidia-over-worries-about-huang-s-ties-with-china",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T12:30:00Z",
+      "source": "The Verge",
+      "summary": "Signal is blocking AI assistants like Gemini and Siri from reading users' screens in its mobile app, extending its screenshot protections to AI agents.",
+      "tags": [
+        "privacy",
+        "signal",
+        "ai-agents"
+      ],
+      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
+      "id": "signal-is-blocking-gemini-and-siri-ai-from-reading-your-screen",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Oracle",
+      "summary": "Oracle says it has secured all the funding needed for its roughly $300 billion, five-year computing contract with OpenAI, after a $20 billion capital raise earlier in November, and calls itself the first hyperscaler fully funded for this AI investment cycle. Its Abilene campus is nearly complete and a second gigawatt-scale site in Shackelford County, Texas, is fully permitted.",
+      "tags": [
+        "oracle",
+        "openai",
+        "infrastructure",
+        "funding"
+      ],
+      "title": "Oracle says its OpenAI infrastructure contract is fully funded",
+      "url": "https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+      "id": "oracle-says-its-openai-infrastructure-contract-is-fully-funded",
+      "added_at": "2026-11-22T20:48:30Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "MIT Technology Review",
+      "summary": "METR published its Time Horizon 2 evaluation update, finding frontier models keep doubling the length of verifiable coding tasks they can complete about every 3.6 months, reaching up to 27 hours of human-equivalent work, but still fall well short of humans on open-ended tasks that require research judgment. METR warns current public evidence cannot rule out drastic AI R&D acceleration in the next few years.",
+      "tags": [
+        "metr",
+        "evaluation",
+        "research",
+        "ai-progress"
+      ],
+      "title": "The most misunderstood graph in AI just got a major update",
+      "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
+      "id": "the-most-misunderstood-graph-in-ai-just-got-a-major-update",
+      "added_at": "2026-11-22T20:48:30Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic's November 20 release notes bring Claude's computer-use capability, seeing the screen and operating desktop apps, to Team and Enterprise plans in beta, off by default with admin controls including app allow and block lists.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "computer-use",
+        "enterprise"
+      ],
+      "title": "Computer use (beta) for Team and Enterprise plans",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "id": "computer-use-beta-for-team-and-enterprise-plans",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Google Research",
+      "summary": "Google Research explains how Duplex now runs inside Tasks in Gemini, letting the assistant phone businesses on a user's behalf on Gemini 4 models, with every call disclosed as automated and merchants able to opt out.",
+      "tags": [
+        "google",
+        "gemini",
+        "duplex",
+        "agents"
+      ],
+      "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+      "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+      "id": "how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Apollo Global Management",
+      "summary": "Apollo and Goldman Sachs priced about $44 billion of notes to buy Nvidia's next-generation Vera Rubin GPUs for SpaceX's terrestrial compute buildout, billed as the largest GPU financing executed to date.",
+      "tags": [
+        "spacex",
+        "nvidia",
+        "financing",
+        "infrastructure"
+      ],
+      "title": "Apollo and Goldman Sachs Announce Pricing of $44 Billion SpaceX GPU Financing",
+      "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
+      "id": "apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing",
+      "added_at": "2026-11-22T20:44:52Z"
+    }
+  ],
+  "link": "archive_20261218_mp91.json"
+}
