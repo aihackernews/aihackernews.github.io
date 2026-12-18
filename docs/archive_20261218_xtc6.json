@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "Together AI",
+      "summary": "Together AI discloses that an AI coding agent committed a credential to its public GitHub repository, letting an unauthorized party download stored customer prompt samples from June and July; the company is making zero data retention the default for new accounts.",
+      "tags": [
+        "security",
+        "together-ai",
+        "agents",
+        "privacy"
+      ],
+      "title": "Security event: Prompt leakage for requests in June and July of 2026",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "id": "security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Amazon is in final-stage talks to acquire AI startup Decart for about $7.5 billion, the Financial Times reported, with a deal possibly announced as early as next week. Decart's software helps AI workloads run efficiently across different chips, including Amazon's Trainium hardware.",
+      "tags": [
+        "acquisitions",
+        "amazon",
+        "infrastructure",
+        "chips"
+      ],
+      "title": "Amazon nears $7.5 billion deal to buy AI startup Decart",
+      "url": "https://cryptobriefing.com/amazon-nears-deal-ai-startup-decart/",
+      "id": "amazon-nears-7-5-billion-deal-to-buy-ai-startup-decart",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "St. Petersburg Daily",
+      "summary": "Google CEO Sundar Pichai announced $5 million in support for IIT Kharagpur to advance AI research, education and capacity building. The funding will focus on Indic languages, agriculture, materials science and educational technology.",
+      "tags": [
+        "google",
+        "funding",
+        "research",
+        "india"
+      ],
+      "title": "Google's $5 million support for IIT Kharagpur to take country's AI-for-all vision forward: CEO Pichai",
+      "url": "https://www.stpetersburgdaily.com/stories/googles-5-million-support-for-iit-kharagpur-to-take-countrys-ai-for-all-vision-forward-ceo,2274713",
+      "id": "google-s-5-million-support-for-iit-kharagpur-to-take-country-s-ai-for-all-vision",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "MarkTechPost",
+      "summary": "OpenAI made GPT-Live-1.1 available in its API, a full-duplex voice model with more consistent multilingual accents and better task completion, plus a new standby mode that bills idle WebRTC sessions at $0.02 per minute instead of $0.05.",
+      "tags": [
+        "models",
+        "voice",
+        "api"
+      ],
+      "title": "OpenAI Ships GPT-Live-1.1 for Voice Agents, Cuts Idle Cost to $0.02/Min",
+      "url": "https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/",
+      "id": "openai-ships-gpt-live-1-1-for-voice-agents-cuts-idle-cost-to-0-02-min",
+      "added_at": "2026-11-21T20:39:49Z"
+    }
+  ],
+  "link": "archive_20261218_fgz4.json"
+}

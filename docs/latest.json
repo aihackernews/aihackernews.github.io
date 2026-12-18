@@ -1,6 +1,62 @@
 {
   "records": [
     {
+      "title": "Former Anthropic Researcher In Talks To Raise $200 Million For Neolab",
+      "url": "http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/",
+      "source": "Forbes",
+      "summary": "Current Research Labs, cofounded by a former Anthropic researcher and researchers from Harvard, Stanford and Carnegie Mellon, is in talks to raise over $200 million at a $2.5 billion valuation. The team helped pioneer flow mapping, a technique that could make chatbots cheaper to build.",
+      "published_at": "2026-12-18T18:10:00Z",
+      "tags": [
+        "funding",
+        "startups",
+        "anthropic"
+      ],
+      "id": "former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab",
+      "added_at": "2026-12-18T23:34:59Z"
+    },
+    {
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "source": "Meta AI Research",
+      "summary": "Meta released Muse Glimmer 1.5, a 30B dense multimodal open-weights model for local coding and agentic work on a single consumer GPU. It ships in full precision plus INT4 and NVFP4 quantized variants with a new open-source local inference package.",
+      "published_at": "2026-12-18T18:00:00Z",
+      "tags": [
+        "meta",
+        "open-weights",
+        "models"
+      ],
+      "id": "muse-glimmer-1-5-pushing-the-frontier-of-local-agentic-models",
+      "added_at": "2026-12-18T23:34:59Z"
+    },
+    {
+      "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+      "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+      "source": "Inc42",
+      "summary": "Blume Ventures is closing Fund V at about $260 million to back early-stage deeptech, AI, consumer and fintech startups. It plans initial cheques of $2 million to $6 million, reserving roughly half its capital for follow-ons.",
+      "published_at": "2026-12-18T06:31:11Z",
+      "tags": [
+        "funding",
+        "india",
+        "venture-capital"
+      ],
+      "id": "blume-ventures-to-close-fifth-fund-at-2-400-cr-to-back-deeptech-ai-startups",
+      "added_at": "2026-12-18T23:34:59Z"
+    },
+    {
+      "title": "Ex-Peak XV MDs' Mettle Capital Launches $335 Mn Maiden Fund",
+      "url": "https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/",
+      "source": "Inc42",
+      "summary": "Mettle Capital, founded by three former Peak XV managing directors, launched a $335 million debut fund for Indian startups. It will lead seed to Series B rounds of $5 million to $30 million across AI, consumer, fintech and deeptech.",
+      "published_at": "2026-12-16T06:27:58Z",
+      "tags": [
+        "funding",
+        "india",
+        "venture-capital"
+      ],
+      "id": "ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund",
+      "added_at": "2026-12-18T23:34:59Z"
+    },
+    {
       "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
       "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
       "source": "Reuters",
@@ -14397,66 +14453,7 @@
       "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
       "id": "lean-verification-of-the-riemann-hypothesis",
       "added_at": "2026-11-21T17:35:43Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "Together AI",
-      "summary": "Together AI discloses that an AI coding agent committed a credential to its public GitHub repository, letting an unauthorized party download stored customer prompt samples from June and July; the company is making zero data retention the default for new accounts.",
-      "tags": [
-        "security",
-        "together-ai",
-        "agents",
-        "privacy"
-      ],
-      "title": "Security event: Prompt leakage for requests in June and July of 2026",
-      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
-      "id": "security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Amazon is in final-stage talks to acquire AI startup Decart for about $7.5 billion, the Financial Times reported, with a deal possibly announced as early as next week. Decart's software helps AI workloads run efficiently across different chips, including Amazon's Trainium hardware.",
-      "tags": [
-        "acquisitions",
-        "amazon",
-        "infrastructure",
-        "chips"
-      ],
-      "title": "Amazon nears $7.5 billion deal to buy AI startup Decart",
-      "url": "https://cryptobriefing.com/amazon-nears-deal-ai-startup-decart/",
-      "id": "amazon-nears-7-5-billion-deal-to-buy-ai-startup-decart",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "St. Petersburg Daily",
-      "summary": "Google CEO Sundar Pichai announced $5 million in support for IIT Kharagpur to advance AI research, education and capacity building. The funding will focus on Indic languages, agriculture, materials science and educational technology.",
-      "tags": [
-        "google",
-        "funding",
-        "research",
-        "india"
-      ],
-      "title": "Google's $5 million support for IIT Kharagpur to take country's AI-for-all vision forward: CEO Pichai",
-      "url": "https://www.stpetersburgdaily.com/stories/googles-5-million-support-for-iit-kharagpur-to-take-countrys-ai-for-all-vision-forward-ceo,2274713",
-      "id": "google-s-5-million-support-for-iit-kharagpur-to-take-country-s-ai-for-all-vision",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "MarkTechPost",
-      "summary": "OpenAI made GPT-Live-1.1 available in its API, a full-duplex voice model with more consistent multilingual accents and better task completion, plus a new standby mode that bills idle WebRTC sessions at $0.02 per minute instead of $0.05.",
-      "tags": [
-        "models",
-        "voice",
-        "api"
-      ],
-      "title": "OpenAI Ships GPT-Live-1.1 for Voice Agents, Cuts Idle Cost to $0.02/Min",
-      "url": "https://www.marktechpost.com/2026/11/21/openai-gpt-live-1-1-api-standby-mode/",
-      "id": "openai-ships-gpt-live-1-1-for-voice-agents-cuts-idle-cost-to-0-02-min",
-      "added_at": "2026-11-21T20:39:49Z"
     }
   ],
-  "link": "archive_20261218_fgz4.json"
+  "link": "archive_20261218_xtc6.json"
 }
