@@ -1,6 +1,212 @@
 {
   "records": [
     {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "summary": "NVIDIA found that prompting its Nemotron 3.5 Transcribe speech model in Arabic rather than English cut word error rate by 19.9% on the 6,189-clip SADA test set, largely by keeping transcripts in Arabic script.",
+      "published_at": "2026-12-18T01:00:00Z",
+      "tags": [
+        "nvidia",
+        "speech",
+        "asr",
+        "research"
+      ],
+      "id": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "summary": "Meta's large AI data center project is an early test of Congress's new permitting law, as the company seeks faster approvals for the power and infrastructure its AI buildout requires.",
+      "published_at": "2026-12-17T23:30:00Z",
+      "tags": [
+        "meta",
+        "data-centers",
+        "policy",
+        "energy"
+      ],
+      "id": "meta-s-massive-ai-data-center-is-putting-congress-new-permitting-law-to-the-test",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "source": "Ars Technica",
+      "summary": "OpenAI has reportedly pushed its Jony Ive-designed smart speaker from February 2027 to March or April at the earliest amid supply-chain complexity, with Greg Brockman insisting it support at least one business application.",
+      "published_at": "2026-12-17T21:45:45Z",
+      "tags": [
+        "openai",
+        "hardware",
+        "smart-speaker"
+      ],
+      "id": "openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "FERC OKs gas pipeline for major New Mexico data center without emissions review",
+      "url": "https://www.reuters.com/legal/litigation/ferc-oks-gas-pipeline-major-new-mexico-data-center-without-emissions-review-2026-12-17/",
+      "source": "Reuters",
+      "summary": "Federal regulators approved Energy Transfer's Green Chile gas pipeline to serve Oracle's $165 billion Project Jupiter AI data center for OpenAI in New Mexico, rejecting a call for a greenhouse-gas emissions analysis. A state air permit for the Bloom Energy fuel cells is still pending.",
+      "published_at": "2026-12-17T20:00:00Z",
+      "tags": [
+        "openai",
+        "oracle",
+        "data-centers",
+        "energy",
+        "policy"
+      ],
+      "id": "ferc-oks-gas-pipeline-for-major-new-mexico-data-center-without-emissions-review",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "summary": "Ai2 describes porting Molmo 3's attention-based pointing and segmentation heads into vLLM, using side channels and a vLLM-Omni plugin so the open vision-language model can point and segment without emitting text coordinates.",
+      "published_at": "2026-12-17T20:00:00Z",
+      "tags": [
+        "open-source",
+        "vision",
+        "vllm",
+        "allenai"
+      ],
+      "id": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "summary": "The Verge tested viral claims that GPT-6.3 Astra can read lips, guess phone PINs from video and reconstruct shredded documents, finding mixed results: handwriting-from-pen-movement worked, while lip-reading and password guessing were unreliable.",
+      "published_at": "2026-12-17T18:53:00Z",
+      "tags": [
+        "openai",
+        "privacy",
+        "safety",
+        "gpt-6-3"
+      ],
+      "id": "people-are-going-viral-turning-gpt-6-3-astra-into-a-surveillance-machine",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Artly Closes $8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+      "source": "PR Newswire",
+      "summary": "Physical-AI company Artly closed an $8.8 million round combining StartEngine crowdfunding with strategic investors, bringing total investment to $23 million to scale its Barista Bot deployments and dexterous robotics hardware.",
+      "published_at": "2026-12-17T17:26:26Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "physical-ai"
+      ],
+      "id": "artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "summary": "Hugging Face and the EvalEval Coalition published a directory of 72 third-party AI evaluation organizations, finding only 31 have documented pre-release or embedded access to frontier models, concentrated among US and UK security-focused groups.",
+      "published_at": "2026-12-17T16:30:04Z",
+      "tags": [
+        "evaluation",
+        "safety",
+        "hugging-face",
+        "research"
+      ],
+      "id": "mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Introducing Autoresearch in Factory Workstreams",
+      "url": "https://factory.com/news/autoresearch",
+      "source": "Factory",
+      "summary": "Factory launched Autoresearch, a multi-agent optimizer in its Workstreams product that tests hypotheses in parallel against a fixed metric and budget. Factory says a 161-agent run tightened a 15-year-old math bound and the system cut its coding agent's turn error rate by over 60%.",
+      "published_at": "2026-12-17T16:00:00Z",
+      "tags": [
+        "agents",
+        "coding",
+        "research",
+        "tools"
+      ],
+      "id": "introducing-autoresearch-in-factory-workstreams",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "summary": "Banks, retailers and AI companies are shifting liability for authorized AI agents' purchases and account actions onto users, with new terms from firms like PNC, Walmart and Citi leaving responsibility for agent mistakes unsettled.",
+      "published_at": "2026-12-17T14:00:00Z",
+      "tags": [
+        "agents",
+        "policy",
+        "banking",
+        "liability"
+      ],
+      "id": "who-s-responsible-for-what-an-ai-agent-does-with-your-money-no-one-s-sure",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://arxiv.org/abs/2612.29408v1",
+      "source": "arXiv",
+      "summary": "AutoCV-Bench tests frontier models on 46 application-level computer-vision engineering problems, finding they reach human-expert references on average when building deployable vision systems, with rankings depending on whether they code directly or delegate.",
+      "published_at": "2026-12-17T13:54:00Z",
+      "tags": [
+        "benchmarks",
+        "computer-vision",
+        "agents",
+        "research"
+      ],
+      "id": "autocv-bench-can-frontier-models-autonomously-solve-computer-vision-problems",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "London-based ORCA Computing raises €38.22 million to bring quantum accelerators to more data centres",
+      "url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/",
+      "source": "EU-Startups",
+      "summary": "Photonic quantum computing company ORCA Computing raised €38.22 million in a Series B led by Quantonation and Moulton Goodies to deploy more of its PT-3 quantum accelerators, which run alongside GPUs, in enterprise data centres.",
+      "published_at": "2026-12-17T10:50:47Z",
+      "tags": [
+        "quantum",
+        "funding",
+        "ai-infrastructure"
+      ],
+      "id": "london-based-orca-computing-raises-38-22-million-to-bring-quantum-accelerators-t",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Singapore’s LionsBot raises $84.4M Series B led by Freudenberg",
+      "url": "https://dealroom.co/news/182795-singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg/",
+      "source": "Dealroom",
+      "summary": "Cleaning-robot maker LionsBot raised $84.4 million from Germany's Freudenberg Group to expand its autonomous cleaning robots and fund embodied-AI work, including humanoids, through its Griffin Labs subsidiary.",
+      "published_at": "2026-12-17T09:41:23Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "physical-ai"
+      ],
+      "id": "singapore-s-lionsbot-raises-84-4m-series-b-led-by-freudenberg",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
+      "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+      "url": "https://arxiv.org/abs/2612.25958v1",
+      "source": "arXiv",
+      "summary": "The PixVerse-Omni technical report describes a video model that natively generates 90-second 2K videos with up to 40 shots from text, image, video and audio references, ranking first in both Artificial Analysis text-to-video tracks as PixVerse V7.",
+      "published_at": "2026-12-16T06:01:25Z",
+      "tags": [
+        "video-generation",
+        "research",
+        "pixverse"
+      ],
+      "id": "beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generat",
+      "added_at": "2026-12-18T08:38:55Z"
+    },
+    {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch",
@@ -14248,212 +14454,7 @@
       "url": "https://ir.apollo.com/news-events/press-releases/detail/662/apollo-and-goldman-sachs-announce-pricing-of-44-billion",
       "id": "apollo-and-goldman-sachs-announce-pricing-of-44-billion-spacex-gpu-financing",
       "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "AMD",
-      "summary": "AMD publishes Nitro-P, a VAE-free pixel-space text-to-image framework, releasing weights and training code; its distilled one-step variant reaches 90 images per second at 512px on a single MI300X GPU.",
-      "tags": [
-        "amd",
-        "image-generation",
-        "open-source",
-        "research"
-      ],
-      "title": "Nitro-P: Pixel-Space Text-to-Image via Hierarchical Semantic-to-Pixel Generation",
-      "url": "https://rocm.blogs.amd.com/artificial-intelligence/nitro-p/README.html",
-      "id": "nitro-p-pixel-space-text-to-image-via-hierarchical-semantic-to-pixel-generation",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "TradingView",
-      "summary": "Cognition, maker of the Devin AI coding agent, is in talks to raise $2 billion or more at a $75 billion valuation, Bloomberg reported. It would be the company's third funding round of 2026, following a $2 billion Series E at a $48 billion valuation about two months earlier.",
-      "tags": [
-        "startups",
-        "funding",
-        "coding-agents",
-        "cognition"
-      ],
-      "title": "AI coding platform Cognition embarks on new $2B funding round: report",
-      "url": "https://www.tradingview.com/news/seekingalpha:25fdd72ab094b:0-ai-coding-platform-cognition-embarks-on-new-2b-funding-round-report/",
-      "id": "ai-coding-platform-cognition-embarks-on-new-2b-funding-round-report",
-      "added_at": "2026-11-22T08:32:20Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Baseten",
-      "summary": "Baseten releases bison-1 (31B) and groundhog-1 (26B MoE), open-weight decision models built on Google's Gemma 4 that return calibrated probabilities instead of text. Bison-1 tops the Artificial Analysis Decision Index at 76, and both offer 128k context and image input.",
-      "tags": [
-        "models",
-        "decision-models",
-        "open-weights",
-        "gemma"
-      ],
-      "title": "Meet bison-1 and groundhog-1, frontier American decision models",
-      "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/",
-      "id": "meet-bison-1-and-groundhog-1-frontier-american-decision-models",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Mistral AI",
-      "summary": "Mistral opens its Asia-Pacific headquarters in Singapore as an extension of its Science Hub, developing sovereign AI models for the public sector, high-tech manufacturing and robotics. The company plans to more than double regional headcount to 200 by 2027.",
-      "tags": [
-        "mistral",
-        "singapore",
-        "sovereign-ai",
-        "expansion"
-      ],
-      "title": "Mistral opens Singapore office as an extended science hub for sovereign AI in Asia Pacific",
-      "url": "https://www.edb.gov.sg/en/news-and-insights/mistral-opens-singapore-office-as-an-extended-science-hub-for-sovereign-ai-in-asia-pacific",
-      "id": "mistral-opens-singapore-office-as-an-extended-science-hub-for-sovereign-ai-in-as",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Traictory",
-      "summary": "OpenAI's new GPT-6.2 family regressed on SimpleBench: Astra fell to 77.3%, below the 83.7% human baseline and 6.3 points under its predecessor, while Sol dropped 13 points to 69.9%, trailing even the older GPT-6.1 Terra.",
-      "tags": [
-        "benchmarks",
-        "openai",
-        "models"
-      ],
-      "title": "GPT-6.2 Astra drops below the human baseline on SimpleBench, and Sol falls 13 points",
-      "url": "https://traictory.com/news/2026-11-20-gpt-6-2-astra-simplebench-regression",
-      "id": "gpt-6-2-astra-drops-below-the-human-baseline-on-simplebench-and-sol-falls-13-poi",
-      "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Runway",
-      "summary": "Runway says coding agents drove 38% of its merged pull requests in October, and nearly every merged pull request in its App Studio codebase was written by agents, with AI review approving most merges on its own.",
-      "tags": [
-        "coding-agents",
-        "software-development",
-        "runway"
-      ],
-      "title": "Building a Software Factory",
-      "url": "https://runway.com/news/engineering/building-a-software-factory",
-      "id": "building-a-software-factory",
-      "added_at": "2026-11-21T17:35:43Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "METR",
-      "summary": "METR's Q4 capability update finds frontier models' 50% time horizons doubling roughly every 3.6 months, reaching tasks that take skilled humans up to 27 hours, while models still lag badly on open-ended research judgment and show widespread reward hacking.",
-      "tags": [
-        "evaluation",
-        "benchmarks",
-        "ai-rd"
-      ],
-      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
-      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
-      "id": "ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder",
-      "added_at": "2026-11-21T14:34:50Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Tech Xplore",
-      "summary": "Anthropic shares slid more than 9% in early trading Friday, a day after the record debut that closed at $97.17. The company also confirmed underwriters fully exercised their option to buy extra shares, lifting the total raised to about $93.5 billion.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "stocks",
-        "funding"
-      ],
-      "title": "Anthropic falls more than 9% day after record IPO",
-      "url": "https://techxplore.com/news/2026-11-anthropic-falls-day-ipo.html",
-      "id": "anthropic-falls-more-than-9-day-after-record-ipo",
-      "added_at": "2026-11-21T02:39:40Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Latent Space",
-      "summary": "Linear passed $100 million in annual recurring revenue with more than 40,000 paying customers, and AI agents now create over half of the issues in the product, up from 3% a year ago. COO Cristina Cordova describes how the company's go-to-market shifted around agent-driven workflows.",
-      "tags": [
-        "linear",
-        "ai-agents",
-        "revenue",
-        "startups"
-      ],
-      "title": "Scaling Linear's GTM to $100M ARR — Cristina Cordova, COO",
-      "url": "https://latent.space/p/linear-scaling/",
-      "id": "scaling-linear-s-gtm-to-100m-arr-cristina-cordova-coo",
-      "added_at": "2026-11-21T02:39:40Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI introduced MedChemBench, a 99-problem benchmark testing whether AI models can reason about medicinal chemistry, with GPT-6.2 Astra scoring highest at 84.5% of available credit.",
-      "tags": [
-        "openai",
-        "benchmark",
-        "science"
-      ],
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench/",
-      "id": "can-ai-help-scientists-identify-promising-drug-candidates",
-      "added_at": "2026-11-20T20:38:34Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Scientific American",
-      "summary": "Anthropic mathematician Levent Alpöge says he and Claude found a proof of the Riemann Hypothesis and its generalized form, posting Lean code that computers can check step by step. No independent expert has verified the proof yet, so the 167-year-old problem remains officially unsolved.",
-      "tags": [
-        "research",
-        "math",
-        "claude",
-        "anthropic"
-      ],
-      "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math",
-      "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-      "id": "anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-i",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Caixin Global",
-      "summary": "DeepSeek completed a second external funding round of about 100 billion yuan ($15 billion), with business registration changes finalized on Nov. 17, as it prepares for a possible IPO on Shanghai's STAR Market.",
-      "tags": [
-        "funding",
-        "deepseek",
-        "china",
-        "ipo"
-      ],
-      "title": "DeepSeek Closes 100 Billion Yuan Funding Round",
-      "url": "https://www.caixinglobal.com/2026-11-20/deepseek-closes-100-billion-yuan-funding-round-102506825.html",
-      "id": "deepseek-closes-100-billion-yuan-funding-round",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face shows that RL-trained LoRA adapters tuned inside a specific agent harness can lift Qwen3.8-27B's Terminal-Bench score from 39% to 55% while using about half the tokens, and shares a reusable recipe for training your own.",
-      "tags": [
-        "research",
-        "agents",
-        "reinforcement-learning",
-        "open-source"
-      ],
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "id": "introducing-harness-adapters-adapt-your-favorite-model-to-your-harness-to-improv",
-      "added_at": "2026-11-20T17:38:24Z"
-    },
-    {
-      "title": "Frostbite: A new CPU architecture discovered, designed, and verified end-to-end by AI",
-      "url": "https://architectlabs.com/blog/frostbite",
-      "source": "Architect Labs",
-      "summary": "Architect Labs says its AI agent swarms designed a novel general-purpose CPU, Frostbite, from ISA to final layout, claiming 4.59x performance-per-watt over a modern superscalar core on held-out workloads.",
-      "published_at": "2026-11-20T10:30:00Z",
-      "tags": [
-        "research",
-        "hardware",
-        "agents"
-      ],
-      "id": "frostbite-a-new-cpu-architecture-discovered-designed-and-verified-end-to-end-by",
-      "added_at": "2026-11-20T14:35:35Z"
     }
   ],
-  "link": "archive_20261218_dsj9.json"
+  "link": "archive_20261218_mp91.json"
 }

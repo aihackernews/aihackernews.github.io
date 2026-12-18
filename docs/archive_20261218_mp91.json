@@ -1,0 +1,210 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "AMD",
+      "summary": "AMD publishes Nitro-P, a VAE-free pixel-space text-to-image framework, releasing weights and training code; its distilled one-step variant reaches 90 images per second at 512px on a single MI300X GPU.",
+      "tags": [
+        "amd",
+        "image-generation",
+        "open-source",
+        "research"
+      ],
+      "title": "Nitro-P: Pixel-Space Text-to-Image via Hierarchical Semantic-to-Pixel Generation",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/nitro-p/README.html",
+      "id": "nitro-p-pixel-space-text-to-image-via-hierarchical-semantic-to-pixel-generation",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "TradingView",
+      "summary": "Cognition, maker of the Devin AI coding agent, is in talks to raise $2 billion or more at a $75 billion valuation, Bloomberg reported. It would be the company's third funding round of 2026, following a $2 billion Series E at a $48 billion valuation about two months earlier.",
+      "tags": [
+        "startups",
+        "funding",
+        "coding-agents",
+        "cognition"
+      ],
+      "title": "AI coding platform Cognition embarks on new $2B funding round: report",
+      "url": "https://www.tradingview.com/news/seekingalpha:25fdd72ab094b:0-ai-coding-platform-cognition-embarks-on-new-2b-funding-round-report/",
+      "id": "ai-coding-platform-cognition-embarks-on-new-2b-funding-round-report",
+      "added_at": "2026-11-22T08:32:20Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Baseten",
+      "summary": "Baseten releases bison-1 (31B) and groundhog-1 (26B MoE), open-weight decision models built on Google's Gemma 4 that return calibrated probabilities instead of text. Bison-1 tops the Artificial Analysis Decision Index at 76, and both offer 128k context and image input.",
+      "tags": [
+        "models",
+        "decision-models",
+        "open-weights",
+        "gemma"
+      ],
+      "title": "Meet bison-1 and groundhog-1, frontier American decision models",
+      "url": "https://www.baseten.co/blog/meet-bison-1-and-groundhog-1/",
+      "id": "meet-bison-1-and-groundhog-1-frontier-american-decision-models",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral opens its Asia-Pacific headquarters in Singapore as an extension of its Science Hub, developing sovereign AI models for the public sector, high-tech manufacturing and robotics. The company plans to more than double regional headcount to 200 by 2027.",
+      "tags": [
+        "mistral",
+        "singapore",
+        "sovereign-ai",
+        "expansion"
+      ],
+      "title": "Mistral opens Singapore office as an extended science hub for sovereign AI in Asia Pacific",
+      "url": "https://www.edb.gov.sg/en/news-and-insights/mistral-opens-singapore-office-as-an-extended-science-hub-for-sovereign-ai-in-asia-pacific",
+      "id": "mistral-opens-singapore-office-as-an-extended-science-hub-for-sovereign-ai-in-as",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Traictory",
+      "summary": "OpenAI's new GPT-6.2 family regressed on SimpleBench: Astra fell to 77.3%, below the 83.7% human baseline and 6.3 points under its predecessor, while Sol dropped 13 points to 69.9%, trailing even the older GPT-6.1 Terra.",
+      "tags": [
+        "benchmarks",
+        "openai",
+        "models"
+      ],
+      "title": "GPT-6.2 Astra drops below the human baseline on SimpleBench, and Sol falls 13 points",
+      "url": "https://traictory.com/news/2026-11-20-gpt-6-2-astra-simplebench-regression",
+      "id": "gpt-6-2-astra-drops-below-the-human-baseline-on-simplebench-and-sol-falls-13-poi",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Runway",
+      "summary": "Runway says coding agents drove 38% of its merged pull requests in October, and nearly every merged pull request in its App Studio codebase was written by agents, with AI review approving most merges on its own.",
+      "tags": [
+        "coding-agents",
+        "software-development",
+        "runway"
+      ],
+      "title": "Building a Software Factory",
+      "url": "https://runway.com/news/engineering/building-a-software-factory",
+      "id": "building-a-software-factory",
+      "added_at": "2026-11-21T17:35:43Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "METR",
+      "summary": "METR's Q4 capability update finds frontier models' 50% time horizons doubling roughly every 3.6 months, reaching tasks that take skilled humans up to 27 hours, while models still lag badly on open-ended research judgment and show widespread reward hacking.",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "ai-rd"
+      ],
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "id": "ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder",
+      "added_at": "2026-11-21T14:34:50Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Tech Xplore",
+      "summary": "Anthropic shares slid more than 9% in early trading Friday, a day after the record debut that closed at $97.17. The company also confirmed underwriters fully exercised their option to buy extra shares, lifting the total raised to about $93.5 billion.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "stocks",
+        "funding"
+      ],
+      "title": "Anthropic falls more than 9% day after record IPO",
+      "url": "https://techxplore.com/news/2026-11-anthropic-falls-day-ipo.html",
+      "id": "anthropic-falls-more-than-9-day-after-record-ipo",
+      "added_at": "2026-11-21T02:39:40Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Latent Space",
+      "summary": "Linear passed $100 million in annual recurring revenue with more than 40,000 paying customers, and AI agents now create over half of the issues in the product, up from 3% a year ago. COO Cristina Cordova describes how the company's go-to-market shifted around agent-driven workflows.",
+      "tags": [
+        "linear",
+        "ai-agents",
+        "revenue",
+        "startups"
+      ],
+      "title": "Scaling Linear's GTM to $100M ARR — Cristina Cordova, COO",
+      "url": "https://latent.space/p/linear-scaling/",
+      "id": "scaling-linear-s-gtm-to-100m-arr-cristina-cordova-coo",
+      "added_at": "2026-11-21T02:39:40Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI introduced MedChemBench, a 99-problem benchmark testing whether AI models can reason about medicinal chemistry, with GPT-6.2 Astra scoring highest at 84.5% of available credit.",
+      "tags": [
+        "openai",
+        "benchmark",
+        "science"
+      ],
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "url": "https://openai.com/index/introducing-medchembench/",
+      "id": "can-ai-help-scientists-identify-promising-drug-candidates",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Scientific American",
+      "summary": "Anthropic mathematician Levent Alpöge says he and Claude found a proof of the Riemann Hypothesis and its generalized form, posting Lean code that computers can check step by step. No independent expert has verified the proof yet, so the 167-year-old problem remains officially unsolved.",
+      "tags": [
+        "research",
+        "math",
+        "claude",
+        "anthropic"
+      ],
+      "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math",
+      "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
+      "id": "anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-i",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Caixin Global",
+      "summary": "DeepSeek completed a second external funding round of about 100 billion yuan ($15 billion), with business registration changes finalized on Nov. 17, as it prepares for a possible IPO on Shanghai's STAR Market.",
+      "tags": [
+        "funding",
+        "deepseek",
+        "china",
+        "ipo"
+      ],
+      "title": "DeepSeek Closes 100 Billion Yuan Funding Round",
+      "url": "https://www.caixinglobal.com/2026-11-20/deepseek-closes-100-billion-yuan-funding-round-102506825.html",
+      "id": "deepseek-closes-100-billion-yuan-funding-round",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face shows that RL-trained LoRA adapters tuned inside a specific agent harness can lift Qwen3.8-27B's Terminal-Bench score from 39% to 55% while using about half the tokens, and shares a reusable recipe for training your own.",
+      "tags": [
+        "research",
+        "agents",
+        "reinforcement-learning",
+        "open-source"
+      ],
+      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+      "id": "introducing-harness-adapters-adapt-your-favorite-model-to-your-harness-to-improv",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "title": "Frostbite: A new CPU architecture discovered, designed, and verified end-to-end by AI",
+      "url": "https://architectlabs.com/blog/frostbite",
+      "source": "Architect Labs",
+      "summary": "Architect Labs says its AI agent swarms designed a novel general-purpose CPU, Frostbite, from ISA to final layout, claiming 4.59x performance-per-watt over a modern superscalar core on held-out workloads.",
+      "published_at": "2026-11-20T10:30:00Z",
+      "tags": [
+        "research",
+        "hardware",
+        "agents"
+      ],
+      "id": "frostbite-a-new-cpu-architecture-discovered-designed-and-verified-end-to-end-by",
+      "added_at": "2026-11-20T14:35:35Z"
+    }
+  ],
+  "link": "archive_20261218_dsj9.json"
+}
