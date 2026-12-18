@@ -1,0 +1,159 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-20T20:19:56Z",
+      "source": "Hacker News",
+      "summary": "Digger open-sourced OpenComputer, a self-hostable coding agent that works from Slack: mention @Computer in a thread and it runs Claude Code, Codex or OpenCode on its own VM and opens a pull request, with the authors claiming first push in 24 seconds, about 3.3x faster than Devin on their benchmark.",
+      "tags": [
+        "coding-agent",
+        "open-source",
+        "devin"
+      ],
+      "title": "Show HN: OpenComputer – an open source alternative to Devin",
+      "url": "https://news.ycombinator.com/item?id=50581403",
+      "id": "show-hn-opencomputer-an-open-source-alternative-to-devin",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-20T19:53:41Z",
+      "source": "TechCrunch",
+      "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a stealth fusion startup founded by former DeepMind researcher Nantas Nardelli that bets on simulation- and data-heavy methods over hardware-first approaches. The pulsed-power fusion venture aims to develop carbon-free power that could help meet AI's growing energy demand.",
+      "tags": [
+        "startups",
+        "funding",
+        "energy"
+      ],
+      "title": "Daniel Ek backs AI researcher's fusion power startup. Here's what they're building.",
+      "url": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
+      "id": "daniel-ek-backs-ai-researcher-s-fusion-power-startup-here-s-what-they-re-buildin",
+      "added_at": "2026-11-21T05:36:07Z"
+    },
+    {
+      "published_at": "2026-11-20T19:39:00Z",
+      "source": "The Verge",
+      "summary": "Loudoun County, Virginia, home to the world's densest cluster of data centers, is pausing new data center applications, a notable brake on the AI infrastructure buildout.",
+      "tags": [
+        "data-centers",
+        "policy",
+        "infrastructure"
+      ],
+      "title": "Loudoun County is pausing new data center applications",
+      "url": "https://www.theverge.com/policy/1038917/loudoun-county-is-pausing-new-data-center-applications",
+      "id": "loudoun-county-is-pausing-new-data-center-applications",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T19:30:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI detailed how it defends GPT-6.2 Astra and Sol against adversarial distillation, cutting the success rate of attacks that extract protected chain-of-thought reasoning from 54.0% to 0.2% in internal red-team tests, using adversarial training, classifiers, API controls and campaign-level account bans.",
+      "tags": [
+        "openai",
+        "safety",
+        "distillation",
+        "gpt-6.2"
+      ],
+      "title": "Combatting adversarial distillation",
+      "url": "https://openai.com/index/combatting-adversarial-distillation/",
+      "id": "combatting-adversarial-distillation",
+      "added_at": "2026-11-20T23:41:56Z"
+    },
+    {
+      "published_at": "2026-11-20T19:30:00Z",
+      "source": "Reuters",
+      "summary": "The SEC is examining potential accounting issues at Nvidia, including a past change to how the company reports regional revenue that removed Singapore from its geographic breakdown, adding a new regulatory front as the chipmaker faces fallout from the Huang scandal.",
+      "tags": [
+        "nvidia",
+        "regulation",
+        "sec"
+      ],
+      "title": "Nvidia's accounting is a focus of US SEC investigation, sources say",
+      "url": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/",
+      "id": "nvidia-s-accounting-is-a-focus-of-us-sec-investigation-sources-say",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T18:50:00Z",
+      "source": "The Verge",
+      "summary": "President Trump threatened a large tax on companies that move AI data centers outside the United States, pressuring firms to keep AI infrastructure domestic.",
+      "tags": [
+        "policy",
+        "data-centers"
+      ],
+      "title": "Trump threatens 'tremendous tax' for moving AI data centers outside the US",
+      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
+      "id": "trump-threatens-tremendous-tax-for-moving-ai-data-centers-outside-the-us",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T18:18:42Z",
+      "source": "Math 216",
+      "summary": "Stanford mathematician Ravi Vakil hurried out a draft proof of the generalized Riemann Hypothesis by Alessandro Masullo, worked on for years with review by Brian Conrad, after an AI-assisted proof claim from Anthropic's Levent Alpöge was announced the same day. The draft is all-human, and other mathematicians have already flagged issues to check.",
+      "tags": [
+        "math",
+        "riemann-hypothesis",
+        "research"
+      ],
+      "title": "Hurried Announcement: Alessandro Masullo GRH",
+      "url": "https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/",
+      "id": "hurried-announcement-alessandro-masullo-grh",
+      "added_at": "2026-11-21T14:34:50Z"
+    },
+    {
+      "published_at": "2026-11-20T17:40:01Z",
+      "source": "TechCrunch",
+      "summary": "Lenders behind SpaceX's $40 billion chip financing deal reportedly asked that none of the chips be used for its orbital data-center plans, since chips in orbit cannot be repossessed as collateral, a financing hurdle for space-based AI compute.",
+      "tags": [
+        "infrastructure",
+        "spacex",
+        "chips"
+      ],
+      "title": "Chips can survive the space environment — can their financing?",
+      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
+      "id": "chips-can-survive-the-space-environment-can-their-financing",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-20T17:36:00Z",
+      "source": "The Verge",
+      "summary": "A charity linked to former Nvidia CEO Jensen Huang is spending $350 million on CoreWeave, the AI cloud provider, tying the ousted chief's philanthropy to AI compute.",
+      "tags": [
+        "nvidia",
+        "coreweave",
+        "infrastructure"
+      ],
+      "title": "Jensen Huang's charity is spending $350 million on CoreWeave",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1038792/jensen-huangs-charity-is-spending-350-million-on-coreweave",
+      "id": "jensen-huang-s-charity-is-spending-350-million-on-coreweave",
+      "added_at": "2026-11-20T20:38:34Z"
+    },
+    {
+      "published_at": "2026-11-20T17:28:00Z",
+      "source": "The Verge",
+      "summary": "Google's Gemini app can now generate GIFs, adding short animated clips to the app's creative tools.",
+      "tags": [
+        "google",
+        "gemini",
+        "products"
+      ],
+      "title": "Google's Gemini app can now make GIFs",
+      "url": "https://www.theverge.com/tech/1038771/googles-gemini-app-can-now-make-gifs",
+      "id": "google-s-gemini-app-can-now-make-gifs",
+      "added_at": "2026-11-20T17:38:24Z"
+    },
+    {
+      "published_at": "2026-11-20T17:21:36Z",
+      "source": "Terence Tao",
+      "summary": "Terence Tao assesses the day's twin claimed breakthroughs: the AI-assisted Navier-Stokes blow-up proof, which he says has a readable paper plus Lean formalization, and the Riemann Hypothesis claims, where the AI-assisted artifact is Lean-only and verification has only just begun.",
+      "tags": [
+        "math",
+        "riemann-hypothesis",
+        "navier-stokes"
+      ],
+      "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+      "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+      "id": "unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis",
+      "added_at": "2026-11-21T14:34:50Z"
+    }
+  ],
+  "link": "archive_20261218_buz6.json"
+}
