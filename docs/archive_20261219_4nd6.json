@@ -1,0 +1,167 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-21T21:37:00Z",
+      "source": "TechCrunch",
+      "summary": "Signal is blocking screenshots in its Android and iOS apps, saying OS-level AI agents that scan screens undermine its ability to guarantee message privacy.",
+      "tags": [
+        "signal",
+        "privacy",
+        "ai-agents",
+        "surveillance"
+      ],
+      "title": "Signal restricts mobile screenshots as it confronts 'existential threat' of AI surveillance",
+      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+      "id": "signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-sur",
+      "added_at": "2026-11-23T08:37:31Z"
+    },
+    {
+      "published_at": "2026-11-17T12:00:00Z",
+      "source": "i10X News",
+      "summary": "Cognition launched Devin Bots, persistent AI agents that manage teams of Devin coding agents over multi-week projects; its showcase Android app took 44 days and 1,134 merged pull requests.",
+      "tags": [
+        "devin",
+        "coding-agents",
+        "cognition",
+        "agents"
+      ],
+      "title": "Devin Bots: Cognition's Persistent Coding Agents Explained",
+      "url": "https://i10x.ai/news/cognition-devin-bots-persistent-coding-agents",
+      "id": "devin-bots-cognition-s-persistent-coding-agents-explained",
+      "added_at": "2026-11-23T08:37:31Z"
+    },
+    {
+      "published_at": "2026-11-22T18:40:00Z",
+      "source": "TechCrunch",
+      "summary": "In an interview about his book 'Hyperscale,' journalist Paris Marx argues AI data centers have become the most visible, bipartisan flashpoint of the tech backlash because their costs in power, water and noise land directly on local communities.",
+      "tags": [
+        "data-centers",
+        "policy",
+        "infrastructure"
+      ],
+      "title": "Why data centers are at the center of the Big Tech backlash",
+      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+      "id": "why-data-centers-are-at-the-center-of-the-big-tech-backlash",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-22T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI argues perplexity should become a shared yardstick for tracking pretraining progress across labs, publishing its own internal measurements and proposing common development limits tied to concrete safety milestones.",
+      "tags": [
+        "openai",
+        "research",
+        "safety",
+        "models"
+      ],
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence/",
+      "id": "perplexity-and-intelligence",
+      "added_at": "2026-11-22T20:44:52Z"
+    },
+    {
+      "published_at": "2026-11-22T00:00:00Z",
+      "source": "AIReport",
+      "summary": "MOSI, the Shanghai startup spun out of Fudan University professor Qiu Xipeng's OpenMOSS team, closed a Pre-A round of more than RMB 1 billion (about $140 million) led by Huakong Fund. The company has shipped more than 20 open-source speech, vision, and multimodal models in the first half of 2026 and is preparing to launch MOSS Live, a real-time omni-modal interaction system.",
+      "tags": [
+        "mosi",
+        "funding",
+        "open-source",
+        "multimodal"
+      ],
+      "title": "MOSI Pre-A Funding: Fudan MOSS Team Raises Over RMB 1 Billion for Omni-Modal Real-Time AI",
+      "url": "https://www.aireport.net/Gn_d61d3b73d86e",
+      "id": "mosi-pre-a-funding-fudan-moss-team-raises-over-rmb-1-billion-for-omni-modal-real",
+      "added_at": "2026-11-22T20:48:30Z"
+    },
+    {
+      "published_at": "2026-11-22T00:00:00Z",
+      "source": "OpenRouter",
+      "summary": "After canary-token research by Dragos found prompt data compromised or retained by some inference providers, OpenRouter off-boarded three providers, stripped 125 endpoints of Zero Data Retention eligibility, and notified affected customers. OpenRouter itself was not breached; provider notices from Novita, Phala and Together AI describe the underlying incidents.",
+      "tags": [
+        "security",
+        "infrastructure",
+        "inference",
+        "privacy"
+      ],
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "id": "data-processing-incidents-on-inference-providers",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "published_at": "2026-11-21T21:30:00Z",
+      "source": "Pandex",
+      "summary": "Pandex gives AI agents access to official European law through the Model Context Protocol, letting agents query EU legislation as a tool instead of relying on memorized or hallucinated legal text.",
+      "tags": [
+        "agents",
+        "mcp",
+        "eu-law",
+        "legal-ai"
+      ],
+      "title": "Pandex – Official European Law for AI Agents, over MCP",
+      "url": "https://www.pandex.io",
+      "id": "pandex-official-european-law-for-ai-agents-over-mcp",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "title": "The UN fails to agree on rules regulating 'killer robots'",
+      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
+      "source": "The Verge",
+      "summary": "UN negotiations ended without agreement on rules to regulate lethal autonomous weapons systems, leaving the fast-moving technology without binding international limits.",
+      "published_at": "2026-11-21T20:03:00Z",
+      "tags": [
+        "policy",
+        "regulation"
+      ],
+      "id": "the-un-fails-to-agree-on-rules-regulating-killer-robots",
+      "added_at": "2026-11-21T20:39:49Z"
+    },
+    {
+      "published_at": "2026-11-21T18:02:00Z",
+      "source": "GitHub",
+      "summary": "The LookAtMyQuant quantization compiler squeezes Thinking Machines Lab's Inkling-2-Mini from 18.89 GB down to a 5.38 GB build (1.63 bits per weight) that runs on Apple Silicon via a custom MLX runtime, retaining about 91% of the teacher model's benchmark performance.",
+      "tags": [
+        "open-weights",
+        "quantization",
+        "local-ai",
+        "apple-silicon"
+      ],
+      "title": "Inkling-2-Mini in 5.4 GB Memory",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "id": "inkling-2-mini-in-5-4-gb-memory",
+      "added_at": "2026-11-22T05:36:45Z"
+    },
+    {
+      "published_at": "2026-11-21T16:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Microdrama startup Shortical premiered an AI-generated series starring a licensed digital avatar of actor Aki Avni and is now inviting others to license their faces for AI-generated content.",
+      "tags": [
+        "ai-video",
+        "hollywood",
+        "likeness",
+        "microdrama"
+      ],
+      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
+      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
+      "id": "is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-h",
+      "added_at": "2026-11-21T17:35:43Z"
+    },
+    {
+      "published_at": "2026-11-21T15:30:00Z",
+      "source": "Lean Prover Community",
+      "summary": "The Lean and Mathlib communities jointly certified Levent Alpöge's Lean proof of the Riemann Hypothesis, confirming the statement, the compilation, and the proof's validity with several independent proof checkers.",
+      "tags": [
+        "mathematics",
+        "riemann-hypothesis",
+        "lean",
+        "verification"
+      ],
+      "title": "Lean verification of the Riemann Hypothesis",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "id": "lean-verification-of-the-riemann-hypothesis",
+      "added_at": "2026-11-21T17:35:43Z"
+    }
+  ],
+  "link": "archive_20261218_xtc6.json"
+}

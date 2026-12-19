@@ -1,6 +1,164 @@
 {
   "records": [
     {
+      "title": "Biowings Therapeutics Raises Over RMB 100 Million (About $14.5 Million) Seed Round For AI Protein Engineering",
+      "url": "https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/",
+      "source": "Pulse 2.0",
+      "summary": "Shanghai-based Biowings closed a seed round of over RMB 100 million led by Qiming Venture Partners to advance AI protein engineering across more than ten drug programs.",
+      "published_at": "2026-12-19T01:10:04Z",
+      "tags": [
+        "funding",
+        "ai drug discovery",
+        "biotech"
+      ],
+      "id": "biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "summary": "Andreessen Horowitz investor Martin Casado argues AI empowers defenders as much as attackers, calling current AI-driven attacks short-term growing pains akin to Y2K patching.",
+      "published_at": "2026-12-18T23:43:27Z",
+      "tags": [
+        "ai security",
+        "a16z",
+        "cybersecurity"
+      ],
+      "id": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-apocalypse",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "summary": "After Google agreed to let schools disable AI in Search, the EFF urged the same choice for everyone and released Just the Links, an extension that blocks AI Overviews on Google and Bing.",
+      "published_at": "2026-12-18T22:19:44Z",
+      "tags": [
+        "google",
+        "eff",
+        "ai search",
+        "policy"
+      ],
+      "id": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "summary": "JPMorgan and Wells Fargo initiated Anthropic coverage projecting over $1 trillion in annual revenue by 2031, a thesis that depends on the acceleration Anthropic itself wants regulators to pace.",
+      "published_at": "2026-12-18T20:48:26Z",
+      "tags": [
+        "anthropic",
+        "wall street",
+        "ai policy"
+      ],
+      "id": "anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "Anthropic Releases Rattle, Verified Rust-Like Systems Language",
+      "url": "https://aiweekly.co/node/28405",
+      "source": "AI Weekly",
+      "summary": "Anthropic published Rattle, a Rust-like dependently typed language for end-to-end verification of programs down to executable bytes, as an unmaintained research preview.",
+      "published_at": "2026-12-18T16:55:36Z",
+      "tags": [
+        "anthropic",
+        "programming languages",
+        "verification"
+      ],
+      "id": "anthropic-releases-rattle-verified-rust-like-systems-language",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "ChatGPT Dots Get Three New Features on iPhone, Mac, and Apple Watch",
+      "url": "https://www.macrumors.com/2026/12/18/chatgpt-dots-new-iphone-mac-apple-watch-features/",
+      "source": "MacRumors",
+      "summary": "OpenAI brought its Dots personal agents to Apple Watch, connected them to iPhone apps like Reminders and Home, and added Mac menu bar access.",
+      "published_at": "2026-12-18T15:46:00Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agents",
+        "apple watch"
+      ],
+      "id": "chatgpt-dots-get-three-new-features-on-iphone-mac-and-apple-watch",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "GLM 5.4 on Amazon Bedrock: Model ID and Setup",
+      "url": "https://explainx.ai/blog/glm-5-4-amazon-bedrock-global-us-inference-profiles-opencode-setup-december-2026",
+      "source": "explainx.ai",
+      "summary": "AWS announced Z.ai's GLM 5.4 flagship is available on Amazon Bedrock via global and US inference profiles, callable through OpenAI-compatible APIs.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "aws",
+        "bedrock",
+        "glm",
+        "models"
+      ],
+      "id": "glm-5-4-on-amazon-bedrock-model-id-and-setup",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "Sweden's XIOS/3 raises €12M to keep AI-built apps maintainable",
+      "url": "https://dealroom.co/news/183232-sweden-s-xios-3-raises-12m-to-keep-ai-built-apps-maintainable/",
+      "source": "Dealroom",
+      "summary": "Swedish XIOS/3 disclosed €12 million in angel and family-office backing for a compact output format and runtime meant to make AI-generated apps secure and maintainable.",
+      "published_at": "2026-12-18T10:08:41Z",
+      "tags": [
+        "funding",
+        "ai coding",
+        "startups"
+      ],
+      "id": "sweden-s-xios-3-raises-12m-to-keep-ai-built-apps-maintainable",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+      "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+      "source": "Tech.eu",
+      "summary": "British startup Sablefell raised $7 million pre-seed led by Balderton to build UK-developed defensive AI models for critical infrastructure, enterprises and government.",
+      "published_at": "2026-12-18T09:00:00Z",
+      "tags": [
+        "funding",
+        "ai security",
+        "cybersecurity"
+      ],
+      "id": "sablefell-raises-7m-pre-seed-as-europe-weighs-reliance-on-overseas-cyber-ai",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "Claude Builders Can Now Offer Zero Data Retention: Enterprise Frontier Safeguards Public Beta",
+      "url": "http://dev.to/paullovelace/claude-builders-can-now-offer-zero-data-retention-enterprise-frontier-safeguards-public-beta-1jf3",
+      "source": "DEV Community",
+      "summary": "Anthropic extended Enterprise Frontier Safeguards zero data retention to end customers in public beta, letting companies building on Claude offer ZDR inside their own products.",
+      "published_at": "2026-12-17T17:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "enterprise",
+        "privacy"
+      ],
+      "id": "claude-builders-can-now-offer-zero-data-retention-enterprise-frontier-safeguards",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
+      "title": "LatentVerse Closes Angel Round, First Embodied Foundation Model Versal Set for Release",
+      "url": "https://autonews.gasgoo.com/articles/news/seeds-latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-release-2133874005987491841",
+      "source": "Gasgoo",
+      "summary": "Beijing startup LatentVerse closed an angel round of several hundred million yuan, its second round in four months, ahead of releasing its Versal embodied foundation model for robots.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "foundation models"
+      ],
+      "id": "latentverse-closes-angel-round-first-embodied-foundation-model-versal-set-for-re",
+      "added_at": "2026-12-19T02:34:12Z"
+    },
+    {
       "title": "Former Anthropic Researcher In Talks To Raise $200 Million For Neolab",
       "url": "http://www.forbes.com/sites/iainmartin/2026/12/18/former-anthropic-researcher-in-talks-to-raise-200-million-for-neolab/",
       "source": "Forbes",
@@ -14291,169 +14449,7 @@
       "url": "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/",
       "id": "security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop",
       "added_at": "2026-11-23T08:37:31Z"
-    },
-    {
-      "published_at": "2026-11-21T21:37:00Z",
-      "source": "TechCrunch",
-      "summary": "Signal is blocking screenshots in its Android and iOS apps, saying OS-level AI agents that scan screens undermine its ability to guarantee message privacy.",
-      "tags": [
-        "signal",
-        "privacy",
-        "ai-agents",
-        "surveillance"
-      ],
-      "title": "Signal restricts mobile screenshots as it confronts 'existential threat' of AI surveillance",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "id": "signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-sur",
-      "added_at": "2026-11-23T08:37:31Z"
-    },
-    {
-      "published_at": "2026-11-17T12:00:00Z",
-      "source": "i10X News",
-      "summary": "Cognition launched Devin Bots, persistent AI agents that manage teams of Devin coding agents over multi-week projects; its showcase Android app took 44 days and 1,134 merged pull requests.",
-      "tags": [
-        "devin",
-        "coding-agents",
-        "cognition",
-        "agents"
-      ],
-      "title": "Devin Bots: Cognition's Persistent Coding Agents Explained",
-      "url": "https://i10x.ai/news/cognition-devin-bots-persistent-coding-agents",
-      "id": "devin-bots-cognition-s-persistent-coding-agents-explained",
-      "added_at": "2026-11-23T08:37:31Z"
-    },
-    {
-      "published_at": "2026-11-22T18:40:00Z",
-      "source": "TechCrunch",
-      "summary": "In an interview about his book 'Hyperscale,' journalist Paris Marx argues AI data centers have become the most visible, bipartisan flashpoint of the tech backlash because their costs in power, water and noise land directly on local communities.",
-      "tags": [
-        "data-centers",
-        "policy",
-        "infrastructure"
-      ],
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "id": "why-data-centers-are-at-the-center-of-the-big-tech-backlash",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-22T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI argues perplexity should become a shared yardstick for tracking pretraining progress across labs, publishing its own internal measurements and proposing common development limits tied to concrete safety milestones.",
-      "tags": [
-        "openai",
-        "research",
-        "safety",
-        "models"
-      ],
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
-      "id": "perplexity-and-intelligence",
-      "added_at": "2026-11-22T20:44:52Z"
-    },
-    {
-      "published_at": "2026-11-22T00:00:00Z",
-      "source": "AIReport",
-      "summary": "MOSI, the Shanghai startup spun out of Fudan University professor Qiu Xipeng's OpenMOSS team, closed a Pre-A round of more than RMB 1 billion (about $140 million) led by Huakong Fund. The company has shipped more than 20 open-source speech, vision, and multimodal models in the first half of 2026 and is preparing to launch MOSS Live, a real-time omni-modal interaction system.",
-      "tags": [
-        "mosi",
-        "funding",
-        "open-source",
-        "multimodal"
-      ],
-      "title": "MOSI Pre-A Funding: Fudan MOSS Team Raises Over RMB 1 Billion for Omni-Modal Real-Time AI",
-      "url": "https://www.aireport.net/Gn_d61d3b73d86e",
-      "id": "mosi-pre-a-funding-fudan-moss-team-raises-over-rmb-1-billion-for-omni-modal-real",
-      "added_at": "2026-11-22T20:48:30Z"
-    },
-    {
-      "published_at": "2026-11-22T00:00:00Z",
-      "source": "OpenRouter",
-      "summary": "After canary-token research by Dragos found prompt data compromised or retained by some inference providers, OpenRouter off-boarded three providers, stripped 125 endpoints of Zero Data Retention eligibility, and notified affected customers. OpenRouter itself was not breached; provider notices from Novita, Phala and Together AI describe the underlying incidents.",
-      "tags": [
-        "security",
-        "infrastructure",
-        "inference",
-        "privacy"
-      ],
-      "title": "Data Processing Incidents on Inference Providers",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "id": "data-processing-incidents-on-inference-providers",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-21T21:30:00Z",
-      "source": "Pandex",
-      "summary": "Pandex gives AI agents access to official European law through the Model Context Protocol, letting agents query EU legislation as a tool instead of relying on memorized or hallucinated legal text.",
-      "tags": [
-        "agents",
-        "mcp",
-        "eu-law",
-        "legal-ai"
-      ],
-      "title": "Pandex – Official European Law for AI Agents, over MCP",
-      "url": "https://www.pandex.io",
-      "id": "pandex-official-european-law-for-ai-agents-over-mcp",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "title": "The UN fails to agree on rules regulating 'killer robots'",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "source": "The Verge",
-      "summary": "UN negotiations ended without agreement on rules to regulate lethal autonomous weapons systems, leaving the fast-moving technology without binding international limits.",
-      "published_at": "2026-11-21T20:03:00Z",
-      "tags": [
-        "policy",
-        "regulation"
-      ],
-      "id": "the-un-fails-to-agree-on-rules-regulating-killer-robots",
-      "added_at": "2026-11-21T20:39:49Z"
-    },
-    {
-      "published_at": "2026-11-21T18:02:00Z",
-      "source": "GitHub",
-      "summary": "The LookAtMyQuant quantization compiler squeezes Thinking Machines Lab's Inkling-2-Mini from 18.89 GB down to a 5.38 GB build (1.63 bits per weight) that runs on Apple Silicon via a custom MLX runtime, retaining about 91% of the teacher model's benchmark performance.",
-      "tags": [
-        "open-weights",
-        "quantization",
-        "local-ai",
-        "apple-silicon"
-      ],
-      "title": "Inkling-2-Mini in 5.4 GB Memory",
-      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "id": "inkling-2-mini-in-5-4-gb-memory",
-      "added_at": "2026-11-22T05:36:45Z"
-    },
-    {
-      "published_at": "2026-11-21T16:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Microdrama startup Shortical premiered an AI-generated series starring a licensed digital avatar of actor Aki Avni and is now inviting others to license their faces for AI-generated content.",
-      "tags": [
-        "ai-video",
-        "hollywood",
-        "likeness",
-        "microdrama"
-      ],
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "id": "is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-h",
-      "added_at": "2026-11-21T17:35:43Z"
-    },
-    {
-      "published_at": "2026-11-21T15:30:00Z",
-      "source": "Lean Prover Community",
-      "summary": "The Lean and Mathlib communities jointly certified Levent Alpöge's Lean proof of the Riemann Hypothesis, confirming the statement, the compilation, and the proof's validity with several independent proof checkers.",
-      "tags": [
-        "mathematics",
-        "riemann-hypothesis",
-        "lean",
-        "verification"
-      ],
-      "title": "Lean verification of the Riemann Hypothesis",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "id": "lean-verification-of-the-riemann-hypothesis",
-      "added_at": "2026-11-21T17:35:43Z"
     }
   ],
-  "link": "archive_20261218_xtc6.json"
+  "link": "archive_20261219_4nd6.json"
 }
