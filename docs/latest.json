@@ -1,6 +1,84 @@
 {
   "records": [
     {
+      "published_at": "2026-12-18T23:21:00Z",
+      "source": "Hugging Face",
+      "summary": "Nvidia published Nemotron-Labs Cascade-3, an open 30B mixture-of-experts coding model activating about 3B parameters per token, trained on nearly a million agentic environments and tasks. Nvidia reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE Verified, with weights on Hugging Face under OpenMDW 1.1.",
+      "tags": [
+        "models",
+        "open-weights",
+        "coding",
+        "nvidia",
+        "agents"
+      ],
+      "title": "NVIDIA Nemotron-Labs Cascade-3-30B-A3B: Open 30B MoE Coder",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "id": "nvidia-nemotron-labs-cascade-3-30b-a3b-open-30b-moe-coder",
+      "added_at": "2026-12-19T08:36:09Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI says its models, given only documentation for Etched's unfamiliar inference-chip architecture, wrote a Kimi-K3 attention kernel and optimized it to 97% of estimated roofline in 28 hours. They also improved already-tuned Kimi-K3 prefill throughput by 14.2% and DeepSeek-V3.1 decode performance by up to 116% at high concurrency.",
+      "tags": [
+        "research",
+        "infrastructure",
+        "chips",
+        "openai",
+        "etched",
+        "inference"
+      ],
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "id": "from-better-models-to-faster-inference-with-etched",
+      "added_at": "2026-12-19T08:36:09Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "Prime Intellect",
+      "summary": "Prime Intellect released INTELLECT-4, a 284B-parameter open-weight mixture-of-experts model with 13B active parameters and a 1M-token context, post-trained from DeepSeek-V4-Flash for long-running agent work. The weights ship with its open-source prime-rl, verifiers, and Prime Agent training and harness stack.",
+      "tags": [
+        "models",
+        "open-weights",
+        "agents",
+        "prime intellect"
+      ],
+      "title": "INTELLECT-4",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "id": "intellect-4",
+      "added_at": "2026-12-19T08:36:09Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "VentureBeat",
+      "summary": "VentureBeat reviewed six cybersecurity AI releases and found uneven independent testing: some vendors named no outside pre-release tester, and Anthropic's red teams tested the general-access configuration rather than the more permissive security model. It gives buyers a checklist for vetting security-model claims.",
+      "tags": [
+        "ai security",
+        "cybersecurity",
+        "evaluation",
+        "enterprise"
+      ],
+      "title": "Perplexity, Google, Anthropic and others are releasing AI security models. Their testing records reveal gaps buyers need to investigate",
+      "url": "https://venturebeat.com/ai/perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-testing-records-reveal-gaps-buyers-need-to-investigate",
+      "id": "perplexity-google-anthropic-and-others-are-releasing-ai-security-models-their-te",
+      "added_at": "2026-12-19T08:36:09Z"
+    },
+    {
+      "published_at": "2026-12-18T10:00:00Z",
+      "source": "MIT Technology Review",
+      "summary": "Developers of large data centers serving Anthropic, Google, Meta, and OpenAI plan to power facilities partly with reciprocating gas engines, which a new analysis says can emit 70% more greenhouse gas per megawatt-hour than grid power due to methane leakage. The piece examines specific off-grid proposals, including an up-to-8-gigawatt West Virginia plant tied to Anthropic compute.",
+      "tags": [
+        "data centers",
+        "energy",
+        "climate",
+        "infrastructure"
+      ],
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
+      "id": "the-shocking-methane-math-of-the-data-center-boom",
+      "added_at": "2026-12-19T08:36:09Z"
+    },
+    {
       "published_at": "2026-12-18T23:04:08Z",
       "source": "The Verge",
       "summary": "OpenAI brought its Skydive voice computer-control mode to the ChatGPT Windows desktop app days after the macOS launch. Plus and Business Standard subscribers can try it free for one hour per week until January 2.",
@@ -14387,79 +14465,7 @@
       "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
       "id": "sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-o",
       "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Ant Group's InclusionAI released Ling-3.2-air, an open-weight native multimodal mixture-of-experts model with 124B total parameters and 5.5B active, a 1M-token context, and day-one vLLM and SGLang support under the MIT license.",
-      "tags": [
-        "open-models",
-        "ant-group",
-        "multimodal"
-      ],
-      "title": "Ant Group releases Ling-3.2-air, a 124B open-weight multimodal MoE",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
-      "id": "ant-group-releases-ling-3-2-air-a-124b-open-weight-multimodal-moe",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Nari Labs released NariQ, a trellis-coded quantization of Qwen3.8-27B that squeezes the 27B model into a 10 GB file while matching BF16 performance on long-horizon agentic coding tasks, math, and image understanding.",
-      "tags": [
-        "open-models",
-        "quantization",
-        "qwen",
-        "agents"
-      ],
-      "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
-      "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-      "id": "nariq-bf16-level-qwen3-8-27b-in-a-10-gb-file",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "The Outpost",
-      "summary": "OpenAI rolled out ChatGPT Space to Plus subscribers on November 20, bringing the collaborative workspace with self-updating Pages, slides, and shared files to the $20-a-month plan after its earlier Pro, Business, and Enterprise debut.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "productivity"
-      ],
-      "title": "ChatGPT Space opens to Plus subscribers",
-      "url": "https://theoutpost.ai/news-story/chatgpt-spaces-just-opened-up-to-plus-subscribers-self-updating-documents-included-33952/",
-      "id": "chatgpt-space-opens-to-plus-subscribers",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-18T12:00:00Z",
-      "source": "AI Agent Update",
-      "summary": "Anthropic's amended IPO prospectus discloses a non-cancelable Azure commitment of at least $47.2 billion, up to $49.2 billion, from November 2026 through June 2033, payable regardless of actual usage.",
-      "tags": [
-        "anthropic",
-        "microsoft",
-        "azure",
-        "infrastructure"
-      ],
-      "title": "Anthropic commits $47.2B to Microsoft Azure through 2033",
-      "url": "https://aiagentupdate.com/post/microsoft-anthropic-azure-47b-2026-11-18",
-      "id": "anthropic-commits-47-2b-to-microsoft-azure-through-2033",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-23T14:00:00Z",
-      "source": "NVIDIA",
-      "summary": "Nvidia's board has reinstated Jensen Huang as president, CEO and board director, reversing his resignation weeks earlier after an espionage scandal that wiped out more than $1 trillion in market value.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "leadership"
-      ],
-      "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "id": "nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "added_at": "2026-11-23T14:38:45Z"
     }
   ],
-  "link": "archive_20261219_ssho.json"
+  "link": "archive_20261219_hkat.json"
 }
