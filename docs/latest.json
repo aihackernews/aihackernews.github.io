@@ -1,6 +1,125 @@
 {
   "records": [
     {
+      "published_at": "2026-12-19T09:56:54Z",
+      "source": "Daily AI",
+      "summary": "Neel Nanda has resigned after three years leading Google DeepMind's interpretability team to join evaluator METR, saying safety and interpretability research are not keeping pace with frontier development. He is calling for paced development rather than a full stop.",
+      "tags": [
+        "google deepmind",
+        "ai safety",
+        "interpretability",
+        "metr"
+      ],
+      "title": "DeepMind interpretability lead quits, warns of an ‘AI Chernobyl’",
+      "url": "https://dailyai.com/2026/12/deepmind-neel-nanda-quits-metr-ai-chernobyl/",
+      "id": "deepmind-interpretability-lead-quits-warns-of-an-ai-chernobyl",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-19T02:24:49Z",
+      "source": "Engadget",
+      "summary": "Meta is rolling out an Interests connector that shares summaries of Muse conversations with Facebook and Instagram for more personalized content and ads. It is optional for existing users but on by default for new users, with ad use promised no earlier than March 31.",
+      "tags": [
+        "meta",
+        "muse",
+        "privacy",
+        "advertising"
+      ],
+      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+      "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+      "id": "meta-can-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagra",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-18T23:12:00Z",
+      "source": "Morningstar",
+      "summary": "Anthropic shares jumped nearly 13% on Friday to close with a market capitalization above $2 trillion for the first time, ahead of joining the Nasdaq-100. The stock is up 87% from its November IPO price.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "valuation",
+        "nasdaq-100"
+      ],
+      "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+      "url": "https://www.morningstar.com/news/marketwatch/20261218392/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion",
+      "id": "anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillio",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-18T21:33:42Z",
+      "source": "Crypto Briefing",
+      "summary": "OpenAI has moved its safety teams back under chief research officer Mark Chen, reversing a summer reorganization that placed them under VP of Research and Safety Mia Glaese. Safety head Saachi Jain now reports directly to Chen.",
+      "tags": [
+        "openai",
+        "ai safety",
+        "leadership"
+      ],
+      "title": "OpenAI research chief Mark Chen retakes oversight of safety teams, WSJ reports",
+      "url": "https://cryptobriefing.com/openai-mark-chen-retakes-safety-oversight/",
+      "id": "openai-research-chief-mark-chen-retakes-oversight-of-safety-teams-wsj-reports",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-18T18:59:46Z",
+      "source": "WinBuzzer",
+      "summary": "Nvidia compliance documents ask specialist AI cloud providers to vet companies that access its chips downstream of direct customers and to report suspected export-control violations. Providers expect the extra checks to delay some chip shipments.",
+      "tags": [
+        "nvidia",
+        "export controls",
+        "ai infrastructure",
+        "neoclouds"
+      ],
+      "title": "Nvidia Asks AI Cloud Providers to Vet Their Customers’ Customers",
+      "url": "https://winbuzzer.com/2026/12/18/nvidia-asks-ai-cloud-providers-to-vet-their-customers-customers-xcxwbn/",
+      "id": "nvidia-asks-ai-cloud-providers-to-vet-their-customers-customers",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "AI Primer",
+      "summary": "Eligible organizations can now run the full Claude Managed Agents control plane in their own cloud or on-premises in private beta, keeping session history and sandboxes on customer infrastructure. Model calls still route to Claude or a chosen cloud provider.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents",
+        "enterprise"
+      ],
+      "title": "Anthropic opens private beta for self-hosted Claude Managed Agents",
+      "url": "https://www.ai-primer.com/engineer/stories/claude-managed-agents-self-hosted-beta",
+      "id": "anthropic-opens-private-beta-for-self-hosted-claude-managed-agents",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-18T02:16:43Z",
+      "source": "GazeWire",
+      "summary": "Louisiana regulators approved Entergy's plan to build seven gas-fired power plants for Meta's Hyperion AI data center in Richland Parish. The approval is an early test of new federal rules on who pays for data-center power infrastructure.",
+      "tags": [
+        "meta",
+        "data centers",
+        "energy",
+        "ai infrastructure"
+      ],
+      "title": "Louisiana commission approves Entergy gas plants for Meta data center",
+      "url": "https://gazewire.com/technology-innovation/ai-and-automation/louisiana-commission-approves-entergy-gas-plants-for-meta-data-center",
+      "id": "louisiana-commission-approves-entergy-gas-plants-for-meta-data-center",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
+      "published_at": "2026-12-17T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic updated FlashProve, its prototype for cryptographically proving a provider ran the model it committed to, with up to 30x higher proving throughput. The release adds architecture hiding and safeguard proofs while remaining a research prototype without an independent audit.",
+      "tags": [
+        "anthropic",
+        "research",
+        "provable inference",
+        "cryptography"
+      ],
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "id": "progress-on-flashprove-new-features-and-improved-efficiency",
+      "added_at": "2026-12-19T11:33:32Z"
+    },
+    {
       "published_at": "2026-12-18T23:21:00Z",
       "source": "Hugging Face",
       "summary": "Nvidia published Nemotron-Labs Cascade-3, an open 30B mixture-of-experts coding model activating about 3B parameters per token, trained on nearly a million agentic environments and tasks. Nvidia reports 85.3 on Terminal-Bench 2.1 and 75.7 on SWE Verified, with weights on Hugging Face under OpenMDW 1.1.",
@@ -14347,125 +14466,7 @@
       "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
       "id": "anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-cha",
       "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-      "source": "Ars Technica",
-      "summary": "Multiple states are suing SpaceX to stop its Grok chatbot from generating sexualized images of children and nonconsensual intimate imagery, escalating legal pressure on the company over its image-generation safeguards.",
-      "published_at": "2026-11-23T21:30:00Z",
-      "tags": [
-        "grok",
-        "spacex",
-        "regulation",
-        "ai-safety"
-      ],
-      "id": "states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn",
-      "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "published_at": "2026-11-23T21:25:00Z",
-      "source": "TechCrunch",
-      "summary": "Megaspeed, the Singapore cloud firm at the center of the Nvidia scandal, will reportedly be added to the US Commerce Department's Entity List, barring US firms from selling it products without a license.",
-      "tags": [
-        "nvidia",
-        "megaspeed",
-        "export-controls",
-        "policy"
-      ],
-      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-      "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-      "id": "megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-f",
-      "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "published_at": "2026-11-23T19:14:57Z",
-      "source": "Dealroom",
-      "summary": "Embo, a robotics AI startup co-founded by Dreamer researcher Danijar Hafner, raised a $110 million seed round led by Andreessen Horowitz to build a world-model robot brain pretrained on internet video for humanoid robots.",
-      "tags": [
-        "funding",
-        "robotics",
-        "world-models"
-      ],
-      "title": "Embo raises $110M seed to build robot brains with world models",
-      "url": "https://dealroom.co/news/175093-embo-raises-110m-seed-to-build-robot-brains-with-world-models/",
-      "id": "embo-raises-110m-seed-to-build-robot-brains-with-world-models",
-      "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "published_at": "2026-11-23T17:00:00Z",
-      "source": "MacRumors",
-      "summary": "OpenAI is rolling out a chat-tuned version of GPT-6.2 Sol to ChatGPT's regular chat tab for Plus, Pro, Business and Enterprise users, with better image understanding, instruction following and web search; Free and Go plans stay on GPT-6 Luna for now.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "gpt-6.2",
-        "models"
-      ],
-      "title": "OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab",
-      "url": "https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/",
-      "id": "openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab",
-      "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI and Cisco launched Shirudo, an open-source runtime that uses AI-generated eBPF shields to block exploits on running Linux systems while patches are prepared, without restarting services.",
-      "tags": [
-        "openai",
-        "cisco",
-        "cybersecurity",
-        "open-source"
-      ],
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo/",
-      "id": "openai-and-cisco-introduce-shirudo",
-      "added_at": "2026-11-24T20:40:30Z"
-    },
-    {
-      "published_at": "2026-11-23T19:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Google is expanding Personal Intelligence in Search's AI Mode with optional integrations for Google Drive, Google Wallet, and the Gemini app, letting AI Mode draw on files, spending data, and Gemini context for more personalized answers.",
-      "tags": [
-        "google",
-        "search",
-        "ai-mode",
-        "gemini"
-      ],
-      "title": "Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "id": "google-search-s-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-23T18:12:00Z",
-      "source": "TechCrunch",
-      "summary": "Hours after being reinstated as Nvidia CEO, Jensen Huang was scheduled to testify before the Senate Banking Committee on December 3, amid bipartisan questions about his ties to a suspected Chinese spy and alleged chip-smuggling operations.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "senate"
-      ],
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "id": "jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as",
-      "added_at": "2026-11-23T20:35:30Z"
-    },
-    {
-      "published_at": "2026-11-23T14:43:03Z",
-      "source": "TechCrunch",
-      "summary": "Bret Taylor's customer-experience AI company Sierra raised $1.75 billion in a Series F round led by Greenoaks and Lightspeed, doubling its valuation to $30 billion six months after its previous round.",
-      "tags": [
-        "funding",
-        "sierra",
-        "agents",
-        "startups"
-      ],
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "id": "sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-o",
-      "added_at": "2026-11-23T20:35:30Z"
     }
   ],
-  "link": "archive_20261219_hkat.json"
+  "link": "archive_20261219_qkca.json"
 }

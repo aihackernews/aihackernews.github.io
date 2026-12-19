@@ -1,0 +1,123 @@
+{
+  "records": [
+    {
+      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+      "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
+      "source": "Ars Technica",
+      "summary": "Multiple states are suing SpaceX to stop its Grok chatbot from generating sexualized images of children and nonconsensual intimate imagery, escalating legal pressure on the company over its image-generation safeguards.",
+      "published_at": "2026-11-23T21:30:00Z",
+      "tags": [
+        "grok",
+        "spacex",
+        "regulation",
+        "ai-safety"
+      ],
+      "id": "states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-23T21:25:00Z",
+      "source": "TechCrunch",
+      "summary": "Megaspeed, the Singapore cloud firm at the center of the Nvidia scandal, will reportedly be added to the US Commerce Department's Entity List, barring US firms from selling it products without a license.",
+      "tags": [
+        "nvidia",
+        "megaspeed",
+        "export-controls",
+        "policy"
+      ],
+      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
+      "url": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
+      "id": "megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-f",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-23T19:14:57Z",
+      "source": "Dealroom",
+      "summary": "Embo, a robotics AI startup co-founded by Dreamer researcher Danijar Hafner, raised a $110 million seed round led by Andreessen Horowitz to build a world-model robot brain pretrained on internet video for humanoid robots.",
+      "tags": [
+        "funding",
+        "robotics",
+        "world-models"
+      ],
+      "title": "Embo raises $110M seed to build robot brains with world models",
+      "url": "https://dealroom.co/news/175093-embo-raises-110m-seed-to-build-robot-brains-with-world-models/",
+      "id": "embo-raises-110m-seed-to-build-robot-brains-with-world-models",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-23T17:00:00Z",
+      "source": "MacRumors",
+      "summary": "OpenAI is rolling out a chat-tuned version of GPT-6.2 Sol to ChatGPT's regular chat tab for Plus, Pro, Business and Enterprise users, with better image understanding, instruction following and web search; Free and Go plans stay on GPT-6 Luna for now.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "gpt-6.2",
+        "models"
+      ],
+      "title": "OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab",
+      "url": "https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/",
+      "id": "openai-brings-gpt-6-2-sol-to-chatgpt-s-chat-tab",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI and Cisco launched Shirudo, an open-source runtime that uses AI-generated eBPF shields to block exploits on running Linux systems while patches are prepared, without restarting services.",
+      "tags": [
+        "openai",
+        "cisco",
+        "cybersecurity",
+        "open-source"
+      ],
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "id": "openai-and-cisco-introduce-shirudo",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-23T19:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Google is expanding Personal Intelligence in Search's AI Mode with optional integrations for Google Drive, Google Wallet, and the Gemini app, letting AI Mode draw on files, spending data, and Gemini context for more personalized answers.",
+      "tags": [
+        "google",
+        "search",
+        "ai-mode",
+        "gemini"
+      ],
+      "title": "Google Search's AI Mode can now tap into Drive and Wallet for more personalized responses",
+      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
+      "id": "google-search-s-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized",
+      "added_at": "2026-11-23T20:35:30Z"
+    },
+    {
+      "published_at": "2026-11-23T18:12:00Z",
+      "source": "TechCrunch",
+      "summary": "Hours after being reinstated as Nvidia CEO, Jensen Huang was scheduled to testify before the Senate Banking Committee on December 3, amid bipartisan questions about his ties to a suspected Chinese spy and alleged chip-smuggling operations.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "senate"
+      ],
+      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
+      "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
+      "id": "jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as",
+      "added_at": "2026-11-23T20:35:30Z"
+    },
+    {
+      "published_at": "2026-11-23T14:43:03Z",
+      "source": "TechCrunch",
+      "summary": "Bret Taylor's customer-experience AI company Sierra raised $1.75 billion in a Series F round led by Greenoaks and Lightspeed, doubling its valuation to $30 billion six months after its previous round.",
+      "tags": [
+        "funding",
+        "sierra",
+        "agents",
+        "startups"
+      ],
+      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
+      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+      "id": "sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-o",
+      "added_at": "2026-11-23T20:35:30Z"
+    }
+  ],
+  "link": "archive_20261219_hkat.json"
+}
