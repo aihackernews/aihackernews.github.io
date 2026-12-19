@@ -1,0 +1,110 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-23T18:00:00Z",
+      "source": "PYMNTS",
+      "summary": "Anthropic opened its Enterprise Frontier Safeguards in public beta, letting eligible businesses use Claude's most capable models with zero data retention: prompts and responses stay in the customer's own cloud storage while automated monitoring scans for misuse across requests.",
+      "tags": [
+        "enterprise",
+        "safety",
+        "privacy",
+        "anthropic"
+      ],
+      "title": "Anthropic opens Enterprise Frontier Safeguards in public beta",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-expands-availability-of-ai-safety-monitoring-with-zero-data-retention/",
+      "id": "anthropic-opens-enterprise-frontier-safeguards-in-public-beta",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind and Google Quantum AI used teams of Gemini 4 agents to find cheaper quantum algorithms, verifying every result in the Lean theorem prover. Highlights include a 290x cheaper arcsin routine and an 11.8x cost cut for a fusion-energy calculation, with the Lean library open-sourced.",
+      "tags": [
+        "research",
+        "quantum",
+        "agents",
+        "deepmind"
+      ],
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "id": "finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "AWS",
+      "summary": "AWS released Strands Decider v2, five open-weight decision models built on Gemma 4 (2B to 31B) under Apache 2.0 that score fixed options instead of generating text. The largest model averages 82.1 across six benchmarks, up from 70.0 for v1, and Strands Box added native support for Claude Code, Codex, and Kiro CLI.",
+      "tags": [
+        "models",
+        "agents",
+        "open-weight",
+        "aws"
+      ],
+      "title": "Introducing Strands Decider v2: open, calibrated system one models",
+      "url": "https://strandsagents.com/blog/introducing-strands-decider-v2/",
+      "id": "introducing-strands-decider-v2-open-calibrated-system-one-models",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "Interesting Engineering",
+      "summary": "Anthropic published a 70-page paper credited entirely to an internal Claude model claiming to prove VP ≠ VNP, the algebraic counterpart of P vs NP posed by Leslie Valiant in 1979, alongside a Lean 4 formalization. No human mathematician has reviewed the proof yet, and OpenAI posted its own proof of the same problem the same day.",
+      "tags": [
+        "research",
+        "math",
+        "claude",
+        "anthropic"
+      ],
+      "title": "Claude claims to prove VP ≠ VNP in Valiant's 47-year-old conjecture",
+      "url": "https://interestingengineering.com/ai-robotics/claude-proves-vp-not-vnp-valiant-conjecture",
+      "id": "claude-claims-to-prove-vp-vnp-in-valiant-s-47-year-old-conjecture",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-24T19:23:41Z",
+      "source": "The Decoder",
+      "summary": "Two years after launch, Anthropic says its Model Context Protocol tops 700 million monthly SDK downloads and 10,000 connectors; new features like background Tasks, Elicitation and Skills over MCP are designed to let Claude work more independently.",
+      "tags": [
+        "anthropic",
+        "mcp",
+        "agents",
+        "claude"
+      ],
+      "title": "Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents",
+      "url": "https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/",
+      "id": "anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-fo",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-24T18:02:59Z",
+      "source": "TechCrunch",
+      "summary": "The UK's National Cyber Security Centre says it has seen a marked rise in AI-driven cyberattacks using autonomous hacking tools, which exploit long-known weaknesses at unprecedented speed; basic cyber hygiene would prevent most of them.",
+      "tags": [
+        "ai-safety",
+        "cybersecurity",
+        "policy",
+        "uk"
+      ],
+      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
+      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
+      "id": "uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
+      "added_at": "2026-11-24T20:40:30Z"
+    },
+    {
+      "published_at": "2026-11-24T17:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Tidal says it will remove fully AI-generated music starting December 9, deleting over 29 million tracks by year-end, after finding 43% of uploads in the past 90 days were AI-generated.",
+      "tags": [
+        "ai-music",
+        "tidal",
+        "streaming",
+        "policy"
+      ],
+      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
+      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
+      "id": "tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-mus",
+      "added_at": "2026-11-24T20:40:30Z"
+    }
+  ],
+  "link": "archive_20261219_3g27.json"
+}
