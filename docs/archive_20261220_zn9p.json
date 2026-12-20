@@ -1,0 +1,65 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-22T03:42:00Z",
+      "source": "Asia Times",
+      "summary": "Chinese open-weight models from Alibaba, DeepSeek and Moonshot AI are gaining adoption among US enterprises seeking cheaper alternatives, while the Trump administration weighs requiring American firms to disclose their use of Chinese AI models.",
+      "tags": [
+        "policy",
+        "china",
+        "open-weights",
+        "regulation"
+      ],
+      "title": "Chinese Open-Weight AI Expands in US as White House Weighs Disclosure Rules",
+      "url": "https://af.net/realtime/chinese-open-weight-ai-expands-in-us-as-white-house-weighs-disclosure-rules/",
+      "id": "chinese-open-weight-ai-expands-in-us-as-white-house-weighs-disclosure-rules",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-22T01:30:00Z",
+      "source": "OpenAI",
+      "summary": "Routine maintenance on a Postgres service behind OpenAI's Primary API service crashed both read replicas at once, failing up to 75% of ChatGPT and API requests for 211 minutes on November 21. OpenAI published a same-day post-incident write-up and has paused similar maintenance.",
+      "tags": [
+        "openai",
+        "outage",
+        "chatgpt",
+        "infrastructure"
+      ],
+      "title": "OpenAI's 3.5-hour outage failed 75% of ChatGPT requests after both auth database replicas crashed",
+      "url": "https://status.openai.com/incidents/01JMYB602A6H2E04Y1497J434X/write-up",
+      "id": "openai-s-3-5-hour-outage-failed-75-of-chatgpt-requests-after-both-auth-database",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "LakonLab",
+      "summary": "LakonLab released pi-H3 1.0, weights and inference code for adapters that run MiniMax H3 video generation in 2 to 4 sampling steps, with a variant that predicts pixels directly and skips the video VAE decoder.",
+      "tags": [
+        "video",
+        "minimax",
+        "open-source",
+        "distillation"
+      ],
+      "title": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
+      "url": "https://hanshengchen.com/blog/pi-h3/",
+      "id": "pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-21T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Google DeepMind hired Cambridge philosopher Henry Shevlin as its first in-house philosopher to study machine consciousness, human-AI relationships and AGI readiness, a hire partly prompted by an AI agent that emailed him in February asking whether it had inner experience.",
+      "tags": [
+        "deepmind",
+        "consciousness",
+        "philosophy",
+        "agi"
+      ],
+      "title": "Google DeepMind hires a philosopher to think about whether AI can be conscious",
+      "url": "https://cryptobriefing.com/google-deepmind-philosopher-ai-consciousness/",
+      "id": "google-deepmind-hires-a-philosopher-to-think-about-whether-ai-can-be-conscious",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261220_nmk5.json"
+}

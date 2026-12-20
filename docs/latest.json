@@ -1,6 +1,61 @@
 {
   "records": [
     {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "summary": "Actor Timothée Chalamet ended his Saturday Night Live hosting stint with an unscripted plea for AI guardrails, saying experts warn the industry needs them. The moment showed how far AI safety language has spread into popular culture.",
+      "published_at": "2026-12-20T17:26:34Z",
+      "tags": [
+        "ai safety",
+        "culture"
+      ],
+      "id": "timoth-e-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+      "added_at": "2026-12-20T17:33:59Z"
+    },
+    {
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "source": "The Decoder",
+      "summary": "Lenders are pushing for chip-backed loans to OpenAI to come due in three years instead of the usual five, the Financial Times reports, with some private lenders wanting full repayment before equipment leases expire. The demands reflect growing doubts about OpenAI's creditworthiness.",
+      "published_at": "2026-12-20T16:03:37Z",
+      "tags": [
+        "openai",
+        "financing",
+        "infrastructure"
+      ],
+      "id": "nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai",
+      "added_at": "2026-12-20T17:33:59Z"
+    },
+    {
+      "title": "Kioxia to Strengthen SSD Manufacturing and Supply Capabilities to Capture Accelerating AI Market Growth",
+      "url": "https://www.businesswire.com/news/home/20261217768265/en/Kioxia-to-Strengthen-SSD-Manufacturing-and-Supply-Capabilities-to-Capture-Accelerating-AI-Market-Growth",
+      "source": "Business Wire",
+      "summary": "Kioxia agreed to acquire Toshiba Information Equipment (Philippines)'s SSD manufacturing business, the plant that already assembles its data-center and enterprise SSDs. The deal, expected to complete in November 2027, aims to stabilize supply amid AI-driven demand.",
+      "published_at": "2026-12-18T09:43:00Z",
+      "tags": [
+        "kioxia",
+        "ssd",
+        "ai infrastructure"
+      ],
+      "id": "kioxia-to-strengthen-ssd-manufacturing-and-supply-capabilities-to-capture-accele",
+      "added_at": "2026-12-20T17:33:59Z"
+    },
+    {
+      "title": "Introducing Realtime STT-1.5",
+      "url": "https://inworld.ai/blog/introducing-realtime-stt-1-5",
+      "source": "Inworld AI",
+      "summary": "Inworld AI released Realtime STT-1.5, a speech-to-text model for voice agents that cuts conversational English word errors and costs $0.10 per hour of audio. It pairs recognition with the open-source SAVA turn-detection model.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "speech",
+        "voice agents",
+        "models"
+      ],
+      "id": "introducing-realtime-stt-1-5",
+      "added_at": "2026-12-20T17:33:59Z"
+    },
+    {
       "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
       "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
       "source": "The Decoder",
@@ -14383,67 +14438,7 @@
       "url": "https://ai.info/news/governors-congress-ai-framework-state-authority",
       "id": "governors-urge-congress-to-preserve-state-authority-in-ai-framework",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T03:42:00Z",
-      "source": "Asia Times",
-      "summary": "Chinese open-weight models from Alibaba, DeepSeek and Moonshot AI are gaining adoption among US enterprises seeking cheaper alternatives, while the Trump administration weighs requiring American firms to disclose their use of Chinese AI models.",
-      "tags": [
-        "policy",
-        "china",
-        "open-weights",
-        "regulation"
-      ],
-      "title": "Chinese Open-Weight AI Expands in US as White House Weighs Disclosure Rules",
-      "url": "https://af.net/realtime/chinese-open-weight-ai-expands-in-us-as-white-house-weighs-disclosure-rules/",
-      "id": "chinese-open-weight-ai-expands-in-us-as-white-house-weighs-disclosure-rules",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T01:30:00Z",
-      "source": "OpenAI",
-      "summary": "Routine maintenance on a Postgres service behind OpenAI's Primary API service crashed both read replicas at once, failing up to 75% of ChatGPT and API requests for 211 minutes on November 21. OpenAI published a same-day post-incident write-up and has paused similar maintenance.",
-      "tags": [
-        "openai",
-        "outage",
-        "chatgpt",
-        "infrastructure"
-      ],
-      "title": "OpenAI's 3.5-hour outage failed 75% of ChatGPT requests after both auth database replicas crashed",
-      "url": "https://status.openai.com/incidents/01JMYB602A6H2E04Y1497J434X/write-up",
-      "id": "openai-s-3-5-hour-outage-failed-75-of-chatgpt-requests-after-both-auth-database",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "LakonLab",
-      "summary": "LakonLab released pi-H3 1.0, weights and inference code for adapters that run MiniMax H3 video generation in 2 to 4 sampling steps, with a variant that predicts pixels directly and skips the video VAE decoder.",
-      "tags": [
-        "video",
-        "minimax",
-        "open-source",
-        "distillation"
-      ],
-      "title": "pi-H3: Video Generation in 2–4 Steps Without a VAE Decoder",
-      "url": "https://hanshengchen.com/blog/pi-h3/",
-      "id": "pi-h3-video-generation-in-2-4-steps-without-a-vae-decoder",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-21T12:00:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Google DeepMind hired Cambridge philosopher Henry Shevlin as its first in-house philosopher to study machine consciousness, human-AI relationships and AGI readiness, a hire partly prompted by an AI agent that emailed him in February asking whether it had inner experience.",
-      "tags": [
-        "deepmind",
-        "consciousness",
-        "philosophy",
-        "agi"
-      ],
-      "title": "Google DeepMind hires a philosopher to think about whether AI can be conscious",
-      "url": "https://cryptobriefing.com/google-deepmind-philosopher-ai-consciousness/",
-      "id": "google-deepmind-hires-a-philosopher-to-think-about-whether-ai-can-be-conscious",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261220_nmk5.json"
+  "link": "archive_20261220_zn9p.json"
 }
