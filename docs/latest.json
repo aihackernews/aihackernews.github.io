@@ -1,6 +1,93 @@
 {
   "records": [
     {
+      "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren't happy",
+      "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+      "source": "Digital Trends",
+      "summary": "Nvidia publicly questioned Anthropic's plan to block LLM pretraining research on its next Opus model, and Elon Musk agreed, as developers protested with a #DeClaude campaign and an anti-Anthropic licence.",
+      "published_at": "2026-12-20T19:19:56Z",
+      "tags": [
+        "anthropic",
+        "nvidia",
+        "claude",
+        "research"
+      ],
+      "id": "anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-aren-t-happy",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "source": "The Decoder",
+      "summary": "Satya Nadella warned that AI models finding flaws everywhere tip cybersecurity toward attackers, urging leading labs to prioritize defenses and give security teams early model access.",
+      "published_at": "2026-12-20T16:38:16Z",
+      "tags": [
+        "microsoft",
+        "cybersecurity",
+        "ai-safety"
+      ],
+      "id": "microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-pri",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
+      "title": "a16z's Martin Casado has been so successful in AI, he's building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "summary": "Andreessen Horowitz partner Martin Casado is building a persistent virtual world of AI characters as a benchmark for long-running agents, and gave an agent a $20,000 budget to turn his house into an agent-run smart home.",
+      "published_at": "2026-12-20T16:10:00Z",
+      "tags": [
+        "agents",
+        "a16z",
+        "research"
+      ],
+      "id": "a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-own-westworl",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
+      "title": "Senate Passes AI Chip Export Crackdown Targeting China",
+      "url": "https://chipdispatch.com/articles/senate-passes-ai-chip-export-crackdown-aimed-at-china-nvidia-sales-at-risk",
+      "source": "Chip Dispatch",
+      "summary": "The Senate passed by unanimous consent a merged AI chip export-control package combining the AI Overwatch, Chip Security and MATCH acts, sending it to the House for a possible vote as soon as Monday.",
+      "published_at": "2026-12-20T12:00:00Z",
+      "tags": [
+        "policy",
+        "chips",
+        "export-controls",
+        "nvidia"
+      ],
+      "id": "senate-passes-ai-chip-export-crackdown-targeting-china",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
+      "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+      "source": "BleepingComputer",
+      "summary": "Threat actors are replying to GitHub bug reports, including in OpenAI's Codex and Anthropic's Claude Code repos, with tailored fake fixes that trick users into running a malicious command; 50 comments across 45 repositories were identified.",
+      "published_at": "2026-12-19T15:26:32Z",
+      "tags": [
+        "security",
+        "github",
+        "codex",
+        "claude-code"
+      ],
+      "id": "github-fixes-in-openai-codex-claude-code-bug-reports-push-malware",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "url": "https://www.tbsnews.net/world/young-people-fear-ai-taking-their-jobs-mounting-evidence-suggests-theyre-right-1637291",
+      "source": "The Business Standard",
+      "summary": "Reuters reporting and studies in the US, France and South Korea show entry-level white-collar hiring falling since AI's rise, with Indian IT colleges reporting sharp drops in student placement.",
+      "published_at": "2026-12-19T08:15:00Z",
+      "tags": [
+        "jobs",
+        "policy",
+        "research"
+      ],
+      "id": "young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-they-re-rig",
+      "added_at": "2026-12-20T20:34:49Z"
+    },
+    {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
       "source": "TechCrunch",
@@ -14348,97 +14435,7 @@
       ],
       "id": "openrouter-drops-3-providers-after-researchers-catch-months-of-prompt-theft-at-a",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-23T11:13:26Z",
-      "source": "TrendForce",
-      "summary": "Dell, HPE, Lenovo and Supermicro are demanding 25-45% more for AI servers than signed contract prices, citing soaring memory costs, the Financial Times reported, with some customers facing repricing months after deals were agreed.",
-      "tags": [
-        "infrastructure",
-        "servers",
-        "pricing",
-        "memory"
-      ],
-      "title": "AI Server Prices Reportedly Rise Up to 45% as Dell, HPE and Others Raise Prices After Deals",
-      "url": "https://www.trendforce.com/news/2026/11/23/news-ai-server-prices-reportedly-rise-up-to-45-as-dell-hpe-and-others-raise-prices-after-deals/",
-      "id": "ai-server-prices-reportedly-rise-up-to-45-as-dell-hpe-and-others-raise-prices-af",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Anthropic committed to spend $900 billion, and Wall Street expects its debt to be junk",
-      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
-      "source": "The Wall Street Journal",
-      "summary": "Anthropic has committed to spend about $900 billion in the coming years on computing power, and bond-fund managers expect credit-rating firms to rate its debt below investment grade. The company reported $17 billion in revenue last quarter but remains unprofitable, with roughly half of its spending commitments not starting until 2030.",
-      "published_at": "2026-11-23T03:00:00Z",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "finance",
-        "debt",
-        "infrastructure"
-      ],
-      "id": "anthropic-committed-to-spend-900-billion-and-wall-street-expects-its-debt-to-be",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T12:00:00Z",
-      "source": "Sarvam AI",
-      "summary": "Sarvam AI released a new open-weight checkpoint of its 105B mixture-of-experts model, post-trained for tool calling, instruction following, agents and Indian languages. The company says inference optimizations cut its blended price by two-thirds, to $0.15 per million tokens.",
-      "tags": [
-        "sarvam",
-        "open-weights",
-        "llm",
-        "india"
-      ],
-      "title": "Sarvam-105B-1711: a new Sarvam 105B checkpoint",
-      "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
-      "id": "sarvam-105b-1711-a-new-sarvam-105b-checkpoint",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T12:00:00Z",
-      "source": "Reuters",
-      "summary": "Anthropic told some of its 22 IPO underwriters to limit senior deal teams to four bankers and asked some bank officers to sign agreements barring them from working with rivals including OpenAI, Cursor, DeepSeek and Hugging Face for six months after the listing.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "finance"
-      ],
-      "title": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
-      "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/",
-      "id": "like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "An Artificial Analysis evaluation found OpenAI's GPT-6.2 Astra and Sol give much shorter, more direct answers than their predecessors, but score far lower on admitting uncertainty — Astra fell from 96 to 24 on that trait — trailing Anthropic's Claude models on transparency.",
-      "tags": [
-        "openai",
-        "gpt-6.2",
-        "evaluation",
-        "benchmarks"
-      ],
-      "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
-      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/",
-      "id": "gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-th",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-22T12:00:00Z",
-      "source": "AI.info",
-      "summary": "A bipartisan council of US governors issued AI governance principles urging Congress to set rules for frontier-model risks while preserving states' authority over how AI is deployed and how people are protected.",
-      "tags": [
-        "policy",
-        "governors",
-        "regulation",
-        "federalism"
-      ],
-      "title": "Governors urge Congress to preserve state authority in AI framework",
-      "url": "https://ai.info/news/governors-congress-ai-framework-state-authority",
-      "id": "governors-urge-congress-to-preserve-state-authority-in-ai-framework",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261220_zn9p.json"
+  "link": "archive_20261220_je64.json"
 }

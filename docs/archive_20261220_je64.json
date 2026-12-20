@@ -1,0 +1,95 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-23T11:13:26Z",
+      "source": "TrendForce",
+      "summary": "Dell, HPE, Lenovo and Supermicro are demanding 25-45% more for AI servers than signed contract prices, citing soaring memory costs, the Financial Times reported, with some customers facing repricing months after deals were agreed.",
+      "tags": [
+        "infrastructure",
+        "servers",
+        "pricing",
+        "memory"
+      ],
+      "title": "AI Server Prices Reportedly Rise Up to 45% as Dell, HPE and Others Raise Prices After Deals",
+      "url": "https://www.trendforce.com/news/2026/11/23/news-ai-server-prices-reportedly-rise-up-to-45-as-dell-hpe-and-others-raise-prices-after-deals/",
+      "id": "ai-server-prices-reportedly-rise-up-to-45-as-dell-hpe-and-others-raise-prices-af",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Anthropic committed to spend $900 billion, and Wall Street expects its debt to be junk",
+      "url": "https://www.wsj.com/finance/investing/anthropic-committed-to-spend-900-billion-wall-street-expects-its-debt-to-be-junk-5514d55d",
+      "source": "The Wall Street Journal",
+      "summary": "Anthropic has committed to spend about $900 billion in the coming years on computing power, and bond-fund managers expect credit-rating firms to rate its debt below investment grade. The company reported $17 billion in revenue last quarter but remains unprofitable, with roughly half of its spending commitments not starting until 2030.",
+      "published_at": "2026-11-23T03:00:00Z",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "finance",
+        "debt",
+        "infrastructure"
+      ],
+      "id": "anthropic-committed-to-spend-900-billion-and-wall-street-expects-its-debt-to-be",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-22T12:00:00Z",
+      "source": "Sarvam AI",
+      "summary": "Sarvam AI released a new open-weight checkpoint of its 105B mixture-of-experts model, post-trained for tool calling, instruction following, agents and Indian languages. The company says inference optimizations cut its blended price by two-thirds, to $0.15 per million tokens.",
+      "tags": [
+        "sarvam",
+        "open-weights",
+        "llm",
+        "india"
+      ],
+      "title": "Sarvam-105B-1711: a new Sarvam 105B checkpoint",
+      "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711",
+      "id": "sarvam-105b-1711-a-new-sarvam-105b-checkpoint",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-22T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Anthropic told some of its 22 IPO underwriters to limit senior deal teams to four bankers and asked some bank officers to sign agreements barring them from working with rivals including OpenAI, Cursor, DeepSeek and Hugging Face for six months after the listing.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "finance"
+      ],
+      "title": "Like SpaceX, Anthropic ran an unusual IPO process, chafing some bankers",
+      "url": "https://www.reuters.com/world/like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers-2026-11-22/",
+      "id": "like-spacex-anthropic-ran-an-unusual-ipo-process-chafing-some-bankers",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-22T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "An Artificial Analysis evaluation found OpenAI's GPT-6.2 Astra and Sol give much shorter, more direct answers than their predecessors, but score far lower on admitting uncertainty — Astra fell from 96 to 24 on that trait — trailing Anthropic's Claude models on transparency.",
+      "tags": [
+        "openai",
+        "gpt-6.2",
+        "evaluation",
+        "benchmarks"
+      ],
+      "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
+      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/",
+      "id": "gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-th",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-22T12:00:00Z",
+      "source": "AI.info",
+      "summary": "A bipartisan council of US governors issued AI governance principles urging Congress to set rules for frontier-model risks while preserving states' authority over how AI is deployed and how people are protected.",
+      "tags": [
+        "policy",
+        "governors",
+        "regulation",
+        "federalism"
+      ],
+      "title": "Governors urge Congress to preserve state authority in AI framework",
+      "url": "https://ai.info/news/governors-congress-ai-framework-state-authority",
+      "id": "governors-urge-congress-to-preserve-state-authority-in-ai-framework",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261220_zn9p.json"
+}
