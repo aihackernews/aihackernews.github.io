@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-24T21:30:00Z",
+      "source": "TechCrunch",
+      "summary": "Maple, a privacy-focused AI app startup co-founded by a former Apple engineer, raised a $5.3 million seed round. Its models run inside trusted execution environments with on-device encryption, so the company says it cannot access users' data even if compelled, and it is building a cloud agent for small businesses.",
+      "tags": [
+        "startups",
+        "funding",
+        "privacy"
+      ],
+      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
+      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
+      "id": "maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-24T20:42:29Z",
+      "source": "The Decoder",
+      "summary": "Anthropic launched an 'Install as app' beta that turns Claude artifacts into standalone Mac and Windows desktop apps with their own icons and windows. The apps can use OS features like notifications and menu-bar items under a three-tier permission system, and require a Claude sign-in to run.",
+      "tags": [
+        "products",
+        "claude",
+        "desktop",
+        "anthropic"
+      ],
+      "title": "Anthropic turns Claude Artifacts into standalone desktop apps for macOS and Windows",
+      "url": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
+      "id": "anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-wind",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-24T19:33:00Z",
+      "source": "PrismML",
+      "summary": "PrismML released Ternary Bonsai 2.5 27B, a 27-billion-parameter model compressed to 5.9 GB with ternary weights for on-device agentic coding. It scores 75.6 on SWE-bench Verified, close to its full-precision Qwen3.8-27B base, and is available under Apache 2.0.",
+      "tags": [
+        "models",
+        "open-weight",
+        "agents",
+        "coding"
+      ],
+      "title": "Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work",
+      "url": "https://prismml.com/news/bonsai-2-5-27b",
+      "id": "introducing-ternary-bonsai-2-5-27b-powering-agentic-coding-and-private-knowledge",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "title": "Pinterest is adding parental controls for AI-generated content",
+      "url": "https://www.theverge.com/tech/1041271/pinterest-is-adding-parental-controls-for-ai-generated-content",
+      "source": "The Verge",
+      "summary": "Pinterest is adding parental controls covering AI-generated content, giving parents tools to manage what their teens see and interact with on the platform as synthetic imagery spreads.",
+      "published_at": "2026-11-24T16:18:00Z",
+      "tags": [
+        "products",
+        "safety",
+        "ai-generated-content"
+      ],
+      "id": "pinterest-is-adding-parental-controls-for-ai-generated-content",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "source": "The Verge",
+      "summary": "The New York Times has warned photographers not to update Photoshop, citing concerns over its AI features and what they could mean for the authenticity and handling of news photos.",
+      "published_at": "2026-11-24T16:09:00Z",
+      "tags": [
+        "policy",
+        "ai-generated-content",
+        "adobe"
+      ],
+      "id": "the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-24T13:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI reports its GPT-6 models can design new protein structures and amino-acid sequences using only reasoning and code, without specialized biology models. Lab tests with partner Onava found evidence of binding across five targets for proteins based on GPT-6.2 designs.",
+      "tags": [
+        "models",
+        "research",
+        "biology",
+        "openai"
+      ],
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "id": "gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "title": "Meta's Muse agent launches in the UK",
+      "url": "https://www.theverge.com/tech/1041084/metas-muse-agent-launches-in-the-uk",
+      "source": "The Verge",
+      "summary": "Meta's Muse personal AI agent is now available to adults in the UK, expanding beyond its US and Canada launch. As with the US rollout, the agent must ask permission before making any purchase.",
+      "published_at": "2026-11-24T12:00:00Z",
+      "tags": [
+        "products",
+        "agents",
+        "meta",
+        "uk"
+      ],
+      "id": "meta-s-muse-agent-launches-in-the-uk",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "title": "AI data centers throw another wrench into chaotic UN climate talks",
+      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
+      "source": "The Verge",
+      "summary": "The surging electricity demand of AI data centers has become a flashpoint at UN climate talks, complicating negotiations over emissions and energy policy as countries weigh AI growth against climate commitments.",
+      "published_at": "2026-11-24T12:00:00Z",
+      "tags": [
+        "infrastructure",
+        "policy",
+        "climate",
+        "data-centers"
+      ],
+      "id": "ai-data-centers-throw-another-wrench-into-chaotic-un-climate-talks",
+      "added_at": "2026-11-24T23:39:19Z"
+    },
+    {
+      "published_at": "2026-11-23T22:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Supertake raised $20 million in seed funding for a service that turns users' natural-language market views into real stock portfolios using frontier AI models and trading agents, with guardrails including spend limits and no access to brokerage credentials. The round was led by Adjacent with Coinbase Ventures and Union Square Ventures participating.",
+      "tags": [
+        "startups",
+        "funding",
+        "agents",
+        "finance"
+      ],
+      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
+      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+      "id": "supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-po",
+      "added_at": "2026-11-24T23:39:19Z"
+    }
+  ],
+  "link": "archive_20261219_yzu6.json"
+}

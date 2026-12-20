@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "summary": "A biomedical postdoc says Claude Opus 5.5 suddenly began refusing ordinary blood-cell analysis code with a [bio] safeguards flag after two months of normal use. The thread drew wide discussion about false positives in Anthropic's biology safeguards.",
+      "published_at": "2026-12-19T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety"
+      ],
+      "id": "tell-hn-opus-5-5-refuses-to-work-on-any-biology-adjacent-code",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://news.ycombinator.com/item?id=50965083",
+      "source": "Hacker News",
+      "summary": "A viral post argues Anthropic benefited from open AI research and is now weakening its public models while exempting its internal research models. The Hacker News thread became one of the day's most discussed reactions to Anthropic's pretraining-research restrictions.",
+      "published_at": "2026-12-19T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "policy",
+        "open-research"
+      ],
+      "id": "anthropic-is-becoming-one-of-the-greatest-threats-to-scientific-freedom",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Signal Chief: AI Agents Could Break Its Privacy in 1-2 Years",
+      "url": "https://fourweekmba.com/ai-signal-chief-ai-agents-could-break-its-privacy-in-1-2-years/",
+      "source": "FourWeekMBA",
+      "summary": "Signal president Meredith Whittaker told The Verge's Decoder that OS-level AI agents needing access to messages could end Signal's ability to provide robust privacy within a year or two. She called for a developer opt-out that lets apps refuse AI access.",
+      "published_at": "2026-12-19T12:00:00Z",
+      "tags": [
+        "signal",
+        "agents",
+        "privacy"
+      ],
+      "id": "signal-chief-ai-agents-could-break-its-privacy-in-1-2-years",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "summary": "LiteLLM disclosed five proxy flaws, two rated critical, that could let a caller with any valid key take admin control and read AI provider keys and other secrets. Fixed releases include 1.108.33, 1.112.9, 1.113.7 and 1.114.1.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "security",
+        "infrastructure",
+        "open-source"
+      ],
+      "id": "critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "MeitY to summon Meta over WhatsApp curbs on rival AI assistants",
+      "url": "https://www.newkerala.com/news/a/meity-summon-meta-over-whatsapp-restrictions-rival-ai-429.htm",
+      "source": "New Kerala",
+      "summary": "India's IT ministry plans to summon Meta to explain WhatsApp's restrictions on third-party general-purpose AI assistants. The move follows Meta's India launch of its own Muse agent and similar scrutiny in the UK and EU.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "meta",
+        "policy",
+        "india"
+      ],
+      "id": "meity-to-summon-meta-over-whatsapp-curbs-on-rival-ai-assistants",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "openpilot 1.0: One AI Model Controls Steering, Gas and Brakes",
+      "url": "https://aiport.biz/news/comma-ai-openpilot-1-0-single-ai-model-steering-gas-brakes/",
+      "source": "AIPORT",
+      "summary": "comma.ai released openpilot 1.0, its first stable driver-assistance release, with one end-to-end model trained on 10 million minutes of human driving controlling steering, throttle and brakes. It supports 335 car models from 26 brands.",
+      "published_at": "2026-12-18T09:11:00Z",
+      "tags": [
+        "autonomous-driving",
+        "open-source",
+        "models"
+      ],
+      "id": "openpilot-1-0-one-ai-model-controls-steering-gas-and-brakes",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Curtis, Kaine Introduce Bill to Prevent AI from Denying Patients Health Care Coverage",
+      "url": "https://www.curtis.senate.gov/newsroom/press-releases/curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage/",
+      "source": "Senator John Curtis",
+      "summary": "Senators John Curtis and Tim Kaine introduced the Doctors Not AI Act to bar health insurers from letting AI determine coverage denials requiring clinical judgment. The bill would require licensed professionals to decide and insurers to disclose AI's role.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "policy",
+        "healthcare",
+        "regulation"
+      ],
+      "id": "curtis-kaine-introduce-bill-to-prevent-ai-from-denying-patients-health-care-cove",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Param 2 Embedding 1B: press release",
+      "url": "https://bharatgen.com/press-releases/param-2-embedding-1b/",
+      "source": "BharatGen",
+      "summary": "BharatGen launched Param 2 Embedding 1B, an open-weight embedding model for meaning-based search in English and all 22 scheduled Indian languages. The 1.42B-parameter model runs on a single GPU and is released under Apache 2.0.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "open-weights",
+        "embeddings",
+        "india"
+      ],
+      "id": "param-2-embedding-1b-press-release",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
+      "title": "Decentralized Serving of 1T+ Models on Consumer Hardware",
+      "url": "https://pluralis.ai/blog/decentralized-serving-of-1t-models/",
+      "source": "Pluralis Research",
+      "summary": "Pluralis Research served DeepSeek V4 Pro, a 1.6-trillion-parameter model, on 11 RTX PRO 6000 GPUs across seven European countries over the public internet at a median 17.8 tokens per second. It also ran MiMo-V2.6-Pro on eight GPUs in four countries.",
+      "published_at": "2026-12-16T12:00:00Z",
+      "tags": [
+        "inference",
+        "infrastructure",
+        "research"
+      ],
+      "id": "decentralized-serving-of-1t-models-on-consumer-hardware",
+      "added_at": "2026-12-20T05:34:40Z"
+    },
+    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "source": "TechCrunch",
@@ -14327,139 +14453,7 @@
       "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
       "id": "even-the-best-ai-agents-struggle-with-everyday-life",
       "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-24T21:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Maple, a privacy-focused AI app startup co-founded by a former Apple engineer, raised a $5.3 million seed round. Its models run inside trusted execution environments with on-device encryption, so the company says it cannot access users' data even if compelled, and it is building a cloud agent for small businesses.",
-      "tags": [
-        "startups",
-        "funding",
-        "privacy"
-      ],
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "id": "maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-24T20:42:29Z",
-      "source": "The Decoder",
-      "summary": "Anthropic launched an 'Install as app' beta that turns Claude artifacts into standalone Mac and Windows desktop apps with their own icons and windows. The apps can use OS features like notifications and menu-bar items under a three-tier permission system, and require a Claude sign-in to run.",
-      "tags": [
-        "products",
-        "claude",
-        "desktop",
-        "anthropic"
-      ],
-      "title": "Anthropic turns Claude Artifacts into standalone desktop apps for macOS and Windows",
-      "url": "https://the-decoder.com/anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-windows/",
-      "id": "anthropic-turns-claude-artifacts-into-standalone-desktop-apps-for-macos-and-wind",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-24T19:33:00Z",
-      "source": "PrismML",
-      "summary": "PrismML released Ternary Bonsai 2.5 27B, a 27-billion-parameter model compressed to 5.9 GB with ternary weights for on-device agentic coding. It scores 75.6 on SWE-bench Verified, close to its full-precision Qwen3.8-27B base, and is available under Apache 2.0.",
-      "tags": [
-        "models",
-        "open-weight",
-        "agents",
-        "coding"
-      ],
-      "title": "Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "id": "introducing-ternary-bonsai-2-5-27b-powering-agentic-coding-and-private-knowledge",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "title": "Pinterest is adding parental controls for AI-generated content",
-      "url": "https://www.theverge.com/tech/1041271/pinterest-is-adding-parental-controls-for-ai-generated-content",
-      "source": "The Verge",
-      "summary": "Pinterest is adding parental controls covering AI-generated content, giving parents tools to manage what their teens see and interact with on the platform as synthetic imagery spreads.",
-      "published_at": "2026-11-24T16:18:00Z",
-      "tags": [
-        "products",
-        "safety",
-        "ai-generated-content"
-      ],
-      "id": "pinterest-is-adding-parental-controls-for-ai-generated-content",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "source": "The Verge",
-      "summary": "The New York Times has warned photographers not to update Photoshop, citing concerns over its AI features and what they could mean for the authenticity and handling of news photos.",
-      "published_at": "2026-11-24T16:09:00Z",
-      "tags": [
-        "policy",
-        "ai-generated-content",
-        "adobe"
-      ],
-      "id": "the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-24T13:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI reports its GPT-6 models can design new protein structures and amino-acid sequences using only reasoning and code, without specialized biology models. Lab tests with partner Onava found evidence of binding across five targets for proteins based on GPT-6.2 designs.",
-      "tags": [
-        "models",
-        "research",
-        "biology",
-        "openai"
-      ],
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "id": "gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "title": "Meta's Muse agent launches in the UK",
-      "url": "https://www.theverge.com/tech/1041084/metas-muse-agent-launches-in-the-uk",
-      "source": "The Verge",
-      "summary": "Meta's Muse personal AI agent is now available to adults in the UK, expanding beyond its US and Canada launch. As with the US rollout, the agent must ask permission before making any purchase.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "products",
-        "agents",
-        "meta",
-        "uk"
-      ],
-      "id": "meta-s-muse-agent-launches-in-the-uk",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "title": "AI data centers throw another wrench into chaotic UN climate talks",
-      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "source": "The Verge",
-      "summary": "The surging electricity demand of AI data centers has become a flashpoint at UN climate talks, complicating negotiations over emissions and energy policy as countries weigh AI growth against climate commitments.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "infrastructure",
-        "policy",
-        "climate",
-        "data-centers"
-      ],
-      "id": "ai-data-centers-throw-another-wrench-into-chaotic-un-climate-talks",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-23T22:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Supertake raised $20 million in seed funding for a service that turns users' natural-language market views into real stock portfolios using frontier AI models and trading agents, with guardrails including spend limits and no access to brokerage credentials. The round was led by Adjacent with Coinbase Ventures and Union Square Ventures participating.",
-      "tags": [
-        "startups",
-        "funding",
-        "agents",
-        "finance"
-      ],
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "id": "supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-po",
-      "added_at": "2026-11-24T23:39:19Z"
     }
   ],
-  "link": "archive_20261219_yzu6.json"
+  "link": "archive_20261220_iq7z.json"
 }
