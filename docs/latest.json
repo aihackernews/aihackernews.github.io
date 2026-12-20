@@ -1,6 +1,78 @@
 {
   "records": [
     {
+      "published_at": "2026-12-19T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI added four manuscripts from an unnamed internal model claiming proofs of the Birch and Swinnerton-Dyer rank conjecture for every elliptic curve over the rationals, plus related Riemann-hypothesis and Tate-Shafarevich results. The rank result leaves the leading coefficient undetermined in general and nothing is peer-reviewed yet.",
+      "tags": [
+        "openai",
+        "research",
+        "mathematics"
+      ],
+      "title": "OpenAI model claims proof of Birch and Swinnerton-Dyer rank conjecture",
+      "url": "https://github.com/openai/math/blob/main/history.md",
+      "id": "openai-model-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+      "added_at": "2026-12-20T08:36:30Z"
+    },
+    {
+      "published_at": "2026-12-19T12:00:00Z",
+      "source": "Google Cloud Blog",
+      "summary": "Google open-sourced SpannerCG, a code-graph indexer and MCP tool that lets coding agents query repository structure instead of scanning files. Google's internal A/B tests claim up to 50% fewer tokens and 65% fewer tool calls on large multi-file repos.",
+      "tags": [
+        "google",
+        "coding-agents",
+        "open-source",
+        "infrastructure"
+      ],
+      "title": "Cut AI coding agent token costs with code graphs on Spanner",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "id": "cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "added_at": "2026-12-20T08:36:30Z"
+    },
+    {
+      "published_at": "2026-12-18T12:38:00Z",
+      "source": "MobiHealthNews",
+      "summary": "Edison Scientific and Eli Lilly announced a multiyear collaboration to build specialized AI scientist agents for molecule discovery, plus bespoke post-trained models and research-task benchmarks. It is Edison's third big-pharma deal of 2026 after Incyte and Pfizer.",
+      "tags": [
+        "ai-for-science",
+        "drug-discovery",
+        "partnerships"
+      ],
+      "title": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery",
+      "url": "https://www.mobihealthnews.com/news/edison-scientific-eli-lilly-partner-develop-ai-agents-drug-discovery",
+      "id": "edison-scientific-eli-lilly-partner-to-develop-ai-agents-for-drug-discovery",
+      "added_at": "2026-12-20T08:36:30Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI's GPT-Live-1.2 voice model can listen, speak, and process live camera or screen-share video at the same time, and is now the default voice model for paid ChatGPT tiers and Codex. Developers can access it, including full-duplex video, through the OpenAI API.",
+      "tags": [
+        "openai",
+        "voice",
+        "multimodal",
+        "chatgpt"
+      ],
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "id": "introducing-gpt-live-1-2-with-full-duplex-video",
+      "added_at": "2026-12-20T08:36:30Z"
+    },
+    {
+      "published_at": "2026-12-18T12:00:00Z",
+      "source": "TAO Media",
+      "summary": "Horizon Robotics unveiled Journey 7P, an L4 autonomous-driving chip claiming 5x vision-Transformer performance, 768 GB/s LPDDR6 bandwidth and 400-microsecond vision latency, with a 2027 launch target. All figures are company claims; no TOPS or foundry was disclosed.",
+      "tags": [
+        "chips",
+        "autonomous-driving",
+        "china"
+      ],
+      "title": "Horizon Robotics Unveils Journey 7P Chip for L4 Driving, Targets 2027 Launch",
+      "url": "https://www.tao.media/horizon-robotics-unveils-journey-7p-chip-for-l4-driving-targets-2027-launch/",
+      "id": "horizon-robotics-unveils-journey-7p-chip-for-l4-driving-targets-2027-launch",
+      "added_at": "2026-12-20T08:36:30Z"
+    },
+    {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
@@ -14383,77 +14455,7 @@
       "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
       "id": "matrix-multiplication-is-n-2-25",
       "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "title": "Former OpenAI employee says company is 'at real risk' of causing 'a severe harm event'",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040300/former-openai-employee-letter-severe-harm-event",
-      "source": "The Verge",
-      "summary": "A former OpenAI employee has warned in a letter that the company is 'at real risk' of causing 'a severe harm event,' raising fresh safety concerns about its frontier AI work.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "openai",
-        "safety",
-        "policy"
-      ],
-      "id": "former-openai-employee-says-company-is-at-real-risk-of-causing-a-severe-harm-eve",
-      "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "title": "OpenAI says GPT-6.2 'Sol' is a real internal model — but says its benchmarks were faked",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040359/openai-gpt-6-2-sol-internal-model-leak-fake-benchmarks",
-      "source": "The Verge",
-      "summary": "OpenAI confirmed that GPT-6.2 Sol is a real internal model, but said benchmark scores circulating for it were faked, pushing back on leaked performance claims.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "openai",
-        "gpt-6",
-        "benchmarks"
-      ],
-      "id": "openai-says-gpt-6-2-sol-is-a-real-internal-model-but-says-its-benchmarks-were-fa",
-      "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "published_at": "2026-11-24T06:10:41Z",
-      "source": "TechNode",
-      "summary": "ByteDance's Doubao team opened an invite-only public beta for Xiaodou, a standalone personal AI assistant emphasizing long-term memory, proactive service, and task execution, with features set to migrate into the main Doubao app over time.",
-      "tags": [
-        "bytedance",
-        "agents",
-        "personal-assistant"
-      ],
-      "title": "ByteDance opens invitation-only beta for Xiaodou personal AI assistant",
-      "url": "https://technode.com/2026/11/24/bytedance-opens-invitation-only-beta-for-xiaodou-personal-ai-assistant/",
-      "id": "bytedance-opens-invitation-only-beta-for-xiaodou-personal-ai-assistant",
-      "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "published_at": "2026-11-24T22:35:00Z",
-      "source": "TechCrunch",
-      "summary": "In his first all-hands meeting since returning as Nvidia CEO, Jensen Huang told staff the company does not need a succession plan because of its flat structure, arguing one would create unnecessary hierarchy. The remarks come after his resignation and reinstatement earlier this month.",
-      "tags": [
-        "nvidia",
-        "industry",
-        "leadership"
-      ],
-      "title": "Jensen Huang still thinks a succession plan creates unnecessary hierarchy",
-      "url": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy/",
-      "id": "jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
-      "added_at": "2026-11-24T23:39:19Z"
-    },
-    {
-      "published_at": "2026-11-24T21:30:00Z",
-      "source": "TechCrunch",
-      "summary": "A new benchmark called ShellBench, built from over 10 million real-world agent interactions, finds even the most advanced AI models fail more than a third of everyday tasks, with 15.7% of attempts failing at least one safety requirement. GPT-6 Astra, the top scorer, completed all three repeated attempts less than half the time.",
-      "tags": [
-        "agents",
-        "research",
-        "benchmarks"
-      ],
-      "title": "Even the best AI agents struggle with everyday life",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "id": "even-the-best-ai-agents-struggle-with-everyday-life",
-      "added_at": "2026-11-24T23:39:19Z"
     }
   ],
-  "link": "archive_20261220_iq7z.json"
+  "link": "archive_20261220_2oyw.json"
 }
