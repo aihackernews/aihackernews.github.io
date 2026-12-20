@@ -1,0 +1,146 @@
+{
+  "records": [
+    {
+      "title": "China appears to have gained access to Nvidia's advanced AI chips, top US intel official says",
+      "url": "https://cybernews.com/news/china-nvidia-chips/",
+      "source": "CyberNews",
+      "summary": "Director of National Intelligence Jay Clayton said on CNN that China appears to have obtained Nvidia's advanced AI chips through illicit channels, citing a Southern District of New York indictment alleging servers with restricted GPUs were diverted to China.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "china",
+        "nvidia",
+        "export-controls",
+        "intelligence",
+        "policy"
+      ],
+      "id": "china-appears-to-have-gained-access-to-nvidia-s-advanced-ai-chips-top-us-intel-o",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Google adds native file slicing to the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
+      "source": "Google",
+      "summary": "The Gemini API now supports server-side file slicing, letting developers send only selected pages, spreadsheet ranges or media segments of PDFs, Office files, audio and video, and pay tokens only for the parts the model inspects.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "api",
+        "developers"
+      ],
+      "id": "google-adds-native-file-slicing-to-the-gemini-api",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Marlowe raises $277M seed at $1.15B valuation to run AI inference on non-Nvidia chips",
+      "url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
+      "source": "GeekWire",
+      "summary": "Marlowe, founded by Convoy co-founder Dan Lewis and former Microsoft AI infrastructure lead Kutta Srinivasan, raised $277 million led by Accel at a $1.15 billion valuation to build inference data centers on AMD and Etched chips instead of Nvidia GPUs.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "marlowe",
+        "funding",
+        "inference",
+        "infrastructure",
+        "chips"
+      ],
+      "id": "marlowe-raises-277m-seed-at-1-15b-valuation-to-run-ai-inference-on-non-nvidia-ch",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "NIHR",
+      "summary": "The NHS has begun recruiting for EDITH, the world's largest trial of AI-assisted breast cancer screening, which will invite nearly 700,000 women at 30 UK sites to test whether AI can help specialists spot cancers earlier and review mammograms more efficiently.",
+      "tags": [
+        "healthcare",
+        "nhs",
+        "ai-screening",
+        "clinical-trial"
+      ],
+      "title": "NIHR funds world's largest AI breast cancer screening trial",
+      "url": "https://www.nihr.ac.uk/news/nihr-funds-worlds-largest-ai-breast-cancer-screening-trial",
+      "id": "nihr-funds-world-s-largest-ai-breast-cancer-screening-trial",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Anthropic study of 58 enterprise customers finds AI slowing hiring, not causing layoffs",
+      "url": "https://www.anthropic.com/research/working-with-ai",
+      "source": "Anthropic",
+      "summary": "Anthropic interviewed 58 of its enterprise customers and found very few AI-driven layoffs, but most companies said they are hiring less because of AI, with contractor cuts — especially offshore — flagged as an early warning for job disruption. The highest-value uses came from reorganizing work around AI, not just automating tasks.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "jobs",
+        "enterprise",
+        "research",
+        "ai-economy"
+      ],
+      "id": "anthropic-study-of-58-enterprise-customers-finds-ai-slowing-hiring-not-causing-l",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Google Research reworks transformer residual connections with DeepCrossAttention",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "Google Research",
+      "summary": "Google Research introduced DeepCrossAttention, which replaces fixed residual connections with learnable routing that lets each transformer layer dynamically combine outputs from all previous layers. The method reached the same model quality up to three times faster in the team's experiments while adding under 0.2% more parameters.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "google",
+        "research",
+        "transformers",
+        "architecture"
+      ],
+      "id": "google-research-reworks-transformer-residual-connections-with-deepcrossattention",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Microsoft details Rocket, the RL framework post-training its 3-trillion-parameter MAI Base 2",
+      "url": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
+      "source": "Microsoft AI",
+      "summary": "Microsoft AI described Rocket, its in-house reinforcement learning framework built to post-train the three-trillion-parameter MAI Base 2 over runs lasting weeks or months on thousands of GPUs. Unlike short RL fine-tuning after distillation, Rocket climbs capabilities directly from the base model, tackling policy staleness and numerical drift at that scale.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "microsoft",
+        "mai",
+        "reinforcement-learning",
+        "infrastructure",
+        "training"
+      ],
+      "id": "microsoft-details-rocket-the-rl-framework-post-training-its-3-trillion-parameter",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Prosecutors say ex-OpenAI engineer likely captured trade secrets on hidden office bug",
+      "url": "https://www.unite.ai/prosecutors-detail-alleged-recordings-of-openai-meetings-in-bail-fight/",
+      "source": "Unite.AI",
+      "summary": "Federal prosecutors said in a November 23 court filing that investigators found hundreds of audio files on former OpenAI engineer Abdulrahman Alfozan's computer, including dozens of recorded OpenAI meetings that likely contain trade secrets. Prosecutors say he used OpenAI's Codex coding tool to configure the hidden recording device and organize the recordings.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "openai",
+        "security",
+        "trade-secrets",
+        "codex",
+        "legal"
+      ],
+      "id": "prosecutors-say-ex-openai-engineer-likely-captured-trade-secrets-on-hidden-offic",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
+      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+      "source": "The Hacker News",
+      "summary": "OpenRouter removed three inference providers and stripped 125 endpoints of Zero Data Retention eligibility after Dragos researchers seeded two million canary prompts and found customer prompts leaking at Together AI, Phala and Novita; OpenRouter itself was not breached.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "openrouter",
+        "security",
+        "privacy",
+        "inference",
+        "data-leak"
+      ],
+      "id": "openrouter-drops-3-providers-after-researchers-catch-months-of-prompt-theft-at-a",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261220_je64.json"
+}

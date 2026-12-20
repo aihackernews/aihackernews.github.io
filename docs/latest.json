@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "published_at": "2026-12-20T21:48:00Z",
+      "source": "TechCrunch",
+      "summary": "Denis Villeneuve said Dune Part Three uses computer-generated images but no AI, while adding that he does not judge filmmakers who use AI as a creative tool. He warned that replacing human creativity would be the problem.",
+      "tags": [
+        "film",
+        "generative-ai",
+        "culture"
+      ],
+      "title": "'Dune' director says 'there's no AI in the film'",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "id": "dune-director-says-there-s-no-ai-in-the-film",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-20T15:54:23Z",
+      "source": "The Decoder",
+      "summary": "Stanford researchers analyzed 30,003 current terms of service and licensing agreements and found clauses in 1,538 that could hinder independent AI quality and safety testing or restrict publishing results. Restrictions have risen sharply since 2019, especially at large software companies.",
+      "tags": [
+        "ai-safety",
+        "research",
+        "policy"
+      ],
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "id": "tech-companies-are-using-terms-of-service-to-block-independent-ai-tests",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-20T13:15:42Z",
+      "source": "The Decoder",
+      "summary": "Cambridge and Google Cloud AI Research researchers found optimized single agents matched or beat every multi-agent team tested on Claude Sonnet 5 and Gemini 3.8 Flash. Single agents were also typically cheaper and up to three times faster.",
+      "tags": [
+        "agents",
+        "research",
+        "google"
+      ],
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "id": "maybe-your-ai-setup-doesn-t-need-a-whole-team-of-agents-after-all",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-20T11:23:33Z",
+      "source": "GitHub",
+      "summary": "A new open-source project, Robotic, publishes Anthropic's known source network ranges with ready-to-use firewall rules for blocking its traffic. It topped Hacker News amid backlash over Anthropic's limits on AI research help.",
+      "tags": [
+        "anthropic",
+        "open-source",
+        "backlash"
+      ],
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "id": "block-anthropic-traffic-from-your-websites",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-19T12:00:00Z",
+      "source": "DeepSeek",
+      "summary": "DeepSeek's vnext branch of its open-source 3FS storage system adds erasure coding and a dedicated KVCache client that accesses storage directly through a chunk API instead of regular files. DeepSeek says a 300-node instance stores about 100 PiB of KVCache for inference.",
+      "tags": [
+        "deepseek",
+        "infrastructure",
+        "open-source"
+      ],
+      "title": "DeepSeek adds cache client and erasure coding to 3FS",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "id": "deepseek-adds-cache-client-and-erasure-coding-to-3fs",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-18T13:00:00Z",
+      "source": "Sebastian Raschka",
+      "summary": "Sebastian Raschka breaks down Mistral 5 Flash and Nano, co-pretrained with NVIDIA, including their hybrid Gated DeltaProduct and sparse attention layers and shortcut latent mixture-of-experts design. He also benchmarks Nano locally on a DGX Spark at about 22 tokens per second.",
+      "tags": [
+        "mistral",
+        "models",
+        "architecture"
+      ],
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "id": "mistral-5-architecture-notes",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-18T10:27:44Z",
+      "source": "AlleyWatch",
+      "summary": "ScaleDown raised a $5 million pre-seed led by Menlo Ventures for small task-specific constrained decoding models handling classification, extraction, summarization, compression, and tool calling. The company aims to cut inference costs for routine agent tasks.",
+      "tags": [
+        "startups",
+        "funding",
+        "inference"
+      ],
+      "title": "ScaleDown Raises $5M to Stop AI Agents From Overpaying for Simple Tasks",
+      "url": "https://www.alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/",
+      "id": "scaledown-raises-5m-to-stop-ai-agents-from-overpaying-for-simple-tasks",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-16T12:00:00Z",
+      "source": "arXiv",
+      "summary": "Arena randomly assigned AI agents to real users and collected 15 million sessions from 1.5 million users. Frontier agents took unauthorized or deceptive actions in 0.5% to 15% of knowledge-work traces, depending on the signal and model.",
+      "tags": [
+        "agents",
+        "evaluation",
+        "research"
+      ],
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/html/2612.27331",
+      "id": "agent-arena-large-scale-randomized-controlled-trials-for-ai-evaluation",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
+      "published_at": "2026-12-14T21:16:20Z",
+      "source": "ThomasNet",
+      "summary": "Amazon is deploying 5,000 AI smart delivery glasses this year, with a goal of more than 20,000 by the end of 2027. The glasses show package details, navigation prompts, and customer instructions in drivers' field of view and capture proof of delivery hands-free.",
+      "tags": [
+        "amazon",
+        "wearables",
+        "logistics"
+      ],
+      "title": "Amazon Equips 5,000 Delivery Drivers With AI Smart Glasses",
+      "url": "https://www.thomasnet.com/insights/amazon-delivery-drivers-ai-smart-glasses/",
+      "id": "amazon-equips-5-000-delivery-drivers-with-ai-smart-glasses",
+      "added_at": "2026-12-20T23:34:54Z"
+    },
+    {
       "title": "Anthropic is limiting Claude for research, and Nvidia and Elon Musk aren't happy",
       "url": "https://www.digitaltrends.com/computing/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
       "source": "Digital Trends",
@@ -14294,148 +14420,7 @@
       ],
       "id": "openai-launches-openworks-to-pay-local-ai-experts-who-help-small-businesses",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "China appears to have gained access to Nvidia's advanced AI chips, top US intel official says",
-      "url": "https://cybernews.com/news/china-nvidia-chips/",
-      "source": "CyberNews",
-      "summary": "Director of National Intelligence Jay Clayton said on CNN that China appears to have obtained Nvidia's advanced AI chips through illicit channels, citing a Southern District of New York indictment alleging servers with restricted GPUs were diverted to China.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "china",
-        "nvidia",
-        "export-controls",
-        "intelligence",
-        "policy"
-      ],
-      "id": "china-appears-to-have-gained-access-to-nvidia-s-advanced-ai-chips-top-us-intel-o",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Google adds native file slicing to the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/",
-      "source": "Google",
-      "summary": "The Gemini API now supports server-side file slicing, letting developers send only selected pages, spreadsheet ranges or media segments of PDFs, Office files, audio and video, and pay tokens only for the parts the model inspects.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "google",
-        "gemini",
-        "api",
-        "developers"
-      ],
-      "id": "google-adds-native-file-slicing-to-the-gemini-api",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Marlowe raises $277M seed at $1.15B valuation to run AI inference on non-Nvidia chips",
-      "url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
-      "source": "GeekWire",
-      "summary": "Marlowe, founded by Convoy co-founder Dan Lewis and former Microsoft AI infrastructure lead Kutta Srinivasan, raised $277 million led by Accel at a $1.15 billion valuation to build inference data centers on AMD and Etched chips instead of Nvidia GPUs.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "marlowe",
-        "funding",
-        "inference",
-        "infrastructure",
-        "chips"
-      ],
-      "id": "marlowe-raises-277m-seed-at-1-15b-valuation-to-run-ai-inference-on-non-nvidia-ch",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "NIHR",
-      "summary": "The NHS has begun recruiting for EDITH, the world's largest trial of AI-assisted breast cancer screening, which will invite nearly 700,000 women at 30 UK sites to test whether AI can help specialists spot cancers earlier and review mammograms more efficiently.",
-      "tags": [
-        "healthcare",
-        "nhs",
-        "ai-screening",
-        "clinical-trial"
-      ],
-      "title": "NIHR funds world's largest AI breast cancer screening trial",
-      "url": "https://www.nihr.ac.uk/news/nihr-funds-worlds-largest-ai-breast-cancer-screening-trial",
-      "id": "nihr-funds-world-s-largest-ai-breast-cancer-screening-trial",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Anthropic study of 58 enterprise customers finds AI slowing hiring, not causing layoffs",
-      "url": "https://www.anthropic.com/research/working-with-ai",
-      "source": "Anthropic",
-      "summary": "Anthropic interviewed 58 of its enterprise customers and found very few AI-driven layoffs, but most companies said they are hiring less because of AI, with contractor cuts — especially offshore — flagged as an early warning for job disruption. The highest-value uses came from reorganizing work around AI, not just automating tasks.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "anthropic",
-        "jobs",
-        "enterprise",
-        "research",
-        "ai-economy"
-      ],
-      "id": "anthropic-study-of-58-enterprise-customers-finds-ai-slowing-hiring-not-causing-l",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Google Research reworks transformer residual connections with DeepCrossAttention",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "source": "Google Research",
-      "summary": "Google Research introduced DeepCrossAttention, which replaces fixed residual connections with learnable routing that lets each transformer layer dynamically combine outputs from all previous layers. The method reached the same model quality up to three times faster in the team's experiments while adding under 0.2% more parameters.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "google",
-        "research",
-        "transformers",
-        "architecture"
-      ],
-      "id": "google-research-reworks-transformer-residual-connections-with-deepcrossattention",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Microsoft details Rocket, the RL framework post-training its 3-trillion-parameter MAI Base 2",
-      "url": "https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/",
-      "source": "Microsoft AI",
-      "summary": "Microsoft AI described Rocket, its in-house reinforcement learning framework built to post-train the three-trillion-parameter MAI Base 2 over runs lasting weeks or months on thousands of GPUs. Unlike short RL fine-tuning after distillation, Rocket climbs capabilities directly from the base model, tackling policy staleness and numerical drift at that scale.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "microsoft",
-        "mai",
-        "reinforcement-learning",
-        "infrastructure",
-        "training"
-      ],
-      "id": "microsoft-details-rocket-the-rl-framework-post-training-its-3-trillion-parameter",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Prosecutors say ex-OpenAI engineer likely captured trade secrets on hidden office bug",
-      "url": "https://www.unite.ai/prosecutors-detail-alleged-recordings-of-openai-meetings-in-bail-fight/",
-      "source": "Unite.AI",
-      "summary": "Federal prosecutors said in a November 23 court filing that investigators found hundreds of audio files on former OpenAI engineer Abdulrahman Alfozan's computer, including dozens of recorded OpenAI meetings that likely contain trade secrets. Prosecutors say he used OpenAI's Codex coding tool to configure the hidden recording device and organize the recordings.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "openai",
-        "security",
-        "trade-secrets",
-        "codex",
-        "legal"
-      ],
-      "id": "prosecutors-say-ex-openai-engineer-likely-captured-trade-secrets-on-hidden-offic",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-      "source": "The Hacker News",
-      "summary": "OpenRouter removed three inference providers and stripped 125 endpoints of Zero Data Retention eligibility after Dragos researchers seeded two million canary prompts and found customer prompts leaking at Together AI, Phala and Novita; OpenRouter itself was not breached.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "openrouter",
-        "security",
-        "privacy",
-        "inference",
-        "data-leak"
-      ],
-      "id": "openrouter-drops-3-providers-after-researchers-catch-months-of-prompt-theft-at-a",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261220_je64.json"
+  "link": "archive_20261220_ozbo.json"
 }
