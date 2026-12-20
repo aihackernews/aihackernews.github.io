@@ -1,0 +1,186 @@
+{
+  "records": [
+    {
+      "title": "Zscaler partners with Anthropic and Mistral to advance secure enterprise AI adoption",
+      "url": "https://rss.globenewswire.com/news-release/2026/11/20/3407821/0/en/zscaler-partners-with-frontier-model-providers-to-help-enterprises-safely-embrace-ai-and-stop-ai-driven-attacks.html",
+      "source": "Zscaler",
+      "summary": "Zscaler is partnering with Anthropic and Mistral to help enterprises adopt AI securely: Claude Mythos 5.1 now powers Exploit Paths in Zscaler's Endpoint AI Security, and Mistral models integrate with Zscaler's sovereign Zero Trust Exchange in Europe.",
+      "published_at": "2026-11-20T21:05:00Z",
+      "tags": [
+        "zscaler",
+        "anthropic",
+        "mistral",
+        "ai-security",
+        "enterprise"
+      ],
+      "id": "zscaler-partners-with-anthropic-and-mistral-to-advance-secure-enterprise-ai-adop",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-20T14:14:22Z",
+      "source": "TechNode",
+      "summary": "Pragmatik Labs, the Shanghai AI startup founded by former Alibaba Qwen chief Lin Junyang, closed new funding at a $5 billion valuation, Bloomberg reported, more than doubling its $2 billion valuation from August.",
+      "tags": [
+        "funding",
+        "china",
+        "startups",
+        "agents"
+      ],
+      "title": "Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation",
+      "url": "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/",
+      "id": "ex-qwen-chief-s-pragmatik-labs-raises-funding-at-5-billion-valuation",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-20T12:00:00Z",
+      "source": "HackerNoon",
+      "summary": "CertiK and Columbia University researchers built TensorLean, a system that formally verifies production GPU kernels with machine-checked Lean proofs, and report finding 25 bugs across more than 100 kernels from DeepSeek and FlashAttention.",
+      "tags": [
+        "research",
+        "gpu",
+        "verification",
+        "infrastructure"
+      ],
+      "title": "CertiK and Columbia University Bring Math Proofs to the GPU Code Behind Every Large AI Model",
+      "url": "http://hackernoon.com/certik-and-columbia-university-bring-math-proofs-to-the-gpu-code-behind-every-large-ai-model",
+      "id": "certik-and-columbia-university-bring-math-proofs-to-the-gpu-code-behind-every-la",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Passage Acquires Kira Talent to Transform How Institutions Recognize Talent",
+      "url": "https://www.passage.com/news/passage-acquires-kira-talent",
+      "source": "Passage",
+      "summary": "Passage, the applied AI lab founded by ApplyBoard co-founder Martin Basiri, acquired Kira Talent from ETS, combining Kira's holistic admissions assessments with Passage's AI admissions operating system Lectoris; terms were not disclosed.",
+      "published_at": "2026-11-19T12:00:00Z",
+      "tags": [
+        "passage",
+        "kira-talent",
+        "acquisition",
+        "admissions",
+        "education"
+      ],
+      "id": "passage-acquires-kira-talent-to-transform-how-institutions-recognize-talent",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Kyutai",
+      "summary": "Kyutai released AURA, an open-weights audio-driven avatar model that generates talking-head video chunk by chunk with a rolling KV cache, streaming 576p video at 20.7 fps on a single GPU for interactive voice assistants and avatars.",
+      "tags": [
+        "kyutai",
+        "avatars",
+        "video",
+        "open-weights",
+        "research"
+      ],
+      "title": "AURA: AUdio-dRiven streaming Avatar",
+      "url": "https://arxiv.org/html/2611.26540",
+      "id": "aura-audio-driven-streaming-avatar",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "Microsoft",
+      "summary": "Microsoft made Aion Instruct, a 2.3B-parameter MIT-licensed open-weights model, the built-in small language model of Edge, replacing Phi-4-mini, and opened the browser's Prompt API to an origin trial on live sites.",
+      "tags": [
+        "microsoft",
+        "edge",
+        "on-device",
+        "open-weights"
+      ],
+      "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
+      "url": "http://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
+      "id": "hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-micro",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "inclusionAI",
+      "summary": "Ant Group's inclusionAI published LingSante-3.1-flash on Hugging Face, a 560-billion-parameter mixture-of-experts model for medical reasoning and healthcare workflows under the MIT license, with a 1-million-token context window.",
+      "tags": [
+        "ant-group",
+        "medical",
+        "open-weights",
+        "llm"
+      ],
+      "title": "Ant Group's inclusionAI releases LingSante-3.1-flash, a 560B open-weight medical reasoning model",
+      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
+      "id": "ant-group-s-inclusionai-releases-lingsante-3-1-flash-a-560b-open-weight-medical",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "CASRAI",
+      "summary": "Reps. Don Beyer, Sara Jacobs and Celeste Maloy released an outline of the SAFE AI Act, forthcoming bipartisan legislation that would require frontier AI developers to publish safety frameworks, report incidents and pass pre-deployment evaluations under government oversight.",
+      "tags": [
+        "policy",
+        "regulation",
+        "frontier-ai",
+        "congress"
+      ],
+      "title": "Bipartisan House trio outlines SAFE AI Act for frontier AI safety rules",
+      "url": "https://casrai.org/news/safe-ai-act-outline-frontier-ai-labs-2026",
+      "id": "bipartisan-house-trio-outlines-safe-ai-act-for-frontier-ai-safety-rules",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-19T12:00:00Z",
+      "source": "CIVL",
+      "summary": "The University of California signed a systemwide agreement with OpenAI giving students, faculty and staff at all 10 campuses free access to ChatGPT Edu and the Codex coding tool for $1.2 million a year, proceeding despite faculty leaders asking to delay it for consultation.",
+      "tags": [
+        "openai",
+        "education",
+        "chatgpt",
+        "universities"
+      ],
+      "title": "University of California signs ChatGPT deal covering all ten campuses",
+      "url": "https://civl.com/partners/university-of-california-signs-chatgpt-deal-covering-all-ten-campuses-7a38a7f4",
+      "id": "university-of-california-signs-chatgpt-deal-covering-all-ten-campuses",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-25T00:35:45Z",
+      "source": "AlphaSignal",
+      "summary": "Sakana AI introduced Namazu Small, a 30B reasoning model built on NVIDIA's Nemotron 3 Nano, reporting it beats NVIDIA's 120B Nemotron 3 Super on average across 25 benchmarks, led by web search and long-document tasks.",
+      "tags": [
+        "models",
+        "sakana-ai",
+        "reasoning",
+        "benchmarks"
+      ],
+      "title": "Sakana AI's 30B Namazu Small Beats NVIDIA's 120B Model on 25 Benchmarks",
+      "url": "https://alphasignal.ai/news/sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
+      "id": "sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
+      "added_at": "2026-11-25T02:43:15Z"
+    },
+    {
+      "published_at": "2026-11-25T00:12:02Z",
+      "source": "TechCrunch",
+      "summary": "Yale professor Jeffrey Sonnenfeld argues Nvidia has harmed U.S. industrial might by letting advanced chips reach China despite export controls, and warns the directors who reinstated Jensen Huang face historic personal liability.",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "chips",
+        "policy"
+      ],
+      "title": "Yale's Sonnenfeld: Nvidia is a 'detriment' to U.S. industrial might — not a champion",
+      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
+      "id": "yale-s-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion",
+      "added_at": "2026-11-25T02:43:15Z"
+    },
+    {
+      "published_at": "2026-11-24T22:30:00Z",
+      "source": "TechCrunch",
+      "summary": "In his first all-hands since being reinstated as Nvidia CEO, Jensen Huang struck a remorseful tone, said he is in therapy, admitted flouting the company's code of conduct, and thanked the White House for intelligence that helped the board clear his return.",
+      "tags": [
+        "nvidia",
+        "jensen-huang"
+      ],
+      "title": "In all-hands meeting, Jensen Huang thanks White House and says he's in therapy",
+      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
+      "id": "in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-he-s-in-therapy",
+      "added_at": "2026-11-25T02:43:15Z"
+    }
+  ],
+  "link": "archive_20261220_o51t.json"
+}

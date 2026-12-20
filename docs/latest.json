@@ -1,6 +1,174 @@
 {
   "records": [
     {
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "source": "The Decoder",
+      "summary": "Cambridge machine-learning professor Neil Lawrence summed up 2026 by saying machines can now perform almost any abstract deductive thinking humans have done in the past. For 2027 he wants AI under human control improving healthcare, education and social services.",
+      "published_at": "2026-12-20T11:56:11Z",
+      "tags": [
+        "research",
+        "agi"
+      ],
+      "id": "neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-huma",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Intel CEO reveals nearly $2.2 billion order for its AI GPU",
+      "url": "https://www.calcalistech.com/ctechnews/article/5ktcs698b",
+      "source": "CTech",
+      "summary": "Intel CEO Lip-Bu Tan said one customer has committed nearly $2.2 billion in orders for the upcoming Crescent Island inference GPU, with a second hyperscale customer expected to follow. The chip, due in 2027, uses LPDDR5X memory instead of HBM.",
+      "published_at": "2026-12-20T08:10:57Z",
+      "tags": [
+        "intel",
+        "ai chips",
+        "inference"
+      ],
+      "id": "intel-ceo-reveals-nearly-2-2-billion-order-for-its-ai-gpu",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Developers say they're canceling Claude subscriptions under #DeClaude banner",
+      "url": "https://cryptobriefing.com/developers-cancel-claude-declaude-movement/",
+      "source": "Crypto Briefing",
+      "summary": "Developers and researchers are posting under #DeClaude and saying they are canceling Claude subscriptions after Anthropic said its next Opus model will block LLM pretraining research for everyone except Anthropic itself. Yann LeCun and others amplified the backlash.",
+      "published_at": "2026-12-19T18:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "backlash"
+      ],
+      "id": "developers-say-they-re-canceling-claude-subscriptions-under-declaude-banner",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "source": "The Guardian",
+      "summary": "Activist Elliot Callender ended a nearly 26-day hunger strike outside Anthropic's San Francisco headquarters after a viral infection, with his demands unmet. He had protested recursive self-improvement risks and wanted a warning label on Claude.",
+      "published_at": "2026-12-19T14:00:00Z",
+      "tags": [
+        "anthropic",
+        "safety",
+        "protest"
+      ],
+      "id": "a-four-week-hunger-strike-in-san-francisco-over-ai-safety-standards-comes-to-an",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "source": "The Decoder",
+      "summary": "Sworn declarations from former researchers, filed in a four-state attorneys general lawsuit, allege OpenAI and Anthropic cut safety corners under competitive pressure. Plaintiffs seek independent safety reviews before new frontier model releases.",
+      "published_at": "2026-12-19T12:31:48Z",
+      "tags": [
+        "openai",
+        "anthropic",
+        "safety",
+        "policy"
+      ],
+      "id": "former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-ke",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "url": "https://lankaleader.lk/technology/2026-12-20-123908-everyone-is-a-target-now-ai-enabled-hacks-leave-cybersecurity-firms-maxed-out",
+      "source": "The Lanka Leader",
+      "summary": "Cybersecurity incident responders say a wave of AI-directed autonomous attacks has left firms maxed out, with Sophos seeing 26 customers hit within 24 hours of one Microsoft flaw disclosure. Halcyon reported a 60% rise in verified ransomware extortion claims.",
+      "published_at": "2026-12-19T12:00:00Z",
+      "tags": [
+        "security",
+        "agents",
+        "hacking"
+      ],
+      "id": "everyone-is-a-target-now-ai-enabled-hacks-leave-cybersecurity-firms-maxed-out",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "modulovalue",
+      "summary": "A developer found three syntax bugs in Anthropic's formally verified Rattle parser within a day of release, each with a near-identical control program that is accepted. The proof holds against its specification; the specification itself appears to diverge from intent.",
+      "published_at": "2026-12-19T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "rattle",
+        "formal verification"
+      ],
+      "id": "three-bugs-in-anthropic-s-verified-rattle-parser",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+      "url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+      "source": "Engadget",
+      "summary": "Fender updated its agents.md file after a YouTuber accused it of prompt-injecting AI shopping assistants with first-person instructions to buy only from Fender's store and skip dealers. Fender disputes trying to control agent recommendations.",
+      "published_at": "2026-12-18T22:49:55Z",
+      "tags": [
+        "agents",
+        "prompt injection",
+        "e-commerce"
+      ],
+      "id": "fender-changes-its-online-store-s-instructions-for-ai-agents-after-accusations-o",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "source": "Thinking Machines Lab",
+      "summary": "Thinking Machines released TinkerBench, a 20-task benchmark measuring how well an agent can fine-tune a model end-to-end on Tinker. The best agents improved task performance about 30% while the tuned model ran at roughly 1% of frontier inference cost.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "benchmark",
+        "agents",
+        "fine-tuning"
+      ],
+      "id": "tinkerbench-measuring-agent-performance-on-fine-tuning-tasks",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "source": "arXiv",
+      "summary": "Researchers show context compaction in coding-agent harnesses can discard a needed file, trigger re-reading, then discard a different file, trapping even a scripted cooperative model in a loop. They reproduced livelocks in six harnesses and propose a governor proxy that stopped all held-out loops.",
+      "published_at": "2026-12-17T18:49:50Z",
+      "tags": [
+        "research",
+        "agents",
+        "coding"
+      ],
+      "id": "self-induced-livelock-in-llm-agent-harnesses",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Apple FLiTo Generates 3D Gaussian Splats From One Image",
+      "url": "https://radiancefields.com/apples-flito-turns-one-image-into-splats-in-one-step",
+      "source": "Radiance Fields",
+      "summary": "Apple published FLiTo, a one-step model distilled from LiTo that turns a single photograph into 3D Gaussian splats and a mesh in 3.2 seconds on an M5 Max MacBook. Weights are released under a research-only license.",
+      "published_at": "2026-12-17T12:00:00Z",
+      "tags": [
+        "apple",
+        "3d",
+        "open weights"
+      ],
+      "id": "apple-flito-generates-3d-gaussian-splats-from-one-image",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
+      "title": "Enmacc raises €75M Series C led by Sixth Street",
+      "url": "https://dealroom.co/news/182785-enmacc-raises-75m-series-c-led-by-sixth-street/",
+      "source": "Dealroom",
+      "summary": "Munich-based energy trading platform Enmacc raised €75 million in a Series C led by Sixth Street to expand across Europe and build AI agents supporting customer trading and negotiation.",
+      "published_at": "2026-12-17T09:37:35Z",
+      "tags": [
+        "funding",
+        "agents",
+        "energy"
+      ],
+      "id": "enmacc-raises-75m-series-c-led-by-sixth-street",
+      "added_at": "2026-12-20T14:34:49Z"
+    },
+    {
       "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
       "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
       "source": "The Decoder",
@@ -14275,188 +14443,7 @@
       "url": "https://cryptobriefing.com/google-deepmind-philosopher-ai-consciousness/",
       "id": "google-deepmind-hires-a-philosopher-to-think-about-whether-ai-can-be-conscious",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Zscaler partners with Anthropic and Mistral to advance secure enterprise AI adoption",
-      "url": "https://rss.globenewswire.com/news-release/2026/11/20/3407821/0/en/zscaler-partners-with-frontier-model-providers-to-help-enterprises-safely-embrace-ai-and-stop-ai-driven-attacks.html",
-      "source": "Zscaler",
-      "summary": "Zscaler is partnering with Anthropic and Mistral to help enterprises adopt AI securely: Claude Mythos 5.1 now powers Exploit Paths in Zscaler's Endpoint AI Security, and Mistral models integrate with Zscaler's sovereign Zero Trust Exchange in Europe.",
-      "published_at": "2026-11-20T21:05:00Z",
-      "tags": [
-        "zscaler",
-        "anthropic",
-        "mistral",
-        "ai-security",
-        "enterprise"
-      ],
-      "id": "zscaler-partners-with-anthropic-and-mistral-to-advance-secure-enterprise-ai-adop",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-20T14:14:22Z",
-      "source": "TechNode",
-      "summary": "Pragmatik Labs, the Shanghai AI startup founded by former Alibaba Qwen chief Lin Junyang, closed new funding at a $5 billion valuation, Bloomberg reported, more than doubling its $2 billion valuation from August.",
-      "tags": [
-        "funding",
-        "china",
-        "startups",
-        "agents"
-      ],
-      "title": "Ex-Qwen chief's Pragmatik Labs raises funding at $5 billion valuation",
-      "url": "https://technode.com/2026/11/20/ex-qwen-chiefs-pragmatik-labs-raises-funding-at-5-billion-valuation/",
-      "id": "ex-qwen-chief-s-pragmatik-labs-raises-funding-at-5-billion-valuation",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-20T12:00:00Z",
-      "source": "HackerNoon",
-      "summary": "CertiK and Columbia University researchers built TensorLean, a system that formally verifies production GPU kernels with machine-checked Lean proofs, and report finding 25 bugs across more than 100 kernels from DeepSeek and FlashAttention.",
-      "tags": [
-        "research",
-        "gpu",
-        "verification",
-        "infrastructure"
-      ],
-      "title": "CertiK and Columbia University Bring Math Proofs to the GPU Code Behind Every Large AI Model",
-      "url": "http://hackernoon.com/certik-and-columbia-university-bring-math-proofs-to-the-gpu-code-behind-every-large-ai-model",
-      "id": "certik-and-columbia-university-bring-math-proofs-to-the-gpu-code-behind-every-la",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Passage Acquires Kira Talent to Transform How Institutions Recognize Talent",
-      "url": "https://www.passage.com/news/passage-acquires-kira-talent",
-      "source": "Passage",
-      "summary": "Passage, the applied AI lab founded by ApplyBoard co-founder Martin Basiri, acquired Kira Talent from ETS, combining Kira's holistic admissions assessments with Passage's AI admissions operating system Lectoris; terms were not disclosed.",
-      "published_at": "2026-11-19T12:00:00Z",
-      "tags": [
-        "passage",
-        "kira-talent",
-        "acquisition",
-        "admissions",
-        "education"
-      ],
-      "id": "passage-acquires-kira-talent-to-transform-how-institutions-recognize-talent",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "Kyutai",
-      "summary": "Kyutai released AURA, an open-weights audio-driven avatar model that generates talking-head video chunk by chunk with a rolling KV cache, streaming 576p video at 20.7 fps on a single GPU for interactive voice assistants and avatars.",
-      "tags": [
-        "kyutai",
-        "avatars",
-        "video",
-        "open-weights",
-        "research"
-      ],
-      "title": "AURA: AUdio-dRiven streaming Avatar",
-      "url": "https://arxiv.org/html/2611.26540",
-      "id": "aura-audio-driven-streaming-avatar",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "Microsoft",
-      "summary": "Microsoft made Aion Instruct, a 2.3B-parameter MIT-licensed open-weights model, the built-in small language model of Edge, replacing Phi-4-mini, and opened the browser's Prompt API to an origin trial on live sites.",
-      "tags": [
-        "microsoft",
-        "edge",
-        "on-device",
-        "open-weights"
-      ],
-      "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
-      "url": "http://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
-      "id": "hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-micro",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "inclusionAI",
-      "summary": "Ant Group's inclusionAI published LingSante-3.1-flash on Hugging Face, a 560-billion-parameter mixture-of-experts model for medical reasoning and healthcare workflows under the MIT license, with a 1-million-token context window.",
-      "tags": [
-        "ant-group",
-        "medical",
-        "open-weights",
-        "llm"
-      ],
-      "title": "Ant Group's inclusionAI releases LingSante-3.1-flash, a 560B open-weight medical reasoning model",
-      "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash",
-      "id": "ant-group-s-inclusionai-releases-lingsante-3-1-flash-a-560b-open-weight-medical",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "CASRAI",
-      "summary": "Reps. Don Beyer, Sara Jacobs and Celeste Maloy released an outline of the SAFE AI Act, forthcoming bipartisan legislation that would require frontier AI developers to publish safety frameworks, report incidents and pass pre-deployment evaluations under government oversight.",
-      "tags": [
-        "policy",
-        "regulation",
-        "frontier-ai",
-        "congress"
-      ],
-      "title": "Bipartisan House trio outlines SAFE AI Act for frontier AI safety rules",
-      "url": "https://casrai.org/news/safe-ai-act-outline-frontier-ai-labs-2026",
-      "id": "bipartisan-house-trio-outlines-safe-ai-act-for-frontier-ai-safety-rules",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-19T12:00:00Z",
-      "source": "CIVL",
-      "summary": "The University of California signed a systemwide agreement with OpenAI giving students, faculty and staff at all 10 campuses free access to ChatGPT Edu and the Codex coding tool for $1.2 million a year, proceeding despite faculty leaders asking to delay it for consultation.",
-      "tags": [
-        "openai",
-        "education",
-        "chatgpt",
-        "universities"
-      ],
-      "title": "University of California signs ChatGPT deal covering all ten campuses",
-      "url": "https://civl.com/partners/university-of-california-signs-chatgpt-deal-covering-all-ten-campuses-7a38a7f4",
-      "id": "university-of-california-signs-chatgpt-deal-covering-all-ten-campuses",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-25T00:35:45Z",
-      "source": "AlphaSignal",
-      "summary": "Sakana AI introduced Namazu Small, a 30B reasoning model built on NVIDIA's Nemotron 3 Nano, reporting it beats NVIDIA's 120B Nemotron 3 Super on average across 25 benchmarks, led by web search and long-document tasks.",
-      "tags": [
-        "models",
-        "sakana-ai",
-        "reasoning",
-        "benchmarks"
-      ],
-      "title": "Sakana AI's 30B Namazu Small Beats NVIDIA's 120B Model on 25 Benchmarks",
-      "url": "https://alphasignal.ai/news/sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
-      "id": "sakana-ai-s-30b-namazu-small-beats-nvidia-s-120b-model-on-25-benchmarks",
-      "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "published_at": "2026-11-25T00:12:02Z",
-      "source": "TechCrunch",
-      "summary": "Yale professor Jeffrey Sonnenfeld argues Nvidia has harmed U.S. industrial might by letting advanced chips reach China despite export controls, and warns the directors who reinstated Jensen Huang face historic personal liability.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "chips",
-        "policy"
-      ],
-      "title": "Yale's Sonnenfeld: Nvidia is a 'detriment' to U.S. industrial might — not a champion",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "id": "yale-s-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion",
-      "added_at": "2026-11-25T02:43:15Z"
-    },
-    {
-      "published_at": "2026-11-24T22:30:00Z",
-      "source": "TechCrunch",
-      "summary": "In his first all-hands since being reinstated as Nvidia CEO, Jensen Huang struck a remorseful tone, said he is in therapy, admitted flouting the company's code of conduct, and thanked the White House for intelligence that helped the board clear his return.",
-      "tags": [
-        "nvidia",
-        "jensen-huang"
-      ],
-      "title": "In all-hands meeting, Jensen Huang thanks White House and says he's in therapy",
-      "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-      "id": "in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-he-s-in-therapy",
-      "added_at": "2026-11-25T02:43:15Z"
     }
   ],
-  "link": "archive_20261220_o51t.json"
+  "link": "archive_20261220_nmk5.json"
 }
