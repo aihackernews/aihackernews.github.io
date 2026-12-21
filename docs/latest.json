@@ -1,6 +1,111 @@
 {
   "records": [
     {
+      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "source": "The Decoder",
+      "summary": "GPT-Ada is the first model in OpenAI Voyager, an early-access program for select companies and research institutions. OpenAI says the experimental coding model can generate editable 3D worlds and helped build two games in two weeks.",
+      "published_at": "2026-12-21T17:09:23Z",
+      "tags": [
+        "openai",
+        "gpt-ada",
+        "voyager",
+        "coding"
+      ],
+      "id": "openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-dev",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "summary": "Vienna-based Earendil released Pi Roam, a platform for multiple users to build, share and run AI agents cooperatively. The company also announced a $25 million seed round led by USV, Accel and Balderton.",
+      "published_at": "2026-12-21T17:00:00Z",
+      "tags": [
+        "agents",
+        "open-source",
+        "funding",
+        "earendil"
+      ],
+      "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "NVIDIA SuperSONIC Unifies Humanoid Robot Control on Unitree G1",
+      "url": "https://robotsbeat.com/nvidia-supersonic-humanoid-robot-control-unitree-g1/",
+      "source": "RobotsBeat",
+      "summary": "NVIDIA's GEAR lab unveiled SuperSONIC, a shared control system for navigation, stair climbing and object manipulation on a modified Unitree G1. In NVIDIA's tests the robot completed 178 of 184 navigation runs in unfamiliar rooms and 171 of 176 stair flights.",
+      "published_at": "2026-12-21T15:31:39Z",
+      "tags": [
+        "nvidia",
+        "robotics",
+        "humanoid",
+        "supersonic"
+      ],
+      "id": "nvidia-supersonic-unifies-humanoid-robot-control-on-unitree-g1",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic's $17 Billion Chip Loan. Its Financing Role Isn't Over",
+      "url": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over",
+      "source": "TIKR",
+      "summary": "Anthropic is reportedly in talks to borrow about $17 billion to buy Nvidia chips, with Apollo and Goldman Sachs structuring the deal. Nvidia could backstop up to 25% of losses under its AI infrastructure financing framework.",
+      "published_at": "2026-12-19T11:23:00Z",
+      "tags": [
+        "anthropic",
+        "nvidia",
+        "chips",
+        "financing"
+      ],
+      "id": "nvidia-could-cover-up-to-25-of-losses-on-anthropic-s-17-billion-chip-loan-its-fi",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "Bun 1.5",
+      "url": "https://bun.sh/blog/bun-v1.5",
+      "source": "Bun",
+      "summary": "Bun 1.5 adds bun compile, an ahead-of-time compiler that turns TypeScript and JavaScript into native executables. Compiling Claude Code ahead of time cut its memory and CPU usage by about 40%, Bun says.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "bun",
+        "claude-code",
+        "compiler",
+        "developer-tools"
+      ],
+      "id": "bun-1-5",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423162/0/en/terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-finance-justified-data-campus.html",
+      "source": "GlobeNewswire",
+      "summary": "TeraWulf priced $5.25 billion of senior secured notes to help build its Justified Data Campus in Hawesville, Kentucky, leased to Anthropic for 20 years. Anthropic will share part of the interest cost under a letter agreement.",
+      "published_at": "2026-12-16T21:40:00Z",
+      "tags": [
+        "anthropic",
+        "data-center",
+        "infrastructure",
+        "terawulf"
+      ],
+      "id": "terawulf-inc-announces-pricing-of-5-25-billion-of-senior-secured-notes-to-financ",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
+      "title": "What 60 million interactions reveal about AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google",
+      "summary": "Google's AI & Economy ATLAS 2.0 analyzes 60 million de-identified interactions across the Gemini app, AI Mode in Search and the Gemini API. It finds AI touching occupations representing over 90% of global employment, with young adults leading adoption.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "research",
+        "adoption"
+      ],
+      "id": "what-60-million-interactions-reveal-about-ai",
+      "added_at": "2026-12-21T17:34:22Z"
+    },
+    {
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
       "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
       "source": "Ars Technica",
@@ -14286,113 +14391,7 @@
       ],
       "id": "amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "AI agents now control part of Deepmind's compute for Gemini experiments, but recursive self-improvement remains distant",
-      "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
-      "source": "The Decoder",
-      "summary": "Google DeepMind now lets AI agents control part of its compute to run experiments for the next Gemini model, though the lab says full recursive self-improvement remains distant. As a safety measure it does not reward agents' chain-of-thought during training, so their intentions stay reviewable in natural language.",
-      "published_at": "2026-11-25T13:23:36Z",
-      "tags": [
-        "google-deepmind",
-        "gemini",
-        "ai-agents",
-        "research"
-      ],
-      "id": "ai-agents-now-control-part-of-deepmind-s-compute-for-gemini-experiments-but-recu",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Back-to-back cyber incidents at US financial investigators and spy agencies follow a string of federal hacks and outages",
-      "url": "https://the-decoder.com/back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-follow-a-string-of-federal-hacks-and-outages/",
-      "source": "The Decoder",
-      "summary": "The US Treasury's FinCEN took systems offline after unauthorized access, hours after a breach at the CIA, NGA and ODNI that investigators suspect involved Artex, an AI hacking tool originally built for cyber defense. Straight news coverage of the incidents and the AI tool's suspected role.",
-      "published_at": "2026-11-25T13:07:44Z",
-      "tags": [
-        "cybersecurity",
-        "ai-agents",
-        "policy",
-        "us-government"
-      ],
-      "id": "back-to-back-cyber-incidents-at-us-financial-investigators-and-spy-agencies-foll",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "source": "TechCrunch",
-      "summary": "Despite Jensen Huang's reinstatement as Nvidia CEO, the company still faces inquiries from California's attorney general, Congress and reportedly the SEC over alleged GPU smuggling to China via customer Megaspeed, including what Nvidia knew about where its chips ended up.",
-      "published_at": "2026-11-25T13:00:00Z",
-      "tags": [
-        "nvidia",
-        "export-controls",
-        "policy",
-        "chips"
-      ],
-      "id": "the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Google Releases Cogentic Papers on Integer Factorization, Discrete Logs and More",
-      "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers",
-      "source": "Google Research",
-      "summary": "Google published six new mathematics papers produced by Cogentic, its AI-driven research system, including results on integer factorization, discrete logarithms, Nash equilibria and the log-rank conjecture.",
-      "published_at": "2026-11-25T12:00:00Z",
-      "tags": [
-        "google",
-        "research",
-        "mathematics",
-        "ai-agents"
-      ],
-      "id": "google-releases-cogentic-papers-on-integer-factorization-discrete-logs-and-more",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Jensen Huang's return to Nvidia fuels Washington fight over China's chip access",
-      "url": "https://www.reuters.com/legal/government/jensen-huangs-return-nvidia-fuels-washington-fight-over-chinas-chip-access-2026-11-25/",
-      "source": "Reuters",
-      "summary": "Trump's intervention to reinstate Jensen Huang as Nvidia CEO has intensified Washington's fight over China's access to advanced AI chips, with lawmakers pushing three bills to tighten export controls and chip tracking, and Huang due to be interviewed in Congress next week.",
-      "published_at": "2026-11-25T11:30:00Z",
-      "tags": [
-        "nvidia",
-        "policy",
-        "china",
-        "chips"
-      ],
-      "id": "jensen-huang-s-return-to-nvidia-fuels-washington-fight-over-china-s-chip-access",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "MIT team discovers that unrealistic training data makes AI climate predictions more reliable",
-      "url": "https://the-decoder.com/mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-more-reliable/",
-      "source": "The Decoder",
-      "summary": "MIT, ETH Zurich and Imperial College London researchers found training AI climate emulators on deliberately unrealistic synthetic scenarios, like a sudden CO2 spike in 2050, makes them faster, cheaper and more reliable, needing only a single full simulation run instead of six to eight.",
-      "published_at": "2026-11-25T10:47:51Z",
-      "tags": [
-        "research",
-        "climate",
-        "mit",
-        "training-data"
-      ],
-      "id": "mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-m",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source": "Hugging Face",
-      "summary": "IBM Research built a voice agent on its open-source CUGA harness that lets farmers ask farming questions aloud in Hindi, Tamil, Telugu and other Indic languages and get spoken answers grounded in an English handbook, using multilingual retrieval to bridge the language gap.",
-      "published_at": "2026-11-25T10:22:09Z",
-      "tags": [
-        "voice-agent",
-        "multilingual",
-        "ibm",
-        "open-source",
-        "agents"
-      ],
-      "id": "an-indic-voice-agent-with-cuga",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261221_xsf7.json"
+  "link": "archive_20261221_29x4.json"
 }
