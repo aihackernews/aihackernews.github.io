@@ -1,6 +1,170 @@
 {
   "records": [
     {
+      "title": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn't the Platform",
+      "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
+      "source": "Inc.",
+      "summary": "AI data lab Micro1 agreed to acquire open-source coding-agent platform OpenHands in a deal valued at more than $100 million including retention. OpenHands' co-founders and roughly 25 staff will join Micro1 to build and evaluate enterprise AI agents.",
+      "published_at": "2026-12-21T19:54:25Z",
+      "tags": [
+        "micro1",
+        "openhands",
+        "acquisition",
+        "coding-agents"
+      ],
+      "id": "micro1-is-buying-openhands-for-100-million-the-real-prize-isn-t-the-platform",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "source": "The Decoder",
+      "summary": "OpenAI and Anthropic are reportedly discussing nine-figure contracts giving select partners access to advanced unreleased models, according to Axios sources. OpenAI's invitation-only Voyager program is part of the shift toward gated frontier access.",
+      "published_at": "2026-12-21T19:28:37Z",
+      "tags": [
+        "openai",
+        "anthropic",
+        "frontier-models",
+        "enterprise"
+      ],
+      "id": "openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Senators Target Nvidia’s $13B Hugging Face Acquisition",
+      "url": "https://www.theneuron.ai/news/hugging-face-ceo-pushes-back-as-democrats-take-aim-at-nvidia-acquisition/",
+      "source": "The Neuron",
+      "summary": "Four Democratic senators urged the Justice Department to scrutinize Nvidia's proposed $12.9 billion Hugging Face acquisition and block it if it violates antitrust law. The European Commission will also review the deal, which Nvidia expects to close in the first half of 2027.",
+      "published_at": "2026-12-21T19:26:22Z",
+      "tags": [
+        "nvidia",
+        "hugging-face",
+        "antitrust",
+        "policy"
+      ],
+      "id": "senators-target-nvidia-s-13b-hugging-face-acquisition",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "source": "The Decoder",
+      "summary": "OpenAI says GPT-Ada spent 48 hours building a top-tier heads-up poker bot largely on its own, cracking a bet-sizing problem researcher Noam Brown had worked on for years. The bot beat GTO Wizard v2 over 50,000 hands.",
+      "published_at": "2026-12-21T18:55:59Z",
+      "tags": [
+        "openai",
+        "gpt-ada",
+        "research",
+        "agents"
+      ],
+      "id": "openai-s-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Apkudo raises $105M to scale device-data AI, with MUFG anchoring",
+      "url": "https://dealroom.co/news/183920-apkudo-raises-105m-to-scale-device-data-ai-with-mufg-anchoring/",
+      "source": "Dealroom",
+      "summary": "Baltimore-based Apkudo raised $105 million anchored by MUFG and Grotech Ventures to expand AI on its Device Passport platform. Its models are trained on data from more than 80 million connected devices.",
+      "published_at": "2026-12-21T18:11:54Z",
+      "tags": [
+        "apkudo",
+        "funding",
+        "device-ai"
+      ],
+      "id": "apkudo-raises-105m-to-scale-device-data-ai-with-mufg-anchoring",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Anthropic tells Claude to report illicit AI behavior, but bars unauthorized whistleblowing",
+      "url": "https://superpowerdaily.com/posts/anthropic-tells-claude-to-report-illicit-ai-behavior-but-bars-unauthorized-whistleblowing",
+      "source": "Superpower Daily",
+      "summary": "Anthropic published version 2 of Claude's constitution, adding rules for autonomous multi-agent work and directing Claude to report illicit agent behavior to a human. It explicitly bars unauthorized whistleblowing and says everyday behavior should not change significantly.",
+      "published_at": "2026-12-21T18:11:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "constitution",
+        "safety"
+      ],
+      "id": "anthropic-tells-claude-to-report-illicit-ai-behavior-but-bars-unauthorized-whist",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "New York requires AI developers to disclose what data they train their models on",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "source": "The Decoder",
+      "summary": "New York signed laws requiring generative AI developers to publish information about their training data and providers to embed provenance metadata in AI-generated or edited content. The measures aim to protect the public and creators.",
+      "published_at": "2026-12-21T17:44:41Z",
+      "tags": [
+        "new-york",
+        "ai-policy",
+        "training-data",
+        "transparency"
+      ],
+      "id": "new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Quantivly Raises $7.5 Million Series A to Increase Access to Medical Imaging",
+      "url": "https://www.prnewswire.com/news-releases/quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging-302972744.html",
+      "source": "PR Newswire",
+      "summary": "Quantivly raised a $7.5 million Series A led by Health Enterprise Partners to scale its AI radiology-operations platform. The Boston Children's Hospital spin-off turns unused scanner time into patient access.",
+      "published_at": "2026-12-21T12:27:00Z",
+      "tags": [
+        "quantivly",
+        "funding",
+        "healthcare-ai",
+        "radiology"
+      ],
+      "id": "quantivly-raises-7-5-million-series-a-to-increase-access-to-medical-imaging",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Plaud raises $73M series A to scale its AI note-taking hardware",
+      "url": "https://dealroom.co/news/183768-plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware/",
+      "source": "Dealroom",
+      "summary": "Plaud raised a $73 million Series A for its AI devices that record, transcribe and summarize conversations. The company projects $560 million in total sales by the end of 2026.",
+      "published_at": "2026-12-21T12:22:42Z",
+      "tags": [
+        "plaud",
+        "funding",
+        "ai-hardware",
+        "transcription"
+      ],
+      "id": "plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Mistral puts Voxtral 3.1 in public preview",
+      "url": "https://intelligenz-welt.de/en/articles/mistral-voxtral-3-1-start/",
+      "source": "Intelligenz Welt",
+      "summary": "Mistral released four Voxtral 3.1 audio models in public preview through its API and AI Studio, covering file and realtime transcription plus text-to-speech. The transcription models support 54 languages.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "mistral",
+        "voxtral",
+        "speech",
+        "audio-models"
+      ],
+      "id": "mistral-puts-voxtral-3-1-in-public-preview",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
+      "title": "Woori Bank Deploys AI to Cut Corporate Loan Reviews by 4 Days",
+      "url": "https://en.sedaily.com/finance/2026/12/21/woori-bank-taps-ai-to-cut-corporate-loan-reviews-by-4-days",
+      "source": "Seoul Economic Daily",
+      "summary": "Woori Bank said more than 150 AI agents will support 23 of 37 corporate-lending steps, with over 100 more planned by mid-2027. It expects loan processing to fall from 10 business days to six, with employees keeping final decisions.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "woori-bank",
+        "ai-agents",
+        "banking",
+        "enterprise-ai"
+      ],
+      "id": "woori-bank-deploys-ai-to-cut-corporate-loan-reviews-by-4-days",
+      "added_at": "2026-12-21T20:34:19Z"
+    },
+    {
       "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
       "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
       "source": "The Decoder",
@@ -14235,163 +14399,7 @@
       "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
       "id": "ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
       "added_at": "2026-11-25T20:40:55Z"
-    },
-    {
-      "published_at": "2026-11-24T19:53:31Z",
-      "source": "White Circle",
-      "summary": "White Circle opened a post-training competition built around its open-source Halo framework, offering $200,000 in cash prizes and $1.5 million in compute and API credits across 17 tracks backed by OpenAI, Google DeepMind, Mistral, NVIDIA and others. Applications close November 30 and the competition runs online December 1-10.",
-      "tags": [
-        "post-training",
-        "competition",
-        "open-source",
-        "research"
-      ],
-      "title": "Halo competition: the largest post-training competition ever",
-      "url": "https://whitecircle.com/halo/competition",
-      "id": "halo-competition-the-largest-post-training-competition-ever",
-      "added_at": "2026-11-25T20:40:55Z"
-    },
-    {
-      "published_at": "2026-11-25T20:15:50Z",
-      "source": "The Decoder",
-      "summary": "Anthropic CEO Dario Amodei pushed back on an Axios report that some employees believe humanity should hand authority to superintelligent systems, calling the idea absurd and saying political decisions must stay in human hands under legitimate democratic processes.",
-      "tags": [
-        "anthropic",
-        "policy",
-        "governance"
-      ],
-      "title": "Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\"",
-      "url": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/",
-      "id": "anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T20:03:00Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI has begun rolling out a unified Chat and Work experience in ChatGPT with a single shared usage meter, and says a small fraction of its heaviest Pro users may hit their limits sooner; the broader rollout is planned for December.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "product"
-      ],
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "id": "openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T18:22:02Z",
-      "source": "The Decoder",
-      "summary": "OpenAI CEO Sam Altman said the company is now piloting Private Inference with its first enterprise customers, letting companies run queries on its most powerful models on isolated, verifiable hardware without OpenAI being able to access the data.",
-      "tags": [
-        "openai",
-        "privacy",
-        "enterprise"
-      ],
-      "title": "OpenAI wants companies to trust it with sensitive work by promising not to look at their data",
-      "url": "https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/",
-      "id": "openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T13:14:27Z",
-      "source": "The Decoder",
-      "summary": "Anthropic's 'Working with AI' report, based on 66 interviews at 58 US companies covering nearly 300 deployments, finds 55% delivered higher output or quality but 19% still deliver no business value, with review bottlenecks, employee resistance, and outdated structures as the main obstacles.",
-      "tags": [
-        "anthropic",
-        "enterprise",
-        "research"
-      ],
-      "title": "Anthropic study shows the hardest part of adopting AI at work has little to do with learning the tools",
-      "url": "https://the-decoder.com/anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-with-learning-the-tools/",
-      "id": "anthropic-study-shows-the-hardest-part-of-adopting-ai-at-work-has-little-to-do-w",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic describes migrating its Messages API from Python to Rust, with Claude writing most of the code and a production-shadowing verifier closing the gap between generated code and the live system, cutting CPU per request by about 70% and median time to first token by about 20%.",
-      "tags": [
-        "anthropic",
-        "engineering",
-        "claude"
-      ],
-      "title": "Migrating our Messages API to Rust",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "id": "migrating-our-messages-api-to-rust",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind released Mass Spec Skills for its Antigravity agent platform, pairing Gemini's chemical reasoning with established mass spectrometry tools and public chemical databases so scientists can identify molecules from tandem mass spectra in plain language.",
-      "tags": [
-        "deepmind",
-        "science",
-        "agents"
-      ],
-      "title": "Identifying Molecules with Mass Spec Skills for Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "id": "identifying-molecules-with-mass-spec-skills-for-antigravity",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-25T00:00:00Z",
-      "source": "Dealroom",
-      "summary": "Google CEO Sundar Pichai said Gemini 4 Neon set a new day-one usage record on Google's paid APIs, while Perplexity reported passing 120 billion Neon tokens and doubling its daily volume in three days.",
-      "tags": [
-        "google",
-        "gemini",
-        "models"
-      ],
-      "title": "Gemini 4 Neon sets a Day-1 usage record on Google's paid APIs as Perplexity's Neon volume doubles in three days",
-      "url": "https://dealroom.co/news/175662-gemini-4-neon-sets-a-day-1-usage-record-on-google-s-paid-apis-as-perplex/",
-      "id": "gemini-4-neon-sets-a-day-1-usage-record-on-google-s-paid-apis-as-perplexity-s-ne",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "An OpenAI mathematics preprint disproves the polynomial Hirsch conjecture, showing that the graph diameter of simple polytopes can grow superpolynomially — one of the nine math manuscripts the lab released this week.",
-      "tags": [
-        "openai",
-        "research",
-        "mathematics"
-      ],
-      "title": "The polynomial Hirsch conjecture is false",
-      "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
-      "id": "the-polynomial-hirsch-conjecture-is-false",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "Generative History",
-      "summary": "Historian Mark Humphries reports that OpenAI's GPT-6.2 Astra identified the creator of an anonymous 1808 sketchbook at Yale's Beinecke Library in 22 minutes, tracing the attribution to a little-known travel diary that confirmed the artist's identity.",
-      "tags": [
-        "openai",
-        "research",
-        "history"
-      ],
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical?r=1tgjig",
-      "id": "gpt-6-2-astra-solves-a-historical-mystery",
-      "added_at": "2026-11-25T20:38:03Z"
-    },
-    {
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch",
-      "summary": "Amazon and Meta are reportedly in talks to let Meta's Muse agent connect directly to Amazon's store, reversing the blockade that stopped Muse users checking out on Amazon two months ago. Search-result presentation and advertising remain the key sticking points, and any deal would need both CEOs' approval.",
-      "published_at": "2026-11-25T14:10:00Z",
-      "tags": [
-        "meta",
-        "amazon",
-        "ai-agents",
-        "shopping"
-      ],
-      "id": "amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261221_29x4.json"
+  "link": "archive_20261221_1gfh.json"
 }
