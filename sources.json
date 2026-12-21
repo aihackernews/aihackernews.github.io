@@ -25,9 +25,9 @@
     },
     {
       "kind": "lab blog",
-      "name": "Meta AI Blog",
-      "url": "https://ai.meta.com/blog/",
-      "notes": "Blog index stale at Dec 13, 2026 Sunday review (newest shown Jul 27, 2026) \u2014 not dead; watch, supplement with search."
+      "name": "Meta AI Research",
+      "url": "https://research.meta.ai/",
+      "notes": "Switched Dec 20, 2026 (Sunday review): ai.meta.com/blog/ stale since Jul 27, 2026; current model/research posts live at research.meta.ai."
     },
     {
       "kind": "lab blog",

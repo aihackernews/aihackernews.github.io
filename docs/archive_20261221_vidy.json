@@ -1,0 +1,116 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-23T12:17:01Z",
+      "source": "The Decoder",
+      "summary": "OpenAI's GPT-6.2 Astra produced a machine-checked Lean proof of Smoktunowicz's 2006 gap theorem with no human help during the run, the only model to solve the task on Vals AI's Autoform-Hard benchmark, and it found its own route around results missing from the math library.",
+      "tags": [
+        "openai",
+        "gpt-6.2",
+        "mathematics",
+        "benchmarks",
+        "research"
+      ],
+      "title": "GPT-6.2 Astra solved a math theorem no other AI could crack, then invented its own proof strategy",
+      "url": "https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/",
+      "id": "gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-ow",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
+      "url": "https://huggingface.co/blog/allenai/robotrack",
+      "source": "Hugging Face",
+      "summary": "The Allen Institute for AI released RoboTrack, a benchmark and 15M-track synthetic dataset for point tracking in robot manipulation, plus two new trackers; it shows leading trackers score notably lower on real manipulation footage than on existing benchmarks.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "robotics",
+        "benchmark",
+        "computer-vision",
+        "allen-ai",
+        "research"
+      ],
+      "id": "robotrack-point-tracking-for-real-world-robotic-manipulation",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS made Bedrock's Trusted Access API generally available and opened public previews of Anthropic's Enterprise Frontier Safeguards and Enterprise Data Controls, letting enterprises use Claude Fable and other frontier models while keeping retained prompts in their own S3 bucket or Amazon-managed storage.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "aws",
+        "bedrock",
+        "anthropic",
+        "enterprise",
+        "ai-safety"
+      ],
+      "id": "introducing-the-amazon-bedrock-trusted-access-api-with-enterprise-frontier-safeg",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Aleph Alpha releases open-weight Kolibri 1.1 for English and German",
+      "url": "https://ai.info/news/aleph-alpha-kolibri-1-1-open-weight-model",
+      "source": "AI.info",
+      "summary": "Aleph Alpha released Kolibri 1.1, an open-weight English-German mixture-of-experts model with 75B total and 3B active parameters, a 1M-token context and a new sparse-attention architecture, under the Apache 2.0 license on Hugging Face.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "aleph-alpha",
+        "kolibri",
+        "open-weights",
+        "llm",
+        "germany"
+      ],
+      "id": "aleph-alpha-releases-open-weight-kolibri-1-1-for-english-and-german",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "AMD acquires AI chip startup Taalas for $2.9B to advance AI inference technology",
+      "url": "https://tech.eu/2026/11/23/amd-acquires-ai-chip-startup-taalas-for-29b-to-advance-ai-inference-technology/",
+      "source": "Tech.eu",
+      "summary": "AMD has completed its acquisition of Taalas, a Toronto startup that hardwires AI models directly into silicon for faster inference, in a deal valued at about $2.9 billion in cash and stock, with up to $1.4 billion contingent on milestones.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "amd",
+        "taalas",
+        "acquisition",
+        "inference",
+        "chips"
+      ],
+      "id": "amd-acquires-ai-chip-startup-taalas-for-2-9b-to-advance-ai-inference-technology",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Agon raises $70 million in Series A round to build Europe's defence AI lab",
+      "url": "https://www.businesswire.com/news/home/20261123311259/en/Agon-raises-%2470-million-in-Series-A-round-to-build-Europes-defence-AI-lab",
+      "source": "Business Wire",
+      "summary": "London-based defence AI startup Agon raised a $70 million Series A led by Northzone at a $450 million valuation to build sovereign European infrastructure and foundation models for autonomous defence systems, taking its total funding to $100 million.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "agon",
+        "funding",
+        "defence",
+        "series-a",
+        "europe"
+      ],
+      "id": "agon-raises-70-million-in-series-a-round-to-build-europe-s-defence-ai-lab",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "OpenAI launches OpenWorks to pay local AI experts who help small businesses",
+      "url": "http://openai.com/openworks",
+      "source": "OpenAI",
+      "summary": "OpenAI launched OpenWorks, a pilot in 20 US communities that pays local AI experts stipends of up to $8,000 a month to give independently owned small businesses free hands-on AI help, with participating businesses also getting three months of ChatGPT Business at no cost.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "openai",
+        "openworks",
+        "small-business",
+        "chatgpt"
+      ],
+      "id": "openai-launches-openworks-to-pay-local-ai-experts-who-help-small-businesses",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261220_ozbo.json"
+}
