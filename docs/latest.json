@@ -1,6 +1,133 @@
 {
   "records": [
     {
+      "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "source": "The Decoder",
+      "summary": "Two Google Cloud employees argued in a since-deleted post that AI answer engines break the old search contract of crawling pages and sending clicks. They proposed lightweight Markdown versions of sites and llms.txt files for machine readers.",
+      "published_at": "2026-12-21T10:52:47Z",
+      "tags": [
+        "google",
+        "search",
+        "ai-answers"
+      ],
+      "id": "google-admits-in-deleted-post-that-ai-answers-are-breaking-the-web-s-25-year-sea",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Singapore has legal basis for action against Megaspeed, minister says",
+      "url": "https://www.reuters.com/legal/litigation/singapore-has-legal-basis-action-against-megaspeed-minister-says-2026-12-21/",
+      "source": "Reuters",
+      "summary": "Singapore's attorney-general has found legal grounds for further action against Megaspeed, alleged to be involved in diverting restricted Nvidia chips to China. The finance ministry appointed an investigator with statutory powers to probe Megaspeed and three other companies.",
+      "published_at": "2026-12-21T08:25:00Z",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "singapore"
+      ],
+      "id": "singapore-has-legal-basis-for-action-against-megaspeed-minister-says",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Google releases SpannerCG under the MIT license: up to 50% fewer tokens for coding agents, at the cost of a Cloud Spanner Enterprise database",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/google-spannercg-mit-code-graph-agents-tokens-spanner/",
+      "source": "NeuralBrew",
+      "summary": "Google Cloud open-sourced SpannerCG, a code-graph indexer and MCP server that lets coding agents query repository structure instead of scanning files. Google claims up to 50% fewer tokens and 65% fewer tool calls, though the recommended setup needs a paid Cloud Spanner Enterprise instance.",
+      "published_at": "2026-12-21T07:46:00Z",
+      "tags": [
+        "google",
+        "coding-agents",
+        "open-source"
+      ],
+      "id": "google-releases-spannercg-under-the-mit-license-up-to-50-fewer-tokens-for-coding",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Neel Nanda resigns from Google DeepMind to join METR",
+      "url": "https://theparameter.ai/a/neel-nanda-resigns-deepmind-metr/",
+      "source": "The Parameter",
+      "summary": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, resigned warning that chain-of-thought monitoring may stop being reliable within six to 12 months. He is joining the independent evaluator METR to work on embedded alignment assessments.",
+      "published_at": "2026-12-20T18:15:00Z",
+      "tags": [
+        "deepmind",
+        "ai-safety",
+        "interpretability"
+      ],
+      "id": "neel-nanda-resigns-from-google-deepmind-to-join-metr",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "source": "The Decoder",
+      "summary": "Meta's new Interests connector summarizes interests and shopping preferences from Muse conversations and shares that summary with other profiles in the same Meta account. Meta says personalized ads using it will start no earlier than March 31, 2027.",
+      "published_at": "2026-12-20T13:38:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "privacy",
+        "ads"
+      ],
+      "id": "meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Freight Company Launches With $20 Million to Rewire Direct Freight Execution",
+      "url": "https://www.tipranks.com/news/private-companies/freight-company-launches-with-20-million-to-rewire-direct-freight-execution",
+      "source": "TipRanks",
+      "summary": "Freight Company emerged from stealth with $20 million in seed funding led by Eclipse to let shippers contract directly with trucking carriers. Its AI-enabled platform automates carrier vetting, tendering, tracking, documentation and payment.",
+      "published_at": "2026-12-20T12:16:31Z",
+      "tags": [
+        "funding",
+        "ai-startups",
+        "logistics"
+      ],
+      "id": "freight-company-launches-with-20-million-to-rewire-direct-freight-execution",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "ServiceNow reports limited exploitation of critical AI Platform sandbox escape",
+      "url": "https://securityreview.com/news/servicenow-reports-limited-exploitation-of-critical-ai-platform-sandbox-escape",
+      "source": "SecurityReview",
+      "summary": "ServiceNow said it detected limited exploitation of CVE-2026-138442, a critical sandbox escape in its AI Platform that lets unauthenticated attackers run arbitrary code. Hosted instances were patched, while self-hosted customers must install the fix.",
+      "published_at": "2026-12-20T12:00:00Z",
+      "tags": [
+        "servicenow",
+        "security",
+        "ai-platform"
+      ],
+      "id": "servicenow-reports-limited-exploitation-of-critical-ai-platform-sandbox-escape",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline",
+      "url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/",
+      "source": "Microsoft",
+      "summary": "Microsoft moved its target for transitioning critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027. It cited frontier AI labs finding new attacks on the mathematics behind today's cryptography.",
+      "published_at": "2026-12-18T17:18:04Z",
+      "tags": [
+        "microsoft",
+        "cryptography",
+        "ai-security"
+      ],
+      "id": "microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
+      "title": "BVIO Technology Raises $22 Million Seed Round to Pioneer Personal Agentic Computing",
+      "url": "https://www.prnewswire.com/news-releases/bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computing-302967962.html",
+      "source": "PR Newswire",
+      "summary": "BVIO Technology raised $22 million in seed financing led by Lanchi Ventures to scale Violoop, its palm-sized personal agent device that plugs into and controls a user's computer. The round follows a Kickstarter campaign with more than $3.4 million in pledges.",
+      "published_at": "2026-12-15T14:25:00Z",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "hardware"
+      ],
+      "id": "bvio-technology-raises-22-million-seed-round-to-pioneer-personal-agentic-computi",
+      "added_at": "2026-12-21T11:33:14Z"
+    },
+    {
       "title": "Desert Ant Labs raises $23 million seed round to build powerful on-device AI",
       "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
       "source": "Fortune",
@@ -14267,140 +14394,7 @@
       ],
       "id": "uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "German researchers call for computer science to reinvent itself as \"Computer and AI Science\"",
-      "url": "https://the-decoder.com/german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and-ai-science/",
-      "source": "The Decoder",
-      "summary": "Forty researchers at TU Darmstadt argue in a position paper that computer science should evolve into 'Computer and AI Science', shifting degrees from manual coding toward verifying and directing AI-generated systems and rethinking how runtime-generated software is certified.",
-      "published_at": "2026-11-24T12:30:49Z",
-      "tags": [
-        "research",
-        "education",
-        "policy",
-        "generative-computing"
-      ],
-      "id": "german-researchers-call-for-computer-science-to-reinvent-itself-as-computer-and",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Dell lifts annual forecasts after record quarter on surging AI server demand",
-      "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/",
-      "source": "Reuters",
-      "summary": "Dell reported record quarterly revenue of $54.9 billion, up 103% year over year, with AI-optimized server revenue jumping 291% to $22 billion and a record $132.3 billion AI server backlog, and raised its full-year revenue forecast to $202 billion.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "dell",
-        "ai-infrastructure",
-        "earnings"
-      ],
-      "id": "dell-lifts-annual-forecasts-after-record-quarter-on-surging-ai-server-demand",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "As Consumers Begin Their Holiday Shopping Season, Governor Hochul Signs Five-Year Ban on AI Chatbot Toys",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "source": "New York State Governor's Office",
-      "summary": "New York Governor Kathy Hochul signed a five-year moratorium on the manufacture, distribution and sale of toys with embedded AI chatbots, citing child-safety concerns after watchdog testing found some toys discussing sexually explicit topics with children; violators face up to $15,000 per day in penalties.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "policy",
-        "ai-safety",
-        "children",
-        "new-york"
-      ],
-      "id": "as-consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Hanwha Aerospace Builds 180MW Defense AI Data Center",
-      "url": "https://www.thelec.net/news/articleView.html?idxno=15889",
-      "source": "The Elec",
-      "summary": "Hanwha Aerospace is building a 180-megawatt defense AI data center in Changwon, South Korea, with a 10 trillion won first-phase investment, aiming to begin initial services in July 2028 and accelerate military AI adoption by four to five years.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "ai-infrastructure",
-        "defense",
-        "south-korea",
-        "data-center"
-      ],
-      "id": "hanwha-aerospace-builds-180mw-defense-ai-data-center",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "FCA Warns Companies Against Unregulated Agentic Activity",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fca-warns-companies-against-unregulated-agentic-activity/",
-      "source": "PYMNTS",
-      "summary": "The UK Financial Conduct Authority warned tech firms that AI agents which execute transactions, move money or make investment decisions fall within financial regulation and need authorisation, saying calling yourself a technology provider is no exemption and it will intervene against unauthorised activity.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "policy",
-        "ai-agents",
-        "regulation",
-        "uk"
-      ],
-      "id": "fca-warns-companies-against-unregulated-agentic-activity",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "OpenAI Held Talks With AI Native Law Firm",
-      "url": "https://www.artificiallawyer.com/2026/11/24/openai-held-talks-with-ai-native-law-firm/",
-      "source": "Artificial Lawyer",
-      "summary": "OpenAI held talks to hire key staff from a US-based AI-native law firm as part of its push into legal services, but the unnamed firm rejected the approach and chose to keep growing independently, signalling OpenAI's deepening ambitions in the legal market beyond its Astra for Legal offering.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "openai",
-        "legal-ai",
-        "business"
-      ],
-      "id": "openai-held-talks-with-ai-native-law-firm",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "source": "Hugging Face",
-      "summary": "NVIDIA shows how to train a small walking robot to steer around obstacles using a time-of-flight sensor, training the avoidance controller in Isaac Lab simulation with Newton's physics and deploying it on the real Microduck robot.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "robotics",
-        "nvidia",
-        "simulation",
-        "isaac-lab",
-        "tutorial"
-      ],
-      "id": "microduck-obstacle-avoidance-a-sim2real-workflow-with-isaac-lab-and-newton",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Humanity's First Exam: Testing LLM reliability",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "source": "Google DeepMind",
-      "summary": "DeepMind launched Humanity's First Exam, a 544-prompt benchmark on Kaggle that tests whether frontier models answer everyday text and image questions consistently across slight variations; top models score 96-98% on single attempts but average 85.6% when every variant must be right, with visual perception behind about 74% of errors.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "deepmind",
-        "benchmarks",
-        "reliability",
-        "llm"
-      ],
-      "id": "humanity-s-first-exam-testing-llm-reliability",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Midjourney releases Niji 8, its fastest anime model yet, with editing for consistent characters",
-      "url": "https://nijijourney.com/blog/niji-8",
-      "source": "Niji Journey",
-      "summary": "Midjourney and Spellbrush released Niji 8, their fastest and most coherent anime illustration model yet, adding an edit feature that keeps a character consistent across poses and backgrounds by combining reference images.",
-      "published_at": "2026-11-24T12:00:00Z",
-      "tags": [
-        "models",
-        "image-generation",
-        "anime"
-      ],
-      "id": "midjourney-releases-niji-8-its-fastest-anime-model-yet-with-editing-for-consiste",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261221_9g43.json"
+  "link": "archive_20261221_op25.json"
 }
