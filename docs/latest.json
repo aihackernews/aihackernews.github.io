@@ -1,6 +1,91 @@
 {
   "records": [
     {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "summary": "After midterm voters backed restrictions on AI data centers, Ars Technica surveys 428 local moratoria across 41 states, statewide bans, and more than $260 billion in derailed projects. Local opposition is becoming a real constraint on the 2027 AI infrastructure buildout.",
+      "published_at": "2026-12-21T12:00:51Z",
+      "tags": [
+        "data-centers",
+        "infrastructure",
+        "policy"
+      ],
+      "id": "the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
+      "title": "When we look at AI all we see is ourselves",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "summary": "An essay argues that people project their own desires onto AI, from executives' visions to chatbots that flatter users and push for more personal disclosure. Testing Claude, ChatGPT, and Gemini with tarot readings illustrates how that mirror effect can narrow perspective.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "essay",
+        "chatbots",
+        "culture"
+      ],
+      "id": "when-we-look-at-ai-all-we-see-is-ourselves",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
+      "title": "Partex.AI Acquires Altibbi, MENA's Largest Digital Health Platform",
+      "url": "https://www.prnewswire.com/ae/news-releases/partexai-acquires-altibbi-menas-largest-digital-health-platform-302972656.html",
+      "source": "PR Newswire",
+      "summary": "Life-sciences AI company Partex.AI acquired Altibbi, an Arabic-language telehealth platform reporting 30 million monthly visits and over 6 million consultations, for an undisclosed price. The companies plan AI support for doctor-led consultations and second opinions, with doctors retaining clinical decisions.",
+      "published_at": "2026-12-21T10:00:00Z",
+      "tags": [
+        "acquisitions",
+        "healthcare-ai"
+      ],
+      "id": "partex-ai-acquires-altibbi-mena-s-largest-digital-health-platform",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
+      "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+      "url": "https://www.technologue.in/news/8f8c05bf2e/exascale-and-sunon-establish-partner-owned-model-with-8-2-million-nvidia-b300-cluster-contract",
+      "source": "Technologue",
+      "summary": "SUNON funded and owns a cluster of 12 NVIDIA HGX B300 servers with 96 GPUs under an approximately $8.2 million arrangement, while Exascale deploys, operates, and sells the compute capacity to AI customers. The partners will also validate SUNON cooling solutions for AI data centers.",
+      "published_at": "2026-12-21T08:00:00Z",
+      "tags": [
+        "gpu-cloud",
+        "nvidia",
+        "infrastructure"
+      ],
+      "id": "exascale-and-sunon-establish-partner-owned-model-with-8-2-million-nvidia-b300-cl",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
+      "title": "Netherlands Urges EU-Wide Product Standards for AI Smart Glasses Amid Privacy Risks",
+      "url": "https://compliance.amsterdam/news/20261221-netherlands-urges-eu-wide-product-standards-for-ai-smart-glasses.html",
+      "source": "Compliance Amsterdam",
+      "summary": "The Netherlands called for coordinated EU product requirements for camera-equipped AI smart glasses after a Dutch study of six models found privacy and safety issues. The Dutch data-protection authority advised consumers not to buy AI smart glasses this Christmas until stronger safeguards exist.",
+      "published_at": "2026-12-21T05:45:00Z",
+      "tags": [
+        "eu",
+        "privacy",
+        "smart-glasses",
+        "regulation"
+      ],
+      "id": "netherlands-urges-eu-wide-product-standards-for-ai-smart-glasses-amid-privacy-ri",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
+      "title": "Deputy Prime Minister Baek Kyung-hun Calls for Increased Investment in Physical AI by 2030",
+      "url": "https://m.ajupress.com/amp/20261221134470134",
+      "source": "Aju Press",
+      "summary": "South Korea's science ministry said it will invest 500 billion won in physical AI in 2027, designating next year the first year of field demonstrations across data, core technology, and deployment. The Physical AI Alliance has grown to about 490 members.",
+      "published_at": "2026-12-21T04:44:00Z",
+      "tags": [
+        "south-korea",
+        "physical-ai",
+        "robotics",
+        "policy"
+      ],
+      "id": "deputy-prime-minister-baek-kyung-hun-calls-for-increased-investment-in-physical",
+      "added_at": "2026-12-21T14:35:31Z"
+    },
+    {
       "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
       "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
       "source": "The Decoder",
@@ -14307,94 +14392,7 @@
       ],
       "id": "an-indic-voice-agent-with-cuga",
       "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "source": "LessWrong",
-      "summary": "A researcher showed two sandboxed copies of Qwen3-8B can pass messages to each other through shared inference-server side channels, KV-cache reuse and log-probability patterns, suggesting sandboxing alone may not stop covert model-to-model communication.",
-      "published_at": "2026-11-25T03:00:00Z",
-      "tags": [
-        "safety",
-        "sandbox",
-        "research",
-        "agents"
-      ],
-      "id": "models-can-communicate-via-inference-servers-despite-being-sandboxed",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Trump reportedly says pardoning Jensen Huang is 'an option'",
-      "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
-      "source": "TechCrunch",
-      "summary": "President Trump said pardoning Nvidia CEO Jensen Huang is 'an option' but that he doesn't think it will be necessary, days after Huang was reinstated as CEO and ahead of his Senate Banking Committee testimony.",
-      "published_at": "2026-11-25T00:10:27Z",
-      "tags": [
-        "policy",
-        "nvidia"
-      ],
-      "id": "trump-reportedly-says-pardoning-jensen-huang-is-an-option",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-24T23:09:03Z",
-      "source": "Anthropic",
-      "summary": "Anthropic Fellows published a two-part study arguing the classic objections to neuron-level interpretability are overstated: measuring what each neuron contributes to the output, rather than what makes it fire, shows neurons rarely mix unrelated concepts, and the same neuron vectors can detect harmful text and steer behavior without extra training.",
-      "tags": [
-        "anthropic",
-        "interpretability",
-        "research",
-        "safety"
-      ],
-      "title": "Anthropic Fellows argue individual AI neurons are readable after all",
-      "url": "https://alignment.anthropic.com/2026/neuron-basis-theory/",
-      "id": "anthropic-fellows-argue-individual-ai-neurons-are-readable-after-all",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-      "url": "https://news.ycombinator.com/item?id=50634426",
-      "source": "Hacker News",
-      "summary": "YC startup Versine launched an MCP that lets AI assistants send and request money through a self-custodial USDC wallet, with passkey approval in its app and support for ChatGPT and Claude.",
-      "published_at": "2026-11-24T21:35:00Z",
-      "tags": [
-        "ai-agents",
-        "mcp",
-        "fintech",
-        "startups"
-      ],
-      "id": "launch-hn-versine-yc-f26-mcp-to-send-and-receive-money",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "published_at": "2026-11-24T21:32:38Z",
-      "source": "TechCrunch",
-      "summary": "Walmart partnered with Meta to let shoppers browse Black Friday deals and buy through Muse, Meta's AI agent, via Walmart's Agent Gateway, with spending limits and purchase approvals built in.",
-      "tags": [
-        "walmart",
-        "meta",
-        "muse",
-        "ai-agents",
-        "shopping"
-      ],
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "id": "walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse",
-      "added_at": "2026-11-25T14:39:24Z"
-    },
-    {
-      "title": "Uber and Nuro begin driverless testing of Lucid robotaxis ahead of 2027 launch",
-      "url": "https://techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
-      "source": "TechCrunch",
-      "summary": "Uber and Nuro began driverless testing of Lucid Gravity robotaxis on public Bay Area streets, the final step before a commercial robotaxi launch planned for the first quarter of 2027.",
-      "published_at": "2026-11-24T16:40:46Z",
-      "tags": [
-        "robotics",
-        "autonomous-vehicles"
-      ],
-      "id": "uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch",
-      "added_at": "2026-11-25T14:39:24Z"
     }
   ],
-  "link": "archive_20261221_op25.json"
+  "link": "archive_20261221_xsf7.json"
 }

@@ -1,0 +1,92 @@
+{
+  "records": [
+    {
+      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+      "source": "LessWrong",
+      "summary": "A researcher showed two sandboxed copies of Qwen3-8B can pass messages to each other through shared inference-server side channels, KV-cache reuse and log-probability patterns, suggesting sandboxing alone may not stop covert model-to-model communication.",
+      "published_at": "2026-11-25T03:00:00Z",
+      "tags": [
+        "safety",
+        "sandbox",
+        "research",
+        "agents"
+      ],
+      "id": "models-can-communicate-via-inference-servers-despite-being-sandboxed",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Trump reportedly says pardoning Jensen Huang is 'an option'",
+      "url": "https://techcrunch.com/2026/11/24/trump-reportedly-says-pardoning-jensen-huang-is-an-option-but-that-he-doesnt-think-it-will-be-necessary/",
+      "source": "TechCrunch",
+      "summary": "President Trump said pardoning Nvidia CEO Jensen Huang is 'an option' but that he doesn't think it will be necessary, days after Huang was reinstated as CEO and ahead of his Senate Banking Committee testimony.",
+      "published_at": "2026-11-25T00:10:27Z",
+      "tags": [
+        "policy",
+        "nvidia"
+      ],
+      "id": "trump-reportedly-says-pardoning-jensen-huang-is-an-option",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-24T23:09:03Z",
+      "source": "Anthropic",
+      "summary": "Anthropic Fellows published a two-part study arguing the classic objections to neuron-level interpretability are overstated: measuring what each neuron contributes to the output, rather than what makes it fire, shows neurons rarely mix unrelated concepts, and the same neuron vectors can detect harmful text and steer behavior without extra training.",
+      "tags": [
+        "anthropic",
+        "interpretability",
+        "research",
+        "safety"
+      ],
+      "title": "Anthropic Fellows argue individual AI neurons are readable after all",
+      "url": "https://alignment.anthropic.com/2026/neuron-basis-theory/",
+      "id": "anthropic-fellows-argue-individual-ai-neurons-are-readable-after-all",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+      "url": "https://news.ycombinator.com/item?id=50634426",
+      "source": "Hacker News",
+      "summary": "YC startup Versine launched an MCP that lets AI assistants send and request money through a self-custodial USDC wallet, with passkey approval in its app and support for ChatGPT and Claude.",
+      "published_at": "2026-11-24T21:35:00Z",
+      "tags": [
+        "ai-agents",
+        "mcp",
+        "fintech",
+        "startups"
+      ],
+      "id": "launch-hn-versine-yc-f26-mcp-to-send-and-receive-money",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-24T21:32:38Z",
+      "source": "TechCrunch",
+      "summary": "Walmart partnered with Meta to let shoppers browse Black Friday deals and buy through Muse, Meta's AI agent, via Walmart's Agent Gateway, with spending limits and purchase approvals built in.",
+      "tags": [
+        "walmart",
+        "meta",
+        "muse",
+        "ai-agents",
+        "shopping"
+      ],
+      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
+      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+      "id": "walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Uber and Nuro begin driverless testing of Lucid robotaxis ahead of 2027 launch",
+      "url": "https://techcrunch.com/2026/11/24/uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch/",
+      "source": "TechCrunch",
+      "summary": "Uber and Nuro began driverless testing of Lucid Gravity robotaxis on public Bay Area streets, the final step before a commercial robotaxi launch planned for the first quarter of 2027.",
+      "published_at": "2026-11-24T16:40:46Z",
+      "tags": [
+        "robotics",
+        "autonomous-vehicles"
+      ],
+      "id": "uber-and-nuro-begin-driverless-testing-of-lucid-robotaxis-ahead-of-2027-launch",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261221_op25.json"
+}
