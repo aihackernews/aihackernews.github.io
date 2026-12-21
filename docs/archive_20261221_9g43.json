@@ -1,0 +1,142 @@
+{
+  "records": [
+    {
+      "title": "LlamaIndex releases OCRia-1, a 4B vision model that turns document pages into Markdown",
+      "url": "https://huggingface.co/llamaindex/OCRia-1",
+      "source": "LlamaIndex",
+      "summary": "LlamaIndex released the weights for OCRia-1, a 4B vision-language model that transcribes document pages directly into Markdown, topping the open-weight ranks on both ParseBench leaderboards.",
+      "published_at": "2026-11-24T12:00:00Z",
+      "tags": [
+        "models",
+        "document-ai",
+        "open-weights"
+      ],
+      "id": "llamaindex-releases-ocria-1-a-4b-vision-model-that-turns-document-pages-into-mar",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "FrontiersMind releases NandiBERT, open encoders for English and thirteen Indian languages",
+      "url": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+      "source": "FrontiersMind",
+      "summary": "FrontiersMind released NandiBERT, two Apache 2.0 encoders for English and thirteen Indian languages that beat IndicBERT v2 on Indic tasks while ranking near the best English-only encoders of their size.",
+      "published_at": "2026-11-24T12:00:00Z",
+      "tags": [
+        "models",
+        "open-weights",
+        "nlp"
+      ],
+      "id": "frontiersmind-releases-nandibert-open-encoders-for-english-and-thirteen-indian-l",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Sakana AI launches an Applied Research Lab, starting with finance and economics",
+      "url": "https://sakana.ai/applied-research-lab/",
+      "source": "Sakana AI",
+      "summary": "Sakana AI launched an Applied Research Lab to apply its research to complex real-world systems, starting with a computational finance and economics program built on agent-based modeling with LLM agents.",
+      "published_at": "2026-11-24T12:00:00Z",
+      "tags": [
+        "research",
+        "labs",
+        "finance"
+      ],
+      "id": "sakana-ai-launches-an-applied-research-lab-starting-with-finance-and-economics",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "published_at": "2026-11-24T12:00:00Z",
+      "source": "Google",
+      "summary": "Google made its Workspace MCP servers and CLI generally available, giving AI agents governed access to Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks, and said agents must use them instead of REST APIs from February 1, 2027.",
+      "tags": [
+        "google",
+        "workspace",
+        "mcp",
+        "agents",
+        "developers"
+      ],
+      "title": "Google makes Workspace MCP servers and CLI generally available",
+      "url": "https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace",
+      "id": "google-makes-workspace-mcp-servers-and-cli-generally-available",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "'Outrageous,' 'reckless,' 'wow': Here's what politicians are saying about Jensen Huang's return to Nvidia",
+      "url": "https://techcrunch.com/2026/11/23/outrageous-reckless-wow-heres-what-politicians-are-saying-about-jensen-huangs-return-to-nvidia/",
+      "source": "TechCrunch",
+      "summary": "Politicians from both parties reacted sharply to Nvidia reinstating Jensen Huang as CEO before Congress has heard from him, with Democrats calling the decision outrageous and demanding investigations into the chip-diversion allegations and the Trump administration's role in his return.",
+      "published_at": "2026-11-23T19:31:00Z",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "politics",
+        "congress",
+        "policy"
+      ],
+      "id": "outrageous-reckless-wow-here-s-what-politicians-are-saying-about-jensen-huang-s",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits",
+      "url": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
+      "source": "The Decoder",
+      "summary": "OpenAI chief scientist Jakub Pachocki published internal perplexity scores for the GPT series and warned that future systems may gain capabilities today's safety checks cannot measure, calling on frontier labs to agree on shared limits until monitoring catches up.",
+      "published_at": "2026-11-23T18:42:38Z",
+      "tags": [
+        "openai",
+        "safety",
+        "perplexity",
+        "policy",
+        "gpt"
+      ],
+      "id": "openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-riva",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Dario is hyping the dangers so OSS models are illegal and he stays in control",
+      "url": "https://news.ycombinator.com/item?id=50615308",
+      "source": "Hacker News",
+      "summary": "Meta chief AI scientist Yann LeCun publicly accused Anthropic CEO Dario Amodei of hyping AI dangers to push open-source models toward illegality, igniting a wide debate over open-weight regulation and who benefits from restricting it.",
+      "published_at": "2026-11-23T17:30:00Z",
+      "tags": [
+        "lecun",
+        "amodei",
+        "open-source",
+        "policy",
+        "anthropic"
+      ],
+      "id": "dario-is-hyping-the-dangers-so-oss-models-are-illegal-and-he-stays-in-control",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Enterprise data security startup Matters.AI raises Rs 115 Cr in pre-Series A round",
+      "url": "https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round",
+      "source": "YourStory",
+      "summary": "Bengaluru-based Matters.AI raised about $12 million in a pre-Series A round led by Tanglin Venture Partners to build its AI security engineer for data, which tracks sensitive data and flags misuse by employees and AI agents.",
+      "published_at": "2026-11-23T17:00:00Z",
+      "tags": [
+        "matters-ai",
+        "funding",
+        "data-security",
+        "agents"
+      ],
+      "id": "enterprise-data-security-startup-matters-ai-raises-rs-115-cr-in-pre-series-a-rou",
+      "added_at": "2026-11-25T14:39:24Z"
+    },
+    {
+      "title": "Chinese military fears AI could let the US find and destroy its nuclear missiles",
+      "url": "https://the-decoder.com/chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles/",
+      "source": "The Decoder",
+      "summary": "Chinese military researchers fear AI advances could let the US detect and destroy China's nuclear missiles, shrinking nuclear decision-making from 15-30 minutes to 90 seconds, according to a New York Times review of more than 100 Chinese civilian and military studies.",
+      "published_at": "2026-11-23T14:43:23Z",
+      "tags": [
+        "china",
+        "nuclear",
+        "military",
+        "ai-policy",
+        "strategy"
+      ],
+      "id": "chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles",
+      "added_at": "2026-11-25T14:39:24Z"
+    }
+  ],
+  "link": "archive_20261221_vidy.json"
+}
