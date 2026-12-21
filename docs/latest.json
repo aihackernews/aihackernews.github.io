@@ -1,6 +1,62 @@
 {
   "records": [
     {
+      "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
+      "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+      "source": "Reuters",
+      "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged per-token prices, with Sonnet 5.6 becoming the free-plan default. New safeguards target misuse in biology, cybersecurity, cryptanalysis and, for Opus, advanced AI research.",
+      "published_at": "2026-12-21T20:34:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "models"
+      ],
+      "id": "anthropic-launches-claude-5-6-models-with-tighter-safeguards",
+      "added_at": "2026-12-21T23:33:44Z"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "summary": "Liquid AI released LFM3-DFlash2 speculative-decoding drafters for its LFM3-1.7B and LFM3-VL-2B models. They deliver up to 3.4x faster generation on an Apple M5 Max and 4.5x on a Galaxy S26 Ultra.",
+      "published_at": "2026-12-21T18:12:39Z",
+      "tags": [
+        "liquid-ai",
+        "open-models",
+        "inference"
+      ],
+      "id": "up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters",
+      "added_at": "2026-12-21T23:33:44Z"
+    },
+    {
+      "title": "Cisco acquires 6-month-old AI security startup Crimson Ray for its Splunk unit",
+      "url": "https://www.geekwire.com/2026/cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit/",
+      "source": "GeekWire",
+      "summary": "Cisco acquired stealth AI security startup Crimson Ray, founded in June, with its team joining the Splunk business unit. Crimson Ray built an AI harness to help corporate security teams investigate alerts across disconnected systems.",
+      "published_at": "2026-12-21T17:46:00Z",
+      "tags": [
+        "cisco",
+        "security",
+        "acquisition"
+      ],
+      "id": "cisco-acquires-6-month-old-ai-security-startup-crimson-ray-for-its-splunk-unit",
+      "added_at": "2026-12-21T23:33:44Z"
+    },
+    {
+      "title": "Arctic Wolf Announces Intent to Acquire RAD Security to Help Organizations Secure Agentic AI",
+      "url": "https://arcticwolf.com/resources/press-releases/arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secure-agentic-ai/",
+      "source": "Arctic Wolf",
+      "summary": "Arctic Wolf signed a definitive agreement to acquire RAD Security, whose AgentKeeper technology helps organizations discover, govern and secure AI tools, agents and workflows. The deal is expected to close in January 2027.",
+      "published_at": "2026-12-21T13:45:31Z",
+      "tags": [
+        "security",
+        "agents",
+        "acquisition"
+      ],
+      "id": "arctic-wolf-announces-intent-to-acquire-rad-security-to-help-organizations-secur",
+      "added_at": "2026-12-21T23:33:44Z"
+    },
+    {
       "title": "Micro1 Is Buying OpenHands for $100 Million. The Real Prize Isn't the Platform",
       "url": "https://www.inc.com/lucia-auerbach/micro1-100-million-dollars-openhands-acquisition/91458765",
       "source": "Inc.",
@@ -14340,66 +14396,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1042393/openai-combining-chatgpt-apps-microsoft-word-excel-powerpoint",
       "id": "openai-is-combining-its-chatgpt-apps-with-microsoft-word-excel-and-powerpoint",
       "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:28Z",
-      "source": "Ars Technica",
-      "summary": "AI systems are starting to take on the work of theoretical physics, from solving unpublished benchmark problems to re-creating thesis-level calculations, prompting a rethink of what theorists do.",
-      "tags": [
-        "ai-research",
-        "physics",
-        "benchmarks"
-      ],
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "url": "https://arstechnica.com/ai/2025/11/ai-may-soon-change-what-it-means-to-be-a-theoretical-physicist/",
-      "id": "ai-may-soon-change-what-it-means-to-be-a-theoretical-physicist",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "US restrictions on Chinese firms' remote access to advanced Nvidia chips and anti-distillation measures from OpenAI and Anthropic are reportedly delaying projects at DeepSeek, Moonshot AI and Alibaba, with Moonshot cancelling a $150M Blackwell deal.",
-      "tags": [
-        "china",
-        "chips",
-        "distillation",
-        "export-controls"
-      ],
-      "title": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
-      "url": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
-      "id": "us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowi",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "9to5Mac",
-      "summary": "OpenAI rolled a chat-tuned GPT-6.2 Sol into ChatGPT's Chat tab for paid plans, and said it will retire GPT-5.6 Sol from Chat, Work and Codex and GPT-5.6 Terra from Work and Codex on December 23.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "gpt-6.2",
-        "gpt-5.6"
-      ],
-      "title": "ChatGPT expands GPT-6.2 Sol as OpenAI sets retirement date for two models",
-      "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/",
-      "id": "chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T15:41:43Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia will no longer backstop an AI data center until it is nearly ready to run, just as neoclouds report construction delays and pricier debt. Land, power and a finished building now matter more than a pitch deck, and speculative projects could be the first to fall apart in a 2027 shakeout.",
-      "tags": [
-        "ai-infrastructure",
-        "data-centers",
-        "neoclouds",
-        "nvidia"
-      ],
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "id": "ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
-      "added_at": "2026-11-25T20:40:55Z"
     }
   ],
-  "link": "archive_20261221_1gfh.json"
+  "link": "archive_20261221_bv4m.json"
 }

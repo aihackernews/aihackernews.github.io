@@ -1,0 +1,64 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-25T12:00:28Z",
+      "source": "Ars Technica",
+      "summary": "AI systems are starting to take on the work of theoretical physics, from solving unpublished benchmark problems to re-creating thesis-level calculations, prompting a rethink of what theorists do.",
+      "tags": [
+        "ai-research",
+        "physics",
+        "benchmarks"
+      ],
+      "title": "AI may soon change what it means to be a theoretical physicist",
+      "url": "https://arstechnica.com/ai/2025/11/ai-may-soon-change-what-it-means-to-be-a-theoretical-physicist/",
+      "id": "ai-may-soon-change-what-it-means-to-be-a-theoretical-physicist",
+      "added_at": "2026-11-25T23:42:51Z"
+    },
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "US restrictions on Chinese firms' remote access to advanced Nvidia chips and anti-distillation measures from OpenAI and Anthropic are reportedly delaying projects at DeepSeek, Moonshot AI and Alibaba, with Moonshot cancelling a $150M Blackwell deal.",
+      "tags": [
+        "china",
+        "chips",
+        "distillation",
+        "export-controls"
+      ],
+      "title": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
+      "url": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
+      "id": "us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowi",
+      "added_at": "2026-11-25T23:42:51Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "9to5Mac",
+      "summary": "OpenAI rolled a chat-tuned GPT-6.2 Sol into ChatGPT's Chat tab for paid plans, and said it will retire GPT-5.6 Sol from Chat, Work and Codex and GPT-5.6 Terra from Work and Codex on December 23.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "gpt-6.2",
+        "gpt-5.6"
+      ],
+      "title": "ChatGPT expands GPT-6.2 Sol as OpenAI sets retirement date for two models",
+      "url": "https://9to5mac.com/2026/11/23/chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models/",
+      "id": "chatgpt-expands-gpt-6-2-sol-as-openai-sets-retirement-date-for-two-models",
+      "added_at": "2026-11-25T23:42:51Z"
+    },
+    {
+      "published_at": "2026-11-25T15:41:43Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia will no longer backstop an AI data center until it is nearly ready to run, just as neoclouds report construction delays and pricier debt. Land, power and a finished building now matter more than a pitch deck, and speculative projects could be the first to fall apart in a 2027 shakeout.",
+      "tags": [
+        "ai-infrastructure",
+        "data-centers",
+        "neoclouds",
+        "nvidia"
+      ],
+      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
+      "id": "ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+      "added_at": "2026-11-25T20:40:55Z"
+    }
+  ],
+  "link": "archive_20261221_1gfh.json"
+}
