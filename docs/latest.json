@@ -1,6 +1,81 @@
 {
   "records": [
     {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch",
+      "summary": "Cognition launched Devin on iPhone and iPad after a waitlisted beta, letting developers start cloud coding sessions from their phone, get push alerts when input is needed, and review or merge pull requests. The company says one of Devin's bots built its Android app, now in open testing.",
+      "published_at": "2026-12-22T16:41:50Z",
+      "tags": [
+        "cognition",
+        "devin",
+        "coding-agent",
+        "ios"
+      ],
+      "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "added_at": "2026-12-22T17:34:52Z"
+    },
+    {
+      "title": "Mujin Secures $168 Million in Series D Extension to Accelerate Physical AI and Global Industrial Automation",
+      "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+      "source": "Mujin",
+      "summary": "Mujin raised $168 million in a Series D extension, split between $70 million in equity from investors including DENSO and $98 million in debt, bringing cumulative financing to about $579 million. The money will expand MujinOS, its physical AI platform for factory and warehouse robots.",
+      "published_at": "2026-12-22T13:46:00Z",
+      "tags": [
+        "mujin",
+        "robotics",
+        "funding",
+        "physical-ai"
+      ],
+      "id": "mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-gl",
+      "added_at": "2026-12-22T17:34:52Z"
+    },
+    {
+      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "url": "https://huggingface.co/papers/2612.34622",
+      "source": "Hugging Face",
+      "summary": "Tencent Hunyuan's Hy World 3 is a multimodal world model that turns text, images, or a panorama into explorable 3D worlds whose objects can be moved and edited separately. It combines a generator, a reconstructor, and a coding-agent composer in one pipeline.",
+      "published_at": "2026-12-22T00:00:00Z",
+      "tags": [
+        "tencent",
+        "world-model",
+        "3d-generation",
+        "research"
+      ],
+      "id": "hy-world-3-towards-high-resolution-large-scale-and-editable-3d-worlds-generation",
+      "added_at": "2026-12-22T17:34:52Z"
+    },
+    {
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "summary": "Maximo Robotics' tracked robots, guided by its MaxIQ physical AI software, place heavy solar panels alongside human workers who fasten them, with the company claiming over 600 modules installed per robot per day. The system has completed more than 300,000 construction tasks at utility-scale solar projects.",
+      "published_at": "2026-12-21T15:29:00Z",
+      "tags": [
+        "robotics",
+        "physical-ai",
+        "solar",
+        "automation"
+      ],
+      "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage",
+      "added_at": "2026-12-22T17:34:52Z"
+    },
+    {
+      "title": "fal buys Stencil Labs to put coding agents under its AI video tools",
+      "url": "https://dealroom.co/news/183124-fal-buys-stencil-labs-to-put-coding-agents-under-its-ai-video-tools/",
+      "source": "Dealroom",
+      "summary": "fal acquired Stencil Labs, maker of the open-source omp coding agent, on undisclosed terms, planning to run omp underneath fal Agent for image and video and fal Worlds for gaming. The standalone omp CLI will stay independent under its founders, and fal also launched an omp pass subscription for access to multiple frontier models.",
+      "published_at": "2026-12-18T06:29:10Z",
+      "tags": [
+        "fal",
+        "acquisition",
+        "coding-agent",
+        "generative-media"
+      ],
+      "id": "fal-buys-stencil-labs-to-put-coding-agents-under-its-ai-video-tools",
+      "added_at": "2026-12-22T17:34:52Z"
+    },
+    {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "source": "TechCrunch",
@@ -14327,77 +14402,7 @@
       "url": "https://www.gadgets360.com/ai/news/openai-brings-chatgpt-health-to-android-lets-users-connect-wearables-fitness-apps-12379196",
       "id": "openai-brings-chatgpt-health-to-android-lets-users-connect-wearables-and-fitness",
       "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-26T11:21:16Z",
-      "source": "The Decoder",
-      "summary": "Nvidia told partners including Dell and Supermicro to stop shipping servers to four Southeast Asian countries after new US export controls aimed at blocking Chinese firms from renting AI compute abroad, throwing regional data-center deals into chaos.",
-      "tags": [
-        "nvidia",
-        "export-controls",
-        "ai-chips"
-      ],
-      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-      "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-      "id": "nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "title": "Anthropic has started paying out its copyright settlement to authors",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1043087/anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
-      "source": "The Verge",
-      "summary": "Anthropic has begun paying authors from its copyright settlement over the books used to train its AI models, with the first distributions now going out to eligible authors.",
-      "published_at": "2026-11-26T10:26:00Z",
-      "tags": [
-        "anthropic",
-        "copyright",
-        "authors"
-      ],
-      "id": "anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "title": "Google has a patent for custom AI video feeds",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge",
-      "summary": "Google has patented a system for generating personalized AI video feeds tailored to individual viewers, pointing to a possible future of fully customized video streams.",
-      "published_at": "2026-11-25T21:51:00Z",
-      "tags": [
-        "google",
-        "patent",
-        "video"
-      ],
-      "id": "google-has-a-patent-for-custom-ai-video-feeds",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "title": "Nothing's new AI earbuds put a screen on your neck",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "source": "The Verge",
-      "summary": "Nothing teased its upcoming Ear (note) earbuds, whose charging case carries a screen, positioning the device around AI features ahead of its December 8 unveiling.",
-      "published_at": "2026-11-25T16:00:00Z",
-      "tags": [
-        "nothing",
-        "earbuds",
-        "hardware"
-      ],
-      "id": "nothing-s-new-ai-earbuds-put-a-screen-on-your-neck",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Anthropic CEO Dario Amodei pushed back on claims that AI labs want to hand governance to AI, calling the suggestion absurd and drawing a line at recursive self-improvement without human supervision.",
-      "tags": [
-        "anthropic",
-        "ai-policy",
-        "agi"
-      ],
-      "title": "Anthropic's Dario Amodei calls accusations of surrendering human control to AI 'absurd'",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "id": "anthropic-s-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-a",
-      "added_at": "2026-11-26T14:41:20Z"
     }
   ],
-  "link": "archive_20261222_x3om.json"
+  "link": "archive_20261222_fuyt.json"
 }

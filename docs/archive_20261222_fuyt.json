@@ -1,0 +1,75 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-26T11:21:16Z",
+      "source": "The Decoder",
+      "summary": "Nvidia told partners including Dell and Supermicro to stop shipping servers to four Southeast Asian countries after new US export controls aimed at blocking Chinese firms from renting AI compute abroad, throwing regional data-center deals into chaos.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "ai-chips"
+      ],
+      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
+      "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
+      "id": "nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "title": "Anthropic has started paying out its copyright settlement to authors",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1043087/anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
+      "source": "The Verge",
+      "summary": "Anthropic has begun paying authors from its copyright settlement over the books used to train its AI models, with the first distributions now going out to eligible authors.",
+      "published_at": "2026-11-26T10:26:00Z",
+      "tags": [
+        "anthropic",
+        "copyright",
+        "authors"
+      ],
+      "id": "anthropic-has-started-paying-out-its-copyright-settlement-to-authors",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "title": "Google has a patent for custom AI video feeds",
+      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "source": "The Verge",
+      "summary": "Google has patented a system for generating personalized AI video feeds tailored to individual viewers, pointing to a possible future of fully customized video streams.",
+      "published_at": "2026-11-25T21:51:00Z",
+      "tags": [
+        "google",
+        "patent",
+        "video"
+      ],
+      "id": "google-has-a-patent-for-custom-ai-video-feeds",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "title": "Nothing's new AI earbuds put a screen on your neck",
+      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
+      "source": "The Verge",
+      "summary": "Nothing teased its upcoming Ear (note) earbuds, whose charging case carries a screen, positioning the device around AI features ahead of its December 8 unveiling.",
+      "published_at": "2026-11-25T16:00:00Z",
+      "tags": [
+        "nothing",
+        "earbuds",
+        "hardware"
+      ],
+      "id": "nothing-s-new-ai-earbuds-put-a-screen-on-your-neck",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Anthropic CEO Dario Amodei pushed back on claims that AI labs want to hand governance to AI, calling the suggestion absurd and drawing a line at recursive self-improvement without human supervision.",
+      "tags": [
+        "anthropic",
+        "ai-policy",
+        "agi"
+      ],
+      "title": "Anthropic's Dario Amodei calls accusations of surrendering human control to AI 'absurd'",
+      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "id": "anthropic-s-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-a",
+      "added_at": "2026-11-26T14:41:20Z"
+    }
+  ],
+  "link": "archive_20261222_x3om.json"
+}
