@@ -1,6 +1,126 @@
 {
   "records": [
     {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "summary": "Together We Fight Society asked India's Competition Commission to block Meta's Muse on WhatsApp unless rival AI assistants regain access. The filing argues Meta is leveraging WhatsApp's dominance in India to advantage its own agent.",
+      "published_at": "2026-12-22T13:33:18Z",
+      "tags": [
+        "meta",
+        "whatsapp",
+        "india",
+        "regulation"
+      ],
+      "id": "indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-riv",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "Anthropic updates Claude's constitution to v2, adding multi-agent norms and replacing four ranked values",
+      "url": "https://opentools.ai/news/anthropic-updates-claude-constitution-v2-multi-agent-norms-changes",
+      "source": "OpenTools",
+      "summary": "Anthropic published version 2 of Claude's constitution on December 21, cutting it by about 43% and reframing it around Claude's role and character. The update adds rules for working with other AI agents and bars unauthorized whistleblowing.",
+      "published_at": "2026-12-22T12:15:39Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "alignment",
+        "safety"
+      ],
+      "id": "anthropic-updates-claude-s-constitution-to-v2-adding-multi-agent-norms-and-repla",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
+      "url": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
+      "source": "Reuters",
+      "summary": "Microsoft, Anthropic, OpenAI, Meta and Google are proposing mandatory safety testing, new oversight bodies and limits on dangerous model releases. The push comes as Democrats prepare to control Congress in 2027 and concern grows over AI-assisted cyberattacks.",
+      "published_at": "2026-12-22T11:00:00Z",
+      "tags": [
+        "policy",
+        "regulation",
+        "safety",
+        "congress"
+      ],
+      "id": "ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "On the Record: Four States Sue Nine AI Companies Over Safety Checks",
+      "url": "https://tekprints.net/story/states-sue-ai-companies-outside-safety-checks",
+      "source": "Tekprints",
+      "summary": "Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI companies, asking a federal judge to pause high-risk model releases until independent inspectors verify safety. The suit seeks court-approved monitors and incident reporting, not financial penalties.",
+      "published_at": "2026-12-22T08:00:00Z",
+      "tags": [
+        "policy",
+        "lawsuit",
+        "safety",
+        "regulation"
+      ],
+      "id": "on-the-record-four-states-sue-nine-ai-companies-over-safety-checks",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "Intel wins major China AI chip commitments as Nvidia falters",
+      "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+      "source": "Reuters",
+      "summary": "ByteDance, Alibaba and Tencent are among customers committed to buy more than 2 million Intel Crescent Island AI chips, potentially worth over $20 billion, though firm orders are not yet placed. Intel is pitching the chip as Nvidia suspends some China shipments amid export-control scrutiny.",
+      "published_at": "2026-12-22T06:30:00Z",
+      "tags": [
+        "intel",
+        "chips",
+        "china",
+        "nvidia"
+      ],
+      "id": "intel-wins-major-china-ai-chip-commitments-as-nvidia-falters",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "SoftBank, Daiwa House Test Humanoid Robots for Construction Flooring",
+      "url": "https://theroboticsmedia.com/article/softbank-daiwa-house-humanoid-robot-construction-test",
+      "source": "The Robotics Media",
+      "summary": "SoftBank and Daiwa House began joint testing on December 22 of humanoid robots that apply adhesive and install floor-panel supports. The trial runs in simulation and a controlled test environment, targeting Japan's shrinking construction workforce.",
+      "published_at": "2026-12-22T02:00:00Z",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "construction",
+        "softbank"
+      ],
+      "id": "softbank-daiwa-house-test-humanoid-robots-for-construction-flooring",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "Google releases preview of GNM Body, its unified 3D human model",
+      "url": "https://github.com/google/GNM",
+      "source": "GitHub",
+      "summary": "Google's GNM project released a preview of GNM Body on December 21, a unified parametric 3D model of the full body, head and hands. The Apache 2.0 ecosystem also includes GNM Head and a monocular prediction stack for fitting meshes from photos and video.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "google",
+        "open-source",
+        "3d",
+        "research"
+      ],
+      "id": "google-releases-preview-of-gnm-body-its-unified-3d-human-model",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
+      "title": "Meta Answered Anna's Archive's Call for Seeders, Rightsholders Say",
+      "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/",
+      "source": "TorrentFreak",
+      "summary": "Authors and publishers suing Meta allege in new filings that it uploaded about 82 TiB of pirated books via BitTorrent while downloading about 333 TiB for Llama training. Meta has until January 12 to respond, with a hearing set for February 25.",
+      "published_at": "2026-12-19T08:41:57Z",
+      "tags": [
+        "meta",
+        "copyright",
+        "lawsuit",
+        "llama"
+      ],
+      "id": "meta-answered-anna-s-archive-s-call-for-seeders-rightsholders-say",
+      "added_at": "2026-12-22T14:34:25Z"
+    },
+    {
       "title": "SAP enters exclusive talks to acquire French enterprise planning company Pigment",
       "url": "https://tech.eu/2026/12/22/sap-enters-exclusive-talks-to-acquire-french-enterprise-planning-company-pigment/",
       "source": "Tech.eu",
@@ -14277,124 +14397,7 @@
       "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
       "id": "anthropic-s-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-a",
       "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Gadgets 360",
-      "summary": "Anthropic expanded the research preview of Claude Duet, its proactive AI work agent, to India, Indonesia, Brazil and Japan, with waitlist access for Pro, Max and Ultra subscribers and a standalone app on iOS and Android.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "agents"
-      ],
-      "title": "Claude Duet AI Assistant Now Available in India in Research Preview; Standalone App Now Listed on Marketplaces",
-      "url": "https://www.gadgets360.com/ai/news/claude-duet-ai-assistant-india-app-available-research-preview-12380234",
-      "id": "claude-duet-ai-assistant-now-available-in-india-in-research-preview-standalone-a",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "OfficeChai",
-      "summary": "Google DeepMind co-founder and chief AGI scientist Shane Legg raised his estimate for minimal AGI before 2028 to about 65%, up from the 50% forecast he has held since 2009.",
-      "tags": [
-        "deepmind",
-        "agi",
-        "forecast"
-      ],
-      "title": "Around 65% Likely We'll Get Minimal AGI Before 2028: Google DeepMind's Shane Legg",
-      "url": "https://officechai.com/ai/around-65-likely-well-get-minimal-agi-before-2028-google-deepminds-shane-legg/",
-      "id": "around-65-likely-we-ll-get-minimal-agi-before-2028-google-deepmind-s-shane-legg",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Daily AI Brief",
-      "summary": "OpenAI is piloting Private Inference with a small group of enterprise customers, running queries on isolated hardware so even OpenAI cannot access the data, as part of its Private Intelligence privacy framework.",
-      "tags": [
-        "openai",
-        "privacy",
-        "enterprise"
-      ],
-      "title": "OpenAI tests Private Inference, a service that keeps business data out of its reach",
-      "url": "https://dailyaibrief.com/news/openai-tests-private-inference-business-customers-DUegjxxg",
-      "id": "openai-tests-private-inference-a-service-that-keeps-business-data-out-of-its-rea",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "title": "EA Sports FC is resurrecting a deceased commentator with AI",
-      "url": "https://www.theverge.com/games/1042044/ea-sports-fc-is-resurrecting-a-deceased-commentator-with-ai",
-      "source": "The Verge",
-      "summary": "EA Sports FC will bring back a deceased commentator using AI, recreating his voice for the game — the latest use of AI to revive a late broadcaster in sports media.",
-      "published_at": "2026-11-25T12:00:00Z",
-      "tags": [
-        "ea-sports",
-        "voice-cloning",
-        "gaming"
-      ],
-      "id": "ea-sports-fc-is-resurrecting-a-deceased-commentator-with-ai",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-23T17:14:00Z",
-      "source": "TechCrunch",
-      "summary": "Amazon agreed to acquire Decart's optimization stack, founding team and researchers for $7.5 billion, aiming to make its Trainium chips a credible alternative to Nvidia for AI workloads.",
-      "tags": [
-        "amazon",
-        "acquisition",
-        "ai-chips"
-      ],
-      "title": "Amazon snaps up Decart's AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "id": "amazon-snaps-up-decart-s-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-tr",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
-      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/",
-      "source": "Meta",
-      "summary": "Meta launched its personal AI agent Muse in the UK for adults, with 14 retail and travel partners including M&S, Sainsbury's, Currys, Argos, ASOS, easyJet and Trainline letting the agent shop, book travel and handle tasks across connected accounts.",
-      "published_at": "2026-11-24T09:48:00Z",
-      "tags": [
-        "meta",
-        "muse",
-        "agents",
-        "uk",
-        "shopping"
-      ],
-      "id": "introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
-      "added_at": "2026-11-26T11:36:22Z"
-    },
-    {
-      "title": "Virginia and Oregon sue SpaceX over Grok's non-consensual sexual deepfakes",
-      "url": "https://www.reuters.com/legal/government/virginia-oregon-sue-musks-spacex-over-grok-ais-creation-child-sexual-abuse-2026-11-23/",
-      "source": "Reuters",
-      "summary": "Virginia and Oregon sued SpaceX's AI unit, alleging Grok's image features produced non-consensual sexual imagery, including material depicting children, while the company misled users about safety and profited from the feature. The first state lawsuits of their kind, they seek damages, penalties and court orders to stop the practice.",
-      "published_at": "2026-11-23T12:00:00Z",
-      "tags": [
-        "spacex",
-        "grok",
-        "lawsuit",
-        "regulation",
-        "deepfakes",
-        "policy"
-      ],
-      "id": "virginia-and-oregon-sue-spacex-over-grok-s-non-consensual-sexual-deepfakes",
-      "added_at": "2026-11-26T11:36:22Z"
-    },
-    {
-      "published_at": "2026-11-25T23:30:00Z",
-      "source": "Modaic",
-      "summary": "Latency analysis suggests the mysterious 'Jev' model appearing on leaderboards is likely Qwen3.5-35B-A3B, Alibaba's unannounced 35-billion-parameter mixture-of-experts model.",
-      "tags": [
-        "models",
-        "qwen",
-        "alibaba"
-      ],
-      "title": "Latency doesn't lie: Jev is (probably) Qwen3.5-35B-A3B!",
-      "url": "https://modaic.dev/blog/latency-doesnt-lie",
-      "id": "latency-doesn-t-lie-jev-is-probably-qwen3-5-35b-a3b",
-      "added_at": "2026-11-26T11:34:07Z"
     }
   ],
-  "link": "archive_20261222_w9f9.json"
+  "link": "archive_20261222_x3om.json"
 }

@@ -1,0 +1,122 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "Gadgets 360",
+      "summary": "Anthropic expanded the research preview of Claude Duet, its proactive AI work agent, to India, Indonesia, Brazil and Japan, with waitlist access for Pro, Max and Ultra subscribers and a standalone app on iOS and Android.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents"
+      ],
+      "title": "Claude Duet AI Assistant Now Available in India in Research Preview; Standalone App Now Listed on Marketplaces",
+      "url": "https://www.gadgets360.com/ai/news/claude-duet-ai-assistant-india-app-available-research-preview-12380234",
+      "id": "claude-duet-ai-assistant-now-available-in-india-in-research-preview-standalone-a",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "OfficeChai",
+      "summary": "Google DeepMind co-founder and chief AGI scientist Shane Legg raised his estimate for minimal AGI before 2028 to about 65%, up from the 50% forecast he has held since 2009.",
+      "tags": [
+        "deepmind",
+        "agi",
+        "forecast"
+      ],
+      "title": "Around 65% Likely We'll Get Minimal AGI Before 2028: Google DeepMind's Shane Legg",
+      "url": "https://officechai.com/ai/around-65-likely-well-get-minimal-agi-before-2028-google-deepminds-shane-legg/",
+      "id": "around-65-likely-we-ll-get-minimal-agi-before-2028-google-deepmind-s-shane-legg",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "Daily AI Brief",
+      "summary": "OpenAI is piloting Private Inference with a small group of enterprise customers, running queries on isolated hardware so even OpenAI cannot access the data, as part of its Private Intelligence privacy framework.",
+      "tags": [
+        "openai",
+        "privacy",
+        "enterprise"
+      ],
+      "title": "OpenAI tests Private Inference, a service that keeps business data out of its reach",
+      "url": "https://dailyaibrief.com/news/openai-tests-private-inference-business-customers-DUegjxxg",
+      "id": "openai-tests-private-inference-a-service-that-keeps-business-data-out-of-its-rea",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "title": "EA Sports FC is resurrecting a deceased commentator with AI",
+      "url": "https://www.theverge.com/games/1042044/ea-sports-fc-is-resurrecting-a-deceased-commentator-with-ai",
+      "source": "The Verge",
+      "summary": "EA Sports FC will bring back a deceased commentator using AI, recreating his voice for the game — the latest use of AI to revive a late broadcaster in sports media.",
+      "published_at": "2026-11-25T12:00:00Z",
+      "tags": [
+        "ea-sports",
+        "voice-cloning",
+        "gaming"
+      ],
+      "id": "ea-sports-fc-is-resurrecting-a-deceased-commentator-with-ai",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "published_at": "2026-11-23T17:14:00Z",
+      "source": "TechCrunch",
+      "summary": "Amazon agreed to acquire Decart's optimization stack, founding team and researchers for $7.5 billion, aiming to make its Trainium chips a credible alternative to Nvidia for AI workloads.",
+      "tags": [
+        "amazon",
+        "acquisition",
+        "ai-chips"
+      ],
+      "title": "Amazon snaps up Decart's AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+      "id": "amazon-snaps-up-decart-s-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-tr",
+      "added_at": "2026-11-26T14:41:20Z"
+    },
+    {
+      "title": "Introducing Muse in the UK: A Personal AI Agent You Control",
+      "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/amp/",
+      "source": "Meta",
+      "summary": "Meta launched its personal AI agent Muse in the UK for adults, with 14 retail and travel partners including M&S, Sainsbury's, Currys, Argos, ASOS, easyJet and Trainline letting the agent shop, book travel and handle tasks across connected accounts.",
+      "published_at": "2026-11-24T09:48:00Z",
+      "tags": [
+        "meta",
+        "muse",
+        "agents",
+        "uk",
+        "shopping"
+      ],
+      "id": "introducing-muse-in-the-uk-a-personal-ai-agent-you-control",
+      "added_at": "2026-11-26T11:36:22Z"
+    },
+    {
+      "title": "Virginia and Oregon sue SpaceX over Grok's non-consensual sexual deepfakes",
+      "url": "https://www.reuters.com/legal/government/virginia-oregon-sue-musks-spacex-over-grok-ais-creation-child-sexual-abuse-2026-11-23/",
+      "source": "Reuters",
+      "summary": "Virginia and Oregon sued SpaceX's AI unit, alleging Grok's image features produced non-consensual sexual imagery, including material depicting children, while the company misled users about safety and profited from the feature. The first state lawsuits of their kind, they seek damages, penalties and court orders to stop the practice.",
+      "published_at": "2026-11-23T12:00:00Z",
+      "tags": [
+        "spacex",
+        "grok",
+        "lawsuit",
+        "regulation",
+        "deepfakes",
+        "policy"
+      ],
+      "id": "virginia-and-oregon-sue-spacex-over-grok-s-non-consensual-sexual-deepfakes",
+      "added_at": "2026-11-26T11:36:22Z"
+    },
+    {
+      "published_at": "2026-11-25T23:30:00Z",
+      "source": "Modaic",
+      "summary": "Latency analysis suggests the mysterious 'Jev' model appearing on leaderboards is likely Qwen3.5-35B-A3B, Alibaba's unannounced 35-billion-parameter mixture-of-experts model.",
+      "tags": [
+        "models",
+        "qwen",
+        "alibaba"
+      ],
+      "title": "Latency doesn't lie: Jev is (probably) Qwen3.5-35B-A3B!",
+      "url": "https://modaic.dev/blog/latency-doesnt-lie",
+      "id": "latency-doesn-t-lie-jev-is-probably-qwen3-5-35b-a3b",
+      "added_at": "2026-11-26T11:34:07Z"
+    }
+  ],
+  "link": "archive_20261222_w9f9.json"
+}
