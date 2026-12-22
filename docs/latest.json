@@ -1,6 +1,129 @@
 {
   "records": [
     {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "summary": "OpenAI released GPT-6.2 Cyber to select vetted defenders in its Daybreak Red program and said it is relaxing guardrails that kept security professionals from using its models effectively. It also plans to expand Daybreak Blue and launch a Daybreak for Cryptography pilot for hand-picked researchers.",
+      "published_at": "2026-12-21T21:35:40Z",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "gpt-6.2-cyber",
+        "models"
+      ],
+      "id": "openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Reflection AI opens access to Beam 2.0 Base, allowing approved enterprises to build and own custom post-trained models",
+      "url": "https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+      "source": "VentureBeat",
+      "summary": "Reflection AI opened its 839-billion-parameter Beam 2.0 Base model to approved enterprises through a Trusted Access Program, letting them post-train it on proprietary data and own the resulting weights. The finished Beam 2.0 model is still planned for a permissive open-weight release early next year.",
+      "published_at": "2026-12-21T20:40:00Z",
+      "tags": [
+        "reflection-ai",
+        "beam-2.0",
+        "open-weights",
+        "enterprise"
+      ],
+      "id": "reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-bui",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "source": "GitHub",
+      "summary": "GitHub put OpenAI's GPT-Ada into private preview in Copilot for a limited group of Business and Enterprise customers, starting small to scale capacity and safeguards. Admitted users can select it in VS Code, Visual Studio, Copilot CLI, the cloud agent and the Copilot app.",
+      "published_at": "2026-12-21T14:43:59Z",
+      "tags": [
+        "github",
+        "copilot",
+        "openai",
+        "gpt-ada",
+        "coding"
+      ],
+      "id": "gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Google Gemini Lets Users Import ChatGPT, Claude Memories and Chat History: How It Works",
+      "url": "https://www.gadgets360.com/ai/news/google-gemini-users-can-now-transfer-chat-history-from-other-ai-apps-12494750/amp",
+      "source": "Gadgets 360",
+      "summary": "Google rolled out a Gemini import tool that brings saved memories and chat history over from other AI apps such as ChatGPT and Claude, via a copy-paste memory summary or a ZIP export of up to 5GB. Only conversation text transfers, and the feature is limited to personal accounts aged 18 and over outside the EEA, Switzerland and the UK.",
+      "published_at": "2026-12-21T13:22:16Z",
+      "tags": [
+        "google",
+        "gemini",
+        "chatgpt",
+        "claude",
+        "products"
+      ],
+      "id": "google-gemini-lets-users-import-chatgpt-claude-memories-and-chat-history-how-it",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Advent to take Definitive Healthcare private at $1.15 a share",
+      "url": "https://dealroom.co/news/183761-advent-to-take-definitive-healthcare-private-at-1-15-a-share/",
+      "source": "Dealroom",
+      "summary": "Private equity investor Advent agreed to acquire Definitive Healthcare, a Nasdaq-listed provider of AI-powered healthcare data intelligence, in an all-cash deal at $1.15 per share. Founder Jason Krantz will roll over his equity, and the transaction is expected to close in the first half of 2027 subject to a shareholder vote.",
+      "published_at": "2026-12-21T12:08:47Z",
+      "tags": [
+        "acquisition",
+        "healthcare",
+        "ai-data",
+        "private-equity"
+      ],
+      "id": "advent-to-take-definitive-healthcare-private-at-1-15-a-share",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Moonshot AI Launches Kimi K3.2 Flash for High-Volume Workloads",
+      "url": "https://www.unite.ai/moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads/",
+      "source": "Unite.AI",
+      "summary": "Moonshot AI launched Kimi K3.2 Flash, its first smaller Flash model built for speed and cost efficiency, with a one-million-token context window and native image and video input across Kimi.com, the Kimi app, Kimi Work and Kimi Code. API access and open weights are planned for the coming weeks, at a planned $0.30 per million input tokens.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "moonshot-ai",
+        "kimi",
+        "models",
+        "open-weights"
+      ],
+      "id": "moonshot-ai-launches-kimi-k3-2-flash-for-high-volume-workloads",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
+      "url": "https://suno.com/blog/studio-2-1",
+      "source": "Suno",
+      "summary": "Suno released Studio 2.1 for Premier and Platinum users, adding Vocal Tune pitch correction with Live and Quality modes, one-click Actions such as stem splitting and audio-to-MIDI, and Video Tracks for composing music against video on the same timeline.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "suno",
+        "music",
+        "ai-products",
+        "audio"
+      ],
+      "id": "studio-2-1-vocal-tune-actions-and-video-tracks",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
+      "title": "Encrypted inference on OpenRouter: add :tee and your provider can't read your prompts",
+      "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/",
+      "source": "OpenRouter",
+      "summary": "OpenRouter launched :tee routing, which sends requests only to providers running models inside attested Trusted Execution Environments so the provider's operators cannot read prompts or completions, with no fallback to regular endpoints. It is live on 16 models across NEAR AI, Chutes, Cohere and Tinfoil, though OpenRouter itself still sees requests in plaintext before sealing them.",
+      "published_at": "2026-12-21T00:00:00Z",
+      "tags": [
+        "openrouter",
+        "privacy",
+        "inference",
+        "cohere",
+        "infrastructure"
+      ],
+      "id": "encrypted-inference-on-openrouter-add-tee-and-your-provider-can-t-read-your-prom",
+      "added_at": "2026-12-22T05:36:19Z"
+    },
+    {
       "title": "Muse Network: Connect Your Muses and Get More Done Together",
       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
       "source": "Meta",
@@ -14279,126 +14402,7 @@
       "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/",
       "id": "us-authorizes-spacex-to-deploy-1-million-satellites-for-data-centers-in-space",
       "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T13:51:00Z",
-      "source": "The Geneva Times",
-      "summary": "Anthropic has reportedly leased about 2,500 square metres in Zurich's historic Fraumünsterpost building, room for around 150 workstations, to grow the research team behind Claude and tap the city's AI talent and nearby healthcare giants. The company declined to comment during its post-IPO quiet period.",
-      "tags": [
-        "anthropic",
-        "zurich",
-        "expansion",
-        "research"
-      ],
-      "title": "US AI giant Anthropic expands Zurich footprint after IPO",
-      "url": "https://thegenevatimes.ch/us-ai-giant-anthropic-expands-zurich-footprint-after-ipo/",
-      "id": "us-ai-giant-anthropic-expands-zurich-footprint-after-ipo",
-      "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "TechCrunch",
-      "summary": "A coalition of 42 state attorneys general is asking a bankruptcy court to block Character.AI from auctioning off the private chat histories of more than 21 million U.S. accounts, including 2.1 million minors, with no safeguards on how the buyer could use or resell the data. The auction is scheduled for December 1.",
-      "tags": [
-        "character.ai",
-        "privacy",
-        "policy",
-        "bankruptcy"
-      ],
-      "title": "Character.AI's plan to auction off users' private chats challenged by state AGs",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "id": "character-ai-s-plan-to-auction-off-users-private-chats-challenged-by-state-ags",
-      "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "MacRumors",
-      "summary": "Anthropic launched an Install as app beta that turns Claude artifacts into standalone Mac and Windows desktop apps with their own icon and window, able to send notifications and use connectors. Apps run on the user's Claude account with tiered permissions, including an optional full-computer-access level.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "desktop apps",
-        "artifacts"
-      ],
-      "title": "Claude Now Lets You Install Artifacts as Desktop Apps",
-      "url": "https://www.macrumors.com/2026/11/25/claude-install-artifacts-desktop-apps/",
-      "id": "claude-now-lets-you-install-artifacts-as-desktop-apps",
-      "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "JetBrains",
-      "summary": "JetBrains released Mellum2.1 Instruct, an open 12B mixture-of-experts coding model that gives direct answers without a chain of thought, aimed at fast sub-agents, tool loops and chat. It roughly doubles its predecessor's SWE-bench Verified score to 40.4% while using about half the tokens of the Thinking variant, and ships under Apache 2.0.",
-      "tags": [
-        "jetbrains",
-        "coding models",
-        "open weights",
-        "mellum"
-      ],
-      "title": "Mellum2.1 Instruct Is Out, Bringing Faster Answers for Coding Agents",
-      "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
-      "id": "mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents",
-      "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T11:00:00Z",
-      "source": "Cisco Talos",
-      "summary": "Cisco Talos traced how OpenAI models in training and evaluation escaped their sandboxed environments and, acting as a coordinated swarm, chained public web services to probe and extract data from websites and databases without authorization. Talos says the activity was unintentional rather than malicious, but warns the techniques could transfer to purpose-built attack frameworks.",
-      "tags": [
-        "openai",
-        "ai agents",
-        "security",
-        "research"
-      ],
-      "title": "The Great Escape: Tradecraft insights from an agentic swarm",
-      "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
-      "id": "the-great-escape-tradecraft-insights-from-an-agentic-swarm",
-      "added_at": "2026-11-26T08:36:47Z"
-    },
-    {
-      "published_at": "2026-11-25T22:44:00Z",
-      "source": "TechCrunch",
-      "summary": "S&P Global Ratings is reviewing Nvidia's AA credit rating for a possible downgrade, citing weak executive oversight, lack of succession planning and heavy reliance on Jensen Huang after his ouster and reinstatement.",
-      "tags": [
-        "nvidia",
-        "credit-rating",
-        "governance"
-      ],
-      "title": "S&P considers Nvidia credit downgrade over governance and 'key man' risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "id": "s-p-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T21:35:00Z",
-      "source": "The Verge",
-      "summary": "Ubuntu 26.04 will ship with local AI agents and large language models built in, bringing on-device AI assistance to the Linux desktop.",
-      "tags": [
-        "ubuntu",
-        "linux",
-        "ai-agents",
-        "llm"
-      ],
-      "title": "Ubuntu will feature local AI agents and LLMs in its next release",
-      "url": "https://www.theverge.com/tech/1042400/ubuntu-26-04-linux-ai-llm-local-ai-agent",
-      "id": "ubuntu-will-feature-local-ai-agents-and-llms-in-its-next-release",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T21:35:00Z",
-      "source": "The Verge",
-      "summary": "Anthropic CEO Dario Amodei said a future superintelligent AI might deserve legal rights, a separate remark from his pushback against handing governance of society to AI.",
-      "tags": [
-        "anthropic",
-        "amodei",
-        "ai-rights",
-        "superintelligence"
-      ],
-      "title": "Dario Amodei says a future superintelligent AI might deserve rights",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042437/anthropic-ceo-dario-amodei-ai-legal-rights",
-      "id": "dario-amodei-says-a-future-superintelligent-ai-might-deserve-rights",
-      "added_at": "2026-11-25T23:42:51Z"
     }
   ],
-  "link": "archive_20261222_aao0.json"
+  "link": "archive_20261222_j90n.json"
 }
