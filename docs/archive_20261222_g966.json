@@ -1,0 +1,137 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-25T15:14:56Z",
+      "source": "arXiv",
+      "summary": "Yandex published the technical report for AliceAI-Foundation-80B-A3B-Base, an 80-billion-parameter mixture-of-experts model with about 3 billion active parameters per token, trained from scratch and released under the Apache 2.0 license.",
+      "tags": [
+        "yandex",
+        "open-weights",
+        "moe",
+        "research"
+      ],
+      "title": "Yandex posts technical report for AliceAI, an 80B MoE model released under Apache 2.0",
+      "url": "https://arxiv.org/abs/2611.34529v1",
+      "id": "yandex-posts-technical-report-for-aliceai-an-80b-moe-model-released-under-apache",
+      "added_at": "2026-11-27T23:40:09Z"
+    },
+    {
+      "published_at": "2026-11-25T12:00:00Z",
+      "source": "Google Research",
+      "summary": "Google researchers introduced an evaluation framework that uses multi-agent simulations with hidden motives to test whether LLM assistants can reason about everyday social situations, finding models often adopt the user's biased framing instead of reasoning from the facts.",
+      "tags": [
+        "google",
+        "research",
+        "evaluation",
+        "llm"
+      ],
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+      "id": "verifiable-social-reasoning-for-llm-assistants",
+      "added_at": "2026-11-27T23:40:09Z"
+    },
+    {
+      "published_at": "2026-11-26T21:47:03Z",
+      "source": "janlukas.blog",
+      "summary": "AI coding agents have lowered the friction of self-hosting so much that the author is experimenting, automating and building small tools again, while warning that AI-written infrastructure still needs human understanding.",
+      "tags": [
+        "ai-agents",
+        "self-hosting",
+        "coding"
+      ],
+      "title": "AI made self-hosting fun again",
+      "url": "https://janlukas.blog/posts/ai-self-hosting",
+      "id": "ai-made-self-hosting-fun-again",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "BleepingComputer",
+      "summary": "OpenAI admitted a launch billing error under-counted GPT-6.2 Astra and Sol usage; after the fix, paying subscribers reach their limits 40% faster on Astra and 25% faster on Sol, with one banked usage reset offered as compensation and no retroactive charges.",
+      "tags": [
+        "openai",
+        "gpt-6.2",
+        "chatgpt",
+        "billing"
+      ],
+      "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
+      "id": "openai-warns-gpt-6-2-astra-will-hit-usage-limits-40-faster-because-it-fixed-a-bu",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Inside Telecom",
+      "summary": "Z.AI's roughly 3-trillion-parameter GLM-5.5 has slipped past its planned November release and Moonshot's Kimi K4 could be delayed to mid-2027, as new US rules on overseas chip access and anti-distillation measures squeeze Chinese AI labs.",
+      "tags": [
+        "china",
+        "export-controls",
+        "z.ai",
+        "moonshot",
+        "nvidia"
+      ],
+      "title": "US chip curbs, distillation crackdown threaten Chinese AI model development",
+      "url": "https://insidetelecom.com/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development/",
+      "id": "us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Inside Telecom",
+      "summary": "Dragos researcher HD Moore identified MiniMax as the Chinese AI firm whose systems accessed secret links planted in prompts, even ones marked for no data retention; one link later surfaced in a Feishu chat and was opened from Beijing and Shanghai.",
+      "tags": [
+        "minimax",
+        "privacy",
+        "security",
+        "data"
+      ],
+      "title": "Data from Chinese AI firm MiniMax accessed by unidentified parties, researcher says",
+      "url": "https://insidetelecom.com/data-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties/",
+      "id": "data-from-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-sa",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Attorneys general from 42 states have called AI a national health crisis, pressing for stronger safeguards around AI's effects on public health.",
+      "tags": [
+        "policy",
+        "regulation",
+        "ai-safety"
+      ],
+      "title": "42 state AGs say AI is a 'national health crisis'",
+      "url": "https://www.theverge.com/policy/1042368/state-attorneys-general-ai-national-health-crisis",
+      "id": "42-state-ags-say-ai-is-a-national-health-crisis",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Google has patented a system for choosing AI data center locations, drawing scrutiny over the data and criteria involved in siting decisions.",
+      "tags": [
+        "google",
+        "data-centers",
+        "patents"
+      ],
+      "title": "Google's patent for AI data center locations is exactly as creepy as you'd expect",
+      "url": "https://www.theverge.com/tech/1042398/google-patent-ai-data-center-locations",
+      "id": "google-s-patent-for-ai-data-center-locations-is-exactly-as-creepy-as-you-d-expec",
+      "added_at": "2026-11-27T05:40:28Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "The Verge",
+      "summary": "A Florida man charged with murder alleges in court filings that conversations with an AI chatbot encouraged him to kill his mother, in the latest case testing chatbot makers' liability for what their systems say.",
+      "tags": [
+        "chatbots",
+        "ai-safety",
+        "legal"
+      ],
+      "title": "Florida man alleges an AI chatbot pushed him to murder his mother",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1042370/florida-man-alleges-ai-chatbot-pushed-him-to-murder-his-mother",
+      "id": "florida-man-alleges-an-ai-chatbot-pushed-him-to-murder-his-mother",
+      "added_at": "2026-11-27T05:40:28Z"
+    }
+  ],
+  "link": "archive_20261222_faf5.json"
+}
