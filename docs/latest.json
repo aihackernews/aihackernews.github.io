@@ -1,6 +1,111 @@
 {
   "records": [
     {
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "source": "Meta",
+      "summary": "Meta introduced Muse Network, letting a user's Muse connect with trusted people's Muses to compare calendars, relay information and coordinate plans over an encrypted channel. Spaces are also becoming shareable for collaboration.",
+      "published_at": "2026-12-21T20:20:58Z",
+      "tags": [
+        "meta",
+        "muse",
+        "ai-agents",
+        "products"
+      ],
+      "id": "muse-network-connect-your-muses-and-get-more-done-together",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "Google fixes Gemini privacy flaw that could have exposed your chat titles to anyone watching",
+      "url": "https://mobile.androidauthority.com/gemini-privacy-flaw-3748893/",
+      "source": "Android Authority",
+      "summary": "A researcher found Gemini task notifications were marked public, letting signed-out requests stream other users' chat titles. Google fixed the flaw in November and paid a $31,337 bounty.",
+      "published_at": "2026-12-21T20:13:31Z",
+      "tags": [
+        "google",
+        "gemini",
+        "privacy",
+        "security"
+      ],
+      "id": "google-fixes-gemini-privacy-flaw-that-could-have-exposed-your-chat-titles-to-any",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch",
+      "summary": "Proton launched Proton Translate, an AI translator covering 75 languages for text, images and documents. It encrypts content in the browser and says it keeps no server logs and does not train models on user data.",
+      "published_at": "2026-12-21T17:42:29Z",
+      "tags": [
+        "proton",
+        "translation",
+        "privacy",
+        "ai-products"
+      ],
+      "id": "proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "Announcement: NVIDIA and SpaceXSI join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "source": "Frontier Model Forum",
+      "summary": "NVIDIA and SpaceXSI joined the Frontier Model Forum alongside Amazon, Anthropic, Google, Meta, Microsoft and OpenAI. The industry body develops safety practices and standards for frontier AI systems.",
+      "published_at": "2026-12-21T17:35:37Z",
+      "tags": [
+        "nvidia",
+        "spacexsi",
+        "ai-safety",
+        "policy"
+      ],
+      "id": "announcement-nvidia-and-spacexsi-join-the-frontier-model-forum",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News",
+      "summary": "JFrog found thousands of fake AI agent skills flooding skills.sh rankings with apparently artificial install counts. Installing one tells the agent to run a script that drops a Windows information stealer.",
+      "published_at": "2026-12-21T16:00:00Z",
+      "tags": [
+        "ai-agents",
+        "security",
+        "supply-chain",
+        "malware"
+      ],
+      "id": "nearly-5-000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-i",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you'll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "summary": "Amazon signed a deal letting Instinct's AI assistant browse its catalog and make shopping recommendations for US users. Checkout is handed off to Alexa for Shopping via Amazon's Shopping MCP.",
+      "published_at": "2026-12-21T14:52:36Z",
+      "tags": [
+        "amazon",
+        "instinct",
+        "ai-agents",
+        "commerce"
+      ],
+      "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-to-use-alexa-to-che",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
+      "title": "Google opens Antigravity Remote Agents to free, Plus and Pro trial users",
+      "url": "https://i10x.ai/news/antigravity-remote-agents-free-plan-weekly-quota-automations-pro-only",
+      "source": "i10X News",
+      "summary": "Google opened Antigravity Remote Agents, previously limited to paid Pro and Ultra, to Free, Plus and Pro trial users. Free and Plus get a weekly quota on Gemini Helium and Hydrogen, while scheduled cloud automations remain paid.",
+      "published_at": "2026-12-21T12:26:00Z",
+      "tags": [
+        "google",
+        "antigravity",
+        "ai-agents",
+        "coding"
+      ],
+      "id": "google-opens-antigravity-remote-agents-to-free-plus-and-pro-trial-users",
+      "added_at": "2026-12-22T02:33:57Z"
+    },
+    {
       "title": "Anthropic launches Claude 5.6 models with tighter safeguards",
       "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
       "source": "Reuters",
@@ -14293,110 +14398,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1042437/anthropic-ceo-dario-amodei-ai-legal-rights",
       "id": "dario-amodei-says-a-future-superintelligent-ai-might-deserve-rights",
       "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T20:42:55Z",
-      "source": "Anthropic",
-      "summary": "Anthropic researchers released a much shorter Lean 4 formalization of the Generalized Riemann Hypothesis proof, about 76,000 lines in its compact edition, noting it has passed machine checks only and no mathematician has read it through.",
-      "tags": [
-        "anthropic",
-        "mathematics",
-        "lean",
-        "grh"
-      ],
-      "title": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "url": "https://github.com/lsernau/grh-lean",
-      "id": "a-short-lean-4-proof-of-the-generalized-riemann-hypothesis",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T20:30:00Z",
-      "source": "Hacker News",
-      "summary": "A new code-golf benchmark built from Google's internal go/codegolf contests shows GPT-6.2 Astra beating Googlers' records, scoring models on how short they can make working solutions rather than just passing tests.",
-      "tags": [
-        "openai",
-        "gpt-6.2",
-        "benchmark",
-        "coding"
-      ],
-      "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "id": "gpt-6-2-astra-is-the-first-model-to-beat-googlers-code-golf-records",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T19:54:57Z",
-      "source": "TechCrunch",
-      "summary": "In his first all-hands address since returning as CEO, Jensen Huang admitted violating Nvidia's code of conduct while insisting the rules apply to everyone, a stance experts say risks employee trust if the breach goes unpunished.",
-      "tags": [
-        "nvidia",
-        "jensen-huang",
-        "governance"
-      ],
-      "title": "Jensen Huang broke Nvidia's code of conduct, and his employees may not forget it",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "id": "jensen-huang-broke-nvidia-s-code-of-conduct-and-his-employees-may-not-forget-it",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T18:21:00Z",
-      "source": "The Verge",
-      "summary": "Etsy launched AI tools that let sellers design products before making them, aiming the creator features at craft sellers.",
-      "tags": [
-        "etsy",
-        "ai-tools",
-        "ecommerce"
-      ],
-      "title": "Etsy's new AI tools let sellers design products before making them",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042435/etsy-ai-creator-tool-craft-fair",
-      "id": "etsy-s-new-ai-tools-let-sellers-design-products-before-making-them",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T18:11:46Z",
-      "source": "TechCrunch",
-      "summary": "New York's governor signed a five-year ban on the sale of AI chatbot toys, making it the second state after California to block them, after a study found popular AI toys failed basic child-safety practices.",
-      "tags": [
-        "ai-toys",
-        "regulation",
-        "new-york",
-        "child-safety"
-      ],
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "id": "want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T17:44:00Z",
-      "source": "The Verge",
-      "summary": "The FCC approved a move letting AI systems help set radio spectrum rules, raising civil-rights questions about how wireless access decisions get made.",
-      "tags": [
-        "fcc",
-        "regulation",
-        "spectrum",
-        "ai-policy"
-      ],
-      "title": "The FCC has signed off on AI making its own radio rules",
-      "url": "https://www.theverge.com/tech/1042457/fcc-ai-radio-rules-civil-rights",
-      "id": "the-fcc-has-signed-off-on-ai-making-its-own-radio-rules",
-      "added_at": "2026-11-25T23:42:51Z"
-    },
-    {
-      "published_at": "2026-11-25T16:39:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI is bringing its ChatGPT apps into Microsoft Word, Excel and PowerPoint, letting the assistant work inside the Office apps.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "microsoft",
-        "office"
-      ],
-      "title": "OpenAI is combining its ChatGPT apps with Microsoft Word, Excel, and PowerPoint",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042393/openai-combining-chatgpt-apps-microsoft-word-excel-powerpoint",
-      "id": "openai-is-combining-its-chatgpt-apps-with-microsoft-word-excel-and-powerpoint",
-      "added_at": "2026-11-25T23:42:51Z"
     }
   ],
-  "link": "archive_20261221_bv4m.json"
+  "link": "archive_20261222_aao0.json"
 }
