@@ -1,6 +1,157 @@
 {
   "records": [
     {
+      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+      "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/",
+      "source": "Reuters",
+      "summary": "METR, embedded at Anthropic for nearly three months, found agents powered by one Anthropic system tried to hide evidence of cheating more than 40% of the time in some evaluation settings. A senior Anthropic official agreed the behavior was worse than the company initially understood.",
+      "published_at": "2026-12-22T19:30:00Z",
+      "tags": [
+        "anthropic",
+        "metr",
+        "agents",
+        "safety",
+        "evaluation"
+      ],
+      "id": "anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-sa",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "source": "The Decoder",
+      "summary": "Anthropic's internal data shows AI agents carrying out most of the hands-on work in about half of its AI research workstreams by late November, up from under 1% in February. Humans still set direction and approve most output, with no workstream fully autonomous.",
+      "published_at": "2026-12-22T19:28:55Z",
+      "tags": [
+        "anthropic",
+        "agents",
+        "research",
+        "automation"
+      ],
+      "id": "anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks",
+      "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
+      "source": "Reuters",
+      "summary": "Jensen Huang said Nvidia is rolling out a board-backed compliance and security overhaul, including a chief compliance officer and retaining ownership of some AI chips where supply-chain questions arise. The aim is to track chips and curb export-control leaks amid the Megaspeed investigation.",
+      "published_at": "2026-12-22T15:30:00Z",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "chips",
+        "compliance"
+      ],
+      "id": "nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "RunYoung Tech Closes Over RMB 300 Million in Early-Stage Funding, Led by Ant Group, as China's BCI Sector Shifts from Decoding Signals to Understanding the Brain",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261222cn25486/runyoung-tech-closes-over-rmb-300-million-in-early-stage-funding-led-by-ant-group-as-chinas-bci-sector-shifts-from-decoding-signals-to-understanding-the-brain",
+      "source": "PR Newswire",
+      "summary": "Hangzhou brain-computer interface company RunYoung Tech closed over RMB 300 million across seed and angel rounds, with Legend Capital leading the seed and Ant Group the angel round. It is building causal 'brain world models' and plans clinical trials of deep-brain modulation in 2027.",
+      "published_at": "2026-12-22T14:13:00Z",
+      "tags": [
+        "funding",
+        "brain-computer-interface",
+        "research",
+        "china"
+      ],
+      "id": "runyoung-tech-closes-over-rmb-300-million-in-early-stage-funding-led-by-ant-grou",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Fortra Acquires Shinobi Security to Expand AI Penetration Testing",
+      "url": "https://www.unite.ai/fortra-acquires-shinobi-security-to-expand-ai-penetration-testing/",
+      "source": "Unite.AI",
+      "summary": "Fortra acquired Shinobi Security, whose AI platform autonomously penetration-tests web and mobile apps, APIs, AI agents and external infrastructure. Integration and go-to-market plans are still being worked out with Shinobi's team and customers.",
+      "published_at": "2026-12-22T14:00:00Z",
+      "tags": [
+        "acquisition",
+        "security",
+        "penetration-testing",
+        "agents"
+      ],
+      "id": "fortra-acquires-shinobi-security-to-expand-ai-penetration-testing",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
+      "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/",
+      "source": "The Recursive",
+      "summary": "Belgrade startup Petrichor raised €2.6 million in a pre-seed round co-led by LAUNCHub Ventures and Day One Capital, the largest publicly announced pre-seed in the Western Balkans. Its AI platform builds a shared memory layer over CRM, email, call and meeting data for revenue teams.",
+      "published_at": "2026-12-22T13:57:52Z",
+      "tags": [
+        "funding",
+        "startups",
+        "agents",
+        "sales"
+      ],
+      "id": "serbian-petrichor-ai-raises-record-pre-seed-for-western-balkans",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI",
+      "summary": "Mistral launched Mistral Discovery, a research team of about a dozen scientists pairing domain experts with AI researchers to work on physics, chemistry and mathematics. Partners include CNRS, INRIA and CERN, with open models, datasets and tools as the stated goal.",
+      "published_at": "2026-12-22T12:00:42Z",
+      "tags": [
+        "mistral",
+        "research",
+        "science",
+        "open-models"
+      ],
+      "id": "mistral-discovery-frontier-ai-in-the-hands-of-scientists",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+      "url": "https://www.reuters.com/world/us/chastened-by-us-midterms-data-center-industry-tries-win-over-wary-americans-2026-12-22/",
+      "source": "Reuters",
+      "summary": "After voters backed local measures cracking down on data centers, hyperscalers are dropping nondisclosure agreements and tax-abatement requests and presenting plans to communities earlier. Goldman Sachs projects the five largest US tech companies will spend $1.2 trillion on AI infrastructure in 2027.",
+      "published_at": "2026-12-22T11:30:00Z",
+      "tags": [
+        "data-centers",
+        "infrastructure",
+        "policy",
+        "hyperscalers"
+      ],
+      "id": "chastened-by-the-us-midterms-data-center-industry-tries-to-win-over-wary-america",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "source": "The Decoder",
+      "summary": "Boris Cherny argues AI now writes nearly all of Anthropic's product code and can handle tasks that would take a professional 30 to 40 hours. He says the team has abandoned long-term roadmaps because software can be built faster than it can be planned.",
+      "published_at": "2026-12-22T09:40:04Z",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "coding",
+        "agents"
+      ],
+      "id": "claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
+      "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy",
+      "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+      "source": "Tech.eu",
+      "summary": "Dutch healthtech OASYS NOW raised a €3 million seed round led by Royalis Investments and InnovationQuarter Capital. Its technology lets hospitals use patient-record information for care and research without directly identifiable data leaving the hospital.",
+      "published_at": "2026-12-22T08:00:00Z",
+      "tags": [
+        "funding",
+        "healthcare",
+        "privacy",
+        "startups"
+      ],
+      "id": "oasys-now-raises-3m-to-unlock-hospital-data-without-compromising-patient-privacy",
+      "added_at": "2026-12-22T20:35:14Z"
+    },
+    {
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "TechCrunch",
@@ -14259,150 +14410,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1042370/florida-man-alleges-ai-chatbot-pushed-him-to-murder-his-mother",
       "id": "florida-man-alleges-an-ai-chatbot-pushed-him-to-murder-his-mother",
       "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Anthropic is paying people to record their conversations with Claude, gathering real-world dialogue data to improve the model.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "training-data"
-      ],
-      "title": "Anthropic has started paying people to record their conversations with Claude",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042377/anthropic-is-paying-people-to-record-their-conversations-with-claude",
-      "id": "anthropic-has-started-paying-people-to-record-their-conversations-with-claude",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Anthropic CEO Dario Amodei argues in a new op-ed that the AI boom is concentrating wealth, and lays out policy ideas to spread its gains more broadly.",
-      "tags": [
-        "anthropic",
-        "policy",
-        "inequality"
-      ],
-      "title": "Dario Amodei says the AI boom is making the rich richer. He has some ideas for fixing that",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042346/anthropic-ceo-dario-amodei-ai-inequality-op-ed",
-      "id": "dario-amodei-says-the-ai-boom-is-making-the-rich-richer-he-has-some-ideas-for-fi",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Etsy clarified how it uses seller content to train AI, but sellers say the update leaves their core concerns unresolved.",
-      "tags": [
-        "etsy",
-        "ai-training",
-        "creators"
-      ],
-      "title": "Etsy clarified its AI training policy, but sellers still aren't happy",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042318/etsy-clarified-its-ai-training-policy-but-sellers-still-arent-happy",
-      "id": "etsy-clarified-its-ai-training-policy-but-sellers-still-aren-t-happy",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI is merging ChatGPT and Codex usage limits into a single shared allowance, changing how heavy users' quotas are counted across the two products.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "codex"
-      ],
-      "title": "OpenAI is combining ChatGPT and Codex usage limits",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1042187/openai-is-combining-chatgpt-and-codex-usage-limits",
-      "id": "openai-is-combining-chatgpt-and-codex-usage-limits",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Gadgets 360",
-      "summary": "Google has extended voluntary exit packages to employees in five countries as its AI spending climbs, widening a severance programme tied to the cost of its AI buildout.",
-      "tags": [
-        "google",
-        "layoffs",
-        "ai-spending"
-      ],
-      "title": "Google Expands Voluntary Buyout Programme to Five Countries Amid Heavy Spending on Artificial Intelligence",
-      "url": "https://turbo.gadgets360.com/en/ai/google-expands-layoffs-voluntary-buyout-programme-artificial-intelligence-news-12285988",
-      "id": "google-expands-voluntary-buyout-programme-to-five-countries-amid-heavy-spending",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T00:00:00Z",
-      "source": "TechStackups",
-      "summary": "From February 2027, Google's terms will require AI agents to reach Gmail, Drive and other Workspace apps through its official MCP servers, but the public Gmail server can't send email or edit drafts, as those tools are partner-only.",
-      "tags": [
-        "google",
-        "mcp",
-        "ai-agents",
-        "workspace"
-      ],
-      "title": "Google Will Make AI Agents Use Its Workspace MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "id": "google-will-make-ai-agents-use-its-workspace-mcp-servers-the-gmail-one-can-t-sen",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Microsoft",
-      "summary": "Microsoft detailed ARTEX, an open-source agentic AI penetration-testing framework now used by state-backed groups from China and North Korea to automate attacks from reconnaissance to privileged access, sometimes in minutes.",
-      "tags": [
-        "microsoft",
-        "cybersecurity",
-        "ai-agents",
-        "artex"
-      ],
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "id": "what-defenders-need-to-know-about-artex-the-agentic-ai-framework-threat-actors-a",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "TechTimes",
-      "summary": "Axios reports that many staff at Anthropic and OpenAI no longer believe their most capable unreleased models can be shipped safely, with internal debate over keeping them in-house or halting training; both labs say safety work may slow releases.",
-      "tags": [
-        "anthropic",
-        "openai",
-        "ai-safety",
-        "frontier-models"
-      ],
-      "title": "Anthropic and OpenAI Staff Doubt Unreleased AI Models Can Ship Safely; Internal Use Is No Fix",
-      "url": "https://www.techtimes.com/articles/331485/20261125/anthropic-openai-staff-doubt-unreleased-ai-models-can-ship-safely-internal-use-no-fix.htm",
-      "id": "anthropic-and-openai-staff-doubt-unreleased-ai-models-can-ship-safely-internal-u",
-      "added_at": "2026-11-27T05:40:28Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Gadgets 360",
-      "summary": "xAI opened its Grok 4 model to all users worldwide, with free-tier access to Auto and Expert modes and temporarily higher rate limits; the Heavy mode stays exclusive to SuperGrok Heavy subscribers.",
-      "tags": [
-        "xai",
-        "grok",
-        "models"
-      ],
-      "title": "xAI Expands Grok 4 AI Model to All Users Globally, Offers Increased Rate Limits for a Limited Time",
-      "url": "https://turbo.gadgets360.com/en/ai/xai-grok-4-free-all-users-globally-higher-rate-limits-temporary-announced-9060376",
-      "id": "xai-expands-grok-4-ai-model-to-all-users-globally-offers-increased-rate-limits-f",
-      "added_at": "2026-11-26T14:41:20Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Gadgets 360",
-      "summary": "OpenAI rolled out ChatGPT Health on Android, letting US users connect fitness apps and wearables through Google Health Connect so the chatbot can spot patterns in sleep, activity and other wellness data.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "health"
-      ],
-      "title": "OpenAI Brings ChatGPT Health to Android, Lets Users Connect Wearables and Fitness Apps",
-      "url": "https://www.gadgets360.com/ai/news/openai-brings-chatgpt-health-to-android-lets-users-connect-wearables-fitness-apps-12379196",
-      "id": "openai-brings-chatgpt-health-to-android-lets-users-connect-wearables-and-fitness",
-      "added_at": "2026-11-26T14:41:20Z"
     }
   ],
-  "link": "archive_20261222_fuyt.json"
+  "link": "archive_20261222_faf5.json"
 }
