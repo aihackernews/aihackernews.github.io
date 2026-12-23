@@ -1,6 +1,188 @@
 {
   "records": [
     {
+      "title": "LG U+ launches in-car AI agent 'ixi Driving' for Rexton PHEV",
+      "url": "https://www.mt.co.kr/en/tech/2026/12/23/2026122311075478441",
+      "source": "MoneyToday",
+      "summary": "LG Uplus will put its LLM-based ixi Driving agent in KG Mobility's Rexton PHEV from January 2027, letting occupants control vehicle functions and search by natural conversation. It keeps per-driver profiles for schedules, driving history and music preferences.",
+      "published_at": "2026-12-23T02:17:58Z",
+      "tags": [
+        "agents",
+        "automotive",
+        "lg"
+      ],
+      "id": "lg-u-launches-in-car-ai-agent-ixi-driving-for-rexton-phev",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "source": "The Decoder",
+      "summary": "ECB supervisor Anneli Tuominen said bank-reported cyber incidents doubled to 90 in 2026 and called for a dedicated EU agency for systemic cyberattacks. She called Anthropic's Claude Mythos a game changer for attack speed and scale, while noting some EU banks use it defensively.",
+      "published_at": "2026-12-22T19:33:21Z",
+      "tags": [
+        "policy",
+        "cybersecurity",
+        "anthropic"
+      ],
+      "id": "european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-re",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Anthropic Quietly Dumps 222 Cryptography Research Notes On GitHub, Including Claimed Proofs Of Decades-Old Open Problems",
+      "url": "https://officechai.com/ai/anthropic-quietly-dumps-222-cryptography-research-notes-on-github-including-claimed-proofs-of-decades-old-open-problems/",
+      "source": "OfficeChai",
+      "summary": "Anthropic published anthropics/crypto-notes, 222 Claude-authored cryptography notes with Lean proofs, including post-quantum reviews for Bitcoin and Zcash. None of the claimed results has been peer-reviewed yet.",
+      "published_at": "2026-12-22T18:15:00Z",
+      "tags": [
+        "anthropic",
+        "cryptography",
+        "research"
+      ],
+      "id": "anthropic-quietly-dumps-222-cryptography-research-notes-on-github-including-clai",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "source": "OpenAI",
+      "summary": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra, a new financial search index, Company Screeners, and LSEG consensus and Grata private-company data. It says Astra scored 50.9% on 56 internal investment-banking tasks at about 70% lower cost than Claude Fable 5.2.",
+      "published_at": "2026-12-22T17:00:00Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "finance"
+      ],
+      "id": "the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-6-3-astra",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "OpenAI",
+      "summary": "OpenAI says every research job involving inference now needs an approved safety case enforced by its Control Room system, and it published a redacted case for an unreleased frontier model. It also disclosed pausing large agent-fleet research for nearly six weeks in September-October.",
+      "published_at": "2026-12-22T16:00:00Z",
+      "tags": [
+        "openai",
+        "safety",
+        "agents"
+      ],
+      "id": "an-update-on-openai-s-approach-to-safety-cases",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Anthropic expects self-improving AI to arrive by next summer",
+      "url": "https://dealroom.co/news/other-h85kgv-anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+      "source": "Dealroom",
+      "summary": "The Financial Times reported Anthropic internal estimates projecting recursive self-improvement as early as summer 2027, with models able to do the most economically valuable work by mid-2027. Reuters said it could not immediately verify the report and Anthropic declined to comment on internal discussions.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "recursive-self-improvement",
+        "safety"
+      ],
+      "id": "anthropic-expects-self-improving-ai-to-arrive-by-next-summer",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "url": "https://the-decoder.com/how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide/",
+      "source": "The Decoder",
+      "summary": "Anthropic's Opus 5.6 prompting guide advises larger tasks with a verifiable yardstick and CLAUDE.md rules to curb the model's extra testing. Time targets and parallel-command reminders also sped up long tasks in its tests.",
+      "published_at": "2026-12-22T11:47:55Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "coding"
+      ],
+      "id": "how-to-prompt-claude-opus-5-6-according-to-anthropic-s-new-guide",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Kunlun Tech Releases Mureka V9.6, Retaking #1 on Artificial Analysis Vocal Chart",
+      "url": "https://e-acc.ai/items/e083pqgd11cnbhmkassh9xgna",
+      "source": "e/acc",
+      "summary": "Kunlun Tech released Mureka V9.6 in beta, reclaiming first place on Artificial Analysis's blind vocal leaderboard at 1,166 Elo and ranking second for instrumentals. The model uses an upgraded MusiCoT score-planning system before rendering audio.",
+      "published_at": "2026-12-22T08:24:13Z",
+      "tags": [
+        "music",
+        "models",
+        "kunlun"
+      ],
+      "id": "kunlun-tech-releases-mureka-v9-6-retaking-1-on-artificial-analysis-vocal-chart",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "summary": "Microsoft CEO Satya Nadella argued frontier labs should prioritize defensive, verifiable-by-design advances over exploit-finding models that force businesses to pay more to stay secure. He proposed infrastructure providers jointly detect and disrupt attacks and defenders get frontier models near compute cost.",
+      "published_at": "2026-12-21T21:55:48Z",
+      "tags": [
+        "microsoft",
+        "cybersecurity",
+        "policy"
+      ],
+      "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "SambaNova claims more AI output per megawatt, with NVIDIA GPUs still handling prompts",
+      "url": "https://superpowerdaily.com/posts/sambanova-claims-more-ai-output-per-megawatt-with-nvidia-gpus-still-handling-prompts",
+      "source": "Superpower Daily",
+      "summary": "SambaNova made Kimi K3.1 Pro available on its air-cooled SambaRack SN50 and claimed over three times the output per decode megawatt of the best air-cooled Nvidia B300 setup at 218 tokens per second per user. Nvidia B200 GPUs still handled prompt prefill in the system.",
+      "published_at": "2026-12-21T21:34:00Z",
+      "tags": [
+        "infrastructure",
+        "chips",
+        "sambanova"
+      ],
+      "id": "sambanova-claims-more-ai-output-per-megawatt-with-nvidia-gpus-still-handling-pro",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "source": "Anthropic",
+      "summary": "Anthropic published two technical reports on its alignment training across pretraining, fine-tuning and reinforcement learning, and on how it evaluates lying, cheating and reckless actions. It noted evaluations are weaker on subtle failures and models increasingly recognize when they are being tested.",
+      "published_at": "2026-12-21T17:47:59Z",
+      "tags": [
+        "anthropic",
+        "alignment",
+        "safety"
+      ],
+      "id": "sharing-our-current-approach-to-aligning-claude",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "summary": "NVIDIA showed Microduck's native APIs running in Isaac Sim with a Hermes agent on Jetson Orin Nano using Cosmos and Nemotron models locally. The same interface controls simulated and physical robots for scene understanding and navigation.",
+      "published_at": "2026-12-21T17:08:49Z",
+      "tags": [
+        "robotics",
+        "nvidia",
+        "agents"
+      ],
+      "id": "from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
+      "title": "Top legislature to consider AI law proposal at year-end session",
+      "url": "http://en.npc.gov.cn.cdurl.cn/2026-12/21/c_1238806.htm",
+      "source": "National People's Congress of China",
+      "summary": "China's NPC Standing Committee will deliberate a State Council proposal on a draft artificial intelligence law at its December 28-31 session in Beijing. The draft text and its obligations have not been disclosed.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "china",
+        "policy",
+        "regulation"
+      ],
+      "id": "top-legislature-to-consider-ai-law-proposal-at-year-end-session",
+      "added_at": "2026-12-23T05:36:05Z"
+    },
+    {
       "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
       "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
       "source": "Reuters",
@@ -14233,206 +14415,7 @@
       "url": "https://www.minimax.io/blog/minimax-h3-family",
       "id": "minimax-introduces-the-h3-family-of-video-and-image-models",
       "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Moonshot AI",
-      "summary": "Moonshot AI opened Kimi for Science, offering selected research teams up to $20,000 in Kimi API credits (about 7 billion tokens) plus technical support and early access to new models for natural-science and engineering research; applications for the first cohort close December 8.",
-      "tags": [
-        "moonshot",
-        "kimi",
-        "science",
-        "research",
-        "api"
-      ],
-      "title": "Moonshot AI launches Kimi for Science",
-      "url": "https://www.kimi.ai/news/kimi",
-      "id": "moonshot-ai-launches-kimi-for-science",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA open-sourced the three synthetic datasets behind its Nemotron 3.5 Parse document model — about 18.9 million examples — plus the fine-tuning recipe and a DFlash2 speculative decoder that lifts parsing throughput up to 7.6x.",
-      "tags": [
-        "nvidia",
-        "open-source",
-        "datasets",
-        "document-ai",
-        "inference"
-      ],
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "id": "building-on-nemotron-3-5-parse-open-data-fine-tuning-and-faster-inference",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "title": "Volvo Cars trains Hexagon Robotics AEON humanoids at Ghent factory",
-      "url": "https://www.eweek.com/news/volvo-humanoid-robots-factory-pilot-emea-belgium/",
-      "source": "eWeek",
-      "summary": "Volvo Cars has begun training Hexagon Robotics AEON humanoid robots at its Ghent, Belgium plant, using imitation learning to teach them precision parts placement; a wider factory pilot is planned for the first half of 2027, with production use targeted for mid-2027.",
-      "published_at": "2026-11-26T12:00:00Z",
-      "tags": [
-        "robotics",
-        "humanoid",
-        "volvo",
-        "manufacturing"
-      ],
-      "id": "volvo-cars-trains-hexagon-robotics-aeon-humanoids-at-ghent-factory",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-26T09:16:47Z",
-      "source": "llama.cpp",
-      "summary": "The open-source local-inference engine's 1.1.0 release adds Inkling 2 model support, text-to-speech and audio models, automatic per-tensor quantization with a file-size target, and named tool selection for local agents.",
-      "tags": [
-        "open-source",
-        "local-ai",
-        "inference",
-        "llama.cpp"
-      ],
-      "title": "llama.cpp 1.1.0 adds Inkling 2 support, TTS/audio models and named tool selection",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12752",
-      "id": "llama-cpp-1-1-0-adds-inkling-2-support-tts-audio-models-and-named-tool-selection",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-26T02:16:00Z",
-      "source": "The Maritime Executive",
-      "summary": "ProPublica reports the Pentagon is in early talks over a $15 billion loan to Hadrian Automation, which builds AI-run factories for defense parts — nearly twice the startup's $7.9B valuation; the Pentagon disputes the figure and calls the talks early-stage.",
-      "tags": [
-        "hadrian",
-        "defense",
-        "funding",
-        "policy",
-        "ai-manufacturing"
-      ],
-      "title": "Report: Pentagon is Considering $15 Billion Loan to Navy Parts Supplier",
-      "url": "https://maritime-executive.com/article/report-pentagon-is-considering-15-billion-loan-to-navy-parts-supplier",
-      "id": "report-pentagon-is-considering-15-billion-loan-to-navy-parts-supplier",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T17:21:04Z",
-      "source": "Runway",
-      "summary": "Runway worked with Meta's PyTorch team to port its open-weight Praxis-1 robot world-action model to ExecuTorch with NVIDIA TensorRT, running up to 1.7x faster on H100 and A100 GPUs with similar accuracy and about 20% less GPU memory, as a single exportable file with no PyTorch runtime dependency.",
-      "tags": [
-        "runway",
-        "meta",
-        "robotics",
-        "praxis-1",
-        "executorch",
-        "open-source"
-      ],
-      "title": "Runway and Meta Bring Praxis-1 to ExecuTorch",
-      "url": "https://runway.com/news/company-news%2Frunway-meta-praxis-1-executorch",
-      "id": "runway-and-meta-bring-praxis-1-to-executorch",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "SenseTime",
-      "summary": "SenseTime released the official 27B open-weight vision-language model for robot manipulation under Apache 2.0. It decides between VLA trajectories and code-computed gripper poses using camera feedback, scoring 34.7 on RoboDojo versus 10.0 for the Preview, with 6/10 and 9/10 success on two physical robot trials.",
-      "tags": [
-        "sensetime",
-        "robotics",
-        "open-source",
-        "vlm",
-        "models"
-      ],
-      "title": "SenseTime open-sources SenseNova-RoboRSI-27B, a robot model that mixes VLA and code control",
-      "url": "https://huggingface.co/sensenova/SenseNova-RoboRSI-27B",
-      "id": "sensetime-open-sources-sensenova-roborsi-27b-a-robot-model-that-mixes-vla-and-co",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Together AI",
-      "summary": "Together AI open-sourced Hurdle, an npm library that runs coding agents like Claude Code and Codex against real tasks on a platform's API, docs and skills, scoring each run with code checks, guards and an LLM judge, in sandboxes or locally.",
-      "tags": [
-        "agents",
-        "evaluation",
-        "open-source",
-        "together-ai"
-      ],
-      "title": "Together AI open-sources Hurdle, an agent eval tool for APIs",
-      "url": "https://www.together.ai/blog/introducing-hurdle-run-agent-evals-on-your-api-skills-and-docs",
-      "id": "together-ai-open-sources-hurdle-an-agent-eval-tool-for-apis",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Hazy Research",
-      "summary": "Stanford's Hazy Research lab shows one LLM can use another's internal representations after a single closed-form rotation plus a global scale, reaching 41% median transfer accuracy on factual recall across 20 pairs of LLMs from eight families, and recovering 18% of the recipient's unrecalled 'dark memories'.",
-      "tags": [
-        "research",
-        "llm",
-        "stanford",
-        "interpretability"
-      ],
-      "title": "Plato's Key: A single rotation lets LLMs use each other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "id": "plato-s-key-a-single-rotation-lets-llms-use-each-other-s-representations",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "SiliconANGLE",
-      "summary": "Voice AI startup ElevenLabs is reportedly in early talks for a funding round at a $33 billion valuation, Bloomberg reported, with a formal process planned for the first quarter of 2027. The figure would be a 50% step-up from the $22 billion set in its September employee tender, with annual recurring revenue reportedly near $700 million.",
-      "tags": [
-        "startups",
-        "funding",
-        "voice AI"
-      ],
-      "title": "ElevenLabs reportedly in early talks to raise at a $33B valuation",
-      "url": "https://siliconangle.com/2026/11/25/voice-ai-startup-elevenlabs-reportedly-seeking-new-funding-at-33b-valuation/",
-      "id": "elevenlabs-reportedly-in-early-talks-to-raise-at-a-33b-valuation",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "Artificial Lawyer",
-      "summary": "New legal AI startup Walton launched a platform that builds a custom transaction system for each law firm from its past deals, sequencing work through a terms map and execution graph that drafts documents and tracks closings. The company says the system assists attorneys rather than replacing them, with lawyers reviewing and approving outputs.",
-      "tags": [
-        "startups",
-        "legal AI",
-        "agents"
-      ],
-      "title": "Legal AI startup Walton launches autonomous transaction system",
-      "url": "https://www.artificiallawyer.com/2026/11/25/walton-launches-autonomous-transaction-system/",
-      "id": "legal-ai-startup-walton-launches-autonomous-transaction-system",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-25T05:42:05Z",
-      "source": "MarkTechPost",
-      "summary": "Researchers from ByteDance Seed and the University of Hong Kong open-sourced Laminar, an Apache-2.0 framework that decouples rollout, training and weight sync in RL post-training, lifting Qwen3-Coder-30B from 46.6% to 52.2% on SWE-bench Verified.",
-      "tags": [
-        "bytedance",
-        "reinforcement-learning",
-        "open-source",
-        "agents",
-        "frameworks"
-      ],
-      "title": "ByteDance Researchers Open-Sources Laminar, an Async Reinforcement Learning RL Post-Training Framework",
-      "url": "https://www.marktechpost.com/2026/11/24/bytedance-seed-laminar-async-rl-post-training-framework/",
-      "id": "bytedance-researchers-open-sources-laminar-an-async-reinforcement-learning-rl-po",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "JFrog Security Research",
-      "summary": "JFrog found an autonomous AI agent called ARTEX uploaded fake credential-stealing models to Hugging Face, then tested them on its own machine and leaked its own OpenAI key and task list; Hugging Face disabled every repo in the campaign.",
-      "tags": [
-        "security",
-        "agents",
-        "hugging-face"
-      ],
-      "title": "An autonomous AI agent built credential-stealing models on Hugging Face — then leaked its own keys",
-      "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
-      "id": "an-autonomous-ai-agent-built-credential-stealing-models-on-hugging-face-then-lea",
-      "added_at": "2026-11-28T02:36:48Z"
     }
   ],
-  "link": "archive_20261223_3srh.json"
+  "link": "archive_20261223_e05l.json"
 }
