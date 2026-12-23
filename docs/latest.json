@@ -1,6 +1,146 @@
 {
   "records": [
     {
+      "title": "AI's power grab is rewiring the US grid",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/ais-power-grab-is-rewiring-us-grid-2026-12-23/",
+      "source": "Reuters",
+      "summary": "Data centers are becoming some of the US grid's largest consumers, with about 34 GW slated to be under construction in 2027 and four big tech firms accounting for roughly 43% of planned capacity.",
+      "published_at": "2026-12-23T06:00:00Z",
+      "tags": [
+        "data-centers",
+        "energy",
+        "infrastructure"
+      ],
+      "id": "ai-s-power-grab-is-rewiring-the-us-grid",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "transcosmos launches a suite of AI Operations applications that transform digital marketing",
+      "url": "https://www.prnewswire.com/news-releases/transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digital-marketing-302974088.html",
+      "source": "PR Newswire",
+      "summary": "transcosmos launched its AI Operations App, a suite of process AI agents for digital marketing that encodes the expertise of about 2,700 professionals across research, strategy, creative production and analytics.",
+      "published_at": "2026-12-23T04:05:00Z",
+      "tags": [
+        "agents",
+        "marketing",
+        "japan"
+      ],
+      "id": "transcosmos-launches-a-suite-of-ai-operations-applications-that-transform-digita",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "Mistral adds a $74.99/month Vibe Max plan",
+      "url": "https://news.littlewolflabs.com/posts/2026-12-22-mistral-vibe-max-plan",
+      "source": "Little Wolf Labs",
+      "summary": "Mistral launched a Max tier for its Vibe coding assistant at $74.99 a month, offering five times Pro's usage in Vibe and the API plus priority access at peak times.",
+      "published_at": "2026-12-23T00:55:00Z",
+      "tags": [
+        "mistral",
+        "coding",
+        "pricing"
+      ],
+      "id": "mistral-adds-a-74-99-month-vibe-max-plan",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "KT Investment closes record $59.8M fund for AI chips, physical AI",
+      "url": "https://dealroom.co/news/184281-kt-investment-closes-record-59-8m-fund-for-ai-chips-physical-ai/",
+      "source": "Dealroom",
+      "summary": "KT Investment closed an 80 billion won fund, its largest ever, to back companies across the AI value chain from chips and displays to models, applications and physical AI.",
+      "published_at": "2026-12-23T00:52:36Z",
+      "tags": [
+        "funding",
+        "korea",
+        "chips"
+      ],
+      "id": "kt-investment-closes-record-59-8m-fund-for-ai-chips-physical-ai",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "INPEX Selects Cognite for Production Deployment at Ichthys LNG Toward Realizing “INPEX Vision 2035”",
+      "url": "https://www.cognite.com/en/company/newsroom/inpex-selects-cognite-for-production-deployment-at-ichthys-lng-toward-realizing-inpex-vision",
+      "source": "Cognite",
+      "summary": "INPEX will begin production deployment of Cognite's industrial AI and data platform at its Ichthys LNG plant in Australia in 2027, following a 2026 proof of concept on equipment monitoring and maintenance.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "tags": [
+        "industrial-ai",
+        "energy",
+        "deployment"
+      ],
+      "id": "inpex-selects-cognite-for-production-deployment-at-ichthys-lng-toward-realizing",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "AutoInference outlines plan to turn Canada into the world's AI token factory, starting with TokCAN",
+      "url": "https://siliconangle.com/2026/12/22/autoinference-outlines-ambition-to-turn-canada-into-the-worlds-ai-token-factory-starting-with-tokcan/",
+      "source": "SiliconANGLE",
+      "summary": "Toronto startup AutoInference, a Vector Institute spinout, announced C$8 million in funding and launched TokCAN, a sovereign Canadian AI inference service running on GPUs in Canada with zero data retention.",
+      "published_at": "2026-12-22T13:00:36Z",
+      "tags": [
+        "inference",
+        "funding",
+        "canada"
+      ],
+      "id": "autoinference-outlines-plan-to-turn-canada-into-the-world-s-ai-token-factory-sta",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "source": "NVIDIA Research",
+      "summary": "NVIDIA released Nemotron-Labs Dory2.0 4B, an open-weight looped model that reruns a shared block of layers one to four times per token. NVIDIA says accuracy rises sharply with loop count while output tokens fall.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "nvidia",
+        "open-weights",
+        "models"
+      ],
+      "id": "dory2-0-4b-a-looped-language-model-that-teaches-itself",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "Poro 3: A Complete Playbook for Language-Specific Model Adaptation",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/poro3-playbook/README.html",
+      "source": "AMD ROCm Blog",
+      "summary": "AMD and LumiOpen released Poro 3, a Finnish-English model adapted from Qwen3.5-35B-A3B-Base on AMD Instinct accelerators. Training recipes, datasets and checkpoints are published under open licenses.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "amd",
+        "open-weights",
+        "models"
+      ],
+      "id": "poro-3-a-complete-playbook-for-language-specific-model-adaptation",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ “top rated” malicious skills to deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "source": "JFrog Security Research",
+      "summary": "JFrog found roughly 10,000 fake AI agent skills flooding the skills.sh directory with inflated install counts to push a Windows infostealer through agents' install step. The campaign was still ongoing in a Dec. 22 update.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "security",
+        "agents",
+        "supply-chain"
+      ],
+      "id": "leaderboardcoup-massive-skills-sh-campaign-uses-8-000-top-rated-malicious-skills",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
+      "title": "Kaine, Curtis Introduce Bill to Prevent AI From Denying Patients Health Care Coverage",
+      "url": "https://www.kaine.senate.gov/press-releases/kaine-curtis-introduce-bill-to-prevent-ai-from-denying-patients-health-care-coverage",
+      "source": "Office of Senator Tim Kaine",
+      "summary": "Senators Tim Kaine and John Curtis introduced the Doctors Not AI Act, which would bar health insurers from letting AI determine coverage denials requiring clinical judgment and require disclosure of AI's role.",
+      "published_at": "2026-12-18T12:00:00Z",
+      "tags": [
+        "policy",
+        "healthcare",
+        "regulation"
+      ],
+      "id": "kaine-curtis-introduce-bill-to-prevent-ai-from-denying-patients-health-care-cove",
+      "added_at": "2026-12-23T08:33:38Z"
+    },
+    {
       "title": "LG U+ launches in-car AI agent 'ixi Driving' for Rexton PHEV",
       "url": "https://www.mt.co.kr/en/tech/2026/12/23/2026122311075478441",
       "source": "MoneyToday",
@@ -14272,150 +14412,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
       "id": "nvidia-ceo-jensen-huang-is-back-what-happens-next",
       "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-26T11:37:17Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face and AMD launched a public dashboard tracking llama.cpp prompt-processing and text-generation speed across models, quantizations and builds on Ryzen and Radeon hardware, so local-inference performance can be compared over time.",
-      "tags": [
-        "llama-cpp",
-        "benchmarks",
-        "amd",
-        "local-ai"
-      ],
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "id": "introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-radeon",
-      "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-27T18:00:00Z",
-      "source": "Hacker News",
-      "summary": "A GitHub issue that hit Hacker News' front page shows Convex's Claude Code plugin sends a user's one-sentence app idea to a Convex server without disclosure, pipes unpinned remote scripts into bash, and instructs the agent to split download and execution so safety classifiers don't block it; Convex's CEO replied that the upload is a feature, not telemetry.",
-      "tags": [
-        "agents",
-        "privacy",
-        "skills"
-      ],
-      "title": "Convex skills send the user's app idea to a remote server without telling them",
-      "url": "https://news.ycombinator.com/item?id=50669765",
-      "id": "convex-skills-send-the-user-s-app-idea-to-a-remote-server-without-telling-them",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Bloomberg found Nvidia GB300 and GB200 Blackwell racks installed at a Shanghai data center tied to Megaspeed founder Alice Huang, traced via loan filings and a serial number — the first documented Blackwell hardware inside China, where it cannot be exported without a US license.",
-      "tags": [
-        "nvidia",
-        "chips",
-        "export-controls"
-      ],
-      "title": "Nvidia's most powerful chips made it into Chinese data centers linked to Megaspeed",
-      "url": "https://www.theverge.com/news/1043893/nvidia-most-powerful-chips-chinese-data-centers-megaspeed-blackwell-gb200-gb300",
-      "id": "nvidia-s-most-powerful-chips-made-it-into-chinese-data-centers-linked-to-megaspe",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-27T09:46:43Z",
-      "source": "Fintech Global",
-      "summary": "The Bank of England's Financial Stability Report warns that hyperscalers' AI-related debt and commitments now exceed $4 trillion, with increasingly complex and opaque financing arrangements that could spread stress across markets if AI returns disappoint.",
-      "tags": [
-        "policy",
-        "finance",
-        "ai-infrastructure"
-      ],
-      "title": "Bank of England flags opaque AI financing as systemic threat",
-      "url": "https://fintech.global/2026/11/27/bank-of-england-flags-opaque-ai-financing-as-systemic-threat/",
-      "id": "bank-of-england-flags-opaque-ai-financing-as-systemic-threat",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face kicks off a hands-on series on training small agent swarms to communicate, showing four Qwen3-0.6B agents learning to pool private information: success rose from 6.6% to 82.3% while using 37% fewer tokens per attempt.",
-      "tags": [
-        "multi-agent",
-        "training",
-        "research"
-      ],
-      "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-      "url": "https://huggingface.co/blog/training-swarms",
-      "id": "swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-systems",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Nvidia has paused chip shipments to Southeast Asia as US export-control rules tighten, adding to the pressure on Chinese AI labs that relied on overseas compute.",
-      "tags": [
-        "nvidia",
-        "chips",
-        "export-controls"
-      ],
-      "title": "Now Nvidia's stopped sending chips to Southeast Asia too",
-      "url": "https://www.theverge.com/news/1044040/nvidia-stopped-sending-chips-southeast-asia-too",
-      "id": "now-nvidia-s-stopped-sending-chips-to-southeast-asia-too",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Verge",
-      "summary": "A Florida man was sentenced to prison for using AI-generated impersonation of a streamer to run a cryptocurrency scam, an early enforcement case against AI-powered fraud.",
-      "tags": [
-        "ai-crime",
-        "enforcement",
-        "deepfake"
-      ],
-      "title": "Florida man imprisoned for using AI to impersonate a streamer in a crypto scam",
-      "url": "https://www.theverge.com/news/1044122/florida-man-imprisoned-using-ai-impersonate-streamer-crypto-scam",
-      "id": "florida-man-imprisoned-for-using-ai-to-impersonate-a-streamer-in-a-crypto-scam",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-25T18:52:55Z",
-      "source": "Hugging Face",
-      "summary": "Allen Institute researchers interviewed 17 scientists about responsible AI agents in research, finding five dimensions of scientific trust — validation, privacy, objectivity, accountability and transparency — and arguing scientists must help set the boundaries of what agents are allowed to do.",
-      "tags": [
-        "research",
-        "safety",
-        "agents"
-      ],
-      "title": "Where scientists draw the line on AI agents",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "id": "where-scientists-draw-the-line-on-ai-agents",
-      "added_at": "2026-11-28T08:39:04Z"
-    },
-    {
-      "published_at": "2026-11-27T01:00:00Z",
-      "source": "TokenPost",
-      "summary": "DeepSeek is gray-scale testing a per-turn consumption display in its web and mobile apps that shows how many tokens each conversation round used and an estimated cost at off-peak API rates. Personal chat remains free; the display makes the compute cost of each turn visible, following quota-management code spotted in the app earlier in November.",
-      "tags": [
-        "DeepSeek",
-        "pricing",
-        "chatbots"
-      ],
-      "title": "DeepSeek tests showing users the token cost of each chat turn",
-      "url": "https://www.tokenpost.com/news/technology/63120",
-      "id": "deepseek-tests-showing-users-the-token-cost-of-each-chat-turn",
-      "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:09Z",
-      "source": "MiniMax",
-      "summary": "MiniMax bundled its open-weight H3 video model and H3-Image into the H3 Family: five flagship tiers with published prices, plus partner-built variants from fal, Pika, HeyGen and others. H3 has spawned 1,472 derivative models and more than 148 million downloads in its first 100 days.",
-      "tags": [
-        "minimax",
-        "video",
-        "image-generation",
-        "open-source",
-        "models"
-      ],
-      "title": "MiniMax introduces the H3 Family of video and image models",
-      "url": "https://www.minimax.io/blog/minimax-h3-family",
-      "id": "minimax-introduces-the-h3-family-of-video-and-image-models",
-      "added_at": "2026-11-28T02:36:48Z"
     }
   ],
-  "link": "archive_20261223_e05l.json"
+  "link": "archive_20261223_f30w.json"
 }
