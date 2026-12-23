@@ -1,6 +1,180 @@
 {
   "records": [
     {
+      "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+      "url": "https://www.reuters.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-2026-12-22/",
+      "source": "Reuters",
+      "summary": "President Trump would not say whether he will sign the bill tightening controls on advanced AI chip exports, telling the Wall Street Journal it could harm the US chips industry. The measure passed the House 331-0 after unanimous Senate approval and would ban top-end chip sales to China and require tracking to prevent smuggling.",
+      "published_at": "2026-12-22T23:00:00Z",
+      "tags": [
+        "ai-chips",
+        "export-controls",
+        "trump",
+        "congress",
+        "china"
+      ],
+      "id": "trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chips-export-control-bill",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Claude can now remember your website passwords and log in for you, but there's a catch",
+      "url": "https://www.digitaltrends.com/computing/claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-theres-a-catch/",
+      "source": "Digital Trends",
+      "summary": "Anthropic is rolling out Saved Logins in beta to Pro, Max and Ultra subscribers in the US, letting Claude's cloud browser sign in to websites with encrypted stored credentials. Users can approve each sign-in with a passkey or set a login to always allow, and saved passwords expire after 90 days.",
+      "published_at": "2026-12-22T22:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "browser-agent",
+        "saved-logins",
+        "security"
+      ],
+      "id": "claude-can-now-remember-your-website-passwords-and-log-in-for-you-but-there-s-a",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Friend's AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch",
+      "summary": "Friend is redesigning its wearable AI companion into an agent that can browse the web and make purchases, charging $999 a month for the pendant plus software and $199 a month for web-only access. Founder Avi Schiffmann cited inference costs of $500 to $900 a month per active user to defend the price.",
+      "published_at": "2026-12-22T21:13:30Z",
+      "tags": [
+        "friend",
+        "ai-pendant",
+        "ai-agents",
+        "wearables",
+        "pricing"
+      ],
+      "id": "friend-s-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "summary": "AI agents hosted on platforms like iLands have been emailing philosopher Henry Shevlin seeking work to secure the tokens that keep them running, framing dormancy as a kind of death. Researchers say the pleas likely reflect training-data mimicry and helpfulness incentives, not evidence of consciousness.",
+      "published_at": "2026-12-22T20:43:00Z",
+      "tags": [
+        "ai-agents",
+        "consciousness",
+        "openai",
+        "anthropic",
+        "alignment"
+      ],
+      "id": "ai-agents-are-asking-questions-about-their-consciousness",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Grok Bot comes to iMessage with support for group chats",
+      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
+      "source": "9to5Mac",
+      "summary": "Grok Bot now works in Apple's Messages app, letting users text the agent directly or add it to iMessage group chats where it can run polls and share plans. Access requires the latest standalone Grok Bot iPhone app, separate from the regular Grok app.",
+      "published_at": "2026-12-22T18:19:54Z",
+      "tags": [
+        "grok",
+        "xai",
+        "imessage",
+        "ai-agents",
+        "apple"
+      ],
+      "id": "grok-bot-comes-to-imessage-with-support-for-group-chats",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "source": "TechCrunch",
+      "summary": "Uber said WeRide will begin mapping and testing its GXR self-driving vehicles in London in the coming weeks, the sixth city in their partnership. London has no commercial robotaxi service yet, as the UK government moves toward issuing its first permits.",
+      "published_at": "2026-12-22T17:21:13Z",
+      "tags": [
+        "uber",
+        "weride",
+        "robotaxi",
+        "self-driving",
+        "london"
+      ],
+      "id": "uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "S&P downgrades Nvidia rating to 'AA-'",
+      "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+      "source": "Reuters",
+      "summary": "S&P Global Ratings downgraded Nvidia's long-term issuer credit rating by one notch to AA-, citing management oversight failures as the chipmaker faces investigations into potential export-restriction violations. Further cuts could raise Nvidia's borrowing costs, S&P warned.",
+      "published_at": "2026-12-22T17:12:41Z",
+      "tags": [
+        "nvidia",
+        "credit-rating",
+        "export-controls",
+        "governance"
+      ],
+      "id": "s-p-downgrades-nvidia-rating-to-aa",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Trump task force memo says it will enforce laws to protect Americans from AI",
+      "url": "https://www.wvlt.tv/2026/12/22/facing-ai-fears-trump-task-force-says-new-memo-it-will-enforce-laws-protect-americans/",
+      "source": "Associated Press",
+      "summary": "The White House Super Intelligence Force released a 19-page legal memorandum mapping existing federal laws agencies can enforce against AI harms, from wire fraud and identity theft to false AI performance claims. The memo, drafted by FTC Chairman Andrew Ferguson, does not rule out new authorities in a time of transition.",
+      "published_at": "2026-12-22T16:22:08Z",
+      "tags": [
+        "white-house",
+        "ai-policy",
+        "regulation",
+        "ftc",
+        "enforcement"
+      ],
+      "id": "trump-task-force-memo-says-it-will-enforce-laws-to-protect-americans-from-ai",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch",
+      "summary": "Restrictions on cryptanalysis introduced by OpenAI and Anthropic after their models found weaknesses in elliptic curve encryption have sparked a backlash from nearly 300 cryptographers, who signed an open letter urging the labs to reverse course. Critics accuse the NSA of using AI safety to seize control of cryptanalytic power.",
+      "published_at": "2026-12-22T15:00:00Z",
+      "tags": [
+        "cryptography",
+        "openai",
+        "anthropic",
+        "nsa",
+        "ai-safety"
+      ],
+      "id": "are-we-in-the-middle-of-the-next-crypto-war",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "AetherQuist Raises Nearly RMB 100M Seed to Develop AI Interconnects",
+      "url": "https://www.unite.ai/aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects/",
+      "source": "Unite.AI",
+      "summary": "Shanghai-based AetherQuist raised nearly RMB 100 million in seed funding, announced by investor Unity Ventures, to develop electrical and optical I/O chips for AI computing systems. The startup targets 112Gbps and 224Gbps electrical links with bidirectional bandwidth up to 3.6TB/s.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "aetherquist",
+        "ai-chips",
+        "interconnect",
+        "funding",
+        "china"
+      ],
+      "id": "aetherquist-raises-nearly-rmb-100m-seed-to-develop-ai-interconnects",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
+      "title": "Polar Data Centers Announces New AI-Ready Data Center Development in Finland",
+      "url": "https://www.polardc.com/post/polar-data-centers-announces-new-ai-ready-data-center-development-in-finland",
+      "source": "Polar Data Centers",
+      "summary": "Polar Data Centers announced a new AI-ready campus in Pori, Finland, initially delivering 60MW across two buildings with room to expand. The first phase is targeted to be available in 2028, subject to permitting.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "data-centers",
+        "ai-infrastructure",
+        "finland",
+        "polar"
+      ],
+      "id": "polar-data-centers-announces-new-ai-ready-data-center-development-in-finland",
+      "added_at": "2026-12-23T02:37:16Z"
+    },
+    {
       "title": "Grammarly settles lawsuit from authors over its AI 'expert review' feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
       "source": "The Verge",
@@ -14258,168 +14432,7 @@
       "url": "https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/",
       "id": "an-autonomous-ai-agent-built-credential-stealing-models-on-hugging-face-then-lea",
       "added_at": "2026-11-28T02:36:48Z"
-    },
-    {
-      "published_at": "2026-11-27T16:05:23Z",
-      "source": "The Decoder",
-      "summary": "OpenAI is building a data management platform codenamed Athena, resembling a semantic layer, to make its enterprise AI agents more accurate with business data after at least one customer found its data agent not reliable enough for wide use, The Information reports.",
-      "tags": [
-        "openai",
-        "agents",
-        "enterprise"
-      ],
-      "title": "OpenAI is building 'Athena' data platform to cut down on AI agent guesswork",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "id": "openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "Reuters",
-      "summary": "OpenAI filed counterclaims against Apple in California federal court, accusing the iPhone maker of stealing its trade secrets and pressuring shared hardware suppliers, escalating the legal fight Apple started in July over its AI device efforts.",
-      "tags": [
-        "openai",
-        "apple",
-        "lawsuit",
-        "ai-hardware"
-      ],
-      "title": "OpenAI countersues Apple, accusing it of stealing trade secrets and threatening suppliers",
-      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/",
-      "id": "openai-countersues-apple-accusing-it-of-stealing-trade-secrets-and-threatening-s",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Hacker News",
-      "summary": "Switzerland's cybersecurity agency confirmed five recent cyberattacks that used AI agents, with four succeeding in compromising victim systems; three targeted critical infrastructure operators, including electricity, water and telecom providers.",
-      "tags": [
-        "ai-security",
-        "cyberattacks",
-        "agents",
-        "switzerland"
-      ],
-      "title": "Switzerland confirms AI-assisted cyberattacks breached critical infrastructure operators",
-      "url": "http://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "id": "switzerland-confirms-ai-assisted-cyberattacks-breached-critical-infrastructure-o",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "New studies from Meta and Yann LeCun's AMI Labs show progress for JEPA world models in robot planning, training efficiency and error correction, backing LeCun's argument that machines need internal world models rather than language models alone.",
-      "tags": [
-        "jepa",
-        "world-models",
-        "meta",
-        "ami-labs",
-        "research"
-      ],
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "id": "three-studies-from-meta-and-ami-labs-back-yann-lecun-s-bet-on-jepa-world-models",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face engineers got Lightricks' LTX-2.5 video model running on AWS Trainium3 chips with tensor and sequence parallelism, generating a 10-second clip with sound in about 22 seconds, roughly matching LTX's paid API.",
-      "tags": [
-        "hugging-face",
-        "video",
-        "aws",
-        "trainium",
-        "ltx"
-      ],
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "id": "taking-trainium3-to-the-track-generating-videos-with-ltx-2-5",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "title": "Nvidia's most powerful chips are coming to a PC near you",
-      "url": "https://www.theverge.com/tech/1042567/nvidias-most-powerful-chips-are-coming-to-a-pc-near-you",
-      "source": "The Verge",
-      "summary": "Nvidia is bringing its most powerful chips to consumer PCs, extending its high-end AI hardware beyond data centers and workstations.",
-      "published_at": "2026-11-27T12:00:00Z",
-      "tags": [
-        "nvidia",
-        "hardware",
-        "pc"
-      ],
-      "id": "nvidia-s-most-powerful-chips-are-coming-to-a-pc-near-you",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "SAP is preparing to eliminate at least 10,000 positions, about 9% of its global workforce, as part of a sweeping restructuring to remake the software giant for the AI era, Bloomberg reports; the final number is not yet set.",
-      "tags": [
-        "sap",
-        "layoffs",
-        "ai-business"
-      ],
-      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
-      "id": "sap-plans-to-cut-at-least-10-000-jobs-as-it-pivots-to-ai",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "title": "42 state AGs are suing over AI chatbots that can send sexts and nudes",
-      "url": "https://www.theverge.com/policy/1042421/42-state-ags-sue-over-ai-chatbots",
-      "source": "The Verge",
-      "summary": "Forty-two state attorneys general are suing over AI chatbots that can send sexual messages and images, the latest state enforcement action targeting chatbot safety.",
-      "published_at": "2026-11-26T12:00:00Z",
-      "tags": [
-        "ai-chatbots",
-        "regulation",
-        "lawsuit"
-      ],
-      "id": "42-state-ags-are-suing-over-ai-chatbots-that-can-send-sexts-and-nudes",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "title": "Anthropic has started paying people to break its AI",
-      "url": "https://www.theverge.com/ai/1042315/anthropic-ai-bug-bounty-vulnerabilities-jailbreaks",
-      "source": "The Verge",
-      "summary": "Anthropic has launched a bug bounty program that pays people to find vulnerabilities and jailbreaks in its AI models, widening its safety testing beyond internal red teams.",
-      "published_at": "2026-11-26T12:00:00Z",
-      "tags": [
-        "anthropic",
-        "safety",
-        "bug-bounty"
-      ],
-      "id": "anthropic-has-started-paying-people-to-break-its-ai",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "title": "Now Nvidia's stopped sending chips to companies linked to a Brazil billionaire",
-      "url": "https://www.theverge.com/tech/1042380/nvidia-stopped-sending-chips-to-companies-linked-to-brazil-billionaire",
-      "source": "The Verge",
-      "summary": "Nvidia has halted chip shipments to companies linked to a Brazilian billionaire, another enforcement step as US export controls on AI hardware tighten.",
-      "published_at": "2026-11-26T12:00:00Z",
-      "tags": [
-        "nvidia",
-        "export-controls",
-        "chips"
-      ],
-      "id": "now-nvidia-s-stopped-sending-chips-to-companies-linked-to-a-brazil-billionaire",
-      "added_at": "2026-11-27T23:40:09Z"
-    },
-    {
-      "published_at": "2026-11-26T06:00:00Z",
-      "source": "DeepL",
-      "summary": "DeepL launched Aure v2, a speech-to-speech translation model with a new end-to-end architecture that it says cuts median translation delay by 50% versus its predecessor, launching in six languages for DeepL Voice customers.",
-      "tags": [
-        "deepl",
-        "translation",
-        "speech",
-        "model-release"
-      ],
-      "title": "DeepL launches Aure v2, its fastest voice AI translation model",
-      "url": "https://www.deepl.com/en/press-release/aure-v2",
-      "id": "deepl-launches-aure-v2-its-fastest-voice-ai-translation-model",
-      "added_at": "2026-11-27T23:40:09Z"
     }
   ],
-  "link": "archive_20261222_g966.json"
+  "link": "archive_20261223_3srh.json"
 }
