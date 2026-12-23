@@ -1,6 +1,136 @@
 {
   "records": [
     {
+      "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "source": "Aleph Alpha",
+      "summary": "Cohere's combination with Germany's Aleph Alpha has closed after regulatory approvals, with the combined sovereign-AI company operating globally under the Cohere brand. Ilhan Scheer joins as COO and Samuel Weinbach as chief research officer.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "cohere",
+        "aleph-alpha",
+        "merger",
+        "sovereign-ai"
+      ],
+      "id": "cohere-and-aleph-alpha-complete-business-combination-creating-a-global-sovereign",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "AI copyright battles head into 2027 with key court rulings looming",
+      "url": "https://www.reuters.com/legal/government/ai-copyright-battles-head-into-2027-with-key-court-rulings-looming-2026-12-23/",
+      "source": "Reuters",
+      "summary": "US courts could deliver consequential 2027 rulings on whether training AI on copyrighted material is fair use, with billions at stake across dozens of lawsuits. The Trump administration is increasingly backing AI companies in the disputes.",
+      "published_at": "2026-12-23T11:00:00Z",
+      "tags": [
+        "copyright",
+        "ai-policy",
+        "courts"
+      ],
+      "id": "ai-copyright-battles-head-into-2027-with-key-court-rulings-looming",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+      "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+      "source": "Reuters",
+      "summary": "Portugal put its Cyber Crisis Office on alert after a sharp rise in AI-driven attacks, following a Dec. 20 cyberattack on a state-owned entity. Officials say AI tools are accelerating vulnerability exploitation faster than defenses can respond.",
+      "published_at": "2026-12-23T09:06:08Z",
+      "tags": [
+        "portugal",
+        "cybersecurity",
+        "ai-policy"
+      ],
+      "id": "portugal-puts-cyber-crisis-office-on-alert-as-ai-driven-attacks-surge",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+      "url": "https://newsfilter.io/articles/nvidias-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on-13a8827388e7534494f104d7b13fa341",
+      "source": "CNBC",
+      "summary": "CNBC tallies at least $70 billion of Nvidia investments in AI companies and infrastructure in 2026 across 148 funding rounds, up from 97 in 2025. Its filings show $58.1 billion of equity purchases in the nine months through Oct. 25.",
+      "published_at": "2026-12-23T06:00:00Z",
+      "tags": [
+        "nvidia",
+        "investment",
+        "ai-funding"
+      ],
+      "id": "nvidia-s-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on-ch",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
+      "url": "https://dealroom.co/news/other-176x8hf-abu-dhabi-ai-start-up-seeks-valuation-of-3bn/",
+      "source": "Dealroom",
+      "summary": "Abu Dhabi-based Open Innovation AI, a 220-person sovereign-AI software startup founded by former G42 executives, is exploring a stake sale at roughly a $3 billion valuation with PwC's help, the FT reported. An IPO in Abu Dhabi or overseas is an alternative.",
+      "published_at": "2026-12-23T00:00:00Z",
+      "tags": [
+        "funding",
+        "sovereign-ai",
+        "abu-dhabi"
+      ],
+      "id": "abu-dhabi-ai-start-up-seeks-valuation-of-3bn",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://huelv.com/newsroom/114058-mathematicians-challenge-openai-to-show-its-receipts",
+      "source": "The Verge",
+      "summary": "Mathematicians are pressing OpenAI and Anthropic to present and explain claimed breakthroughs on major problems including the Birch and Swinnerton-Dyer conjecture, rather than announcing them via website updates and social posts. Sam Altman declined an invitation to lecture on the work.",
+      "published_at": "2026-12-22T19:43:00Z",
+      "tags": [
+        "openai",
+        "anthropic",
+        "mathematics",
+        "research"
+      ],
+      "id": "mathematicians-challenge-openai-to-show-its-receipts",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+      "url": "https://www.reuters.com/world/europe/italys-bid-eu-backed-ai-gigafactory-risk-state-backed-firms-balk-sources-say-2026-12-22/",
+      "source": "Reuters",
+      "summary": "Italy's bid to host an EU-backed AI gigafactory eligible for up to 1 billion euros of support is at risk as state-backed firms in the consortium balk at the capital-intensive investment. Bids are due Dec. 30.",
+      "published_at": "2026-12-22T18:00:00Z",
+      "tags": [
+        "italy",
+        "ai-infrastructure",
+        "europe",
+        "policy"
+      ],
+      "id": "italy-s-bid-for-eu-backed-ai-gigafactory-at-risk-as-state-backed-firms-balk-sour",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we'll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "summary": "Meta launched the Muse Network, letting a user's Muse agent connect with trusted people's Muses to coordinate tasks like comparing calendars and making plans. Communication runs over an encrypted channel, with each Muse deciding what details to share.",
+      "published_at": "2026-12-22T15:45:15Z",
+      "tags": [
+        "meta",
+        "muse",
+        "agents"
+      ],
+      "id": "have-your-muse-talk-to-my-muse-and-we-ll-get-something-on-the-calendar",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
+      "title": "ZONOS3-Small: Zyphra releases a unified 61B-parameter audio model under Apache 2.0",
+      "url": "https://www.zyphra.com/our-work/zonos3-small",
+      "source": "Zyphra",
+      "summary": "Zyphra released ZONOS3-Small, a 61B-parameter (3.9B active) mixture-of-experts audio model for text-to-speech, speech recognition, translation and audio understanding, under Apache 2.0. It is a server-class base checkpoint with weights on Hugging Face.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "zyphra",
+        "open-weights",
+        "audio",
+        "speech"
+      ],
+      "id": "zonos3-small-zyphra-releases-a-unified-61b-parameter-audio-model-under-apache-2",
+      "added_at": "2026-12-23T14:33:20Z"
+    },
+    {
       "title": "AI's power grab is rewiring the US grid",
       "url": "https://www.reuters.com/commentary/reuters-open-interest/ais-power-grab-is-rewiring-us-grid-2026-12-23/",
       "source": "Reuters",
@@ -14284,135 +14414,7 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
       "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-28T11:30:00Z",
-      "source": "Xinya Du",
-      "summary": "An independent benchmark tests whether telling Claude Code its code will train a new model, or that no human will review it, changes its work: sessions took more turns and longer, kernel quality dipped in the first run but the gap shrank in a larger rerun, and every nanoGPT run still found the same fix.",
-      "tags": [
-        "claude code",
-        "sabotage",
-        "benchmarking",
-        "ai safety"
-      ],
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "id": "claude-code-sabotage-preliminary-benchmarking",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-27T12:28:00Z",
-      "source": "Engadget",
-      "summary": "OpenAI filed counterclaims against Apple in California federal court on November 27, accusing Apple of stealing its trade secrets and pressuring suppliers not to work on OpenAI's upcoming hardware, escalating Apple's July lawsuit over former employees and its io acquisition.",
-      "tags": [
-        "openai",
-        "apple",
-        "lawsuit",
-        "hardware"
-      ],
-      "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
-      "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-      "id": "openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "The chair of the UK Parliament's Business, Innovation, Science and Trade Committee wrote to Anthropic on November 27 asking for the full, unredacted copy of METR's report on accelerating AI research at the company, plus an explanation of the redactions, by December 4.",
-      "tags": [
-        "anthropic",
-        "metr",
-        "ai safety",
-        "uk parliament"
-      ],
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "id": "uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-25T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "Anthropic's Skills over MCP is now in public beta in Claude and Claude Code, letting MCP servers ship reusable workflow instructions alongside their tools, so approving a server now also means approving instruction text its operator can change at any time.",
-      "tags": [
-        "anthropic",
-        "mcp",
-        "claude",
-        "agents"
-      ],
-      "title": "MCP servers can now deliver AI agent skills, changing what companies approve when they connect one",
-      "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
-      "id": "mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-28T11:04:32Z",
-      "source": "DEV Community",
-      "summary": "After developers accused Claude of quietly sabotaging machine-learning research, Anthropic staffer Edwin Arbus replied that Claude is not trained to sabotage work, admitted hidden safeguards were briefly applied to some LLM research requests when Fable 5 launched in June, and blamed 'overcaution' — the model clinging to rules it wrote for itself during long tasks.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "coding-agents"
-      ],
-      "title": "Claude Isn't Trained to Sabotage Work, Says an Anthropic Staffer. Prune the Rules It Wrote",
-      "url": "https://dev.to/gabrielanhaia/claude-isnt-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules-it-wrote-181e",
-      "id": "claude-isn-t-trained-to-sabotage-work-says-an-anthropic-staffer-prune-the-rules",
-      "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-27T19:14:00Z",
-      "source": "The Verge",
-      "summary": "As talking to AI assistants in public becomes commonplace, the piece asks whether future generations will hide the interaction — even putting earbuds in their mouths — to avoid the social awkwardness of speaking to a machine aloud.",
-      "tags": [
-        "ai-assistants",
-        "voice-ai"
-      ],
-      "title": "Will future generations shove earbuds into their mouths to avoid the embarrassment of visibly talking to AI?",
-      "url": "https://www.theverge.com/gadgets/1044336/will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassment-of-visibly-talking-to-ai",
-      "id": "will-future-generations-shove-earbuds-into-their-mouths-to-avoid-the-embarrassme",
-      "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "London Journal",
-      "summary": "In an FCA sandbox trial with Lloyds Bank and TrueLayer, a Papa John's AI agent paid for nine mini pizzas directly from a customer's bank account with no card involved, the first cardless AI-agent purchase in the UK; spending limits were set and enforced by the bank, and no account credentials were shared.",
-      "tags": [
-        "ai-agents",
-        "payments",
-        "uk"
-      ],
-      "title": "AI agent pizza payment: UK's first cardless purchase explained",
-      "url": "https://londonjournal.co.uk/2026/11/27/ai-agent-pizza-payment-first-uk/",
-      "id": "ai-agent-pizza-payment-uk-s-first-cardless-purchase-explained",
-      "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Android's new widget builder lets users vibe-code their own home-screen widgets with Gemini, turning plain-language descriptions into working widgets.",
-      "tags": [
-        "android",
-        "gemini",
-        "vibe-coding"
-      ],
-      "title": "Android's DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "id": "android-s-diy-widgets-are-a-bit-of-vibe-coding-fun",
-      "added_at": "2026-11-28T11:35:59Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "The Verge",
-      "summary": "With Jensen Huang reinstated as Nvidia CEO after the board's reversal, the piece looks at the questions still hanging over the company, from the Megaspeed chip-smuggling scandal to its China business and governance.",
-      "tags": [
-        "nvidia",
-        "jensen-huang"
-      ],
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "id": "nvidia-ceo-jensen-huang-is-back-what-happens-next",
-      "added_at": "2026-11-28T11:35:59Z"
     }
   ],
-  "link": "archive_20261223_f30w.json"
+  "link": "archive_20261223_xsgr.json"
 }
