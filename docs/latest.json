@@ -1,6 +1,126 @@
 {
   "records": [
     {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "summary": "Cloudflare says calls to its cyberattack response team have risen 3,000% since December 1 as attackers, including nation-states, use autonomous AI tools. It warns AI-powered attacks increasingly target weakly defended staging and test environments first.",
+      "published_at": "2026-12-23T16:43:29Z",
+      "tags": [
+        "cloudflare",
+        "ai-security",
+        "cyberattacks",
+        "agents"
+      ],
+      "id": "cloudflare-reports-3-000-jump-in-cyberattack-response-calls-in-december-as-ai-ha",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "source": "The Decoder",
+      "summary": "Google Creative Lab released GemJam, eight open-source skills that teach AI agents music theory, notation, Web Audio playback, harmony analysis and MIDI control. The Apache 2.0 package includes five sample Next.js apps.",
+      "published_at": "2026-12-23T15:45:06Z",
+      "tags": [
+        "google",
+        "agents",
+        "open-source",
+        "music"
+      ],
+      "id": "google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "summary": "Mathematicians say Anthropic's new cryptanalysis safeguards in Claude Opus 5.6 and Sonnet 5.6 are blocking or downgrading much legitimate research math. One preliminary benchmark test reportedly saw about half its questions refused.",
+      "published_at": "2026-12-23T15:13:22Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safeguards",
+        "mathematics"
+      ],
+      "id": "claude-is-refusing-to-do-a-ton-of-math-now",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://huelv.com/newsroom/115320-avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "source": "Ars Technica",
+      "summary": "England and Wales Employment Tribunals president Judge Barry Clarke issued guidance and sample prompts after a surge in chatbot-written complaints. The instructions tell AI not to invent law or facts, keep answers short, avoid sycophancy and avoid Americanisms.",
+      "published_at": "2026-12-23T13:30:00Z",
+      "tags": [
+        "ai-policy",
+        "law",
+        "uk",
+        "chatbots"
+      ],
+      "id": "avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "source": "The Decoder",
+      "summary": "Shanghai will give AI-powered microbusinesses up to 5,000 yuan a month toward AI token costs, capped at 50,000 yuan per company. A central cloud platform applies the credits automatically as tokens are used, with no application needed.",
+      "published_at": "2026-12-23T12:10:16Z",
+      "tags": [
+        "china",
+        "ai-policy",
+        "subsidies",
+        "tokens"
+      ],
+      "id": "shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5-000-yuan-for-m",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds/",
+      "source": "OpenAI",
+      "summary": "OpenAI previews GPT-Ada, available through its Voyager program, writing code and using professional 3D tools to build fully editable animated films. Artists can independently revise characters, environments, lighting and camera movement, with the model simulating physics and light.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "openai",
+        "gpt-ada",
+        "animation",
+        "3d"
+      ],
+      "id": "animating-worlds",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "FRONTia Secures ¥857.7 Billion in Japan’s Fiscal 2027 Development Budget",
+      "url": "https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget/",
+      "source": "Unite.AI",
+      "summary": "Japan's economy and finance ministers agreed to allocate ¥857.7 billion in fiscal 2027 for AI foundation models for physical AI under the government-led FRONTia program. The models target manufacturing, nursing care, healthcare, disaster response and nuclear decommissioning.",
+      "published_at": "2026-12-23T11:00:00Z",
+      "tags": [
+        "japan",
+        "physical-ai",
+        "foundation-models",
+        "funding"
+      ],
+      "id": "frontia-secures-857-7-billion-in-japan-s-fiscal-2027-development-budget",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
+      "title": "Meta releases CoWTracker2, a point tracker that also tells whether points move in 3D",
+      "url": "https://huggingface.co/facebook/cowtracker2",
+      "source": "Hugging Face",
+      "summary": "Meta FAIR released CoWTracker2 weights for tracking query points through video forward and backward at sub-pixel positions, while predicting whether each point moved in the 3D world. The research weights are under a noncommercial license and need a CUDA GPU.",
+      "published_at": "2026-12-23T03:39:00Z",
+      "tags": [
+        "meta",
+        "computer-vision",
+        "video",
+        "open-weights"
+      ],
+      "id": "meta-releases-cowtracker2-a-point-tracker-that-also-tells-whether-points-move-in",
+      "added_at": "2026-12-23T20:33:33Z"
+    },
+    {
       "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
       "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
       "source": "Aleph Alpha",
@@ -14301,120 +14421,7 @@
       "url": "https://dev.to/paullovelace/gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print-4dn0",
       "id": "gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print",
       "added_at": "2026-11-28T23:39:02Z"
-    },
-    {
-      "published_at": "2026-11-28T18:46:09Z",
-      "source": "The Decoder",
-      "summary": "A UK AI Security Institute study found a GPT-5.4-based safety monitor missed only 0.2 to 0.5 percent of sabotage attempts under standard attacks, but up to 23 percent once attacks were optimized, suggesting simulated sabotage tests alone cannot prove monitors will hold up in live deployments.",
-      "tags": [
-        "ai safety",
-        "ai monitors",
-        "uk ai security institute"
-      ],
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "id": "new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep",
-      "added_at": "2026-11-28T20:40:20Z"
-    },
-    {
-      "published_at": "2026-11-28T18:33:00Z",
-      "source": "Stanford",
-      "summary": "Donald Knuth has placed a temporary moratorium on his famous error bounties for The Art of Computer Programming, saying the rise of AI means he now receives more error reports than he can possibly handle.",
-      "tags": [
-        "donald knuth",
-        "ai-generated reports",
-        "computer science"
-      ],
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/news.html",
-      "id": "donald-knuth-suspends-error-bounties-due-to-an-influx-of-ai-generated-reports",
-      "added_at": "2026-11-28T20:40:20Z"
-    },
-    {
-      "published_at": "2026-11-27T14:36:00Z",
-      "source": "InfoQ",
-      "summary": "PyTorch's GreenLight now lets an AI reviewer approve pull requests from the project's own maintainers, an open-source take on Meta's RADAR system for auto-landing low-risk code changes after safety checks, a risk score and an LLM review.",
-      "tags": [
-        "pytorch",
-        "code review",
-        "ai agents"
-      ],
-      "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/",
-      "id": "meta-brings-code-review-auto-approval-more-mainstream-with-pytorch-greenlight",
-      "added_at": "2026-11-28T20:40:20Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "arXiv",
-      "summary": "Google researchers posted a preprint claiming a proof of the 70-year-old 3D Hadwiger covering conjecture, found by an experimental harness built on Gemini 4 Carbon with minimal human steering and verified in Lean 4 with a roughly 13,700-line formalization.",
-      "tags": [
-        "mathematics",
-        "gemini",
-        "lean"
-      ],
-      "title": "Gemini 4 Carbon leads to proof of Hadwiger's 3D covering conjecture",
-      "url": "https://arxiv.org/abs/2611.32334",
-      "id": "gemini-4-carbon-leads-to-proof-of-hadwiger-s-3d-covering-conjecture",
-      "added_at": "2026-11-28T20:40:20Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic researchers found most unlearning methods they tested hide hazardous knowledge rather than removing it: 14 of 23 model checkpoints still ranked the correct answers to hazardous cybersecurity questions highest, and specific neurons fired 22 to 100 times more strongly on the supposedly forgotten material.",
-      "tags": [
-        "unlearning",
-        "interpretability",
-        "ai safety"
-      ],
-      "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
-      "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
-      "id": "returning-to-the-neuron-basis-for-interpretability-part-2-using-neurons-for-safe",
-      "added_at": "2026-11-28T20:40:20Z"
-    },
-    {
-      "published_at": "2026-11-28T14:45:01Z",
-      "source": "The Decoder",
-      "summary": "On the Hard Fork podcast, mathematician Terence Tao said AI will push mathematics toward large-team 'Big Math' collaborations, while criticizing frontier labs for producing proofs of open problems with no explanation or understanding, calling them an unwanted byproduct of training.",
-      "tags": [
-        "mathematics",
-        "terence tao",
-        "ai research"
-      ],
-      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "id": "terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-28T14:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Sakana AI plans to train its own foundation model, Sawara, starting with a smaller version in early 2027, aiming to give Japan domestic AI for industry, manufacturing and security-sensitive work rather than relying on US and Chinese models.",
-      "tags": [
-        "sakana ai",
-        "foundation models",
-        "japan"
-      ],
-      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "id": "sakana-ai-s-ceo-says-its-homegrown-models-are-about-more-than-japan-s-national-s",
-      "added_at": "2026-11-28T17:37:36Z"
-    },
-    {
-      "published_at": "2026-11-28T12:00:00Z",
-      "source": "Malspark",
-      "summary": "A scan of all 3.27 million public Hugging Face model repos found five malicious GGUF models with 2,428 downloads: poisoned chat templates trick users or agents into running commands that unpack a hidden Windows trojan bundled inside the model file.",
-      "tags": [
-        "hugging face",
-        "malware",
-        "gguf",
-        "security"
-      ],
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "id": "gguf-llm-models-with-hidden-malware-on-hugging-face-reached-2400-victims",
-      "added_at": "2026-11-28T17:37:36Z"
     }
   ],
-  "link": "archive_20261223_xsgr.json"
+  "link": "archive_20261223_ixmv.json"
 }
