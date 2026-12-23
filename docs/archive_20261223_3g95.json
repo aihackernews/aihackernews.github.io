@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-27T21:46:00Z",
+      "source": "Engadget",
+      "summary": "Los Angeles Unified quietly disabled Google's AI Overviews on school-issued devices, becoming the largest district to sideline the feature. Google says it cannot separate AI from search, and districts are weighing dropping Google products unless a permanent workaround arrives.",
+      "tags": [
+        "google",
+        "education",
+        "policy"
+      ],
+      "title": "LA school district blocks Google's AI search features",
+      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+      "id": "la-school-district-blocks-google-s-ai-search-features",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Government of Canada",
+      "summary": "Canada added C$700 million to its AI Compute Access Fund, bringing it to C$1 billion, with up to 80% of compute costs covered for small firms using Canadian-owned sovereign providers.",
+      "tags": [
+        "canada",
+        "compute",
+        "policy"
+      ],
+      "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
+      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
+      "id": "government-of-canada-boosts-ai-innovation-from-canadian-smes-with-700-million-ex",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-26T12:00:00Z",
+      "source": "Dataconomy",
+      "summary": "On the TheoPhysEval benchmark of 50 unpublished research-level physics problems, GPT-6-Astra running in Codex solved 49 at under $3 per problem, ahead of Claude Opus 5.5 at 46.",
+      "tags": [
+        "openai",
+        "benchmark",
+        "physics"
+      ],
+      "title": "GPT-6-Astra Scores 98% On Unpublished Physics Benchmark",
+      "url": "https://dataconomy.com/2026/11/26/gpt-6-astra-scores-98-on-unpublished-physics-benchmark/",
+      "id": "gpt-6-astra-scores-98-on-unpublished-physics-benchmark",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-24T12:00:00Z",
+      "source": "Dexerto",
+      "summary": "A newly published Google patent application describes \"My Channel,\" a TV feature that would generate personalized AI video starring the viewer using their photos and voice. A patent examiner has reportedly already rejected the application.",
+      "tags": [
+        "google",
+        "video",
+        "patent"
+      ],
+      "title": "Google files patent for AI-generated TV channel that uses your face and voice for shows",
+      "url": "https://www.dexerto.com/entertainment/google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-for-shows-3431075/",
+      "id": "google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-fo",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:34Z",
+      "source": "Kagi",
+      "summary": "Subscription search company Kagi launched Kagi Mail in public beta, a $9-a-month ad-free email and calendar service with optional, off-by-default AI features including an agent and an MCP server.",
+      "tags": [
+        "email",
+        "kagi",
+        "ai-agents"
+      ],
+      "title": "Kagi Mail is here (Public Beta)",
+      "url": "https://blog.kagi.com/kagi-mail-public-beta",
+      "id": "kagi-mail-is-here-public-beta",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "CEOWORLD magazine",
+      "summary": "Anthropic's IPO filing shows its seven co-founders each hold about $20 billion in stock while a single Class F share gives their Founder LLC 50.1% of the vote, leaving public shareholders with almost no say over the company they bought into.",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "governance"
+      ],
+      "title": "Anthropic Founders: Seven Equal Stakes, $20 Billion Each and 50.1 Percent of the Vote",
+      "url": "https://ceoworld.biz/2026/11/23/anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vote/",
+      "id": "anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vo",
+      "added_at": "2026-11-29T14:41:13Z"
+    },
+    {
+      "published_at": "2026-11-28T18:54:00Z",
+      "source": "The Verge",
+      "summary": "Samsung is testing Recompose, an AI camera feature that lets users change the angle of a photo after it has already been taken.",
+      "tags": [
+        "samsung",
+        "ai camera",
+        "photo editing"
+      ],
+      "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "id": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-tak",
+      "added_at": "2026-11-28T23:39:02Z"
+    },
+    {
+      "published_at": "2026-11-27T14:38:01Z",
+      "source": "DEV Community",
+      "summary": "Sber released GigaChat 4, a 708-billion-parameter open-weight model under the MIT license with a 1M-token context, alongside a smaller 37B model under a noncommercial license. Benchmarks are Sber's own and unverified, and the flagship needs a multi-node H100 cluster to run.",
+      "tags": [
+        "open weights",
+        "llm",
+        "sber",
+        "gigachat"
+      ],
+      "title": "GigaChat 4 Is Here: A 708B Open-Weight Model Under MIT — But Read the Fine Print",
+      "url": "https://dev.to/paullovelace/gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print-4dn0",
+      "id": "gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print",
+      "added_at": "2026-11-28T23:39:02Z"
+    }
+  ],
+  "link": "archive_20261223_ixmv.json"
+}

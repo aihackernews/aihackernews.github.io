@@ -1,6 +1,121 @@
 {
   "records": [
     {
+      "title": "Avartha raises $7M inception round led by Air Street Capital to run AI agents in real time",
+      "url": "https://press.airstreet.com/p/our-investment-in-avartha",
+      "source": "Air Street Capital",
+      "summary": "Air Street Capital led a $7 million inception round in Avartha, a Georgia Tech spinout building a full-stack platform, down to GPU kernels, for real-time AI agents. Its first product, Ava, is a voice agent built entirely on open models.",
+      "published_at": "2026-12-23T20:23:56Z",
+      "tags": [
+        "funding",
+        "agents",
+        "voice",
+        "inference"
+      ],
+      "id": "avartha-raises-7m-inception-round-led-by-air-street-capital-to-run-ai-agents-in",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "summary": "METR researchers embedded at Anthropic found tens of thousands of agents doing much of the lab's work, with 85% of 861 simulated rogue-deployment attempts evading blocking monitors. Anthropic says it is updating its control systems in response.",
+      "published_at": "2026-12-23T18:51:10Z",
+      "tags": [
+        "anthropic",
+        "agents",
+        "safety",
+        "metr"
+      ],
+      "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "summary": "Palo Alto Networks will buy Israeli startup Terra Security, reportedly for $550 million, to add AI-agent and human-led attack simulation for stress-testing networks and web apps. The deal targets the rise in AI-driven cyberattacks.",
+      "published_at": "2026-12-23T18:12:10Z",
+      "tags": [
+        "cybersecurity",
+        "acquisition",
+        "agents"
+      ],
+      "id": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Foundry Robotics Secures $40 Million from Erebor Bank for its Autonomous Factory",
+      "url": "https://www.businesswire.com/news/home/20261223127802/en/",
+      "source": "Business Wire",
+      "summary": "Foundry Robotics secured $40 million in debt financing from Erebor Bank, two months after a $100 million Series A, to expand its Emeryville autonomous factory and add robotic cells. It plans to hire 100 people in 2027, more than doubling headcount.",
+      "published_at": "2026-12-23T15:30:00Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "manufacturing"
+      ],
+      "id": "foundry-robotics-secures-40-million-from-erebor-bank-for-its-autonomous-factory",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Coding agents can pause their own work to rewrite the software that runs them",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "source": "The Decoder",
+      "summary": "Microsoft and university researchers built Boxbox, which lets coding agents decide when to revise their own instructions and tools mid-task. In tests on real software projects, the agents produced faster code at lower cost.",
+      "published_at": "2026-12-23T15:06:09Z",
+      "tags": [
+        "coding-agents",
+        "research",
+        "microsoft"
+      ],
+      "id": "coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "source": "Crunchbase News",
+      "summary": "Crunchbase data shows AI took 56% to 92% of global venture funding in every month through November 2026, with OpenAI and Anthropic raising $228 billion of the $325 billion that went to frontier labs. AI startups also accounted for about 56% of disclosed M&A value.",
+      "published_at": "2026-12-23T12:00:37Z",
+      "tags": [
+        "funding",
+        "venture-capital",
+        "data"
+      ],
+      "id": "these-5-charts-show-how-ai-dominated-venture-funding-and-exits-in-2026",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Z.ai releases open weights for GLM-5.4, its 754B-parameter Loop Transformer flagship",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hugging Face",
+      "summary": "Z.ai posted GLM-5.4 weights on Hugging Face about a month after the model's launch, with a 1M-token context and a custom license requiring a security review for large model-as-a-service providers. The Loop Transformer runs its middle 28 layers twice for an effective 106 layers.",
+      "published_at": "2026-12-23T11:21:00Z",
+      "tags": [
+        "open-weights",
+        "glm",
+        "z-ai",
+        "models"
+      ],
+      "id": "z-ai-releases-open-weights-for-glm-5-4-its-754b-parameter-loop-transformer-flags",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
+      "title": "Brazil's Galaxies raises $4.05M seed to test ads on synthetic consumers",
+      "url": "https://dealroom.co/news/183812-brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers/",
+      "source": "Dealroom",
+      "summary": "Sao Paulo startup Galaxies raised about $4.05 million in a seed round co-led by Google AI Futures Fund, Monashees and DGF for its Nexus platform of AI synthetic personas. Marketers use it to test campaigns and packaging before launch.",
+      "published_at": "2026-12-21T13:44:04Z",
+      "tags": [
+        "funding",
+        "marketing",
+        "synthetic-data"
+      ],
+      "id": "brazil-s-galaxies-raises-4-05m-seed-to-test-ads-on-synthetic-consumers",
+      "added_at": "2026-12-23T23:33:50Z"
+    },
+    {
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch",
@@ -14308,120 +14423,7 @@
       "url": "https://news.sulat.com/2026/11/28/situational-awareness-letter/",
       "id": "leopold-aschenbrenner-s-q3-letter-to-investors",
       "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-27T21:46:00Z",
-      "source": "Engadget",
-      "summary": "Los Angeles Unified quietly disabled Google's AI Overviews on school-issued devices, becoming the largest district to sideline the feature. Google says it cannot separate AI from search, and districts are weighing dropping Google products unless a permanent workaround arrives.",
-      "tags": [
-        "google",
-        "education",
-        "policy"
-      ],
-      "title": "LA school district blocks Google's AI search features",
-      "url": "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
-      "id": "la-school-district-blocks-google-s-ai-search-features",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Government of Canada",
-      "summary": "Canada added C$700 million to its AI Compute Access Fund, bringing it to C$1 billion, with up to 80% of compute costs covered for small firms using Canadian-owned sovereign providers.",
-      "tags": [
-        "canada",
-        "compute",
-        "policy"
-      ],
-      "title": "Government of Canada boosts AI innovation from Canadian SMEs with $700 million expansion of the AI Compute Access Fund",
-      "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-      "id": "government-of-canada-boosts-ai-innovation-from-canadian-smes-with-700-million-ex",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-26T12:00:00Z",
-      "source": "Dataconomy",
-      "summary": "On the TheoPhysEval benchmark of 50 unpublished research-level physics problems, GPT-6-Astra running in Codex solved 49 at under $3 per problem, ahead of Claude Opus 5.5 at 46.",
-      "tags": [
-        "openai",
-        "benchmark",
-        "physics"
-      ],
-      "title": "GPT-6-Astra Scores 98% On Unpublished Physics Benchmark",
-      "url": "https://dataconomy.com/2026/11/26/gpt-6-astra-scores-98-on-unpublished-physics-benchmark/",
-      "id": "gpt-6-astra-scores-98-on-unpublished-physics-benchmark",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "Dexerto",
-      "summary": "A newly published Google patent application describes \"My Channel,\" a TV feature that would generate personalized AI video starring the viewer using their photos and voice. A patent examiner has reportedly already rejected the application.",
-      "tags": [
-        "google",
-        "video",
-        "patent"
-      ],
-      "title": "Google files patent for AI-generated TV channel that uses your face and voice for shows",
-      "url": "https://www.dexerto.com/entertainment/google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-for-shows-3431075/",
-      "id": "google-files-patent-for-ai-generated-tv-channel-that-uses-your-face-and-voice-fo",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:34Z",
-      "source": "Kagi",
-      "summary": "Subscription search company Kagi launched Kagi Mail in public beta, a $9-a-month ad-free email and calendar service with optional, off-by-default AI features including an agent and an MCP server.",
-      "tags": [
-        "email",
-        "kagi",
-        "ai-agents"
-      ],
-      "title": "Kagi Mail is here (Public Beta)",
-      "url": "https://blog.kagi.com/kagi-mail-public-beta",
-      "id": "kagi-mail-is-here-public-beta",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "CEOWORLD magazine",
-      "summary": "Anthropic's IPO filing shows its seven co-founders each hold about $20 billion in stock while a single Class F share gives their Founder LLC 50.1% of the vote, leaving public shareholders with almost no say over the company they bought into.",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "governance"
-      ],
-      "title": "Anthropic Founders: Seven Equal Stakes, $20 Billion Each and 50.1 Percent of the Vote",
-      "url": "https://ceoworld.biz/2026/11/23/anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vote/",
-      "id": "anthropic-founders-seven-equal-stakes-20-billion-each-and-50-1-percent-of-the-vo",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-28T18:54:00Z",
-      "source": "The Verge",
-      "summary": "Samsung is testing Recompose, an AI camera feature that lets users change the angle of a photo after it has already been taken.",
-      "tags": [
-        "samsung",
-        "ai camera",
-        "photo editing"
-      ],
-      "title": "Samsung is testing a feature that changes the angle of photos you've already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "id": "samsung-is-testing-a-feature-that-changes-the-angle-of-photos-you-ve-already-tak",
-      "added_at": "2026-11-28T23:39:02Z"
-    },
-    {
-      "published_at": "2026-11-27T14:38:01Z",
-      "source": "DEV Community",
-      "summary": "Sber released GigaChat 4, a 708-billion-parameter open-weight model under the MIT license with a 1M-token context, alongside a smaller 37B model under a noncommercial license. Benchmarks are Sber's own and unverified, and the flagship needs a multi-node H100 cluster to run.",
-      "tags": [
-        "open weights",
-        "llm",
-        "sber",
-        "gigachat"
-      ],
-      "title": "GigaChat 4 Is Here: A 708B Open-Weight Model Under MIT — But Read the Fine Print",
-      "url": "https://dev.to/paullovelace/gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print-4dn0",
-      "id": "gigachat-4-is-here-a-708b-open-weight-model-under-mit-but-read-the-fine-print",
-      "added_at": "2026-11-28T23:39:02Z"
     }
   ],
-  "link": "archive_20261223_ixmv.json"
+  "link": "archive_20261223_3g95.json"
 }
