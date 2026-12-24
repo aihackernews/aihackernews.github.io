@@ -1,6 +1,67 @@
 {
   "records": [
     {
+      "title": "Trump to sign chip export controls into law 'soon,' NBC News reports",
+      "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+      "source": "Reuters",
+      "summary": "President Donald Trump told NBC News he will sign sweeping legislation tightening U.S. controls on advanced AI-chip and chipmaking-equipment exports to China, despite warning it could cause problems. Beijing has threatened countermeasures, and the restrictions would also affect allies including the Netherlands and Japan.",
+      "published_at": "2026-12-24T17:57:00Z",
+      "tags": [
+        "ai policy",
+        "export controls",
+        "chips",
+        "china",
+        "nvidia"
+      ],
+      "id": "trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports",
+      "added_at": "2026-12-24T23:36:11Z"
+    },
+    {
+      "title": "India Selects 23 Projects, Including Sarvam's Axonwise, for Second RDI Cohort",
+      "url": "https://aipost.in/news/anrf-rdi-second-cohort-ai-robotics-projects-axonwise-exotel/",
+      "source": "AI Post",
+      "summary": "India's Technology Development Board approved 1,214.33 crore rupees across 23 deep-tech projects, with Sarvam AI parent Axonwise receiving a joint-largest 250 crore rupees in government RDI support. The support is committed financing, not an unconditional grant or venture round.",
+      "published_at": "2026-12-24T11:47:00Z",
+      "tags": [
+        "ai funding",
+        "india",
+        "sarvam ai",
+        "government funding"
+      ],
+      "id": "india-selects-23-projects-including-sarvam-s-axonwise-for-second-rdi-cohort",
+      "added_at": "2026-12-24T23:36:11Z"
+    },
+    {
+      "title": "New Era signs $5.2 billion lease for 180 MW at Texas AI data center",
+      "url": "https://ts2.tech/en/new-era-signs-5-2-billion-lease-for-180-mw-at-texas-ai-data-center/",
+      "source": "TS2 Tech",
+      "summary": "A New Era Energy & Digital subsidiary leased all 180 MW of Phase 1 of its Ector County, Texas, campus to an unnamed AI company for 15 years. New Era estimates about $5.2 billion in rent over the initial term, with powered-pad delivery expected in September 2027.",
+      "published_at": "2026-12-24T11:13:00Z",
+      "tags": [
+        "ai infrastructure",
+        "data centers",
+        "texas",
+        "new era energy"
+      ],
+      "id": "new-era-signs-5-2-billion-lease-for-180-mw-at-texas-ai-data-center",
+      "added_at": "2026-12-24T23:36:11Z"
+    },
+    {
+      "title": "Latvian healthtech Amorphous raises $2.3M pre-seed to expand AI-driven clinical analytics",
+      "url": "https://balticnews.com/latvian-healthtech-amorphous-raises-2-3m-pre-seed-to-expand-ai-driven-clinical-analytics/",
+      "source": "Baltic News",
+      "summary": "Latvian healthtech startup Amorphous raised $2.3 million in pre-seed funding co-led by Specialist VC and Calm/Storm Ventures. It is building tools that structure medical records and let hospital teams analyze clinical data using natural language.",
+      "published_at": "2026-12-24T06:35:24Z",
+      "tags": [
+        "ai startups",
+        "funding",
+        "healthcare ai",
+        "latvia"
+      ],
+      "id": "latvian-healthtech-amorphous-raises-2-3m-pre-seed-to-expand-ai-driven-clinical-a",
+      "added_at": "2026-12-24T23:36:11Z"
+    },
+    {
       "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
       "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
       "source": "The Decoder",
@@ -14368,69 +14429,7 @@
       "url": "https://cirg.org/statements/1/",
       "id": "initial-assessment-of-anthropic-s-findings-on-lattice-cryptography",
       "added_at": "2026-11-30T23:36:40Z"
-    },
-    {
-      "published_at": "2026-11-30T20:30:00Z",
-      "source": "CrowdGPT",
-      "summary": "CrowdGPT is a community project training a shared 1B-parameter open model on volunteers' consumer GPUs, with contributors running a single-file client that trains locally and uploads only weight updates.",
-      "tags": [
-        "crowdgpt",
-        "distributed-training",
-        "open-source",
-        "community"
-      ],
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "id": "crowdgpt-a-collaboratively-trained-ai",
-      "added_at": "2026-11-30T23:36:40Z"
-    },
-    {
-      "published_at": "2026-11-30T18:00:00Z",
-      "source": "Grok",
-      "summary": "SpaceX has folded Cursor into its Grok brand as Grok Build: the Cursor desktop app becomes the Grok Build desktop app, with a rewritten, faster Agents Window now in open beta and the @Cursor tag switching to @Build on December 7.",
-      "tags": [
-        "cursor",
-        "grok",
-        "coding",
-        "xai",
-        "spacex"
-      ],
-      "title": "Cursor is now Grok Build",
-      "url": "https://grok.com/news/cursor-is-now-grok-build",
-      "id": "cursor-is-now-grok-build",
-      "added_at": "2026-11-30T23:36:40Z"
-    },
-    {
-      "published_at": "2026-11-30T15:45:19Z",
-      "source": "TechCrunch",
-      "summary": "Gigabyte said AI servers with Nvidia Blackwell chips that Bloomberg found at a Shanghai data center were originally shipped to a buyer in Malaysia in late 2025 under valid export permits, and that it does not know how the equipment reached China.",
-      "tags": [
-        "nvidia",
-        "chips",
-        "export-controls",
-        "gigabyte"
-      ],
-      "title": "Taiwan's Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "id": "taiwan-s-gigabyte-says-nvidia-servers-reportedly-in-china-were-shipped-to-malays",
-      "added_at": "2026-11-30T23:36:40Z"
-    },
-    {
-      "published_at": "2026-11-30T14:55:00Z",
-      "source": "InfoQ",
-      "summary": "DoorDash built a Decoupled Search Grounding gateway that separates web retrieval from LLM reasoning, cutting search-provider costs by over 98% while matching native search accuracy on its query-understanding workload.",
-      "tags": [
-        "doordash",
-        "llm",
-        "search",
-        "costs",
-        "engineering"
-      ],
-      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
-      "id": "doordash-cuts-llm-search-costs-by-98-by-decoupling-retrieval-from-reasoning",
-      "added_at": "2026-11-30T23:36:40Z"
     }
   ],
-  "link": "archive_20261224_avxe.json"
+  "link": "archive_20261224_ar40.json"
 }
