@@ -1,0 +1,223 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-30T14:23:06Z",
+      "source": "TechCrunch",
+      "summary": "Israeli startup Caelus Space raised $3 million in pre-seed funding for AI models that read satellite imagery to detect millimeter-scale ground movement and predict structural failures in buildings, bridges and roads for insurers and infrastructure operators.",
+      "tags": [
+        "startups",
+        "funding",
+        "satellite",
+        "infrastructure"
+      ],
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T13:47:50Z",
+      "source": "TechCrunch",
+      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native productivity apps inside its AWS Quick workspace where AI agents can update files, leave comments and make tracked changes with their own cursor, entering preview in December and January.",
+      "tags": [
+        "amazon",
+        "aws",
+        "productivity",
+        "agents"
+      ],
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T13:00:00Z",
+      "source": "Preprints.org",
+      "summary": "A researcher had Gemini 4 Neon write a compiler that builds 97% of a language model's weights from corpus statistics with no gradient steps, then trained a small 103M-parameter network on top, reaching lower perplexity than a parameter-matched baseline and allowing facts to be added later without retraining.",
+      "tags": [
+        "research",
+        "gemini",
+        "weights",
+        "language-models"
+      ],
+      "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
+      "url": "https://weights-as-code.pages.dev/",
+      "id": "a-language-model-architecture-whose-initial-weights-an-llm-can-write-as-code",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI argues AI should maximize human empowerment and proposes shared safety standards for superintelligence, including evolving limits on how capable it becomes relative to people and capability thresholds that require demonstrated safeguards before progress continues.",
+      "tags": [
+        "openai",
+        "policy",
+        "superintelligence",
+        "ai-safety"
+      ],
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "id": "people-must-remain-in-control-of-the-future",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Dario Amodei",
+      "summary": "Anthropic CEO Dario Amodei outlines five principles for frontier AI legislation, including risk assessments, testing, embedded evaluators, and a waiting period to prevent full recursive self-improvement, and says Anthropic delayed pretraining of its next model by at least six weeks to improve weight security and alignment.",
+      "tags": [
+        "anthropic",
+        "policy",
+        "ai-safety",
+        "regulation"
+      ],
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "id": "we-must-pace-the-frontier-part-2",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "TechSpot",
+      "summary": "Amazon plans to begin shipping Trainium AI chips to outside customers' own data centers in late 2027, initially as ready-to-use systems, putting its custom silicon in direct competition with Nvidia, AMD and Google after a decade of keeping it inside AWS.",
+      "tags": [
+        "amazon",
+        "chips",
+        "infrastructure",
+        "trainium"
+      ],
+      "title": "Amazon will sell its Trainium AI chips directly to customers starting in late 2027",
+      "url": "https://www.techspot.com/news/114753-amazon-sell-trainium-ai-chips-directly-customers-starting.html",
+      "id": "amazon-will-sell-its-trainium-ai-chips-directly-to-customers-starting-in-late-20",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T00:30:00Z",
+      "source": "StartupHub",
+      "summary": "Sakana AI established Sakana Defense K.K. on November 27, a subsidiary for defense and intelligence work led by co-founder Ren Ito, formalizing its existing engagements with Japan's Ministry of Defense as it also begins training a sovereign Japanese model family.",
+      "tags": [
+        "sakana",
+        "japan",
+        "defense"
+      ],
+      "title": "Sakana AI Spins Out a Defense Unit for Japan",
+      "url": "https://www.startuphub.ai/ai-news/startup-news/2026/sakana-ai-spins-out-a-defense-unit-for-japan",
+      "id": "sakana-ai-spins-out-a-defense-unit-for-japan",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-29T16:05:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Hugging Face data shows Alibaba's Qwen models logged more than 3 billion downloads in six months against about 227 million for Meta's Llama, making Qwen the most-downloaded open-weight model family as developers shift to Chinese open weights.",
+      "tags": [
+        "alibaba",
+        "qwen",
+        "open-models",
+        "llama"
+      ],
+      "title": "Alibaba's Qwen overtakes Meta's Llama as developers' go-to open AI model",
+      "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
+      "id": "alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-to-open-ai-model",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-29T05:49:00Z",
+      "source": "Asia Daily",
+      "summary": "An APK teardown of ChatGPT for Android found code for calls, SMS, media controls and on-screen context, suggesting OpenAI is building ChatGPT into a system-level assistant on Android to rival Gemini, though none of the features are confirmed to ship.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "android"
+      ],
+      "title": "ChatGPT Gains Android Control to Challenge Google Gemini",
+      "url": "https://asiadaily.org/news/21404/",
+      "id": "chatgpt-gains-android-control-to-challenge-google-gemini",
+      "added_at": "2026-11-30T20:40:34Z"
+    },
+    {
+      "published_at": "2026-11-30T00:30:00Z",
+      "source": "Joshua Wolk",
+      "summary": "Using Claude, the author found a roughly 590 km object, about the 50th largest known in the solar system, in Rubin Observatory data, confirmed it in 13 archival telescope images, and filed it with the Minor Planet Center after Rubin astronomers verified it.",
+      "tags": [
+        "science",
+        "claude",
+        "astronomy"
+      ],
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "id": "claude-and-i-found-a-dwarf-planet-candidate",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T21:30:00Z",
+      "source": "TechCrunch",
+      "summary": "A New York Times profile describes a man who secretly recorded dates with the Granola transcription app and asked Claude for post-date intelligence reports. He was later banned from Hinge.",
+      "tags": [
+        "privacy",
+        "ai-apps",
+        "claude"
+      ],
+      "title": "Whatever you do with AI, don't use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "id": "whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T19:04:31Z",
+      "source": "The Decoder",
+      "summary": "Twenty-one cryptographers formed the Cryptography Incident Review Group to advise on disclosing cryptanalysis breakthroughs, amid unverified online claims that AI labs are near a theoretical breakthrough in encryption. Anthropic's Steve Weis stressed the group is independent of Anthropic.",
+      "tags": [
+        "cryptography",
+        "ai-safety",
+        "anthropic"
+      ],
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "id": "an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-lab",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T15:45:46Z",
+      "source": "Ai Lately",
+      "summary": "Four DOJ cases filed since November 2025 describe shell companies buying banned Nvidia chips with forged paperwork and rerouting them through Southeast Asia, totaling about $974M in diverted hardware, with 11 people charged.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "policy"
+      ],
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "id": "four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Samsung showed its first humanoid robot prototype to its board last week and plans a public debut at CES in January. The demo focused on full-body control and hand manipulation for factory work, with household robots as a longer-term goal.",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "samsung"
+      ],
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "id": "samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "PYMNTS",
+      "summary": "DeepMind chief Koray Kavukcuoglu told the Financial Times that recursive self-improvement helped drive Gemini's recent capability leap and faster release cadence, with four Gemini 4 models shipped in recent months, while stressing Google will not give up human oversight.",
+      "tags": [
+        "google",
+        "deepmind",
+        "gemini",
+        "research"
+      ],
+      "title": "Google Says Self-Improvement Driving AI Advances",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
+      "id": "google-says-self-improvement-driving-ai-advances",
+      "added_at": "2026-11-30T02:44:06Z"
+    }
+  ],
+  "link": "archive_20261224_j1pq.json"
+}

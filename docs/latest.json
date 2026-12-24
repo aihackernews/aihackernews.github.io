@@ -1,6 +1,229 @@
 {
   "records": [
     {
+      "published_at": "2026-12-24T12:03:00Z",
+      "source": "PR Newswire",
+      "summary": "Light Origins unveiled LightManip-0, a robotic manipulation foundation model that uses language instructions and live camera feeds to plan and execute multi-step tasks, and opened its API in public beta. The company says it can recombine manipulation skills across robots and tasks without task-specific fine-tuning.",
+      "tags": [
+        "robotics",
+        "foundation-models",
+        "physical-ai"
+      ],
+      "title": "Light Origins Unveils LightManip-0, a General-Purpose Foundation Model for Zero-Shot Manipulation Across Robots, Environments and Tasks",
+      "url": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html",
+      "id": "light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-s",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "Reuters",
+      "summary": "An Amsterdam court ordered Meta to immediately halt Dutch sales of its AI smart glasses, ruling covert filming posed an unacceptable privacy threat, and barred processing Dutch recordings or using them to train AI. Penalties run 100,000 euros a day, capped at 10 million euros, from January 18.",
+      "tags": [
+        "meta",
+        "smart-glasses",
+        "privacy",
+        "policy"
+      ],
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "id": "dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "Loyal AI",
+      "summary": "Loyal released Puli 1.5, a 30B ternary-weight model compressed from 55.71 GB to a 6.9 GB local download while keeping 131K context, thinking and tool calls. Its weights carry a license barring use by Anthropic or in Claude.",
+      "tags": [
+        "open-weights",
+        "local-ai",
+        "quantization",
+        "models"
+      ],
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "id": "loyal-puli-1-5",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T11:46:27Z",
+      "source": "The Decoder",
+      "summary": "Google released Gemini Helium for cyber to approved Fairwind Program accounts via the Gemini Platform API. Built for large-scale defensive security work with parallel subagents, it scored 70.5 percent on CWE-Bench v2 at about half Neon's cost, with 30-day abuse logging required.",
+      "tags": [
+        "google",
+        "gemini",
+        "cybersecurity",
+        "ai-models"
+      ],
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "id": "gemini-helium-for-cyber-is-google-s-latest-ai-model-for-cyber-defense",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T11:23:16Z",
+      "source": "The Decoder",
+      "summary": "Anthropic's Exploration Grant terms say applications are not confidential and applicants waive claims arising from similarities with Anthropic's independent research, which the company may pursue in any field. Institutions retain ownership of their funded results, but the terms feed debate over trusting AI labs with unpublished ideas.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "research",
+        "grants"
+      ],
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "id": "anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independ",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T09:45:30Z",
+      "source": "The Decoder",
+      "summary": "An open letter with 547 signatures accuses an Anthropic researcher of submitting 14.58 million lines of obfuscated Lean code for claimed proofs of the abc conjecture, the extended Riemann hypothesis and more, and calls on the Lean community to refuse to work on it. Formal checks pass, but experts have yet to review the underlying arguments.",
+      "tags": [
+        "anthropic",
+        "mathematics",
+        "research",
+        "lean"
+      ],
+      "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "id": "mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-s",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T08:50:06Z",
+      "source": "The Decoder",
+      "summary": "ChatGPT in Work mode and Codex can now generate and layer stereo sound effects, ambience, instrumental music and synthetic speech from text prompts for videos, animations or games, rolling out worldwide to paid plans. It does not support standalone songs, singing, voice cloning or editing uploaded audio, and is not in the API yet.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "codex",
+        "audio"
+      ],
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "id": "chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T08:24:08Z",
+      "source": "Wowtale",
+      "summary": "South Korea's CMES Robotics raised a total of $22.8 million across two December investments, including an additional $7.6 million approved December 23. It will expand its Dark Factory business automating whole manufacturing and logistics lines and push industrial humanoids toward mass production.",
+      "tags": [
+        "funding",
+        "robotics",
+        "physical-ai"
+      ],
+      "title": "Physical AI Robotics Startup CMES Robotics Raises USD 22.8M to Expand Dark Factory Business",
+      "url": "https://en.wowtale.net/2026/12/24/236658/",
+      "id": "physical-ai-robotics-startup-cmes-robotics-raises-usd-22-8m-to-expand-dark-facto",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-24T06:20:00Z",
+      "source": "Neural Brew",
+      "summary": "Tencent released BF16 and INT4 open weights for Hy4.1 flash, a 220B-total, roughly 12B-active multimodal mixture-of-experts model with a 1M-token context. Its custom license requires a separate commercial deal for large model-as-a-service hosts.",
+      "tags": [
+        "tencent",
+        "open-weights",
+        "models"
+      ],
+      "title": "Hy4.1 flash: Tencent open-weights a $0.07/M MoE model, but task cost doubles and its license restricts API hosts",
+      "url": "https://neuralbrew.ai/en/articles/2026/12/tencent-hy4-1-flash-open-weights-pricing-task-cost-maas-license/",
+      "id": "hy4-1-flash-tencent-open-weights-a-0-07-m-moe-model-but-task-cost-doubles-and-it",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "Google Research",
+      "summary": "Google Research introduced an agentic AI system combining rule-based chemistry checks, 3D machine learning, simulated NMR spectra and adversarial critic agents to infer molecular structures from raw NMR data. On a 20-compound benchmark it reportedly solved 95 percent top-1 and 100 percent within its top three candidates.",
+      "tags": [
+        "google-research",
+        "agents",
+        "chemistry",
+        "science",
+        "gemini"
+      ],
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "id": "transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS published an implementation guide for applying third-party security guardrails inside Amazon Bedrock AgentCore policy, with launch support for Check Point, Netskope, Rubrik, SentinelOne and Zscaler. AgentCore evaluates provider checks on prompts, responses and tool interactions and makes a deterministic allow or deny decision outside the agent's own code.",
+      "tags": [
+        "aws",
+        "bedrock",
+        "agents",
+        "ai-security",
+        "guardrails"
+      ],
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "id": "bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "Reuters",
+      "summary": "China is considering broad new rare-earth export restrictions, including a possible outright ban, in retaliation for US legislation tightening access to advanced AI chips and chipmaking equipment, sources told Reuters. Beijing is also weighing extending controls to foreign-made chipmaking equipment containing Chinese rare earths.",
+      "tags": [
+        "policy",
+        "export-controls",
+        "chips",
+        "china"
+      ],
+      "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+      "id": "china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sourc",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "Fermion Research",
+      "summary": "Fermion compressed the 26.4B Inkling-2-Mini reasoning model to 4.8 GB, claiming 98.8 percent of the official release's accuracy across nine benchmarks and 102 tokens per second on a fanless 16 GB M5 MacBook Air. The figures are self-reported and the weights use a restricted community license.",
+      "tags": [
+        "open-weights",
+        "local-ai",
+        "compression",
+        "reasoning"
+      ],
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "id": "neutrino-2-frontier-26b-reasoning-in-4-8-gb",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "Hugging Face Daily Papers",
+      "summary": "WebsiteBench gives agents 16 hours to rebuild 70 expert-built full-stack sites from browser exploration alone, scored by 46,916 hidden tests. Eight frontier models passed only 7.3 to 26.1 percent overall, failing 89.7 percent of stateful workflows they had explored.",
+      "tags": [
+        "benchmarks",
+        "agents",
+        "research"
+      ],
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "id": "websitebench-can-ai-agents-rebuild-websites-through-browser-exploration",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "Hugging Face Daily Papers",
+      "summary": "WorldRUA lets an off-the-shelf LLM agent operate a robot with no robot training data by growing a persistent world model and only executing rehearsal-certified steps. It reached 90.6 percent on RoboTwin 2.0 versus 85.0 percent for the strongest baseline, 37 percent faster per episode.",
+      "tags": [
+        "robotics",
+        "agents",
+        "world-models",
+        "research"
+      ],
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "id": "worldrua-zero-shot-robot-use-agents-with-a-built-in-world-model",
+      "added_at": "2026-12-24T14:38:59Z"
+    },
+    {
       "title": "InternLM Releases Sage-NCP-Preview Family: 9B Model Predicts Four-Token Concepts, Trained on 20T Tokens",
       "url": "https://tpsreport.news/news/internlm-sage-ncp-preview-9b-next-concept-prediction",
       "source": "TPS Report",
@@ -14207,225 +14430,7 @@
       "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
       "id": "apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
       "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T14:23:06Z",
-      "source": "TechCrunch",
-      "summary": "Israeli startup Caelus Space raised $3 million in pre-seed funding for AI models that read satellite imagery to detect millimeter-scale ground movement and predict structural failures in buildings, bridges and roads for insurers and infrastructure operators.",
-      "tags": [
-        "startups",
-        "funding",
-        "satellite",
-        "infrastructure"
-      ],
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "id": "this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T13:47:50Z",
-      "source": "TechCrunch",
-      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native productivity apps inside its AWS Quick workspace where AI agents can update files, leave comments and make tracked changes with their own cursor, entering preview in December and January.",
-      "tags": [
-        "amazon",
-        "aws",
-        "productivity",
-        "agents"
-      ],
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-goog",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T13:00:00Z",
-      "source": "Preprints.org",
-      "summary": "A researcher had Gemini 4 Neon write a compiler that builds 97% of a language model's weights from corpus statistics with no gradient steps, then trained a small 103M-parameter network on top, reaching lower perplexity than a parameter-matched baseline and allowing facts to be added later without retraining.",
-      "tags": [
-        "research",
-        "gemini",
-        "weights",
-        "language-models"
-      ],
-      "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code",
-      "url": "https://weights-as-code.pages.dev/",
-      "id": "a-language-model-architecture-whose-initial-weights-an-llm-can-write-as-code",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI argues AI should maximize human empowerment and proposes shared safety standards for superintelligence, including evolving limits on how capable it becomes relative to people and capability thresholds that require demonstrated safeguards before progress continues.",
-      "tags": [
-        "openai",
-        "policy",
-        "superintelligence",
-        "ai-safety"
-      ],
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "id": "people-must-remain-in-control-of-the-future",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "Dario Amodei",
-      "summary": "Anthropic CEO Dario Amodei outlines five principles for frontier AI legislation, including risk assessments, testing, embedded evaluators, and a waiting period to prevent full recursive self-improvement, and says Anthropic delayed pretraining of its next model by at least six weeks to improve weight security and alignment.",
-      "tags": [
-        "anthropic",
-        "policy",
-        "ai-safety",
-        "regulation"
-      ],
-      "title": "We Must Pace the Frontier, Part 2",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "id": "we-must-pace-the-frontier-part-2",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "TechSpot",
-      "summary": "Amazon plans to begin shipping Trainium AI chips to outside customers' own data centers in late 2027, initially as ready-to-use systems, putting its custom silicon in direct competition with Nvidia, AMD and Google after a decade of keeping it inside AWS.",
-      "tags": [
-        "amazon",
-        "chips",
-        "infrastructure",
-        "trainium"
-      ],
-      "title": "Amazon will sell its Trainium AI chips directly to customers starting in late 2027",
-      "url": "https://www.techspot.com/news/114753-amazon-sell-trainium-ai-chips-directly-customers-starting.html",
-      "id": "amazon-will-sell-its-trainium-ai-chips-directly-to-customers-starting-in-late-20",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T00:30:00Z",
-      "source": "StartupHub",
-      "summary": "Sakana AI established Sakana Defense K.K. on November 27, a subsidiary for defense and intelligence work led by co-founder Ren Ito, formalizing its existing engagements with Japan's Ministry of Defense as it also begins training a sovereign Japanese model family.",
-      "tags": [
-        "sakana",
-        "japan",
-        "defense"
-      ],
-      "title": "Sakana AI Spins Out a Defense Unit for Japan",
-      "url": "https://www.startuphub.ai/ai-news/startup-news/2026/sakana-ai-spins-out-a-defense-unit-for-japan",
-      "id": "sakana-ai-spins-out-a-defense-unit-for-japan",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-29T16:05:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Hugging Face data shows Alibaba's Qwen models logged more than 3 billion downloads in six months against about 227 million for Meta's Llama, making Qwen the most-downloaded open-weight model family as developers shift to Chinese open weights.",
-      "tags": [
-        "alibaba",
-        "qwen",
-        "open-models",
-        "llama"
-      ],
-      "title": "Alibaba's Qwen overtakes Meta's Llama as developers' go-to open AI model",
-      "url": "https://cryptobriefing.com/alibaba-qwen-overtakes-meta-llama-adoption/",
-      "id": "alibaba-s-qwen-overtakes-meta-s-llama-as-developers-go-to-open-ai-model",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-29T05:49:00Z",
-      "source": "Asia Daily",
-      "summary": "An APK teardown of ChatGPT for Android found code for calls, SMS, media controls and on-screen context, suggesting OpenAI is building ChatGPT into a system-level assistant on Android to rival Gemini, though none of the features are confirmed to ship.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "android"
-      ],
-      "title": "ChatGPT Gains Android Control to Challenge Google Gemini",
-      "url": "https://asiadaily.org/news/21404/",
-      "id": "chatgpt-gains-android-control-to-challenge-google-gemini",
-      "added_at": "2026-11-30T20:40:34Z"
-    },
-    {
-      "published_at": "2026-11-30T00:30:00Z",
-      "source": "Joshua Wolk",
-      "summary": "Using Claude, the author found a roughly 590 km object, about the 50th largest known in the solar system, in Rubin Observatory data, confirmed it in 13 archival telescope images, and filed it with the Minor Planet Center after Rubin astronomers verified it.",
-      "tags": [
-        "science",
-        "claude",
-        "astronomy"
-      ],
-      "title": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "id": "claude-and-i-found-a-dwarf-planet-candidate",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T21:30:00Z",
-      "source": "TechCrunch",
-      "summary": "A New York Times profile describes a man who secretly recorded dates with the Granola transcription app and asked Claude for post-date intelligence reports. He was later banned from Hinge.",
-      "tags": [
-        "privacy",
-        "ai-apps",
-        "claude"
-      ],
-      "title": "Whatever you do with AI, don't use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "id": "whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T19:04:31Z",
-      "source": "The Decoder",
-      "summary": "Twenty-one cryptographers formed the Cryptography Incident Review Group to advise on disclosing cryptanalysis breakthroughs, amid unverified online claims that AI labs are near a theoretical breakthrough in encryption. Anthropic's Steve Weis stressed the group is independent of Anthropic.",
-      "tags": [
-        "cryptography",
-        "ai-safety",
-        "anthropic"
-      ],
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
-      "id": "an-expert-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-lab",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T15:45:46Z",
-      "source": "Ai Lately",
-      "summary": "Four DOJ cases filed since November 2025 describe shell companies buying banned Nvidia chips with forged paperwork and rerouting them through Southeast Asia, totaling about $974M in diverted hardware, with 11 people charged.",
-      "tags": [
-        "nvidia",
-        "chips",
-        "policy"
-      ],
-      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-      "id": "four-federal-cases-trace-974m-in-nvidia-chips-and-servers-to-china",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T12:00:00Z",
-      "source": "Reuters",
-      "summary": "Samsung showed its first humanoid robot prototype to its board last week and plans a public debut at CES in January. The demo focused on full-body control and hand manipulation for factory work, with household robots as a longer-term goal.",
-      "tags": [
-        "robotics",
-        "humanoid",
-        "samsung"
-      ],
-      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-      "id": "samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T12:00:00Z",
-      "source": "PYMNTS",
-      "summary": "DeepMind chief Koray Kavukcuoglu told the Financial Times that recursive self-improvement helped drive Gemini's recent capability leap and faster release cadence, with four Gemini 4 models shipped in recent months, while stressing Google will not give up human oversight.",
-      "tags": [
-        "google",
-        "deepmind",
-        "gemini",
-        "research"
-      ],
-      "title": "Google Says Self-Improvement Driving AI Advances",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
-      "id": "google-says-self-improvement-driving-ai-advances",
-      "added_at": "2026-11-30T02:44:06Z"
     }
   ],
-  "link": "archive_20261224_j1pq.json"
+  "link": "archive_20261224_aaws.json"
 }
