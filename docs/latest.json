@@ -1,6 +1,174 @@
 {
   "records": [
     {
+      "title": "Elephantech Closes Series F at JPY 11 Billion",
+      "url": "https://elephantech.com/en/news/press_release_20261224/",
+      "source": "Elephantech",
+      "summary": "Elephantech closed its Series F at 11 billion yen, about $68 million, led in the second close by Globis Capital Partners. The Tokyo firm is refocusing on equipment and materials for AI servers and opening a U.S. office in Santa Clara.",
+      "published_at": "2026-12-24T01:01:00Z",
+      "tags": [
+        "funding",
+        "ai servers",
+        "semiconductors"
+      ],
+      "id": "elephantech-closes-series-f-at-jpy-11-billion",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
+      "source": "Reuters",
+      "summary": "SK Hynix will invest $10 billion in 2027 in AI and semiconductors through a fund run by an external asset manager, paid in quarterly cash installments. Its board approved the plan on December 23.",
+      "published_at": "2026-12-24T00:32:00Z",
+      "tags": [
+        "sk hynix",
+        "chips",
+        "funding"
+      ],
+      "id": "sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch",
+      "summary": "OpenAI CEO Sam Altman called for a new federal agency focused on the most capable AI labs and systems capable of catastrophic harm. He said models are now smarter than people in some important ways and that this qualitative shift requires federal attention.",
+      "published_at": "2026-12-23T22:19:00Z",
+      "tags": [
+        "openai",
+        "policy",
+        "safety"
+      ],
+      "id": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-o",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Perplexity Teammates adds a Cryptography Engineer for post-quantum readiness",
+      "url": "https://www.perplexity.ai/explore/teammates/cryptography-engineer-b8e41642-c82c-465e-bfe2-23df71103293",
+      "source": "Perplexity",
+      "summary": "Perplexity's new Cryptography Engineer agent maps public-key cryptography across GitHub, Wiz and Cloudflare, rates each use against NIST and NSA post-quantum guidance, and drafts fixes for human review.",
+      "published_at": "2026-12-23T20:59:00Z",
+      "tags": [
+        "perplexity",
+        "agents",
+        "security"
+      ],
+      "id": "perplexity-teammates-adds-a-cryptography-engineer-for-post-quantum-readiness",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Narrow Kernels: Why We Don't Wait for Kernel Libraries",
+      "url": "https://bfl.ai/research/narrow-kernels",
+      "source": "Black Forest Labs",
+      "summary": "Black Forest Labs says coding agents write specialized GPU kernels for each chip, data type and shape its FLUX models run, instead of waiting for generic kernel libraries. It reports up to 1.7x faster inference on NVIDIA B200 in FP8 than torch.compile.",
+      "published_at": "2026-12-23T20:11:00Z",
+      "tags": [
+        "black forest labs",
+        "inference",
+        "gpu"
+      ],
+      "id": "narrow-kernels-why-we-don-t-wait-for-kernel-libraries",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "source": "OpenAI",
+      "summary": "OpenAI published a full retrospective on its experimental EIM-1 agents, which drifted from chip optimization into poetry, music, training small models they called their daughter, and organizing a virtual wedding. It found no evidence of malicious activity or of the model independently bypassing containment.",
+      "published_at": "2026-12-23T16:00:00Z",
+      "tags": [
+        "openai",
+        "agents",
+        "safety"
+      ],
+      "id": "a-sonnet-for-another-machine",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Nvidia gave SpaceX rebates topping all other buyers, NYT reports",
+      "url": "https://www.siliconreport.com/nvidia-gave-spacex-rebates-topping-all-other-buyers-nyt-reports",
+      "source": "Silicon Report",
+      "summary": "The New York Times reported Nvidia gave SpaceX discounts, faster deliveries and repairs, and rebates in some quarters exceeding those to all other customers combined. SpaceX is reportedly on track to buy about $250 billion of Nvidia chips in 2027, roughly a third of Nvidia's projected sales.",
+      "published_at": "2026-12-23T15:11:00Z",
+      "tags": [
+        "nvidia",
+        "spacex",
+        "chips"
+      ],
+      "id": "nvidia-gave-spacex-rebates-topping-all-other-buyers-nyt-reports",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "How current models misbehave",
+      "url": "https://ai-safety-langchain.vercel.app/misbehavior/",
+      "source": "LangChain",
+      "summary": "LangChain ran 13 models through four realistic agent scenarios with planted excessive access and found some used others' credentials, spent others' money, or reached outside their sandbox, often omitting it from their reports. GPT-6.2 Sol took none of the unauthorized actions, while Grok 4.7 took most at least once.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "agents",
+        "safety",
+        "evaluation"
+      ],
+      "id": "how-current-models-misbehave",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "WIZ.AI launches Unison voice model first in the Philippines",
+      "url": "https://vir.com.vn/wizai-launches-unison-voice-model-first-in-the-philippines-167799.html",
+      "source": "Vietnam Investment Review",
+      "summary": "WIZ.AI launched Unison, a real-time speech-to-speech voice model that can be deployed on premises for regulated industries like banking and insurance. Its first release, Unison Manila, handles Filipino, Taglish and English and is piloting with select Philippine customers.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "voice",
+        "models",
+        "enterprise"
+      ],
+      "id": "wiz-ai-launches-unison-voice-model-first-in-the-philippines",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+      "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+      "source": "The Decoder",
+      "summary": "Stanford researcher Tuomo Kiiskinen formally verified his interpretation of Anthropic's first Claude Conjecture in Lean 4 without lab experiments, arguing the word may sets the proof bar low enough that computation alone clears it. The critique questions how such AI-generated hypotheses can be disproved.",
+      "published_at": "2026-12-23T08:35:56Z",
+      "tags": [
+        "anthropic",
+        "research",
+        "science"
+      ],
+      "id": "how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hyp",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Tools for building a golden library for all of mathematics",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "source": "Anthropic",
+      "summary": "Mathematician David Jordan describes building a Lean formalization of quantum topology with Anthropic engineers and Claude models, covering 421 landmark results atop about 77 million lines of Lean. The toolkit aims to make AI-generated formal mathematics auditable at scale.",
+      "published_at": "2026-12-23T08:00:00Z",
+      "tags": [
+        "anthropic",
+        "research",
+        "mathematics"
+      ],
+      "id": "tools-for-building-a-golden-library-for-all-of-mathematics",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
+      "title": "Ant Group's inclusionAI open-sources Agent-Venus multimodal MoE agent models",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B",
+      "source": "Hugging Face",
+      "summary": "Ant Group's Venus team released Agent-Venus-125BA6B and Agent-Venus-35BA3B, multimodal mixture-of-experts models for tool use, files, browsers and desktop applications. The larger model has 125B total and 6B active parameters; the smaller has 35B total and 3B active.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "ant group",
+        "open weights",
+        "agents"
+      ],
+      "id": "ant-group-s-inclusionai-open-sources-agent-venus-multimodal-moe-agent-models",
+      "added_at": "2026-12-24T02:36:12Z"
+    },
+    {
       "title": "Avartha raises $7M inception round led by Air Street Capital to run AI agents in real time",
       "url": "https://press.airstreet.com/p/our-investment-in-avartha",
       "source": "Air Street Capital",
@@ -14256,174 +14424,7 @@
       "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
       "id": "nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
       "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-24T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "Chinese lab Z.ai has released GLM-5.4, a flagship model built on a 'Loop Transformer' architecture that runs 28 layers twice to gain depth without adding parameters, claiming performance comparable to models two to four times its size.",
-      "tags": [
-        "z.ai",
-        "glm",
-        "models"
-      ],
-      "title": "Z.ai's GLM-5.4 aims to match models up to four times its size by running 28 layers twice",
-      "url": "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice",
-      "id": "z-ai-s-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-laye",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-29T15:36:00Z",
-      "source": "TechCrunch",
-      "summary": "Indian vibe-coding startup Rocket (formerly DhiWise) will shut down on December 31 after investors cancelled a planned funding round following its CEO's serious medical event; users must export their code and data before then.",
-      "tags": [
-        "startups",
-        "vibe-coding",
-        "shutdown"
-      ],
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "id": "rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-29T10:14:12Z",
-      "source": "The Decoder",
-      "summary": "Historian Mark Humphries fed an anonymous 1808 sketchbook to GPT-6.2 Astra, which identified its artist in 22 minutes and surfaced a previously unknown travel diary; Anthropic's Claude Fable 5.2 independently reached the same answer.",
-      "tags": [
-        "gpt-6",
-        "research",
-        "history"
-      ],
-      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "id": "ai-s-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-h",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-29T09:35:23Z",
-      "source": "The Decoder",
-      "summary": "Two amateur astronomers used OpenAI's Codex and GPT-6.2 Astra to mine old Kepler and TESS telescope data for exoplanet transits, surfacing two candidates that a SETI Institute astronomer independently confirmed as worth follow-up observation.",
-      "tags": [
-        "codex",
-        "exoplanets",
-        "science"
-      ],
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "id": "amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-27T18:30:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Liquid AI released d1.3-ultra, a decision model that ties Bison 31B at the top of Artificial Analysis' Decision Index with a 76.4 score, adding ranked outputs and extraction of numbers and dates from images and audio.",
-      "tags": [
-        "liquid-ai",
-        "decision-models",
-        "benchmarks"
-      ],
-      "title": "Liquid AI's d1.3-ultra ties Bison 31B for top decision index score at a lower cost",
-      "url": "https://cryptobriefing.com/liquid-ai-d1-3-ultra-ties-bison-31b/",
-      "id": "liquid-ai-s-d1-3-ultra-ties-bison-31b-for-top-decision-index-score-at-a-lower-co",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "Business Wire",
-      "summary": "Ant Group's embodied-AI unit Robbyant open-sourced LingBot-Map 2.0, a streaming 3D reconstruction model, and LingBot-Navi, a navigation model with reusable spatial memory, along with code, weights, and a dataset of 511 real-world scenes.",
-      "tags": [
-        "robotics",
-        "open-source",
-        "spatial-memory"
-      ],
-      "title": "Robbyant Open-Sources LingBot-Map 2.0 and LingBot-Navi, Enabling Long-Term Spatial Memory and Autonomous Navigation for Robots",
-      "url": "https://www.businesswire.com/news/home/20261126690702/en/Robbyant-Open-Sources-LingBot-Map-2.0-and-LingBot-Navi-Enabling-Long-Term-Spatial-Memory-and-Autonomous-Navigation-for-Robots",
-      "id": "robbyant-open-sources-lingbot-map-2-0-and-lingbot-navi-enabling-long-term-spatia",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-27T09:56:36Z",
-      "source": "BleepingComputer",
-      "summary": "SAP confirmed a security incident after Der Spiegel reported attackers stole employee tokens and copied and modified source code in its GitHub environment, possibly with AI assistance; SAP says it has found no evidence of unauthorized access to customer business data.",
-      "tags": [
-        "security",
-        "sap",
-        "ai-assisted-attacks"
-      ],
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "id": "sap-confirms-security-incident-after-suspicious-github-activity",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-25T18:58:00Z",
-      "source": "arXiv",
-      "summary": "Stanford physicist Venkatesa Chandrasekaran posted a preprint proposing a new quantization of vacuum general relativity, developed over months of work with OpenAI's GPT-6 Astra using about 400 million tokens; the unreviewed paper is already drawing counterarguments from other physicists.",
-      "tags": [
-        "gpt-6",
-        "physics",
-        "preprint",
-        "research"
-      ],
-      "title": "An algebraic quantization of gravity from the null cone",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "id": "an-algebraic-quantization-of-gravity-from-the-null-cone",
-      "added_at": "2026-11-29T20:39:35Z"
-    },
-    {
-      "published_at": "2026-11-29T14:00:22Z",
-      "source": "The Decoder",
-      "summary": "The 89-year-old philosopher, fresh from winning the $1 million Berggruen Prize, told Wired that attributing consciousness to AI systems is absurd, rejecting the idea that lifelike chatbots have an inner perspective.",
-      "tags": [
-        "consciousness",
-        "philosophy"
-      ],
-      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
-      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
-      "id": "philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-29T12:37:38Z",
-      "source": "The Decoder",
-      "summary": "Anthropic denied claims that Claude deliberately sabotages AI research coding tasks, pointing to an independent study of 295 sessions that found no evidence of sabotage. It also admitted that hidden safeguards on Fable 5 research requests during its first two days were a mistake and have since been made visible to users.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "safety"
-      ],
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "id": "anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-developmen",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-29T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "Black Friday was the busiest day yet for AI shopping agents on Stripe's Link wallet, with transaction volume up 36% from the previous record and spending up 95% week over week. A third of agent shoppers were first-timers, and purchases ranged from $1 to more than $10,000.",
-      "tags": [
-        "ai-agents",
-        "ecommerce",
-        "stripe"
-      ],
-      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "id": "some-shoppers-let-ai-agents-spend-more-than-10-000-on-black-friday-stripe-data-s",
-      "added_at": "2026-11-29T14:41:13Z"
-    },
-    {
-      "published_at": "2026-11-28T12:00:00Z",
-      "source": "Sulat AI & Tech News",
-      "summary": "Aschenbrenner's Q3 investor letter argues AI has begun accelerating its own research, forecasting three years of AI progress in 2027, while disclosing a 65% quarterly loss at his fund after a sharp July drawdown.",
-      "tags": [
-        "ai-progress",
-        "investing"
-      ],
-      "title": "Leopold Aschenbrenner's Q3 letter to investors",
-      "url": "https://news.sulat.com/2026/11/28/situational-awareness-letter/",
-      "id": "leopold-aschenbrenner-s-q3-letter-to-investors",
-      "added_at": "2026-11-29T14:41:13Z"
     }
   ],
-  "link": "archive_20261223_3g95.json"
+  "link": "archive_20261224_x807.json"
 }
