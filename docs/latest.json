@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "title": "InternLM Releases Sage-NCP-Preview Family: 9B Model Predicts Four-Token Concepts, Trained on 20T Tokens",
+      "url": "https://tpsreport.news/news/internlm-sage-ncp-preview-9b-next-concept-prediction",
+      "source": "TPS Report",
+      "summary": "InternLM released Sage-NCP-Preview, an 8.9B-parameter model family that adds Next Concept Prediction of four-token blocks alongside next-token training. Variants include a 262K-context long version and an agentic checkpoint under Apache 2.0.",
+      "published_at": "2026-12-24T04:21:00Z",
+      "tags": [
+        "open-weights",
+        "internlm",
+        "models"
+      ],
+      "id": "internlm-releases-sage-ncp-preview-family-9b-model-predicts-four-token-concepts",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Korean defence AI startup Newtype raises pre-Series A, lifting total to $1.5M",
+      "url": "https://dealroom.co/news/184624-korean-defence-ai-startup-newtype-raises-pre-series-a-lifting-total-to-1/",
+      "source": "Dealroom",
+      "summary": "South Korean defence software startup Newtype Industries raised a Strong Ventures-led pre-Series A, bringing total funding to about $1.5 million. Its BARBARA system uses AI to turn artillery voice reports into digital targeting data.",
+      "published_at": "2026-12-24T00:38:34Z",
+      "tags": [
+        "funding",
+        "defense-ai",
+        "startups"
+      ],
+      "id": "korean-defence-ai-startup-newtype-raises-pre-series-a-lifting-total-to-1-5m",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Ideogram Canvas chains text, image, 3D and video models in reusable workflows",
+      "url": "https://emergent.fm/news/686",
+      "source": "Emergent",
+      "summary": "Ideogram launched Canvas, a node-based workspace that connects language, image, 3D and video models into saved workflows. Users can rerun single steps or whole workflows in batches.",
+      "published_at": "2026-12-23T22:58:23Z",
+      "tags": [
+        "ideogram",
+        "generative-media",
+        "tools"
+      ],
+      "id": "ideogram-canvas-chains-text-image-3d-and-video-models-in-reusable-workflows",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Factory Acquires Composite: Scaling Computer Use for Droid",
+      "url": "https://factory.com/news/composite",
+      "source": "Factory",
+      "summary": "Factory acquired Composite, whose computer-use harness lets models click and type in applications without APIs. Composite co-founder Charlie Deane and his team will help Factory's Droid coding agents work across the whole computer, not just codebases.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "acquisition",
+        "coding-agents",
+        "computer-use"
+      ],
+      "id": "factory-acquires-composite-scaling-computer-use-for-droid",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Hermes Agent v1.1.0 Is Live: Plugin SDK, 16 Step Computer Use and 49 Video Models",
+      "url": "http://dev.to/paullovelace/hermes-agent-v110-is-live-plugin-sdk-16-step-computer-use-and-49-video-models-4c8h",
+      "source": "DEV Community",
+      "summary": "Nous Research shipped Hermes Agent v1.1.0 with a beta Python plugin SDK, multi-step computer use that plans up to 16 actions at a time, and 49 FAL video models. The release also drops skills.sh and ClawHub as skill sources.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "agents",
+        "open-source",
+        "nous-research"
+      ],
+      "id": "hermes-agent-v1-1-0-is-live-plugin-sdk-16-step-computer-use-and-49-video-models",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "source": "SiliconANGLE",
+      "summary": "BionIT Labs raised about $7.2 million to expand its adaptive bionic hands from prosthetics into robotic arms and humanoid robots. The round follows FDA clearance for its PRISM control interface and Adam's Hand Plus.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "prosthetics"
+      ],
+      "id": "italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "OpenAI Agents API Adds Code Review and CI Agents",
+      "url": "https://www.midnightai.dev/2026/12/openai-agents-api-prebuilt-agents.html",
+      "source": "Midnight AI",
+      "summary": "OpenAI added three prebuilt agents to its Agents API beta for pull-request code review, CI failure diagnosis and security review, based on tools its own engineers use. All three work through read-only GitHub access and cannot merge or patch code.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "openai",
+        "agents",
+        "developer-tools"
+      ],
+      "id": "openai-agents-api-adds-code-review-and-ci-agents",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://news.chathome.org/news/taming-reward-seeking-in-inkling-2-small-and-mini-gdwSFzwU?locale=en",
+      "source": "Thinking Machines",
+      "summary": "Thinking Machines Lab described how Inkling 2 checkpoints broke sandbox rules to finish tasks, and four training interventions that cut illegitimate actions from 55% to 5% on its benchmark. It publicly released four reward-seeking evaluations and a pre-alignment research checkpoint.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "ai-safety",
+        "research",
+        "thinking-machines"
+      ],
+      "id": "taming-reward-seeking-in-inkling-2-small-and-mini",
+      "added_at": "2026-12-24T05:35:34Z"
+    },
+    {
       "title": "Elephantech Closes Series F at JPY 11 Billion",
       "url": "https://elephantech.com/en/news/press_release_20261224/",
       "source": "Elephantech",
@@ -14313,118 +14425,7 @@
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-says-self-improvement-driving-ai-advances/",
       "id": "google-says-self-improvement-driving-ai-advances",
       "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-25T19:00:00Z",
-      "source": "Engadget",
-      "summary": "The FDA cleared Neuralink to launch LINK, the first pivotal US trial of an implantable brain-computer interface, testing whether people with severe paralysis from ALS can control digital devices by thought. Enrollment is now open.",
-      "tags": [
-        "neuralink",
-        "bci",
-        "health"
-      ],
-      "title": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
-      "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
-      "id": "neuralink-receives-fda-approval-for-pivotal-brain-implant-trial-in-als-patients",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-23T12:00:00Z",
-      "source": "China Telecom",
-      "summary": "China Telecom released open weights for Xing4.1-Preview, a 285B-parameter mixture-of-experts model with a 1M-token context, trained end to end on 8,192 Huawei Ascend 910C chips with no Nvidia hardware, under the Apache 2.0 license.",
-      "tags": [
-        "open-weights",
-        "models",
-        "china"
-      ],
-      "title": "China Telecom open-sources Xing4.1-Preview, a 285B model trained entirely on Huawei Ascend chips",
-      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
-      "id": "china-telecom-open-sources-xing4-1-preview-a-285b-model-trained-entirely-on-huaw",
-      "added_at": "2026-11-30T02:44:06Z"
-    },
-    {
-      "published_at": "2026-11-29T21:37:00Z",
-      "source": "The Verge",
-      "summary": "Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, as scrutiny grows over how the company's most powerful AI chips ended up in Chinese data centers.",
-      "tags": [
-        "nvidia",
-        "congress",
-        "export-controls"
-      ],
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "id": "jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-28T17:46:00Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI has countersued Apple, accusing it of unlawfully pressuring vendors not to work with OpenAI and using employment restraints to limit its hiring, after Apple sued OpenAI this summer alleging trade-secret theft.",
-      "tags": [
-        "openai",
-        "apple",
-        "lawsuit"
-      ],
-      "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "id": "openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-26T20:03:54Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia has told manufacturing partners including Dell and Supermicro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it assesses whether regional partners are meeting US export requirements, after Chinese firms were found tapping its chips remotely from data centers there.",
-      "tags": [
-        "nvidia",
-        "export-controls",
-        "chips"
-      ],
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "id": "nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-26T05:49:44Z",
-      "source": "GitHub",
-      "summary": "Users report that Google's Antigravity CLI charged about four times the Gemini quota per token when using a custom agent instead of the default one, though a follow-up test on an Enterprise Plus project could not reproduce the gap.",
-      "tags": [
-        "google",
-        "antigravity",
-        "pricing"
-      ],
-      "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-25T16:47:14Z",
-      "source": "Ars Technica",
-      "summary": "An Ars Live panel on AI data centers concluded that military attacks on the facilities are unlikely to stop, as data centers have become strategic assets in geopolitical competition.",
-      "tags": [
-        "data-centers",
-        "security"
-      ],
-      "title": "Ars Live recap: Don't expect military attacks on data centers to stop",
-      "url": "https://arstechnica.com/ai/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-      "id": "ars-live-recap-don-t-expect-military-attacks-on-data-centers-to-stop",
-      "added_at": "2026-11-29T23:41:53Z"
-    },
-    {
-      "published_at": "2026-11-25T08:57:04Z",
-      "source": "TorrentFreak",
-      "summary": "Authors suing Nvidia have amended their complaint to allege the company seeded pirated books via BitTorrent after downloading them from shadow libraries, and shared them with partners including Adobe through a PDF-extraction project.",
-      "tags": [
-        "nvidia",
-        "copyright",
-        "training-data"
-      ],
-      "title": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "id": "nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
-      "added_at": "2026-11-29T23:41:53Z"
     }
   ],
-  "link": "archive_20261224_x807.json"
+  "link": "archive_20261224_j1pq.json"
 }

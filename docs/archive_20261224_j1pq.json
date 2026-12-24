@@ -1,0 +1,116 @@
+{
+  "records": [
+    {
+      "published_at": "2026-11-25T19:00:00Z",
+      "source": "Engadget",
+      "summary": "The FDA cleared Neuralink to launch LINK, the first pivotal US trial of an implantable brain-computer interface, testing whether people with severe paralysis from ALS can control digital devices by thought. Enrollment is now open.",
+      "tags": [
+        "neuralink",
+        "bci",
+        "health"
+      ],
+      "title": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
+      "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
+      "id": "neuralink-receives-fda-approval-for-pivotal-brain-implant-trial-in-als-patients",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-23T12:00:00Z",
+      "source": "China Telecom",
+      "summary": "China Telecom released open weights for Xing4.1-Preview, a 285B-parameter mixture-of-experts model with a 1M-token context, trained end to end on 8,192 Huawei Ascend 910C chips with no Nvidia hardware, under the Apache 2.0 license.",
+      "tags": [
+        "open-weights",
+        "models",
+        "china"
+      ],
+      "title": "China Telecom open-sources Xing4.1-Preview, a 285B model trained entirely on Huawei Ascend chips",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "id": "china-telecom-open-sources-xing4-1-preview-a-285b-model-trained-entirely-on-huaw",
+      "added_at": "2026-11-30T02:44:06Z"
+    },
+    {
+      "published_at": "2026-11-29T21:37:00Z",
+      "source": "The Verge",
+      "summary": "Nvidia CEO Jensen Huang is scheduled to testify before Congress this week, as scrutiny grows over how the company's most powerful AI chips ended up in Chinese data centers.",
+      "tags": [
+        "nvidia",
+        "congress",
+        "export-controls"
+      ],
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "id": "jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-28T17:46:00Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI has countersued Apple, accusing it of unlawfully pressuring vendors not to work with OpenAI and using employment restraints to limit its hiring, after Apple sued OpenAI this summer alleging trade-secret theft.",
+      "tags": [
+        "openai",
+        "apple",
+        "lawsuit"
+      ],
+      "title": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "id": "openai-s-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-26T20:03:54Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia has told manufacturing partners including Dell and Supermicro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia while it assesses whether regional partners are meeting US export requirements, after Chinese firms were found tapping its chips remotely from data centers there.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "id": "nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-26T05:49:44Z",
+      "source": "GitHub",
+      "summary": "Users report that Google's Antigravity CLI charged about four times the Gemini quota per token when using a custom agent instead of the default one, though a follow-up test on an Enterprise Plus project could not reproduce the gap.",
+      "tags": [
+        "google",
+        "antigravity",
+        "pricing"
+      ],
+      "title": "Google Antigravity ACP using 'custom-agent' consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "id": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-25T16:47:14Z",
+      "source": "Ars Technica",
+      "summary": "An Ars Live panel on AI data centers concluded that military attacks on the facilities are unlikely to stop, as data centers have become strategic assets in geopolitical competition.",
+      "tags": [
+        "data-centers",
+        "security"
+      ],
+      "title": "Ars Live recap: Don't expect military attacks on data centers to stop",
+      "url": "https://arstechnica.com/ai/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
+      "id": "ars-live-recap-don-t-expect-military-attacks-on-data-centers-to-stop",
+      "added_at": "2026-11-29T23:41:53Z"
+    },
+    {
+      "published_at": "2026-11-25T08:57:04Z",
+      "source": "TorrentFreak",
+      "summary": "Authors suing Nvidia have amended their complaint to allege the company seeded pirated books via BitTorrent after downloading them from shadow libraries, and shared them with partners including Adobe through a PDF-extraction project.",
+      "tags": [
+        "nvidia",
+        "copyright",
+        "training-data"
+      ],
+      "title": "Nvidia seeded pirated books and shared them with Adobe, authors allege",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "id": "nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
+      "added_at": "2026-11-29T23:41:53Z"
+    }
+  ],
+  "link": "archive_20261224_x807.json"
+}
