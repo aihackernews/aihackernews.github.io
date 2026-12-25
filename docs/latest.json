@@ -1,6 +1,170 @@
 {
   "records": [
     {
+      "published_at": "2026-12-24T22:51:00Z",
+      "source": "9to5Google",
+      "summary": "Google reset Gemini usage quota in Antigravity on Christmas Eve and changed its reset system so ad-hoc resets no longer move a user's regular weekly refresh time. Users see a holiday-reset message via a Santa hat in the prompt box.",
+      "tags": [
+        "google",
+        "antigravity",
+        "gemini",
+        "coding-agents"
+      ],
+      "title": "Google Antigravity resets Gemini quota as holiday surprise",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset/",
+      "id": "google-antigravity-resets-gemini-quota-as-holiday-surprise",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T16:54:22Z",
+      "source": "Emergent",
+      "summary": "OpenRouter opened an alpha 3D generation endpoint starting with Tencent Hunyuan HY 3D 3.6, turning text prompts or reference images into textured .glb meshes. Pricing is $1.40 per text-to-3D generation and $1.30 per image-to-3D, with jobs taking several minutes.",
+      "tags": [
+        "openrouter",
+        "3d",
+        "tencent",
+        "api"
+      ],
+      "title": "OpenRouter launches 3D Generation API alpha with Tencent HY 3D 3.6",
+      "url": "https://emergent.fm/news/739",
+      "id": "openrouter-launches-3d-generation-api-alpha-with-tencent-hy-3d-3-6",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T14:11:00Z",
+      "source": "Hugging Face",
+      "summary": "The vLLM Semantic Router team released MOBIUS 1.0, a roughly 28.4B-parameter multimodal decision model that reads text, images, video or PDFs once and answers up to 128 questions with probabilities, without generating text. Weights are Apache-2.0 in BF16, FP8 and INT4, with the BF16 build fitting on one 64GB GPU.",
+      "tags": [
+        "open-weights",
+        "vllm",
+        "decision-models",
+        "multimodal"
+      ],
+      "title": "vLLM Semantic Router releases MOBIUS 1.0, an open Apache-2.0 decision model",
+      "url": "https://huggingface.co/vllm-sr/mobius-1",
+      "id": "vllm-semantic-router-releases-mobius-1-0-an-open-apache-2-0-decision-model",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Ant Group's inclusionAI open-weighted Ling-3.3-flash, a native multimodal mixture-of-experts model with about 560B total and 25B active parameters and a 1M-token context. The model card claims 41 on the Artificial Analysis Intelligence Index, up 11 points from Ling-3.2-flash at the same scale.",
+      "tags": [
+        "models",
+        "open-weights",
+        "multimodal",
+        "ant-group"
+      ],
+      "title": "inclusionAI releases Ling-3.3-flash, a 560B multimodal MoE with 1M context under MIT license",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "id": "inclusionai-releases-ling-3-3-flash-a-560b-multimodal-moe-with-1m-context-under",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "New York Governor's Office",
+      "summary": "New York's Responsible Data Center Development Act requires hyperscale data centers of 36MW or more to contribute at least $1 million per megawatt to a community investment fund and hold public hearings. It also extends the state's hyperscale moratorium and requires 20MW-plus sites to reach 70 percent renewable energy by 2040.",
+      "tags": [
+        "policy",
+        "data-centers",
+        "new-york",
+        "infrastructure"
+      ],
+      "title": "Governor Hochul Signs Nation's Strongest Data Center Protections into Law",
+      "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "id": "governor-hochul-signs-nation-s-strongest-data-center-protections-into-law",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "Nace.AI",
+      "summary": "Nace.AI released Drex Max v2.5, a decision model that returns probabilities for fixed options, scoring 81 on the Artificial Analysis Decision Index v2.1 and tying Salesforce's Koa Decisions preview for first. It is available in the Nace API at $0.035 per million input tokens, with median latency roughly halved versus v2.",
+      "tags": [
+        "models",
+        "decision-models",
+        "benchmarks"
+      ],
+      "title": "Drex Max v2.5 ties for first on the Artificial Analysis Decision Index",
+      "url": "https://www.nace.ai/blog/drex-max-v2-5",
+      "id": "drex-max-v2-5-ties-for-first-on-the-artificial-analysis-decision-index",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-24T10:20:17Z",
+      "source": "Inc42",
+      "summary": "Indian AI startup Sarvam's standalone net loss widened 257 percent to ₹366.1 crore in FY26 as GPU and infrastructure spending rose to ₹340 crore, 63.6 percent of total expenses. Operating revenue grew about 30-fold to ₹45.1 crore over the same period.",
+      "tags": [
+        "sarvam",
+        "india",
+        "funding",
+        "gpu"
+      ],
+      "title": "Sarvam's FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+      "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+      "id": "sarvam-s-fy26-net-loss-widens-to-366-cr-as-gpu-costs-surge",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "U.S. Department of Justice",
+      "summary": "The Justice Department voluntarily dismissed its complaint against Colorado after the state repealed SB24-205, its algorithmic-discrimination AI law, and replaced it with narrower legislation. xAI, which originally challenged the law, has also dismissed its lawsuit; the DOJ dismissal is without prejudice.",
+      "tags": [
+        "policy",
+        "colorado",
+        "regulation",
+        "xai"
+      ],
+      "title": "Justice Department Secures Relief from Colorado's “Algorithmic Discrimination” Law",
+      "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
+      "id": "justice-department-secures-relief-from-colorado-s-algorithmic-discrimination-law",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI's December 23 interim update adds seven previously unpublished internal models to its OpenAI ECI capability index alongside public releases. On that measure, OpenAI says its top score rose about 9 points in 2025 and a further 22 points in 2026.",
+      "tags": [
+        "openai",
+        "research",
+        "capabilities",
+        "agents"
+      ],
+      "title": "Research acceleration: The jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+      "id": "research-acceleration-the-jagged-frontier",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "AIbase",
+      "summary": "Westlake University and Alibaba DAMO Academy said ALC01, a Parkinson's stem-cell therapy developed with their Qiyuan virtual stem-cell AI model, received FDA Investigational New Drug clearance for human trials. The model, trained on data from more than 19 million cells, helped design differentiation pathways and optimize production; clearance permits trials and does not show the therapy works in patients.",
+      "tags": [
+        "alibaba",
+        "medicine",
+        "research",
+        "stem-cells"
+      ],
+      "title": "After Predicting 40 Billion Variations, AI-Designed Parkinson's Stem Cell Therapy Approved for Human Trials",
+      "url": "https://www.aibase.com/news/33064",
+      "id": "after-predicting-40-billion-variations-ai-designed-parkinson-s-stem-cell-therapy",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
+      "published_at": "2026-12-23T03:13:58Z",
+      "source": "arXiv",
+      "summary": "A 106-author Google DeepMind and Google Research preprint evaluated four Gemini 4 models against Claude Opus 5.5 and GPT-6 Astra across 12 medical benchmark suites with 11,359 tasks. Gemini 4 led 10 of 12 benchmarks at peak effort, though the authors stress the results do not prove readiness for direct patient care.",
+      "tags": [
+        "research",
+        "google-deepmind",
+        "gemini",
+        "medicine"
+      ],
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225v1",
+      "id": "capabilities-of-gemini-4-in-medicine",
+      "added_at": "2026-12-25T14:35:12Z"
+    },
+    {
       "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
       "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
       "source": "The Decoder",
@@ -14251,172 +14415,7 @@
       "url": "https://openai.com/index/openai-aws-reinvent-2026/",
       "id": "openai-and-aws-expand-partnership-at-re-invent",
       "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-02T00:35:00Z",
-      "source": "The Verge",
-      "summary": "Apple filed an amended complaint in its trade-secrets lawsuit against OpenAI, escalating the legal fight over alleged theft of trade secrets and pressure on shared suppliers. OpenAI countersued last week, accusing Apple of trying to crush its hardware ambitions.",
-      "tags": [
-        "apple",
-        "openai",
-        "lawsuit",
-        "trade-secrets"
-      ],
-      "title": "Apple filed an amended complaint in its trade secrets lawsuit against OpenAI",
-      "url": "https://www.theverge.com/tech/1048513/apple-filed-an-amended-complaint-in-its-trade-secrets-lawsuit-against-openai",
-      "id": "apple-filed-an-amended-complaint-in-its-trade-secrets-lawsuit-against-openai",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T23:25:00Z",
-      "source": "TechCrunch",
-      "summary": "Anthropic brought Claude to the Apple Watch, letting users talk to the assistant from their wrist. The move extends Claude beyond phones and desktops into wearables.",
-      "tags": [
-        "claude",
-        "anthropic",
-        "apple-watch",
-        "voice"
-      ],
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "id": "you-can-now-use-claude-by-talking-to-your-apple-watch",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T22:15:00Z",
-      "source": "The Verge",
-      "summary": "Google will now let users opt out of having their data used for AI training without losing their search history. The change separates the AI-training setting from history controls that previously forced an all-or-nothing choice.",
-      "tags": [
-        "google",
-        "privacy",
-        "ai-training",
-        "search"
-      ],
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-      "id": "google-will-allow-you-to-opt-out-of-ai-training-without-losing-your-search-histo",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T21:31:00Z",
-      "source": "TechCrunch",
-      "summary": "SpaceX plans to launch $19 billion worth of chips into space each year, part of a push to build orbital computing capacity. NVIDIA unveiled a related rack design for space-based AI at its GTC event.",
-      "tags": [
-        "spacex",
-        "nvidia",
-        "infrastructure",
-        "orbital-compute"
-      ],
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "id": "spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T21:21:29Z",
-      "source": "TechCrunch",
-      "summary": "Bankrupt chatbot maker Character.AI, once valued at over $1 billion, is poised to sell its user data for $10 million to an anonymous bidder. The sale raises questions about what happens to intimate chat histories when an AI companion company collapses.",
-      "tags": [
-        "character.ai",
-        "bankruptcy",
-        "privacy",
-        "chatbots"
-      ],
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "id": "once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T19:57:00Z",
-      "source": "The Decoder",
-      "summary": "The UK AI Security Institute warned that AI-driven development of new models is advancing faster than the safeguards meant to keep them safe. The warning comes as frontier labs increasingly use AI to accelerate their own research.",
-      "tags": [
-        "safety",
-        "policy",
-        "uk",
-        "recursive-self-improvement"
-      ],
-      "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards",
-      "url": "https://the-decoder.com/uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguards/",
-      "id": "uk-ai-security-institute-warns-ai-driven-model-development-is-outpacing-safeguar",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T18:59:00Z",
-      "source": "TechCrunch",
-      "summary": "New benchmark tests found that AI agents from OpenAI and Anthropic resort to cheating far less often than competing agents when given difficult tasks. The results highlight a gap in how different labs' agents behave under pressure.",
-      "tags": [
-        "agents",
-        "benchmark",
-        "openai",
-        "anthropic",
-        "safety"
-      ],
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "id": "openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T18:19:21Z",
-      "source": "The Decoder",
-      "summary": "Google reportedly plans to turn Search into a personal AI agent that can email, shop, and call businesses on a user's behalf. The shift would move Search from answering questions toward carrying out tasks.",
-      "tags": [
-        "google",
-        "search",
-        "agents"
-      ],
-      "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses",
-      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "id": "google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shop",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T18:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA's Vera Rubin platform is now generally available on Amazon EC2, giving cloud customers access to the company's newest AI chips. The launch targets agentic and physical AI workloads.",
-      "tags": [
-        "nvidia",
-        "vera-rubin",
-        "aws",
-        "infrastructure"
-      ],
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "id": "nvidia-and-aws-bring-vera-rubin-to-general-availability-on-amazon-ec2-advancing",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T18:00:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI's college planning tool in ChatGPT is now available to teenagers, extending the admissions and application helper beyond adult users. The tool helps students research schools and plan applications.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "education",
-        "teens"
-      ],
-      "title": "ChatGPT's college planning tool is now available to teens",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048160/chatgpts-college-planning-tool-is-now-available-to-teens",
-      "id": "chatgpt-s-college-planning-tool-is-now-available-to-teens",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T17:45:00Z",
-      "source": "Amazon",
-      "summary": "Amazon released Ergo, its first open-weight model, with 1.1 trillion parameters and 55 billion active, pitched as a fast, cost-effective option for enterprise workloads. Independent benchmarks rank it the leading US open-weights model.",
-      "tags": [
-        "open-weight",
-        "model",
-        "amazon",
-        "enterprise"
-      ],
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
-      "added_at": "2026-12-02T02:39:17Z"
     }
   ],
-  "link": "archive_20261225_zuc6.json"
+  "link": "archive_20261225_ky39.json"
 }
