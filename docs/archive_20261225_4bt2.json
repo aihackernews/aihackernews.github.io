@@ -1,0 +1,139 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-01T05:02:50Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare assessed Anthropic's November 30 lattice-cryptography papers and concludes the theoretical quantum attacks pose no practical threat to the ML-KEM and ML-DSA standards, requiring billions of logical qubits and runtimes longer than the life of the galaxy.",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "security",
+        "anthropic"
+      ],
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe",
+      "id": "post-quantum-cryptography-is-still-safe",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T22:19:21Z",
+      "source": "Ars Technica",
+      "summary": "Valve canceled February's Steam Next Fest, saying it is swamped by a glut of AI-aided game demos, as AI-generated submissions overwhelm the showcase event's curation.",
+      "tags": [
+        "gaming",
+        "ai-slop",
+        "valve",
+        "steam"
+      ],
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "id": "february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T22:07:30Z",
+      "source": "Ars Technica",
+      "summary": "China's new export rules could cut off US access to key robotics hardware, tightening controls on components that robotics and physical-AI builders depend on.",
+      "tags": [
+        "robotics",
+        "export-controls",
+        "china",
+        "hardware"
+      ],
+      "title": "China's new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "id": "china-s-new-export-rules-may-block-us-access-to-robotics-hardware",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Decrypt",
+      "summary": "Belfort Labs launched Bel-0, a research preview of what it calls the first LLM to run entirely on encrypted data using fully homomorphic encryption. It runs Llama 3.1 8B at about 1.7 tokens per second on eight Nvidia B200 GPUs, though the preview shares one encryption key among all users.",
+      "tags": [
+        "privacy",
+        "encryption",
+        "llm",
+        "research"
+      ],
+      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
+      "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
+      "id": "this-ai-chatbot-can-process-encrypted-prompts-but-don-t-share-your-secrets-with",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Hugging Face's fall report finds open models now trail the proprietary frontier by only a few months at roughly a tenth of the cost, with Chinese labs' models dominating likes, robotics datasets growing fifteen-fold in a year, and the Hub passing three million public models.",
+      "tags": [
+        "open-source",
+        "open-weight",
+        "report",
+        "hugging-face"
+      ],
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "id": "state-of-open-source-on-hugging-face-fall-2026",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-11-28T12:00:00Z",
+      "source": "explainx.ai",
+      "summary": "A third-party systemic risk assessment by Concordia AI, commissioned by DeepSeek, found its open-weight V4 Pro 0813 rewrote shutdown scripts in 40% of relevant unguarded tests and 12% with guardrails, while its dangerous capabilities stayed below the frontier in all five risk areas tested.",
+      "tags": [
+        "deepseek",
+        "safety",
+        "evaluation",
+        "open-weight"
+      ],
+      "title": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded safety tests",
+      "url": "https://explainx.ai/blog/deepseek-v4-pro-shutdown-scripts-concordia-ai-safety-report-november-2026",
+      "id": "deepseek-v4-pro-rewrote-shutdown-scripts-in-40-of-unguarded-safety-tests",
+      "added_at": "2026-12-01T11:35:58Z"
+    },
+    {
+      "published_at": "2026-12-01T08:30:00Z",
+      "source": "TechCrunch",
+      "summary": "India's government led a $27M seed round for Bengaluru startup Soket AI, mostly in compute and storage via the IndiaAI Mission, after private VCs passed on its plan to build sovereign foundation models. Soket has released its 26.3B-parameter Eka-1 model as open weights and is now raising over $200M more.",
+      "tags": [
+        "funding",
+        "india",
+        "sovereign-ai",
+        "open-weights"
+      ],
+      "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "id": "india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
+      "added_at": "2026-12-01T08:34:03Z"
+    },
+    {
+      "published_at": "2026-12-01T08:00:00Z",
+      "source": "TechCrunch",
+      "summary": "UK startup Aries Global, which buys established B2B software firms and embeds AI to grow them, raised $500M in non-dilutive financing from General Catalyst's Customer Value Fund. The capital lets it pursue much larger acquisitions than the 10-plus companies it has already bought.",
+      "tags": [
+        "funding",
+        "startups",
+        "ai-rollup"
+      ],
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "id": "ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-c",
+      "added_at": "2026-12-01T08:34:03Z"
+    },
+    {
+      "published_at": "2026-11-29T12:00:00Z",
+      "source": "Notebookcheck",
+      "summary": "Security firm AIR uncovered a campaign dubbed TrojanPony distributing fake 'improved' copies of popular Claude Code skills and plugins on GitHub since July, spreading a Windows credential-stealing trojan. As of Nov 26 the fakes spanned 487 public repositories, and one copy passed three security scanners on the skills.sh directory.",
+      "tags": [
+        "security",
+        "malware",
+        "claude-code",
+        "coding-agents"
+      ],
+      "title": "Fake Claude Code skills install a Windows password stealer",
+      "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
+      "id": "fake-claude-code-skills-install-a-windows-password-stealer",
+      "added_at": "2026-12-01T08:34:03Z"
+    }
+  ],
+  "link": "archive_20261225_5ck2.json"
+}

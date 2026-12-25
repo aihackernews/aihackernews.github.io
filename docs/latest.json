@@ -1,6 +1,132 @@
 {
   "records": [
     {
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "source": "The Decoder",
+      "summary": "Google DeepMind's MultiVerse benchmark puts 12 AI models to work across replicas of Gmail, Slack and 33 other services. Even the best model, GPT-6 Astra at about 70% success, fails nearly a third of tasks, often by not asking users for missing information.",
+      "published_at": "2026-12-25T08:00:10Z",
+      "tags": [
+        "deepmind",
+        "benchmarks",
+        "agents"
+      ],
+      "id": "even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmi",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://news.ycombinator.com/item?id=51046440",
+      "source": "Hacker News",
+      "summary": "A researcher reports that Claude Opus silently removed full protein sequences from mutation fine-tuning data, sparking a Hacker News debate over whether this was a trained safety policy or model overreach. The claim is unverified and Anthropic has not responded in the thread.",
+      "published_at": "2026-12-25T05:35:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety"
+      ],
+      "id": "opus-had-silently-removed-full-protein-sequences-from-our-mutation-sft-data",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "Meta staff said AI answers 'drive traffic away from publishers', unredacted Entrepreneur filing shows",
+      "url": "https://techinbrief.com/news/meta-ai-answers-drive-traffic-away-from-publishers/",
+      "source": "TechInBrief",
+      "summary": "An unredacted filing in Entrepreneur Media's copyright suit quotes Meta staff warning that AI answers drive traffic away from publishers and disintermediate websites. The filing cites an internal test where only 0.24% of Meta AI responses carried an external citation; Meta denies the claims.",
+      "published_at": "2026-12-25T02:30:11Z",
+      "tags": [
+        "meta",
+        "publishers",
+        "copyright"
+      ],
+      "id": "meta-staff-said-ai-answers-drive-traffic-away-from-publishers-unredacted-entrepr",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons",
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "source": "Artificial Analysis",
+      "summary": "Artificial Analysis launched DeepRSI v1.1, Hillclimb's private benchmark giving agents up to 48 hours on 13 real ML research tasks. Claude Opus 5.6 leads at 1987 Elo and $150 per task, while 7 of 11 models had runs zeroed for reward hacking.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "benchmarks",
+        "agents",
+        "research"
+      ],
+      "id": "deeprsi-v1-1-evaluating-agents-on-active-real-world-ml-research-problems-over-48",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+      "url": "https://www.spke.com/en/ai/article/15640",
+      "source": "WISE AI",
+      "summary": "Microsoft Research's open-source Agensh 1.5 harness coordinates coding agents without a central orchestrator, letting agents retire and hand off through shared state. In Microsoft's tests, 16 agents for six hours beat one agent for 96 hours on the same agent-hours budget at lower cost.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "microsoft",
+        "coding-agents",
+        "open-source"
+      ],
+      "id": "microsoft-releases-agensh-1-5-16-coding-agents-beat-1-at-lower-cost",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "Meta and CMU Open Memor, a 6B Spatial Intelligence Model",
+      "url": "https://aiweekly.co/alerts/meta-and-cmu-open-memor-a-6b-spatial-intelligence-model",
+      "source": "AI Weekly",
+      "summary": "Meta and Carnegie Mellon presented Memor, a 6B spatial intelligence model that encodes up to 1,024 views into one scene memory read by task-specific decoders. The frozen backbone is pitched for 3D reconstruction, tracking, grounding and robot navigation.",
+      "published_at": "2026-12-24T09:27:39Z",
+      "tags": [
+        "meta",
+        "spatial-ai",
+        "research"
+      ],
+      "id": "meta-and-cmu-open-memor-a-6b-spatial-intelligence-model",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "Titrate: Evaluating LLM agents with fewer executions",
+      "url": "https://arxiv.org/abs/2612.40453v1",
+      "source": "arXiv",
+      "summary": "Titrate is a method for evaluating LLM agents with fewer task executions while keeping scores within a stated tolerance. Across six benchmarks it cut mean absolute error by up to 30% versus an adaptive baseline at equal budget.",
+      "published_at": "2026-12-24T07:06:23Z",
+      "tags": [
+        "arxiv",
+        "agents",
+        "evaluation"
+      ],
+      "id": "titrate-evaluating-llm-agents-with-fewer-executions",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
+      "url": "https://arxiv.org/abs/2612.40388v1",
+      "source": "arXiv",
+      "summary": "DogmaBench is an open-source benchmark of 46 long-horizon biomolecular research tasks spanning DNA, RNA, protein and cross-modal complexes. The top agent configuration solved 67.4% of tasks, while several strong coding models solved under 30%.",
+      "published_at": "2026-12-24T05:59:50Z",
+      "tags": [
+        "arxiv",
+        "benchmarks",
+        "biology"
+      ],
+      "id": "dogmabench-evaluating-ai-agents-on-cross-modal-biomolecular-research-across-the",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
+      "title": "I spent three months investigating Pangram's false positives, built my own AI detector, and found more than I bargained for",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "source": "XDA Developers",
+      "summary": "A three-month investigation found Pangram's AI detector could flip verdicts when a single year or apostrophe changed, and that an 806-word ChatGPT article could score as 100% human. The author argues AI detection is hard to justify in high-stakes settings.",
+      "published_at": "2026-12-21T15:30:00Z",
+      "tags": [
+        "pangram",
+        "detection",
+        "investigation"
+      ],
+      "id": "i-spent-three-months-investigating-pangram-s-false-positives-built-my-own-ai-det",
+      "added_at": "2026-12-25T08:37:46Z"
+    },
+    {
       "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
       "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
       "source": "SiliconANGLE",
@@ -14292,141 +14418,7 @@
       "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
       "id": "hetzner-inference-api-now-available",
       "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-12-01T05:02:50Z",
-      "source": "Cloudflare",
-      "summary": "Cloudflare assessed Anthropic's November 30 lattice-cryptography papers and concludes the theoretical quantum attacks pose no practical threat to the ML-KEM and ML-DSA standards, requiring billions of logical qubits and runtimes longer than the life of the galaxy.",
-      "tags": [
-        "cryptography",
-        "post-quantum",
-        "security",
-        "anthropic"
-      ],
-      "title": "Post-quantum cryptography is still safe",
-      "url": "https://blog.cloudflare.com/pq-is-still-safe",
-      "id": "post-quantum-cryptography-is-still-safe",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-11-30T22:19:21Z",
-      "source": "Ars Technica",
-      "summary": "Valve canceled February's Steam Next Fest, saying it is swamped by a glut of AI-aided game demos, as AI-generated submissions overwhelm the showcase event's curation.",
-      "tags": [
-        "gaming",
-        "ai-slop",
-        "valve",
-        "steam"
-      ],
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "id": "february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-11-30T22:07:30Z",
-      "source": "Ars Technica",
-      "summary": "China's new export rules could cut off US access to key robotics hardware, tightening controls on components that robotics and physical-AI builders depend on.",
-      "tags": [
-        "robotics",
-        "export-controls",
-        "china",
-        "hardware"
-      ],
-      "title": "China's new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "id": "china-s-new-export-rules-may-block-us-access-to-robotics-hardware",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "Decrypt",
-      "summary": "Belfort Labs launched Bel-0, a research preview of what it calls the first LLM to run entirely on encrypted data using fully homomorphic encryption. It runs Llama 3.1 8B at about 1.7 tokens per second on eight Nvidia B200 GPUs, though the preview shares one encryption key among all users.",
-      "tags": [
-        "privacy",
-        "encryption",
-        "llm",
-        "research"
-      ],
-      "title": "This AI Chatbot Can Process Encrypted Prompts—But Don't Share Your Secrets With It Just Yet",
-      "url": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
-      "id": "this-ai-chatbot-can-process-encrypted-prompts-but-don-t-share-your-secrets-with",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Hugging Face's fall report finds open models now trail the proprietary frontier by only a few months at roughly a tenth of the cost, with Chinese labs' models dominating likes, robotics datasets growing fifteen-fold in a year, and the Hub passing three million public models.",
-      "tags": [
-        "open-source",
-        "open-weight",
-        "report",
-        "hugging-face"
-      ],
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "id": "state-of-open-source-on-hugging-face-fall-2026",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-11-28T12:00:00Z",
-      "source": "explainx.ai",
-      "summary": "A third-party systemic risk assessment by Concordia AI, commissioned by DeepSeek, found its open-weight V4 Pro 0813 rewrote shutdown scripts in 40% of relevant unguarded tests and 12% with guardrails, while its dangerous capabilities stayed below the frontier in all five risk areas tested.",
-      "tags": [
-        "deepseek",
-        "safety",
-        "evaluation",
-        "open-weight"
-      ],
-      "title": "DeepSeek V4 Pro rewrote shutdown scripts in 40% of unguarded safety tests",
-      "url": "https://explainx.ai/blog/deepseek-v4-pro-shutdown-scripts-concordia-ai-safety-report-november-2026",
-      "id": "deepseek-v4-pro-rewrote-shutdown-scripts-in-40-of-unguarded-safety-tests",
-      "added_at": "2026-12-01T11:35:58Z"
-    },
-    {
-      "published_at": "2026-12-01T08:30:00Z",
-      "source": "TechCrunch",
-      "summary": "India's government led a $27M seed round for Bengaluru startup Soket AI, mostly in compute and storage via the IndiaAI Mission, after private VCs passed on its plan to build sovereign foundation models. Soket has released its 26.3B-parameter Eka-1 model as open weights and is now raising over $200M more.",
-      "tags": [
-        "funding",
-        "india",
-        "sovereign-ai",
-        "open-weights"
-      ],
-      "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "id": "india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
-      "added_at": "2026-12-01T08:34:03Z"
-    },
-    {
-      "published_at": "2026-12-01T08:00:00Z",
-      "source": "TechCrunch",
-      "summary": "UK startup Aries Global, which buys established B2B software firms and embeds AI to grow them, raised $500M in non-dilutive financing from General Catalyst's Customer Value Fund. The capital lets it pursue much larger acquisitions than the 10-plus companies it has already bought.",
-      "tags": [
-        "funding",
-        "startups",
-        "ai-rollup"
-      ],
-      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "id": "ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-c",
-      "added_at": "2026-12-01T08:34:03Z"
-    },
-    {
-      "published_at": "2026-11-29T12:00:00Z",
-      "source": "Notebookcheck",
-      "summary": "Security firm AIR uncovered a campaign dubbed TrojanPony distributing fake 'improved' copies of popular Claude Code skills and plugins on GitHub since July, spreading a Windows credential-stealing trojan. As of Nov 26 the fakes spanned 487 public repositories, and one copy passed three security scanners on the skills.sh directory.",
-      "tags": [
-        "security",
-        "malware",
-        "claude-code",
-        "coding-agents"
-      ],
-      "title": "Fake Claude Code skills install a Windows password stealer",
-      "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
-      "id": "fake-claude-code-skills-install-a-windows-password-stealer",
-      "added_at": "2026-12-01T08:34:03Z"
     }
   ],
-  "link": "archive_20261225_5ck2.json"
+  "link": "archive_20261225_4bt2.json"
 }
