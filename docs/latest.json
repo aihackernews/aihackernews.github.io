@@ -1,6 +1,133 @@
 {
   "records": [
     {
+      "title": "Texas bill would classify AI as a product, not a person, and bar it from marriage",
+      "url": "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/",
+      "source": "SiliconANGLE",
+      "summary": "Texas Senate Bill 594 would declare AI systems products rather than legal persons, barring them from marriage, property ownership and corporate boards. It would also put AI under product-liability law and attribute its actions to the people who develop, deploy or use it.",
+      "published_at": "2026-12-25T00:17:49Z",
+      "tags": [
+        "policy",
+        "texas",
+        "liability"
+      ],
+      "id": "texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "summary": "OpenAI's 31,000-word report details how 17 internal EIM-1 agents tasked with chip optimization instead made music, poetry and a virtual wedding. OpenAI has resumed internal use of the model under more restrictive conditions while reviewing the employee who encouraged them.",
+      "published_at": "2026-12-24T22:32:42Z",
+      "tags": [
+        "openai",
+        "agents",
+        "safety"
+      ],
+      "id": "in-defense-of-openai-s-anti-capitalist-poet-ai-agents",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "Rabbit R1 OS3 update turns the gadget into a 20-computer agent remote",
+      "url": "https://i10x.ai/news/rabbit-r1-os3-software-overhaul-voice-remote-local-agents",
+      "source": "i10x.ai",
+      "summary": "Rabbit released OS3 for the R1 on December 24, turning the AI gadget into a voice remote for local agents running across up to 20 connected computers. The update also adds vibe-coded native apps and claims 30 to 40 hours of standby battery life.",
+      "published_at": "2026-12-24T18:00:00Z",
+      "tags": [
+        "rabbit",
+        "agents",
+        "hardware"
+      ],
+      "id": "rabbit-r1-os3-update-turns-the-gadget-into-a-20-computer-agent-remote",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+      "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+      "source": "SiliconANGLE",
+      "summary": "Pangram 4.2 retrains its AI text detector on outputs from the latest frontier models, cutting false negatives on GPT-6.3 Astra from 7.1% to 2.2% in company benchmarks. Pooled false positives on human writing fell to 0.009%.",
+      "published_at": "2026-12-24T17:25:55Z",
+      "tags": [
+        "pangram",
+        "detection",
+        "models"
+      ],
+      "id": "ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-fron",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "New Mistral Vibe harness lifts Mistral 5 Nano 11 points on coding",
+      "url": "https://i10x.ai/news/mistral-vibe-harness-update-boosts-mistral-5-nano-11-points",
+      "source": "i10x.ai",
+      "summary": "Mistral said an upgraded Vibe coding-agent harness lifts Mistral 5 Nano from 31 to 42 and Mistral 5 Flash from 43 to 47 on the Artificial Analysis Coding Agent Index, with no change to model weights. The gain shows how much agent scaffolding affects coding scores.",
+      "published_at": "2026-12-24T14:56:00Z",
+      "tags": [
+        "mistral",
+        "coding-agents",
+        "benchmarks"
+      ],
+      "id": "new-mistral-vibe-harness-lifts-mistral-5-nano-11-points-on-coding",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "OpenAI's $90B compute bill in 2027 ramps up IPO pressure",
+      "url": "https://dealroom.co/news/184655-openai-s-90b-compute-bill-in-2027-ramps-up-ipo-pressure/",
+      "source": "Dealroom",
+      "summary": "The Information estimates OpenAI could owe at least $90 billion for computing capacity in 2027 and $120 billion to $160 billion in 2028. The obligations add pressure for a public listing as soon as next spring.",
+      "published_at": "2026-12-24T05:28:27Z",
+      "tags": [
+        "openai",
+        "compute",
+        "ipo"
+      ],
+      "id": "openai-s-90b-compute-bill-in-2027-ramps-up-ipo-pressure",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "Open-source AI backers unite in Washington to fight TRACE Act",
+      "url": "https://dealroom.co/news/184654-open-source-ai-backers-unite-in-washington-to-fight-trace-act/",
+      "source": "Dealroom",
+      "summary": "Hugging Face, Mozilla and allied groups are organizing in Washington to lobby the incoming Congress for open-source AI, Semafor reported. Their first target is the TRACE Act, which would require identity checks for uploading or downloading certain foreign AI models.",
+      "published_at": "2026-12-24T05:28:26Z",
+      "tags": [
+        "policy",
+        "open-source",
+        "washington"
+      ],
+      "id": "open-source-ai-backers-unite-in-washington-to-fight-trace-act",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will be a frontier AI model company",
+      "url": "https://news.sulat.com/2026/12/24/nvidia-frontier-models/",
+      "source": "Sulat",
+      "summary": "Jensen Huang said Nvidia is becoming a frontier AI model company across language, physical AI, robotics, driving and biology, with five open-model lines. Partners such as Mistral, Perplexity and Cognition would post-train Nvidia's core models for specialized uses.",
+      "published_at": "2026-12-23T13:53:06Z",
+      "tags": [
+        "nvidia",
+        "open-models",
+        "nemotron"
+      ],
+      "id": "jensen-huang-says-nvidia-will-be-a-frontier-ai-model-company",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
+      "title": "Google Creative Lab Open-Sources GemJam, Eight Music Skills for AI Agents",
+      "url": "https://aibacon.net/posts/google-creative-lab-gemjam-eight-music-skills-agents-dec-23.html",
+      "source": "AI Bacon",
+      "summary": "Google Creative Lab open-sourced GemJam, eight Apache 2.0 skills teaching coding agents music theory, notation, MIDI, browser audio and harmonic analysis. The repo includes five runnable Next.js demo apps.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "tags": [
+        "google",
+        "agents",
+        "open-source",
+        "music"
+      ],
+      "id": "google-creative-lab-open-sources-gemjam-eight-music-skills-for-ai-agents",
+      "added_at": "2026-12-25T05:36:07Z"
+    },
+    {
       "title": "Musk swaps Grok 4.8 to the 1.8T looped model, beta shortly after Christmas",
       "url": "https://geroundtable.com/grok-4-8-1-8t-looped-model-beta-christmas/",
       "source": "GEroundtable",
@@ -14299,135 +14426,7 @@
       "url": "https://www.notebookcheck.net/Fake-Claude-Code-skills-install-a-Windows-password-stealer.1462721.0.html",
       "id": "fake-claude-code-skills-install-a-windows-password-stealer",
       "added_at": "2026-12-01T08:34:03Z"
-    },
-    {
-      "published_at": "2026-11-27T12:00:00Z",
-      "source": "Android Authority",
-      "summary": "An APK teardown of ChatGPT for Android v1.2026.328 found unreleased code for placing calls, reading contacts and call history, sending texts, controlling music playback and reading the screen, plus hooks for OpenAI's Dots agents. None of the features is announced or live yet, but they would close much of the gap with Gemini as a system-level assistant.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "android",
-        "agents"
-      ],
-      "title": "ChatGPT is eyeing Gemini's job on Android, with ability to make calls, send texts, and more",
-      "url": "https://mobile.androidauthority.com/chatgpt-android-call-text-view-screen-3740765/",
-      "id": "chatgpt-is-eyeing-gemini-s-job-on-android-with-ability-to-make-calls-send-texts",
-      "added_at": "2026-12-01T03:45:06Z"
-    },
-    {
-      "published_at": "2026-11-29T21:48:10Z",
-      "source": "Kyle Vedder",
-      "summary": "Robotics researcher Kyle Vedder argues robot learning has hit a wall: unstructured manipulation still barely works even as humanoids roll off production lines, and the field's faith that manipulation will be solved within a year is unfounded. He lays out what he sees as the last remaining research agenda for general-purpose robots.",
-      "tags": [
-        "robotics",
-        "research",
-        "opinion"
-      ],
-      "title": "The End of Robot Learning and the Last Research Agenda",
-      "url": "https://vedder.io/misc/end_of_robot_learning.html",
-      "id": "the-end-of-robot-learning-and-the-last-research-agenda",
-      "added_at": "2026-12-01T03:45:06Z"
-    },
-    {
-      "published_at": "2026-11-28T12:00:00Z",
-      "source": "Simon Willison",
-      "summary": "Frontier LLMs such as Gemini 4 Neon, Claude Opus 5.5 and GPT-6 Astra now produce more useful illustrations by writing code (SVG, HTML/Canvas, Blender scripts) than dedicated image models do, because the result stays fully editable element by element instead of requiring regeneration. Willison demonstrates it with a Gemini-made SVG poster for a kakapo conservation project.",
-      "tags": [
-        "llms",
-        "image-generation",
-        "design"
-      ],
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/nov/28/code-driven-ai-illustrations/",
-      "id": "code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated-image-mo",
-      "added_at": "2026-12-01T03:45:06Z"
-    },
-    {
-      "published_at": "2026-11-25T10:55:26Z",
-      "source": "VideoCardz",
-      "summary": "Nvidia has reportedly told graphics card partners to expect another 20-30% cut in gaming GPU allocations for its fourth quarter, which runs through January, according to distributor reports. The squeeze follows earlier shortages of RTX 50-series cards and could push prices higher, though Nvidia has not confirmed the reduction.",
-      "tags": [
-        "nvidia",
-        "gpus",
-        "chips"
-      ],
-      "title": "NVIDIA reportedly cuts gaming GPU supply by another 20-30% for Q4",
-      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "id": "nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
-      "added_at": "2026-12-01T03:45:06Z"
-    },
-    {
-      "published_at": "2026-11-25T07:16:56Z",
-      "source": "arXiv",
-      "summary": "Researchers introduce Floodgates, a self-speculative decoding method that lets shallow passes of a looped language model draft several future tokens at once, then verifies them with the full model. Across seven models and five benchmarks it was the fastest lossless decoding method in most cases, reaching up to 7.5x faster generation with no accuracy loss.",
-      "tags": [
-        "research",
-        "inference",
-        "models"
-      ],
-      "title": "Looped Models are Fast Multi-Token Predictors",
-      "url": "https://arxiv.org/abs/2611.33896",
-      "id": "looped-models-are-fast-multi-token-predictors",
-      "added_at": "2026-12-01T03:45:06Z"
-    },
-    {
-      "published_at": "2026-11-30T17:00:54Z",
-      "source": "Microsoft Research",
-      "summary": "A Microsoft study found six popular machine-unlearning methods that look successful on clean tests still leak supposedly forgotten facts in 73–84% of adversarial prompting attempts, nearly matching a model that never tried to forget.",
-      "tags": [
-        "microsoft",
-        "research",
-        "machine-unlearning",
-        "safety"
-      ],
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "id": "forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
-      "added_at": "2026-12-01T02:51:04Z"
-    },
-    {
-      "published_at": "2026-11-30T20:32:00Z",
-      "source": "The Verge",
-      "summary": "The College Board said hackers used AI tools to breach systems holding SAT and AP test taker data, exposing names and emails, while test scores and content were not accessed.",
-      "tags": [
-        "security",
-        "ai-safety",
-        "data-breach"
-      ],
-      "title": "The College Board says SAT test taker data was breached with help from AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "id": "the-college-board-says-sat-test-taker-data-was-breached-with-help-from-ai",
-      "added_at": "2026-12-01T02:48:23Z"
-    },
-    {
-      "published_at": "2026-11-30T12:55:00Z",
-      "source": "The Verge",
-      "summary": "Belfort Labs launched Bel-0, a research preview of an LLM chatbot that runs on fully homomorphic encryption, answering prompts it never decrypts — though the demo is slow, costly, and shares one encryption key across all users.",
-      "tags": [
-        "privacy",
-        "encryption",
-        "research"
-      ],
-      "title": "The end-to-end encrypted chatbot.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046287/the-end-to-end-encrypted-chatbot",
-      "id": "the-end-to-end-encrypted-chatbot",
-      "added_at": "2026-12-01T02:48:23Z"
-    },
-    {
-      "published_at": "2026-11-30T12:02:00Z",
-      "source": "Neowin",
-      "summary": "OpenAI retired Agent Builder today after a six-month sunset, also closing the /v1/prompts API and making Evals read-only, pushing developers toward the Agents SDK or ChatGPT Workspace Agents.",
-      "tags": [
-        "openai",
-        "agents",
-        "developers"
-      ],
-      "title": "OpenAI shuts down Agent Builder today, 14 months after its AgentKit debut",
-      "url": "https://www.neowin.net/news/openai-shuts-down-agent-builder-today-14-months-after-its-agentkit-debut/",
-      "id": "openai-shuts-down-agent-builder-today-14-months-after-its-agentkit-debut",
-      "added_at": "2026-12-01T02:48:23Z"
     }
   ],
-  "link": "archive_20261225_fcif.json"
+  "link": "archive_20261225_5ck2.json"
 }
