@@ -1,6 +1,96 @@
 {
   "records": [
     {
+      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "source": "The Decoder",
+      "summary": "OpenAI says ChatGPT Search turns your message and conversation into queries and factors in location and, if enabled, Memory preferences, ranking results by relevance, freshness and search intent. It also draws on its own web index alongside other providers including Microsoft's Bing.",
+      "published_at": "2026-12-25T14:32:20Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "search",
+        "privacy"
+      ],
+      "id": "openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
+      "title": "NEDO Picks Sakana AI for Physical AI Project",
+      "url": "https://timesof.ai/2026/12/sakana-ai-selected-nedo-physical-ai-self-improving-model-project",
+      "source": "Times of AI",
+      "summary": "Japan's NEDO reviewed five applications and selected Sakana AI as the planned operator of a fiscal 2026-2028 project on recursively self-improving AI for physical AI. Sakana says it will pretrain an agent-oriented language model and a world model that learns physical behavior from real-world data.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "sakana",
+        "japan",
+        "physical-ai",
+        "world-models"
+      ],
+      "id": "nedo-picks-sakana-ai-for-physical-ai-project",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
+      "title": "Japan's NII releases llm-jp-4.2-8b-thinking, an 8B Apache-2.0 reasoning model",
+      "url": "https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking",
+      "source": "Hugging Face",
+      "summary": "The National Institute of Informatics released llm-jp-4.2-8b-thinking, an 8.59B-parameter model with a 65,536-token context under Apache 2.0, plus FP8 and GGUF builds. NII reports its overall score rose from 55.45 to 67.14 versus llm-jp-4.1 after a post-training overhaul.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "open-weights",
+        "japan",
+        "llm-jp",
+        "reasoning"
+      ],
+      "id": "japan-s-nii-releases-llm-jp-4-2-8b-thinking-an-8b-apache-2-0-reasoning-model",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
+      "title": "vLLM v0.36.0 Adds Rust /v1/messages, FA4 FP8-KV, and Qwen4 MoE",
+      "url": "https://agentscamp.com/news/2026-12-25-vllm-0-36-0-rust-messages-fa4-fp8-kv",
+      "source": "AgentsCamp",
+      "summary": "vLLM v0.36.0 shipped with 1,055 commits from 427 contributors, adding Qwen4 MoE support, native Hopper FlashAttention 4 FP8-KV, hybrid NVFP4/FP8 KV caching and an Anthropic /v1/messages endpoint in its Rust frontend.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "vllm",
+        "inference",
+        "open-source",
+        "qwen"
+      ],
+      "id": "vllm-v0-36-0-adds-rust-v1-messages-fa4-fp8-kv-and-qwen4-moe",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
+      "title": "BAAI BrainToken: Open-Source Cross-Species Neural Encoder",
+      "url": "https://tpsreport.news/news/baai-braintoken-cross-species-neural-encoder-open-source",
+      "source": "TPS Report",
+      "summary": "The Beijing Academy of Artificial Intelligence open-sourced BrainToken under Apache-2.0, mapping eight kinds of neural, behavioral and physiological recordings from humans, macaques and mice into one shared discrete vocabulary. BAAI calls it a building block for its BrainMU foundation model, with full evaluation still to come.",
+      "published_at": "2026-12-25T07:20:00Z",
+      "tags": [
+        "baai",
+        "open-source",
+        "neuroscience",
+        "research"
+      ],
+      "id": "baai-braintoken-open-source-cross-species-neural-encoder",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
+      "title": "Ollama 0.40.26 improves Muse Glimmer tool calling and Claude Code speed on MLX",
+      "url": "https://Freedom.Tech/posts/2026-12-24-ollama-0-40-26/",
+      "source": "Freedom.Tech",
+      "summary": "Ollama 0.40.26 makes tool calling more reliable with Muse Glimmer 1.0 and 1.5 and speeds up Claude Code on the MLX runner by keeping the prompt cache when a client edits a reply. It also speeds streaming through the OpenAI-compatible Responses API.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "ollama",
+        "local-llm",
+        "open-source",
+        "tools"
+      ],
+      "id": "ollama-0-40-26-improves-muse-glimmer-tool-calling-and-claude-code-speed-on-mlx",
+      "added_at": "2026-12-25T17:34:20Z"
+    },
+    {
       "published_at": "2026-12-24T22:51:00Z",
       "source": "9to5Google",
       "summary": "Google reset Gemini usage quota in Antigravity on Christmas Eve and changed its reset system so ad-hoc resets no longer move a user's regular weekly refresh time. Users see a holiday-reset message via a Santa hat in the prompt box.",
@@ -14326,96 +14416,7 @@
       "url": "https://caveman.so/news/introducing-caveling-2-mini",
       "id": "caveling-2-mini-post-trained-inkling-2-mini-with-43-fewer-reasoning-tokens",
       "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-02T04:23:00Z",
-      "source": "DeepSeek",
-      "summary": "DeepSeek has open-sourced the production inference code for DeepInfer on Huawei's Ascend platform, with published online figures for its V4.1 Flash model running on Ascend 950DT hardware.",
-      "tags": [
-        "deepseek",
-        "open-source",
-        "inference",
-        "ascend"
-      ],
-      "title": "DeepSeek open-sources production DeepInfer inference code for Huawei Ascend",
-      "url": "https://github.com/deepseek-ai/DeepInfer",
-      "id": "deepseek-open-sources-production-deepinfer-inference-code-for-huawei-ascend",
-      "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-01T20:50:04Z",
-      "source": "TechCrunch",
-      "summary": "Hugging Face's semi-annual open-source report shows robotics data is now the second most popular dataset category on the platform, as hobbyists post robot telemetry that can train physical AI models.",
-      "tags": [
-        "robotics",
-        "open-source",
-        "datasets",
-        "hugging-face"
-      ],
-      "title": "There's a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "id": "there-s-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-      "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-01T20:11:00Z",
-      "source": "TechCrunch",
-      "summary": "Meta's Tamagotchi-like AI device Muse Charm, a $299 stopwatch-sized companion for its Muse assistant, is now available to order and hits Meta stores this week.",
-      "tags": [
-        "meta",
-        "muse",
-        "hardware",
-        "ai-device"
-      ],
-      "title": "Meta's Muse Charm is officially on sale",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "id": "meta-s-muse-charm-is-officially-on-sale",
-      "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-01T17:15:52Z",
-      "source": "TechCrunch",
-      "summary": "A federal judge in Illinois rebuked a lawyer who used AI on his phone to answer her questions during a hearing, and revised her courtroom guidelines to bar AI use while presenting arguments.",
-      "tags": [
-        "ai-policy",
-        "legal",
-        "courts"
-      ],
-      "title": "US judge admonishes lawyer who 'almost entirely depended' on real-time AI use in court",
-      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-      "id": "us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-c",
-      "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-01T17:00:00Z",
-      "source": "NVIDIA",
-      "summary": "At GTC Washington, NVIDIA unveiled the Nemotron 4 open model family for long-running agents, with Nemotron 4 Super due in early 2027, plus an 8B Nemotron 3.5 Decision model and new open models for robotics, driving, and biology.",
-      "tags": [
-        "nvidia",
-        "nemotron",
-        "open-models",
-        "agents"
-      ],
-      "title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "id": "nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-      "added_at": "2026-12-02T05:33:49Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI is deepening its work with AWS, bringing its Cyber models to Amazon Bedrock, offering up to $25 million in credits to eligible customers, and jointly staffing engineers to help enterprises put AI into production.",
-      "tags": [
-        "openai",
-        "aws",
-        "partnership",
-        "enterprise"
-      ],
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
-      "id": "openai-and-aws-expand-partnership-at-re-invent",
-      "added_at": "2026-12-02T05:33:49Z"
     }
   ],
-  "link": "archive_20261225_ky39.json"
+  "link": "archive_20261225_7k1z.json"
 }
