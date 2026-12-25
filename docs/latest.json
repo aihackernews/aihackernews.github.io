@@ -1,6 +1,110 @@
 {
   "records": [
     {
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "source": "The Decoder",
+      "summary": "Carnegie Mellon researchers released FlashCUA, an open-source toolkit that lets off-the-shelf vision-language models control computers in real time, reporting about 100ms per step with Qwen4-35B-A3B on a single B300 GPU. The code is available on GitHub under Apache 2.0, though the team advises against production use without further training.",
+      "published_at": "2026-12-25T19:35:47Z",
+      "tags": [
+        "computer-use",
+        "agents",
+        "open-source",
+        "research"
+      ],
+      "id": "flashcua-is-a-fast-open-source-alternative-to-openai-s-skydive-for-computer-use",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "Codex Won't Write Music Anymore. Here's OpenAI's Exact Rule",
+      "url": "https://thebenchmarque.com/articles/2026-12-25-codex-wont-write-music-midi-openai-sound-plugin-rule",
+      "source": "The Benchmarque",
+      "summary": "Codex and ChatGPT users on paid plans report they can no longer get original music as MIDI, notation or code after OpenAI's Sound tool launched, with plugin instructions telling the model never to compose music itself. Requests are routed to Sound, which returns a finished recording instead of editable notes.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "openai",
+        "codex",
+        "music",
+        "policy"
+      ],
+      "id": "codex-won-t-write-music-anymore-here-s-openai-s-exact-rule",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "Eight Months Old, Three Rounds In: Moke Robotics Raises Again to Scale Robot Brains on Chinese Chips",
+      "url": "https://therobotdaily.com/moke-robotics-angel-plus-embodied-model-domestic-chips",
+      "source": "The Robot Daily",
+      "summary": "Beijing embodied-model startup Moke Robotics closed an angel-plus round of several hundred million yuan, its third financing in under eight months. The company builds foundation models that adapt across robot forms and trains on clusters of roughly 1,000 domestic Chinese AI chips.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "embodied-ai",
+        "china"
+      ],
+      "id": "eight-months-old-three-rounds-in-moke-robotics-raises-again-to-scale-robot-brain",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "DeepSeek's Search API can now find images, at $0.75 per 1,000 successful requests",
+      "url": "https://webairadar.com/en/news/deepseek-s-search-api-can-now-find-images-at-0-75-per-1-000-successful-requests",
+      "source": "WebAIRadar",
+      "summary": "DeepSeek added image search to its standalone Search API on December 25, supporting text-to-image and image-to-image queries with up to 50 results per request. It is billed at the same rate as text search, $0.75 per 1,000 successful requests, with empty searches free.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "deepseek",
+        "api",
+        "search",
+        "image-search"
+      ],
+      "id": "deepseek-s-search-api-can-now-find-images-at-0-75-per-1-000-successful-requests",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "NeuTTS Mini 1: Neuphonic's 80 MB On-Device TTS Model",
+      "url": "https://tpsreport.news/news/neutts-mini-1-neuphonic-on-device-tts",
+      "source": "TPS Report",
+      "summary": "Neuphonic released NeuTTS Mini 1, an 80 MB text-to-speech model that runs on phones, laptops and servers without a GPU or PyTorch across nine languages. The company says it ranked first on the Open TTS Leaderboard as of December 22, 2026.",
+      "published_at": "2026-12-25T10:05:00Z",
+      "tags": [
+        "text-to-speech",
+        "on-device",
+        "open-weights",
+        "audio"
+      ],
+      "id": "neutts-mini-1-neuphonic-s-80-mb-on-device-tts-model",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "summary": "A Verge column argues Silicon Valley's devotion to founders explained the rush to put Jensen Huang back at the head of Nvidia. It traces how Huang sought the job again after stepping down once two relationships became public.",
+      "published_at": "2026-12-25T04:00:00Z",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "opinion"
+      ],
+      "id": "jensen-huang-and-the-dark-side-of-the-founder-myth",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
+      "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+      "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
+      "source": "Engadget",
+      "summary": "Immortal Protocols' $99 Violet Phone runs an open-source OS on the seL4 microkernel instead of Android, shipping with six apps and using a Mac companion app to vibe-code new ones. The repurposed Moto G Play cannot place calls, send SMS or dial 911 yet.",
+      "published_at": "2026-12-23T16:00:54Z",
+      "tags": [
+        "hardware",
+        "vibe-coding",
+        "agents",
+        "open-source"
+      ],
+      "id": "this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
+      "added_at": "2026-12-25T20:33:56Z"
+    },
+    {
       "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
       "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
       "source": "The Decoder",
@@ -14315,108 +14419,7 @@
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "id": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-e",
       "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-01T17:00:00Z",
-      "source": "PPC Land",
-      "summary": "Google added clicks and click-through rate to Search Console's generative AI performance reports, so publishers can finally see how much traffic AI Overviews and AI Mode actually send. The update also adds AI query groups with impression share, reporting for social and video platform properties, and cross-property brand views.",
-      "tags": [
-        "google",
-        "search",
-        "ai-overviews"
-      ],
-      "title": "Google now shows websites how many clicks its AI answers send",
-      "url": "https://ppc.land/google-now-shows-websites-how-many-clicks-its-ai-answers-send/",
-      "id": "google-now-shows-websites-how-many-clicks-its-ai-answers-send",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-01T15:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA unveiled Kyber Galaxy, a space-qualified version of its Vera Rubin NVL72 system co-designed with SpaceX, as the core of a new Space Computing platform for orbital data centers. The 72-GPU system is built for solar-powered satellites and is targeted to launch in 2027.",
-      "tags": [
-        "nvidia",
-        "spacex",
-        "infrastructure",
-        "vera-rubin"
-      ],
-      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "id": "nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-sp",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-01T15:00:00Z",
-      "source": "Fast Company",
-      "summary": "China will require export licenses for high-performance legged and wheeled-legged robots, key components like dexterous hands and joints, and related software including robot operating systems and AI model training systems, starting December 29. Finished two-legged humanoid robots are largely exempt, but the software and technology controls are broader.",
-      "tags": [
-        "china",
-        "robotics",
-        "policy",
-        "export-controls"
-      ],
-      "title": "Why China is restricting export controls on advanced robots",
-      "url": "https://www.fastcompany.com/91650465/why-china-tightening-export-controls-advanced-robots",
-      "id": "why-china-is-restricting-export-controls-on-advanced-robots",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-01T11:30:00Z",
-      "source": "Hut 8",
-      "summary": "Hut 8 signed an 18-year, $7.2 billion triple-net lease with an unnamed developer of frontier AI models and will build the AI data center itself for the first time. The 200 MW build-out is targeted for completion in Q2 2027 and lifts Hut 8's contracted AI lease value to about $35.4 billion.",
-      "tags": [
-        "infrastructure",
-        "data-centers",
-        "funding"
-      ],
-      "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
-      "url": "https://www.wcia.com/business/press-releases/cision/20261201FL09089/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out/",
-      "id": "hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-12-01T10:00:04Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA introduced Model Risk Bench, an open suite of shared risk definitions, evaluations and post-training steps built on a risk taxonomy developed with Microsoft. It covers cybersecurity, data protection, content, human-AI interaction and bias to help enterprises assess open-model risk before deployment.",
-      "tags": [
-        "nvidia",
-        "safety",
-        "open-models",
-        "evaluation"
-      ],
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "id": "nvidia-announces-model-risk-bench-to-help-identify-and-mitigate-safety-risks",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-11-30T18:04:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA and partners Crusoe, Highrise AI, Nebius and SDS AI will deploy more than 200,000 NVIDIA GPUs across AI factories in Israel coming online in phases through 2030. The buildout, already underway, is one of the largest private AI infrastructure investments in the country.",
-      "tags": [
-        "nvidia",
-        "infrastructure",
-        "israel"
-      ],
-      "title": "NVIDIA and Partners Power Israel's AI Infrastructure Buildout",
-      "url": "https://www.morningstar.com/news/globe-newswire/9886422/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
-      "id": "nvidia-and-partners-power-israel-s-ai-infrastructure-buildout",
-      "added_at": "2026-12-02T08:35:37Z"
-    },
-    {
-      "published_at": "2026-11-29T12:00:00Z",
-      "source": "Caveman",
-      "summary": "Caveman released Caveling-2-Mini, a post-trained version of Thinking Machines' Inkling-2-Mini that keeps 100.5% of the base model's accuracy while using 43% fewer reasoning tokens. It was trained by updating only the 168 attention projection tensors, leaving the other 1,130 tensors byte-identical, and the weights are open under Apache 2.0.",
-      "tags": [
-        "open-models",
-        "reasoning",
-        "inkling"
-      ],
-      "title": "Caveling-2-Mini: Post-trained Inkling-2-Mini with 43% fewer reasoning tokens",
-      "url": "https://caveman.so/news/introducing-caveling-2-mini",
-      "id": "caveling-2-mini-post-trained-inkling-2-mini-with-43-fewer-reasoning-tokens",
-      "added_at": "2026-12-02T08:35:37Z"
     }
   ],
-  "link": "archive_20261225_7k1z.json"
+  "link": "archive_20261225_l2hs.json"
 }
