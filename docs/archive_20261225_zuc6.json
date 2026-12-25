@@ -1,0 +1,94 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-01T17:06:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, aiming to speed up cancer research. The model can simulate more than a million drug-response scenarios.",
+      "tags": [
+        "deepmind",
+        "healthcare",
+        "open-model",
+        "research"
+      ],
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "id": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "added_at": "2026-12-02T02:39:17Z"
+    },
+    {
+      "published_at": "2026-12-01T15:10:00Z",
+      "source": "TechCrunch",
+      "summary": "NVIDIA CEO Jensen Huang defended the company's China chip strategy and denied any national security violations. The defense comes amid scrutiny of AI chip sales to China.",
+      "tags": [
+        "nvidia",
+        "china",
+        "policy",
+        "chips"
+      ],
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "id": "huang-defends-china-chip-strategy-denies-national-security-violations",
+      "added_at": "2026-12-02T02:39:17Z"
+    },
+    {
+      "published_at": "2026-12-01T13:29:36Z",
+      "source": "The Decoder",
+      "summary": "OpenAI is struggling to close a $20 billion funding round as investors balk at its valuation and a reported $13.5 billion loss. The company has reportedly cut its original target by $10 billion as cash burn accelerates.",
+      "tags": [
+        "openai",
+        "funding",
+        "finance"
+      ],
+      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "id": "openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valu",
+      "added_at": "2026-12-02T02:39:17Z"
+    },
+    {
+      "published_at": "2026-12-01T12:28:00Z",
+      "source": "The Decoder",
+      "summary": "OpenAI's Codex can now control a browser and desktop, letting it build and test web apps on its own. The upgrade moves the coding agent closer to handling full development loops without human intervention.",
+      "tags": [
+        "codex",
+        "openai",
+        "agents",
+        "coding"
+      ],
+      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
+      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+      "id": "codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-auton",
+      "added_at": "2026-12-02T02:39:17Z"
+    },
+    {
+      "published_at": "2026-11-30T17:48:21Z",
+      "source": "Decrypt",
+      "summary": "Anthropic delayed pretraining of its next frontier model by at least six weeks, to January 2027, moving over 100 engineers to safety work. CEO Dario Amodei also proposed a 60-to-90-day legal waiting period before frontier models can be used to improve their successors.",
+      "tags": [
+        "anthropic",
+        "safety",
+        "policy",
+        "recursive-self-improvement"
+      ],
+      "title": "Anthropic delays its next AI model's training, puts speed limit on self-improving AI",
+      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+      "id": "anthropic-delays-its-next-ai-model-s-training-puts-speed-limit-on-self-improving",
+      "added_at": "2026-12-02T02:39:17Z"
+    },
+    {
+      "published_at": "2026-12-01T09:00:00Z",
+      "source": "Hetzner",
+      "summary": "Hetzner turned its experimental inference service into a generally available product, serving open-weight models including GLM 5.3, Kolibri 1 and BGE M3 from its European data centers with zero data retention, through OpenAI- and Anthropic-compatible APIs.",
+      "tags": [
+        "inference",
+        "open-weight",
+        "api",
+        "hosting"
+      ],
+      "title": "Hetzner Inference API now available",
+      "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
+      "id": "hetzner-inference-api-now-available",
+      "added_at": "2026-12-01T11:35:58Z"
+    }
+  ],
+  "link": "archive_20261225_4bt2.json"
+}

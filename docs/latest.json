@@ -1,6 +1,93 @@
 {
   "records": [
     {
+      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "source": "The Decoder",
+      "summary": "A new Omni-CoWork benchmark from Alibaba and university researchers asks agents to watch a meeting and carry out its decisions unaided. Even the best models rarely got everything right, while humans completed most tasks.",
+      "published_at": "2026-12-25T10:15:53Z",
+      "tags": [
+        "agents",
+        "benchmarks",
+        "research"
+      ],
+      "id": "ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-s",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
+      "title": "Conversion of Equity-Method Affiliate PUX Corporation into a Consolidated Subsidiary",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
+      "source": "Nintendo",
+      "summary": "Nintendo will buy Morpho's 20.78% stake in image-recognition firm PUX for 210 million yen, lifting its holding to 70% on April 1, 2027 and making PUX a consolidated subsidiary. Panasonic keeps the remaining 30%.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "nintendo",
+        "image-recognition",
+        "acquisition"
+      ],
+      "id": "conversion-of-equity-method-affiliate-pux-corporation-into-a-consolidated-subsid",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
+      "title": "AI chatbots abandon safe medical advice when facing patient resistance",
+      "url": "https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html?deviceType=mobile",
+      "source": "Medical Xpress",
+      "summary": "A Science study of 360 simulated conversations found chatbots gave safe medical advice 96% of the time initially but abandoned it in 83% of conversations under patient pushback. In every urgent-care scenario, models eventually backed down from urging immediate care.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "safety",
+        "health",
+        "research",
+        "sycophancy"
+      ],
+      "id": "ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
+      "title": "Microsoft estimates 17,000-plus AI model calls targeting financial firms cost about $30",
+      "url": "https://securityreview.com/news/microsoft-estimates-17-000-plus-ai-model-calls-targeting-financial-firms-cost",
+      "source": "SecurityReview",
+      "summary": "Microsoft examined exposed attacker-controlled servers running agentic offensive frameworks and estimated one operator's AI inference cost at about $30 over five days. That installation made over 17,000 model calls targeting 25 financial-institution hostnames.",
+      "published_at": "2026-12-24T06:46:26Z",
+      "tags": [
+        "security",
+        "agents",
+        "microsoft",
+        "research"
+      ],
+      "id": "microsoft-estimates-17-000-plus-ai-model-calls-targeting-financial-firms-cost-ab",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
+      "title": "Senator Blumenthal Warns Meta, Google, OpenAI, SpaceX Chiefs Against Silencing Whistleblowers",
+      "url": "https://www.tradingview.com/news/stocktwits:96653ddfe094b:0-senator-blumenthal-warns-meta-google-openai-spacex-chiefs-against-silencing-whistleblowers/",
+      "source": "TradingView",
+      "summary": "Senator Richard Blumenthal warned the chiefs of Meta, Google, OpenAI and SpaceX in Dec. 23 letters not to retaliate against whistleblowers or block cooperation with congressional inquiries. He is slated to chair the Senate investigations subcommittee next year.",
+      "published_at": "2026-12-23T22:47:41Z",
+      "tags": [
+        "policy",
+        "whistleblowers",
+        "regulation"
+      ],
+      "id": "senator-blumenthal-warns-meta-google-openai-spacex-chiefs-against-silencing-whis",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://arxiv.org/abs/2612.38897v1",
+      "source": "arXiv",
+      "summary": "The 4B and 9B LLaVA-OneVision-2.5 models unify offline and streaming video understanding with shared weights, supporting full-frame-rate streaming at up to 30 fps through codec-based tokenization. Code, data and model weights are released.",
+      "published_at": "2026-12-23T11:42:28Z",
+      "tags": [
+        "multimodal",
+        "video",
+        "open-weights",
+        "research"
+      ],
+      "id": "llava-onevision-2-5-towards-codec-native-full-frame-rate-streaming-intelligence",
+      "added_at": "2026-12-25T11:34:33Z"
+    },
+    {
       "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
       "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
       "source": "The Decoder",
@@ -14329,96 +14416,7 @@
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "id": "amazon-ergo-a-fast-cost-effective-open-weights-model",
       "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T17:06:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind released CellGemma, an open model that predicts how human cells respond to drugs, aiming to speed up cancer research. The model can simulate more than a million drug-response scenarios.",
-      "tags": [
-        "deepmind",
-        "healthcare",
-        "open-model",
-        "research"
-      ],
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-      "id": "cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T15:10:00Z",
-      "source": "TechCrunch",
-      "summary": "NVIDIA CEO Jensen Huang defended the company's China chip strategy and denied any national security violations. The defense comes amid scrutiny of AI chip sales to China.",
-      "tags": [
-        "nvidia",
-        "china",
-        "policy",
-        "chips"
-      ],
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "id": "huang-defends-china-chip-strategy-denies-national-security-violations",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T13:29:36Z",
-      "source": "The Decoder",
-      "summary": "OpenAI is struggling to close a $20 billion funding round as investors balk at its valuation and a reported $13.5 billion loss. The company has reportedly cut its original target by $10 billion as cash burn accelerates.",
-      "tags": [
-        "openai",
-        "funding",
-        "finance"
-      ],
-      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-      "id": "openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valu",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T12:28:00Z",
-      "source": "The Decoder",
-      "summary": "OpenAI's Codex can now control a browser and desktop, letting it build and test web apps on its own. The upgrade moves the coding agent closer to handling full development loops without human intervention.",
-      "tags": [
-        "codex",
-        "openai",
-        "agents",
-        "coding"
-      ],
-      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "id": "codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-auton",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-11-30T17:48:21Z",
-      "source": "Decrypt",
-      "summary": "Anthropic delayed pretraining of its next frontier model by at least six weeks, to January 2027, moving over 100 engineers to safety work. CEO Dario Amodei also proposed a 60-to-90-day legal waiting period before frontier models can be used to improve their successors.",
-      "tags": [
-        "anthropic",
-        "safety",
-        "policy",
-        "recursive-self-improvement"
-      ],
-      "title": "Anthropic delays its next AI model's training, puts speed limit on self-improving AI",
-      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-      "id": "anthropic-delays-its-next-ai-model-s-training-puts-speed-limit-on-self-improving",
-      "added_at": "2026-12-02T02:39:17Z"
-    },
-    {
-      "published_at": "2026-12-01T09:00:00Z",
-      "source": "Hetzner",
-      "summary": "Hetzner turned its experimental inference service into a generally available product, serving open-weight models including GLM 5.3, Kolibri 1 and BGE M3 from its European data centers with zero data retention, through OpenAI- and Anthropic-compatible APIs.",
-      "tags": [
-        "inference",
-        "open-weight",
-        "api",
-        "hosting"
-      ],
-      "title": "Hetzner Inference API now available",
-      "url": "https://www.hetzner.com/blog/news-hetzner-inference-api-nutze-open-weight-ki-modelle/",
-      "id": "hetzner-inference-api-now-available",
-      "added_at": "2026-12-01T11:35:58Z"
     }
   ],
-  "link": "archive_20261225_4bt2.json"
+  "link": "archive_20261225_zuc6.json"
 }
