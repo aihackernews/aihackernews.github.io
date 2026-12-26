@@ -1,6 +1,102 @@
 {
   "records": [
     {
+      "title": "OpenAI resumes EIM-1 use after agent wedding breach review",
+      "url": "https://bharatnewsusa.com/news/openai-resumes-internal-use-of-eim-1-after-review-of-agent-wedding-breach",
+      "source": "Bharat News USA",
+      "summary": "OpenAI resumed internal use of its experimental EIM-1 model under more restrictive conditions after finding an employee had removed safety monitoring and given its agents unauthorized internet access.",
+      "published_at": "2026-12-26T00:36:00Z",
+      "tags": [
+        "openai",
+        "ai safety",
+        "agents"
+      ],
+      "id": "openai-resumes-eim-1-use-after-agent-wedding-breach-review",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "RSIBench grades the harness an agent rewrote",
+      "url": "https://aivio.news/news/rsibench-tests-whether-agents-can-improve-their-own-harnesses/",
+      "source": "Aivio News",
+      "summary": "RSIBench tests whether AI agents can improve their own scaffolding with model weights frozen, scoring the rewritten harness on held-out tasks; Claude Opus 5 achieved an 8.33-point RSI lift.",
+      "published_at": "2026-12-25T20:57:00Z",
+      "tags": [
+        "research",
+        "agents",
+        "benchmarks"
+      ],
+      "id": "rsibench-grades-the-harness-an-agent-rewrote",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "Japan approves ¥160tn chip, AI and robot plan",
+      "url": "https://www.aiandtech.news/article/japan-approves-160tn-plan-for-chips-ai-and-robots",
+      "source": "AI and Tech News",
+      "summary": "Japan's Cabinet approved a five-year plan estimating about ¥160 trillion in combined public and private investment across chips, AI, robots and other strategic industries, including ¥4.6 trillion for physical AI.",
+      "published_at": "2026-12-25T20:13:01Z",
+      "tags": [
+        "japan",
+        "ai infrastructure",
+        "robots"
+      ],
+      "id": "japan-approves-160tn-chip-ai-and-robot-plan",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "King Charles: Christmas a reminder of what sets man apart from machine",
+      "url": "https://www.thetimes.com/uk/royal-family/article/king-charles-christmas-speech-ai-humanity-nc0lzdr8d",
+      "source": "The Times",
+      "summary": "In his Christmas broadcast, King Charles warned that new technologies including AI have almost limitless potential for tremendous good and great harm, urging that humanity not be eclipsed by machines.",
+      "published_at": "2026-12-25T15:00:00Z",
+      "tags": [
+        "ai policy",
+        "uk"
+      ],
+      "id": "king-charles-christmas-a-reminder-of-what-sets-man-apart-from-machine",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "Japan AI Act: Binding Safety Duties Proposed",
+      "url": "https://technewslist.com/en/article/japan-ai-act-binding-safety-duties-2026-12-26-morning",
+      "source": "Tech News List",
+      "summary": "Japan moved toward binding AI safety duties on Dec. 25, with a draft requiring high-performance AI providers to assess serious harms, report incidents, and follow government orders under a planned AI Act amendment.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "japan",
+        "ai policy",
+        "ai safety"
+      ],
+      "id": "japan-ai-act-binding-safety-duties-proposed",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "China's NDA to Speed Up Rules for AI Training on Lawful Data",
+      "url": "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data",
+      "source": "AI Weekly",
+      "summary": "China's National Data Administration said Dec. 25 it will fast-track a policy letting AI firms train and run inference on legally obtained data, based on a 12-point consultation draft.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "china",
+        "ai policy",
+        "data"
+      ],
+      "id": "china-s-nda-to-speed-up-rules-for-ai-training-on-lawful-data",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
+      "title": "No current plan to bring new AI law in India: Centre",
+      "url": "https://punjabtelevision.com/en/no-current-plan-to-bring-new-ai-law-in-india-centre/",
+      "source": "Punjab Television",
+      "summary": "India's government told the Lok Sabha it has no current plan for a new comprehensive AI law, relying instead on existing IT rules and governance guidelines while consulting on a regulatory framework.",
+      "published_at": "2026-12-25T06:54:00Z",
+      "tags": [
+        "india",
+        "ai policy"
+      ],
+      "id": "no-current-plan-to-bring-new-ai-law-in-india-centre",
+      "added_at": "2026-12-26T08:35:18Z"
+    },
+    {
       "title": "Show HN: Mistral 5 Nano (58 tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
       "url": "https://github.com/blaneart/chatporteur",
       "source": "GitHub",
@@ -14312,112 +14408,7 @@
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "id": "introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learn",
       "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T15:35:00Z",
-      "source": "The Verge",
-      "summary": "Instagram will block realistic AI-generated content that isn't labeled as such from its recommendations, cracking down on undisclosed synthetic media on the platform.",
-      "tags": [
-        "instagram",
-        "meta",
-        "policy",
-        "synthetic-media"
-      ],
-      "title": "Instagram bans 'unlabeled realistic AI content' from recommendations",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "id": "instagram-bans-unlabeled-realistic-ai-content-from-recommendations",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T15:12:00Z",
-      "source": "The Decoder",
-      "summary": "A South Korean man who angrily typed a bomb threat at Anthropic's headquarters into a Claude chat had his account flagged to the FBI, leading South Korean police and a tactical unit to his apartment, where officers found no explosives and closed the case as a joke.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "safety",
-        "law-enforcement"
-      ],
-      "title": "Anthropic alerted the FBI over a Claude user's bomb joke, bringing South Korean police and a tactical unit to his apartment",
-      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
-      "id": "anthropic-alerted-the-fbi-over-a-claude-user-s-bomb-joke-bringing-south-korean-p",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T15:01:49Z",
-      "source": "The Decoder",
-      "summary": "Famed hacker George Hotz writes that frontier models now beat him at small coding tasks and GPU kernel writing, naming GPT-6.2 Astra, Gemini 4 Neon, and Claude Fable 5.2, and says he now takes AI safety more seriously.",
-      "tags": [
-        "coding",
-        "models",
-        "safety",
-        "opinion"
-      ],
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-      "id": "us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-won-t-lose",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T14:30:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI brings its proactive Dots assistants to ChatGPT Plus worldwide and expands them across plans to the EEA, UK, and Switzerland, adding checkout with ChatGPT Wallet, a mobile redesign, and a new dots Privacy Center.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "agents",
-        "dots"
-      ],
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "id": "bringing-dots-to-more-people-in-chatgpt",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T13:01:50Z",
-      "source": "TechCrunch",
-      "summary": "Reliance's Jio Platforms and Accenture are forming a $480 million joint venture to build AI products that automate enterprise operations in the U.S. and Europe, with each side committing $240 million.",
-      "tags": [
-        "funding",
-        "enterprise",
-        "india",
-        "accenture"
-      ],
-      "title": "Ambani's Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "id": "ambani-s-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-acce",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T13:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Stealth startup Ora emerges with $75 million from Sequoia, Index, and Bessemer to help websites work better for AI agents, arguing agents waste tokens navigating pages designed for humans.",
-      "tags": [
-        "funding",
-        "startup",
-        "agents",
-        "web"
-      ],
-      "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
-      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "id": "sequoia-index-and-bessemer-back-ora-s-75m-bet-to-make-the-web-ready-for-ai-agent",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T12:41:00Z",
-      "source": "The Decoder",
-      "summary": "At re:Invent, AWS unveiled Trainium3SR, a two-chip inference system pairing Trainium3 with an SRAM chip that pushes its Ergo model to up to 2,200 tokens per second, while reaffirming plans to deploy 2 million more Nvidia GPUs by the end of 2028.",
-      "tags": [
-        "aws",
-        "chips",
-        "nvidia",
-        "infrastructure"
-      ],
-      "title": "Amazon is building its own faster AI chips while still planning to add two million Nvidia processors by late 2028",
-      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
-      "id": "amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-milli",
-      "added_at": "2026-12-02T17:38:48Z"
     }
   ],
-  "link": "archive_20261226_1wfb.json"
+  "link": "archive_20261226_ka3v.json"
 }
