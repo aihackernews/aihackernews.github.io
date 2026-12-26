@@ -1,0 +1,95 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral introduces Keyrings, a distortion-free LLM watermark that preserves output diversity via banks of hidden keys, and TextOrca, a detector with exact p-values that catches 91-95% of watermarked text at a 0.1% false-positive rate.",
+      "tags": [
+        "mistral",
+        "watermarking",
+        "research",
+        "detection"
+      ],
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "id": "keyrings-and-textorca-a-diversity-preserving-distortion-free-watermark-and-a-str",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T10:43:32Z",
+      "source": "Mistral AI",
+      "summary": "Mistral launches generative output marking and detection across its products, combining invisible watermarks with C2PA-signed metadata, plus a public detection tool at mistral.ai/verify; marking is always on in Vibe and opt-in in the API and Studio.",
+      "tags": [
+        "mistral",
+        "watermarking",
+        "provenance",
+        "c2pa"
+      ],
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "id": "content-authenticity-and-detection-tools-for-generative-ai-transparency",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:23Z",
+      "source": "Mistral AI",
+      "summary": "Mistral details Voxtral Transcribe 3, a speech recognition family covering 53 languages with state-of-the-art transcription and diarization, including a realtime variant with semantic turn detection for agentic voice applications.",
+      "tags": [
+        "mistral",
+        "speech",
+        "transcription",
+        "models"
+      ],
+      "title": "Voxtral Transcribe 3: Under the hood",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "id": "voxtral-transcribe-3-under-the-hood",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google DeepMind adds Dataset Curator and Citation Checker to Antigravity's Scientific Literature plugin, letting researchers extract verifiable datasets from papers and audit references against authoritative databases, with provenance linked to the source text.",
+      "tags": [
+        "deepmind",
+        "antigravity",
+        "science",
+        "research"
+      ],
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "id": "accurate-scientific-data-curation-and-citation-verification-with-google-antigrav",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T00:30:00Z",
+      "source": "Gadgets 360",
+      "summary": "OpenAI announced GPT-6.2 Cyber, a new model with stronger cybersecurity capabilities and more efficient token use, coming soon to the OpenAI API, Codex and Amazon Bedrock. It arrives alongside an expanded AWS partnership that brings OpenAI's cyber models to Bedrock and offers up to $25 million in AWS credits to eligible essential-services customers.",
+      "tags": [
+        "openai",
+        "cybersecurity",
+        "models",
+        "aws"
+      ],
+      "title": "OpenAI announces GPT-6.2 Cyber, its new cybersecurity model",
+      "url": "https://www.gadgets360.com/ai/news/openai-gpt-6-2-cyber-ai-model-release-soon-aws-bedrock-partnership-amazon-web-services-12406304",
+      "id": "openai-announces-gpt-6-2-cyber-its-new-cybersecurity-model",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T19:05:48Z",
+      "source": "Dealroom",
+      "summary": "AWS and Anthropic said at re:Invent that enterprise customers can run Claude inside their own data centres for the first time, through AWS AI Factories and Amazon Bedrock. Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access customer prompts or outputs, and the companies also launched Claude Managed Agents for Bedrock.",
+      "tags": [
+        "anthropic",
+        "aws",
+        "enterprise",
+        "claude"
+      ],
+      "title": "AWS puts Anthropic's Claude in customer data centres for first time",
+      "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/",
+      "id": "aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time",
+      "added_at": "2026-12-02T11:33:46Z"
+    }
+  ],
+  "link": "archive_20261226_fi8a.json"
+}

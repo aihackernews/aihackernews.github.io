@@ -1,6 +1,94 @@
 {
   "records": [
     {
+      "title": "Show HN: Mistral 5 Nano (58 tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+      "url": "https://github.com/blaneart/chatporteur",
+      "source": "GitHub",
+      "summary": "Chatporteur is a native Mac inference app specialized for Mistral models, streaming Flash's mixture-of-experts weights from SSD so the 422B model runs on a 48 GB Mac at a reported 8.7 tokens per second, while Nano runs in memory at 58 tok/s.",
+      "published_at": "2026-12-25T23:53:00Z",
+      "tags": [
+        "mistral",
+        "local-ai",
+        "mac",
+        "inference"
+      ],
+      "id": "show-hn-mistral-5-nano-58-tok-s-and-flash-8-7-tok-s-on-a-48-gb-mac",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
+      "title": "Ukraine wants AI to draft traffic rulings, with the final word left to the judge",
+      "url": "https://eigenradar.com/en/ai/briefs/2026-12-25/ukraine-ai-assistant-judges-traffic-cases/",
+      "source": "Eigen Radar",
+      "summary": "Ukraine plans a trial where AI drafts rulings in simple traffic cases for a judge to sign, change, or discard, with drivers who accept the police account able to settle in a phone app. No starting date has been given, and judicial ethics guidance says AI may not propose how a case should end.",
+      "published_at": "2026-12-25T22:22:00Z",
+      "tags": [
+        "ukraine",
+        "ai-policy",
+        "courts"
+      ],
+      "id": "ukraine-wants-ai-to-draft-traffic-rulings-with-the-final-word-left-to-the-judge",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
+      "title": "JD.com introduces voice payments for AI-assisted shopping",
+      "url": "https://www.momenta.media/article/headline-jd-com-introduces-voice-payments-for-ai-assisted-shopping",
+      "source": "Momenta Media",
+      "summary": "JD.com launched voice payment for PC checkout where an AI assistant helps pick goods and reach checkout, then the shopper authorizes each payment by reading a prompt aloud. Voiceprint verification and risk checks replace typing a payment password.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "jd.com",
+        "ai-agents",
+        "payments",
+        "computer-use"
+      ],
+      "id": "jd-com-introduces-voice-payments-for-ai-assisted-shopping",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
+      "title": "Six days left to rescue your Jules data: on New Year's Eve Google switches off its cloud coding agent for good and points users to Antigravity",
+      "url": "https://ochtendkrant.be/en/2026-12-25/ag2-jules-stopt-31-december",
+      "source": "Ochtendkrant",
+      "summary": "Google's Jules cloud coding agent, read-only since November 11, shuts down December 31 as coding-agent work consolidates into Antigravity. Code and pull requests stay on GitHub, but settings, secret variables, scheduled tasks, and session history are lost unless users export them first.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "google",
+        "jules",
+        "coding-agents",
+        "antigravity"
+      ],
+      "id": "six-days-left-to-rescue-your-jules-data-on-new-year-s-eve-google-switches-off-it",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
+      "title": "Claroc finds Israeli ID and passport data exposed in AI-built apps",
+      "url": "https://ai.info/news/claroc-israeli-id-passport-data-ai-built-apps",
+      "source": "AI.info",
+      "summary": "Security company Claroc searched about 377,000 live apps and sites, mostly on AI app builders, and estimates roughly 1,500 have broken logins checked in the visitor's browser or passwords in public code. In manually examined Israeli apps it found ID and passport numbers exposed in downloadable code.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "security",
+        "ai-built-apps",
+        "privacy"
+      ],
+      "id": "claroc-finds-israeli-id-and-passport-data-exposed-in-ai-built-apps",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "url": "https://arxiv.org/abs/2612.37032",
+      "source": "arXiv",
+      "summary": "Ant Digital and partners introduce Touch-AoE and FeelFormer, which predict hand pose, surface interaction, contact, and tactile response from egocentric RGB video to give robots supervision beyond imitation. They publicly release the model, a ground-truth benchmark, and annotations.",
+      "published_at": "2026-12-22T13:29:08Z",
+      "tags": [
+        "research",
+        "robotics",
+        "tactile",
+        "computer-vision"
+      ],
+      "id": "touch-aoe-joint-tactile-and-geometric-modeling-of-egocentric-hand-manipulation",
+      "added_at": "2026-12-26T05:36:39Z"
+    },
+    {
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "TechCrunch",
@@ -14329,97 +14417,7 @@
       "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
       "id": "amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-milli",
       "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "Mistral AI",
-      "summary": "Mistral introduces Keyrings, a distortion-free LLM watermark that preserves output diversity via banks of hidden keys, and TextOrca, a detector with exact p-values that catches 91-95% of watermarked text at a 0.1% false-positive rate.",
-      "tags": [
-        "mistral",
-        "watermarking",
-        "research",
-        "detection"
-      ],
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "id": "keyrings-and-textorca-a-diversity-preserving-distortion-free-watermark-and-a-str",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T10:43:32Z",
-      "source": "Mistral AI",
-      "summary": "Mistral launches generative output marking and detection across its products, combining invisible watermarks with C2PA-signed metadata, plus a public detection tool at mistral.ai/verify; marking is always on in Vibe and opt-in in the API and Studio.",
-      "tags": [
-        "mistral",
-        "watermarking",
-        "provenance",
-        "c2pa"
-      ],
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "url": "https://mistral.ai/news/content-authenticity/",
-      "id": "content-authenticity-and-detection-tools-for-generative-ai-transparency",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:23Z",
-      "source": "Mistral AI",
-      "summary": "Mistral details Voxtral Transcribe 3, a speech recognition family covering 53 languages with state-of-the-art transcription and diarization, including a realtime variant with semantic turn detection for agentic voice applications.",
-      "tags": [
-        "mistral",
-        "speech",
-        "transcription",
-        "models"
-      ],
-      "title": "Voxtral Transcribe 3: Under the hood",
-      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "id": "voxtral-transcribe-3-under-the-hood",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind adds Dataset Curator and Citation Checker to Antigravity's Scientific Literature plugin, letting researchers extract verifiable datasets from papers and audit references against authoritative databases, with provenance linked to the source text.",
-      "tags": [
-        "deepmind",
-        "antigravity",
-        "science",
-        "research"
-      ],
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "id": "accurate-scientific-data-curation-and-citation-verification-with-google-antigrav",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T00:30:00Z",
-      "source": "Gadgets 360",
-      "summary": "OpenAI announced GPT-6.2 Cyber, a new model with stronger cybersecurity capabilities and more efficient token use, coming soon to the OpenAI API, Codex and Amazon Bedrock. It arrives alongside an expanded AWS partnership that brings OpenAI's cyber models to Bedrock and offers up to $25 million in AWS credits to eligible essential-services customers.",
-      "tags": [
-        "openai",
-        "cybersecurity",
-        "models",
-        "aws"
-      ],
-      "title": "OpenAI announces GPT-6.2 Cyber, its new cybersecurity model",
-      "url": "https://www.gadgets360.com/ai/news/openai-gpt-6-2-cyber-ai-model-release-soon-aws-bedrock-partnership-amazon-web-services-12406304",
-      "id": "openai-announces-gpt-6-2-cyber-its-new-cybersecurity-model",
-      "added_at": "2026-12-02T11:33:46Z"
-    },
-    {
-      "published_at": "2026-12-01T19:05:48Z",
-      "source": "Dealroom",
-      "summary": "AWS and Anthropic said at re:Invent that enterprise customers can run Claude inside their own data centres for the first time, through AWS AI Factories and Amazon Bedrock. Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access customer prompts or outputs, and the companies also launched Claude Managed Agents for Bedrock.",
-      "tags": [
-        "anthropic",
-        "aws",
-        "enterprise",
-        "claude"
-      ],
-      "title": "AWS puts Anthropic's Claude in customer data centres for first time",
-      "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/",
-      "id": "aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time",
-      "added_at": "2026-12-02T11:33:46Z"
     }
   ],
-  "link": "archive_20261226_fi8a.json"
+  "link": "archive_20261226_1wfb.json"
 }
