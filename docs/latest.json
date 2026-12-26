@@ -1,6 +1,122 @@
 {
   "records": [
     {
+      "title": "Researchers test AI agents on cloning popular open-source software without source code",
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "source": "The Decoder",
+      "summary": "In the new ProgramBench Pro benchmark, 11 models had eight hours to recreate 37 open-source apps like Audacity and Gitea without source code. Claude Sonnet 5.5 led, handling an average of 69% of tested use cases.",
+      "published_at": "2026-12-26T08:12:33Z",
+      "tags": [
+        "benchmarks",
+        "agents",
+        "coding"
+      ],
+      "id": "researchers-test-ai-agents-on-cloning-popular-open-source-software-without-sourc",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "source": "The Decoder",
+      "summary": "The Cale developers stripped Alibaba's 35B-parameter Qwen model to a roughly 2.99B-parameter core without retraining, removing about 97% of its mixture-of-experts neurons. They hope the approach lets powerful models run locally on laptops and phones.",
+      "published_at": "2026-12-26T08:00:06Z",
+      "tags": [
+        "qwen",
+        "research",
+        "efficiency",
+        "local ai"
+      ],
+      "id": "researchers-strip-97-of-neurons-from-alibaba-s-qwen-model-and-find-its-reasoning",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "OpenMOSS releases ETA-RL-27B, a robot agent trained with RL",
+      "url": "https://aitoolmaps.com/news/openmoss-eta-rl-27b-robot-agent",
+      "source": "AIToolMaps",
+      "summary": "OpenMOSS published ETA-RL-27B on Hugging Face, a 27B multimodal embodied agent fine-tuned from Qwen3.8-27B with verifiable reinforcement learning under Apache 2.0. It succeeded in 79.27% of simulated episodes, with no physical-robot results yet.",
+      "published_at": "2026-12-26T06:00:00Z",
+      "tags": [
+        "robotics",
+        "open weights",
+        "reinforcement learning"
+      ],
+      "id": "openmoss-releases-eta-rl-27b-a-robot-agent-trained-with-rl",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "Trump Says He'll Sign Chip Export Bill. China Warns of 'Countermeasures'",
+      "url": "https://gizmodo.com/trump-says-hell-sign-chip-export-bill-china-warns-of-countermeasures-2000856708",
+      "source": "Gizmodo",
+      "summary": "President Trump said he will sign the Export Controls Modernization Act tightening China's access to AI chips, cloud compute and chipmaking equipment. China's commerce ministry warned it will resolutely take countermeasures if the bill becomes law.",
+      "published_at": "2026-12-26T02:01:43Z",
+      "tags": [
+        "policy",
+        "chips",
+        "china",
+        "export controls"
+      ],
+      "id": "trump-says-he-ll-sign-chip-export-bill-china-warns-of-countermeasures",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "SoftBank reportedly pauses SB Energy IPO as $105B waits",
+      "url": "https://ifai.io/en/news/softbank-pauses-sb-energy-ipo-nvidia-backstop",
+      "source": "IFAI",
+      "summary": "SoftBank has reportedly paused the planned $5B to $7B IPO of SB Energy, the developer of its $500B Ohio AI campus leased to OpenAI. Nvidia's up to $105B credit backstop only pays out once the site is built, leaving SB Energy to fund construction first.",
+      "published_at": "2026-12-26T00:27:24Z",
+      "tags": [
+        "softbank",
+        "data centers",
+        "openai",
+        "infrastructure"
+      ],
+      "id": "softbank-reportedly-pauses-sb-energy-ipo-as-105b-waits",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "Anthropic's $100M Science Catalog Comes With a Waiver Clause",
+      "url": "https://cms.llms.blog/anthropics-100m-science-catalog-comes-with-a-waiver-clause/",
+      "source": "LLMs Blog",
+      "summary": "Anthropic's Claude Conjectures grant terms make applicants waive claims over similar work Anthropic pursues itself, and eight of the 270 biology entries disclose a related patent application. Grantees keep their data and inventions, and results must be shared publicly.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "science",
+        "patents",
+        "grants"
+      ],
+      "id": "anthropic-s-100m-science-catalog-comes-with-a-waiver-clause",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch",
+      "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+      "source": "Calcalist",
+      "summary": "Safe Superintelligence has filed trademark applications in the US, UK and Europe covering AI software and AI-as-a-service offerings. The filings suggest possible commercial groundwork, though no product launch has been announced.",
+      "published_at": "2026-12-24T19:40:00Z",
+      "tags": [
+        "safe superintelligence",
+        "startups",
+        "trademarks"
+      ],
+      "id": "ilya-sutskever-s-safe-superintelligence-is-laying-the-groundwork-for-a-commercia",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
+      "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?ref=testingcatalog.com",
+      "source": "OpenAI",
+      "summary": "OpenAI introduced GPT-6.2 Cyber, its strongest model for finding exploits, patching bugs and red-teaming its own patches, available to select Daybreak Red customers. It achieved arbitrary code execution in 82.7% of ExploitBench Plus cases.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "openai",
+        "models",
+        "cybersecurity"
+      ],
+      "id": "introducing-gpt-6-2-cyber-and-cyber-critical-models-in-daybreak",
+      "added_at": "2026-12-26T11:34:46Z"
+    },
+    {
       "title": "OpenAI resumes EIM-1 use after agent wedding breach review",
       "url": "https://bharatnewsusa.com/news/openai-resumes-internal-use-of-eim-1-after-review-of-agent-wedding-breach",
       "source": "Bharat News USA",
@@ -14290,125 +14406,7 @@
       "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
       "id": "amazon-bedrock-adds-tools-to-control-and-lower-ai-costs",
       "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T16:30:00Z",
-      "source": "The Register",
-      "summary": "AWS launched Greenlight in preview at re:Invent, a service that turns plain-language agent rules into mathematically verified policies enforced outside the agent, so models cannot talk their way around them.",
-      "tags": [
-        "aws",
-        "agents",
-        "safety"
-      ],
-      "title": "AWS presents a new way to rein in rogue agents",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
-      "id": "aws-presents-a-new-way-to-rein-in-rogue-agents",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T15:14:00Z",
-      "source": "Cohere",
-      "summary": "Cohere launched North add-ins for Excel, Word and PowerPoint in beta, opening a North chat panel beside the file so its agents can build tables, write formulas and edit documents without leaving Microsoft 365.",
-      "tags": [
-        "enterprise",
-        "agents",
-        "microsoft-365",
-        "cohere"
-      ],
-      "title": "Cohere North plugins arrive inside Microsoft 365, starting with Excel",
-      "url": "https://private.docs.cohere.com/docs/get-started/microsoft-365-add-ins",
-      "id": "cohere-north-plugins-arrive-inside-microsoft-365-starting-with-excel",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T15:00:00Z",
-      "source": "NVIDIA",
-      "summary": "NVIDIA announced the Vera RTX PRO Server for agent workloads, verified agent skills for CUDA-X libraries, and expanded OpenShell, its open secure agent runtime, with Anthropic, CrowdStrike, ServiceNow and Palantir building on it for agent safety.",
-      "tags": [
-        "agents",
-        "safety",
-        "open-source",
-        "nvidia"
-      ],
-      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
-      "id": "nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "The Verge",
-      "summary": "Google reportedly plans to make Search a much more agentic experience next year, shifting the product further toward AI-driven answers and actions.",
-      "tags": [
-        "google",
-        "search",
-        "agents"
-      ],
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "id": "google-reportedly-plans-to-fundamentally-shift-search-with-ai",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-02T17:02:00Z",
-      "source": "TechCrunch",
-      "summary": "Sonar CEO Tariq Shaukat argues AI coding agents still can't reliably verify large codebases, pointing to inconsistent results when agents re-check the same code, and says human judgment remains essential for mission-critical software.",
-      "tags": [
-        "coding",
-        "agents",
-        "software",
-        "interview"
-      ],
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "id": "ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T17:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google launches Gemini 4 Live and Gemini 4 Live Translate, real-time audio models that cut time to first audio by over 3x and live translation startup time nearly in half across 70+ languages, rolling out in AI Studio, the Gemini Live API, and the Gemini app.",
-      "tags": [
-        "gemini",
-        "models",
-        "voice",
-        "translation"
-      ],
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "id": "introducing-gemini-4-live-gemini-4-live-translate",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T16:56:00Z",
-      "source": "TechCrunch",
-      "summary": "Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers, acknowledging under oath that some Nvidia chips were diverted to China and repeatedly answering that he did not recall key facts about Megaspeed and his ties to alleged spy Alice Huang.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "china",
-        "chips"
-      ],
-      "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "id": "nvidia-ceo-jensen-huang-s-hearing-in-a-word-yikes",
-      "added_at": "2026-12-02T17:38:48Z"
-    },
-    {
-      "published_at": "2026-12-02T15:59:23Z",
-      "source": "Hugging Face",
-      "summary": "Ai2 releases MolmoWeb 2, a family of open visual web agents in 4B to 27B sizes trained with reinforcement learning on live websites, with the 27B model completing 46% of complex browsing tasks on Odysseys and refusing 95.5% of harmful requests.",
-      "tags": [
-        "agents",
-        "open-source",
-        "web",
-        "ai2"
-      ],
-      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "id": "introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learn",
-      "added_at": "2026-12-02T17:38:48Z"
     }
   ],
-  "link": "archive_20261226_ka3v.json"
+  "link": "archive_20261226_xq6a.json"
 }

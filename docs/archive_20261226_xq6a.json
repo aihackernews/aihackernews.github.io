@@ -1,0 +1,123 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-01T16:30:00Z",
+      "source": "The Register",
+      "summary": "AWS launched Greenlight in preview at re:Invent, a service that turns plain-language agent rules into mathematically verified policies enforced outside the agent, so models cannot talk their way around them.",
+      "tags": [
+        "aws",
+        "agents",
+        "safety"
+      ],
+      "title": "AWS presents a new way to rein in rogue agents",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
+      "id": "aws-presents-a-new-way-to-rein-in-rogue-agents",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T15:14:00Z",
+      "source": "Cohere",
+      "summary": "Cohere launched North add-ins for Excel, Word and PowerPoint in beta, opening a North chat panel beside the file so its agents can build tables, write formulas and edit documents without leaving Microsoft 365.",
+      "tags": [
+        "enterprise",
+        "agents",
+        "microsoft-365",
+        "cohere"
+      ],
+      "title": "Cohere North plugins arrive inside Microsoft 365, starting with Excel",
+      "url": "https://private.docs.cohere.com/docs/get-started/microsoft-365-add-ins",
+      "id": "cohere-north-plugins-arrive-inside-microsoft-365-starting-with-excel",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T15:00:00Z",
+      "source": "NVIDIA",
+      "summary": "NVIDIA announced the Vera RTX PRO Server for agent workloads, verified agent skills for CUDA-X libraries, and expanded OpenShell, its open secure agent runtime, with Anthropic, CrowdStrike, ServiceNow and Palantir building on it for agent safety.",
+      "tags": [
+        "agents",
+        "safety",
+        "open-source",
+        "nvidia"
+      ],
+      "title": "NVIDIA and US Technology Leaders Make Agents Faster and Safer",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "id": "nvidia-and-us-technology-leaders-make-agents-faster-and-safer",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "The Verge",
+      "summary": "Google reportedly plans to make Search a much more agentic experience next year, shifting the product further toward AI-driven answers and actions.",
+      "tags": [
+        "google",
+        "search",
+        "agents"
+      ],
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "id": "google-reportedly-plans-to-fundamentally-shift-search-with-ai",
+      "added_at": "2026-12-02T20:38:02Z"
+    },
+    {
+      "published_at": "2026-12-02T17:02:00Z",
+      "source": "TechCrunch",
+      "summary": "Sonar CEO Tariq Shaukat argues AI coding agents still can't reliably verify large codebases, pointing to inconsistent results when agents re-check the same code, and says human judgment remains essential for mission-critical software.",
+      "tags": [
+        "coding",
+        "agents",
+        "software",
+        "interview"
+      ],
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "id": "ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T17:00:00Z",
+      "source": "Google DeepMind",
+      "summary": "Google launches Gemini 4 Live and Gemini 4 Live Translate, real-time audio models that cut time to first audio by over 3x and live translation startup time nearly in half across 70+ languages, rolling out in AI Studio, the Gemini Live API, and the Gemini app.",
+      "tags": [
+        "gemini",
+        "models",
+        "voice",
+        "translation"
+      ],
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "id": "introducing-gemini-4-live-gemini-4-live-translate",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T16:56:00Z",
+      "source": "TechCrunch",
+      "summary": "Jensen Huang testified for nearly 12 hours behind closed doors before House lawmakers, acknowledging under oath that some Nvidia chips were diverted to China and repeatedly answering that he did not recall key facts about Megaspeed and his ties to alleged spy Alice Huang.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "china",
+        "chips"
+      ],
+      "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "id": "nvidia-ceo-jensen-huang-s-hearing-in-a-word-yikes",
+      "added_at": "2026-12-02T17:38:48Z"
+    },
+    {
+      "published_at": "2026-12-02T15:59:23Z",
+      "source": "Hugging Face",
+      "summary": "Ai2 releases MolmoWeb 2, a family of open visual web agents in 4B to 27B sizes trained with reinforcement learning on live websites, with the 27B model completing 46% of complex browsing tasks on Odysseys and refusing 95.5% of harmful requests.",
+      "tags": [
+        "agents",
+        "open-source",
+        "web",
+        "ai2"
+      ],
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "id": "introducing-molmoweb-2-advancing-open-visual-web-agents-with-reinforcement-learn",
+      "added_at": "2026-12-02T17:38:48Z"
+    }
+  ],
+  "link": "archive_20261226_ka3v.json"
+}
