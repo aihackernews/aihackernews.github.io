@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "published_at": "2026-12-26T19:10:36Z",
+      "source": "The Decoder",
+      "summary": "Anthropic's internal Model 7 reportedly produces mathematical proofs, solves tricky crosswords and writes compact attack code without spelling out its reasoning. A METR safety evaluation highlights how that opacity could make such models harder to monitor.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "research"
+      ],
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "id": "anthropic-s-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-26T12:00:00Z",
+      "source": "China AI Wire",
+      "summary": "Former Google DeepMind vice president Wu Yonghui is reportedly leaving ByteDance's Seed lab and returning to Silicon Valley, two weeks after CEO Liang Rubo took direct control of the model division. ByteDance has not publicly confirmed the exit.",
+      "tags": [
+        "bytedance",
+        "ai-labs",
+        "china"
+      ],
+      "title": "Wu Yonghui exits ByteDance's Seed lab as CEO takes direct charge of models",
+      "url": "https://chinaaiwire.com/news/wu-yonghui-exits-bytedance-seed",
+      "id": "wu-yonghui-exits-bytedance-s-seed-lab-as-ceo-takes-direct-charge-of-models",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-26T07:10:00Z",
+      "source": "AICoder",
+      "summary": "Alibaba's Qwen team released Qwen Code v0.32.0 with an experimental Swarm runtime, a live Agent Team panel in Web Shell, and a breaking change that runs Serve Skills from their installed paths. The release spans 275 commits since v0.31.1.",
+      "tags": [
+        "qwen",
+        "coding-agents",
+        "open-source"
+      ],
+      "title": "Qwen Code Releases v0.32.0: Experimental Swarm Runtime, Web Shell Agent Team Panel, In-Place Serve Skills, and ACP Child CLI",
+      "url": "https://aicoder.com/news/news-20261226-qwen-code-v0-32-0-swarm-skills-acp-managed-agent",
+      "id": "qwen-code-releases-v0-32-0-experimental-swarm-runtime-web-shell-agent-team-panel",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-26T04:30:44Z",
+      "source": "Hugging Face",
+      "summary": "Red Hat AI, Nebius and Nvidia released a Qwen4-35B-A3B variant using MoNE expert sparsity, handling text, image and video input. The model card lists a December 25 release date.",
+      "tags": [
+        "qwen",
+        "open-weights",
+        "red-hat"
+      ],
+      "title": "RedHatAI/Qwen4-35B-A3B-MoNe20",
+      "url": "https://huggingface.co/RedHatAI/Qwen4-35B-A3B-MoNe20",
+      "id": "redhatai-qwen4-35b-a3b-mone20",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-25T12:00:00Z",
+      "source": "The Hindu BusinessLine",
+      "summary": "EQT-backed data analytics and AI services firm Straive filed preliminary papers with Sebi for a Rs 3,000 crore IPO. The offering is entirely an offer for sale by EQT, with no fresh issue component.",
+      "tags": [
+        "ipo",
+        "ai-services",
+        "india"
+      ],
+      "title": "Straive files draft papers for ₹3,000-cr IPO",
+      "url": "https://www.thehindubusinessline.com/markets/straive-files-draft-papers-for-3000-cr-ipo/article71855862.ece",
+      "id": "straive-files-draft-papers-for-3-000-cr-ipo",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-25T12:00:00Z",
+      "source": "The Next Web",
+      "summary": "Spanish bank BBVA is changing its customer contract to bar sharing banking passwords with AI agents and bots from February 24, 2027. Customers who share them anyway will be bound by the resulting transactions.",
+      "tags": [
+        "ai-agents",
+        "banking",
+        "policy"
+      ],
+      "title": "BBVA to Bar Customers From Sharing Bank Passwords With AI Agents Starting February 24, 2027",
+      "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+      "id": "bbva-to-bar-customers-from-sharing-bank-passwords-with-ai-agents-starting-februa",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-24T12:00:00Z",
+      "source": "TechTimes",
+      "summary": "A Beijing appeals court ordered a technology company to keep performing the contract of a software tester it dismissed after setting up an AI department. The court held that adopting AI was the company's own business decision, not a change in law or force majeure.",
+      "tags": [
+        "ai-policy",
+        "labor",
+        "china"
+      ],
+      "title": "China AI Layoff Ruling: Beijing Court Orders Fired Software Tester Kept On",
+      "url": "https://www.techtimes.com/articles/332978/20261224/china-ai-layoff-ruling-beijing-court-orders-fired-software-tester-kept.htm",
+      "id": "china-ai-layoff-ruling-beijing-court-orders-fired-software-tester-kept-on",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
+      "published_at": "2026-12-23T12:00:00Z",
+      "source": "SenseTime",
+      "summary": "SenseTime open-sourced SenseNova Decision 4B, a multimodal model that makes decisions across text, images and video in a single forward pass. Quantized versions run in as little as 3.24 GB of GPU memory, with an enterprise API also offered.",
+      "tags": [
+        "sensetime",
+        "open-source",
+        "multimodal"
+      ],
+      "title": "SenseTime Open-Sources SenseNova Decision 4B, a Lightweight AI Model Enables Millisecond-Level Decision-Making Across Text, Images, and Video",
+      "url": "https://www.sensetime.com/en/news/sensenova-decision-4b-open-source-20261224-1515",
+      "id": "sensetime-open-sources-sensenova-decision-4b-a-lightweight-ai-model-enables-mill",
+      "added_at": "2026-12-26T20:36:16Z"
+    },
+    {
       "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
       "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
       "source": "The Decoder",
@@ -14296,121 +14408,7 @@
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "id": "anthropic-and-openai-should-release-their-secret-internal-models",
       "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-02T18:15:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic surveyed about 2,000 Claude users and followed up with 624 six months later, finding time spent on Claude had almost no link to wellbeing, while people who used AI more intentionally reported higher life satisfaction, relationships and self-knowledge.",
-      "tags": [
-        "anthropic",
-        "research",
-        "wellbeing"
-      ],
-      "title": "Anthropic study: how deliberately you use AI matters more for wellbeing than how much you use it",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
-      "id": "anthropic-study-how-deliberately-you-use-ai-matters-more-for-wellbeing-than-how",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "Windows Forum",
-      "summary": "Microsoft's venture arm M12 made a strategic investment in Model ML, a London- and New York-based startup building AI agents for banks, consultancies and asset managers on Azure and Microsoft 365, weeks after its $250 million Series B.",
-      "tags": [
-        "funding",
-        "microsoft",
-        "agents",
-        "finance"
-      ],
-      "title": "Microsoft's M12 invests in Model ML, an Azure-based AI agent for finance",
-      "url": "https://windowsforum.com/news/microsofts-m12-invests-in-model-ml-an-azure-based-ai-agent-for-finance-and-microsoft-365.455001/",
-      "id": "microsoft-s-m12-invests-in-model-ml-an-azure-based-ai-agent-for-finance",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-02T09:00:00Z",
-      "source": "Help Net Security",
-      "summary": "The UK AI Security Institute reports OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range to date, in every completed run, while the older GPT-5.6 Sol failed every attempt; the tests ran with safeguards disabled and a router misconfiguration gave the models extra starting access.",
-      "tags": [
-        "openai",
-        "safety",
-        "cybersecurity",
-        "evaluation"
-      ],
-      "title": "GPT-6 Astra models crack the UK AI Security Institute's hardest cyber range",
-      "url": "https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/",
-      "id": "gpt-6-astra-models-crack-the-uk-ai-security-institute-s-hardest-cyber-range",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-01T18:00:00Z",
-      "source": "PYMNTS",
-      "summary": "OpenAI now expects to burn $45 billion in cash in 2026, up from the $25 billion it projected in February, and another $40 billion in 2027, The Information reported, even as it raised its 2026 revenue forecast to $35 billion.",
-      "tags": [
-        "openai",
-        "funding",
-        "business"
-      ],
-      "title": "OpenAI expects to burn $45 billion in cash this year, 80% above its February forecast",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/",
-      "id": "openai-expects-to-burn-45-billion-in-cash-this-year-80-above-its-february-foreca",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "Google added clicks and click-through rates from AI Overviews and AI Mode to Search Console, plus AI query groups, impression share and property groups bundling a brand's website with its YouTube, Instagram, TikTok and X accounts.",
-      "tags": [
-        "google",
-        "search",
-        "ai-overviews"
-      ],
-      "title": "Google now shows how much traffic its AI search answers send to websites",
-      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
-      "id": "google-now-shows-how-much-traffic-its-ai-search-answers-send-to-websites",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-01T02:40:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Shanghai lab StepFun released Step 5, a sparse mixture-of-experts model with 600 billion total parameters and 27 billion active per token, a 1M-token context window, and a score of 40 on the Artificial Analysis Intelligence Index, up from 29 for the Preview.",
-      "tags": [
-        "models",
-        "stepfun",
-        "agents"
-      ],
-      "title": "StepFun releases Step 5, a 600B-parameter flagship model for agentic work",
-      "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
-      "id": "stepfun-releases-step-5-a-600b-parameter-flagship-model-for-agentic-work",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-02T19:29:00Z",
-      "source": "TechCrunch",
-      "summary": "Perplexity says it fended off an AI-powered cyberattack in early November in which an autonomous agent tried to steal credentials and hijack the company's Amazon Bedrock account. The company traced a publicly exposed command-and-control server and published a detailed post-mortem.",
-      "tags": [
-        "security",
-        "agents",
-        "perplexity"
-      ],
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "id": "perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-02T18:35:00Z",
-      "source": "The Verge",
-      "summary": "The NSA is urging organizations to move faster to post-quantum cryptography, warning that the transition to quantum-resistant standards needs to accelerate before capable quantum computers arrive.",
-      "tags": [
-        "policy",
-        "security",
-        "post-quantum"
-      ],
-      "title": "The NSA wants to speed up the move to “post-quantum cryptography.”",
-      "url": "https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
-      "id": "the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
-      "added_at": "2026-12-02T20:38:02Z"
     }
   ],
-  "link": "archive_20261226_r4du.json"
+  "link": "archive_20261226_8985.json"
 }
