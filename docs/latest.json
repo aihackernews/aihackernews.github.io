@@ -1,6 +1,94 @@
 {
   "records": [
     {
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "source": "The Decoder",
+      "summary": "A Nature study of 5.5 million papers estimates more than 100,000 fabricated citations appeared in 2025 alone, especially in AI-adjacent fields. About 46 percent of fake references in a bioRxiv sample survived into published journal articles.",
+      "published_at": "2026-12-26T11:32:50Z",
+      "tags": [
+        "research",
+        "citations",
+        "hallucination",
+        "science"
+      ],
+      "id": "ai-generated-more-than-100-000-fake-citations-in-scientific-papers-last-year-and",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source": "Wired",
+      "summary": "Google is replacing Gemini Gems with Skills, reusable instructions that work in any chat, can be combined, and load automatically when relevant. Skills are free for all Gemini users, with saved Gems converting automatically on a staggered schedule.",
+      "published_at": "2026-12-26T10:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "skills",
+        "product"
+      ],
+      "id": "google-gemini-ai-gems-are-becoming-skills-and-they-re-free-for-everyone-to-use",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://huggingface.co/plasmova/Superintelligence-1",
+      "source": "Hugging Face",
+      "summary": "Superintelligence 1 is a 72.9M-parameter open reasoning model trained on 20B tokens, claiming state-of-the-art results for its size class on GSM8K and other benchmarks. Weights are released under Apache-2.0 with GGUF quantizations available.",
+      "published_at": "2026-12-26T01:04:54Z",
+      "tags": [
+        "open-weights",
+        "small-models",
+        "reasoning"
+      ],
+      "id": "superintelligence-1-72-9m-sota-frontier-reasoning-language-model",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
+      "title": "Brahma AI receives first $65 million of a $150 million round led by Multiples",
+      "url": "https://aipost.in/news/brahma-ai-first-closing-65-million-multiples/",
+      "source": "AI Post India",
+      "summary": "Brahma AI, which makes AI software for producing and managing video and audio, received the first $65 million of a $150 million round led by Multiples. The remaining $85 million is due by January 31, 2027, according to a Prime Focus filing.",
+      "published_at": "2026-12-25T13:26:00Z",
+      "tags": [
+        "funding",
+        "video",
+        "india"
+      ],
+      "id": "brahma-ai-receives-first-65-million-of-a-150-million-round-led-by-multiples",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
+      "title": "HappyShrimp 2.0: Alibaba's music model adds fine-grained editing of timbre, melody, and lyrics",
+      "url": "https://ainewscove.com/news/21316/",
+      "source": "AI NewsCove",
+      "summary": "Alibaba released HappyShrimp 2.0, a music model that can imitate singing voices from reference recordings, combine up to three references, edit individual lyric or melody segments, and generate tracks up to ten minutes. API pricing is a flat 0.2 yuan per track, or 0.4 yuan with reference audio.",
+      "published_at": "2026-12-25T08:52:34Z",
+      "tags": [
+        "alibaba",
+        "music",
+        "audio",
+        "models"
+      ],
+      "id": "happyshrimp-2-0-alibaba-s-music-model-adds-fine-grained-editing-of-timbre-melody",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
+      "title": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "summary": "Epoch AI finds open-weight models under 40B parameters that run on a 48GB MacBook Pro match frontier capability an average of 11.2 months later on its capabilities index. The lag is only five to seven months for coding and STEM reasoning, but about 28 months for factual recall.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "epoch",
+        "open-weights",
+        "benchmarks",
+        "research"
+      ],
+      "id": "frontier-ai-performance-arrives-in-laptop-sized-open-models-approximately-11-mon",
+      "added_at": "2026-12-26T17:34:55Z"
+    },
+    {
       "title": "Researchers test AI agents on cloning popular open-source software without source code",
       "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
       "source": "The Decoder",
@@ -14322,91 +14410,7 @@
       "url": "https://www.theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
       "id": "the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography",
       "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-02T17:34:00Z",
-      "source": "The Verge",
-      "summary": "A court is weighing whether Anthropic misrepresented Claude's usage limits to subscribers, in a case that could test how AI companies describe and enforce plan caps.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "policy"
-      ],
-      "title": "Was Anthropic misrepresenting its Claude usage limits? Maybe, a court says.",
-      "url": "https://www.theverge.com/policy/1048835/was-anthropic-misrepresenting-its-claude-usage-limits-maybe-a-court-says",
-      "id": "was-anthropic-misrepresenting-its-claude-usage-limits-maybe-a-court-says",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-02T14:30:00Z",
-      "source": "The Verge",
-      "summary": "OpenAI cut the price of Dots, its always-on AI assistant in ChatGPT, by $80 a month, lowering the cost of the proactive agent for Plus subscribers.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "agents"
-      ],
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "url": "https://www.theverge.com/tech/1048715/openai-dots-pricing",
-      "id": "openai-just-dropped-the-cost-of-dots-by-80-a-month",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-02T09:00:00Z",
-      "source": "The Decoder",
-      "summary": "The Clay Mathematics Institute says it has not decided whether Anthropic mathematician Levent Alpöge can claim its $1 million Riemann hypothesis prize, since the prize rules were written before AI and require publication, a two-year wait, and broad acceptance.",
-      "tags": [
-        "research",
-        "claude",
-        "mathematics"
-      ],
-      "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
-      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
-      "id": "pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-millio",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T19:17:00Z",
-      "source": "Ars Technica",
-      "summary": "Anthropic's AI-assisted paper describes a theoretical quantum attack on post-quantum lattice cryptography that poses no practical danger to today's systems, despite alarmist headlines suggesting encryption had been broken.",
-      "tags": [
-        "research",
-        "anthropic",
-        "cryptography"
-      ],
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "id": "forget-the-hyperbole-here-s-what-anthropic-s-encryption-paper-really-means",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T18:00:00Z",
-      "source": "TestingCatalog",
-      "summary": "OpenAI is rolling out live event search, movie and showtime search with ticket links, and in-app digital gift card purchases in ChatGPT for US users, expanding the chatbot into everyday planning and gifting.",
-      "tags": [
-        "chatgpt",
-        "openai",
-        "search"
-      ],
-      "title": "ChatGPT adds live event search, movie showtimes, and gift cards",
-      "url": "https://www.testingcatalog.com/chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards/",
-      "id": "chatgpt-adds-live-event-search-movie-showtimes-and-gift-cards",
-      "added_at": "2026-12-02T20:38:02Z"
-    },
-    {
-      "published_at": "2026-12-01T17:00:00Z",
-      "source": "Amazon",
-      "summary": "AWS announced Amazon Bedrock Gateway and smart routing in gated preview: the gateway enforces per-user dollar budgets on model calls, while smart routing sends each request to the best-fit model in a family, cutting inference costs by up to 50% in early results.",
-      "tags": [
-        "aws",
-        "bedrock",
-        "agents"
-      ],
-      "title": "Amazon Bedrock adds tools to control and lower AI costs",
-      "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
-      "id": "amazon-bedrock-adds-tools-to-control-and-lower-ai-costs",
-      "added_at": "2026-12-02T20:38:02Z"
     }
   ],
-  "link": "archive_20261226_xq6a.json"
+  "link": "archive_20261226_r4du.json"
 }
