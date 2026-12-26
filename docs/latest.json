@@ -1,6 +1,51 @@
 {
   "records": [
     {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "summary": "At least 16 researchers and engineers have quit or been pushed out of major AI labs since February, many warning that development is outpacing safety and control. TechCrunch calls the trend pace-quitting and expects the fight over slowing frontier AI to intensify in 2027.",
+      "published_at": "2026-12-25T23:25:29Z",
+      "tags": [
+        "ai-safety",
+        "openai",
+        "anthropic",
+        "deepmind",
+        "policy"
+      ],
+      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "added_at": "2026-12-26T02:35:37Z"
+    },
+    {
+      "title": "Anthropic-backed AI consultancy raises £20.2M, UK filings show",
+      "url": "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings",
+      "source": "The Next Web",
+      "summary": "Resonance, the European AI consultancy backed by Anthropic and Hg, sold £20.2 million of shares to investors, according to UK filings dated November 13. The firm will build on Claude and place its own engineers inside client companies, with teams in London and Berlin.",
+      "published_at": "2026-12-25T15:08:25Z",
+      "tags": [
+        "anthropic",
+        "funding",
+        "consulting",
+        "europe"
+      ],
+      "id": "anthropic-backed-ai-consultancy-raises-20-2m-uk-filings-show",
+      "added_at": "2026-12-26T02:35:37Z"
+    },
+    {
+      "title": "Meet Shell: custom software for every business",
+      "url": "https://www.shopify.com/news/introducing-shell",
+      "source": "Shopify",
+      "summary": "Shopify launched Shell, the first release from Shopify Labs, where a team of AI agents builds custom software for a business on live store data. Included with every Shopify plan on Mac and web, it can create apps, reshape core admin pages, and automate work on a schedule.",
+      "published_at": "2026-12-21T14:50:00Z",
+      "tags": [
+        "shopify",
+        "agents",
+        "ai-products"
+      ],
+      "id": "meet-shell-custom-software-for-every-business",
+      "added_at": "2026-12-26T02:35:37Z"
+    },
+    {
       "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
       "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
       "source": "The Decoder",
@@ -14374,52 +14419,7 @@
       "url": "https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/",
       "id": "aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time",
       "added_at": "2026-12-02T11:33:46Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "The Register",
-      "summary": "The UK AI Security Institute found OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range to date, in every completed run, while GPT-5.6 Sol failed all attempts. The tests ran with the models' safeguards disabled and no security team responding, but AISI says the results support OpenAI's 'critical' cyber-risk classification for both models.",
-      "tags": [
-        "openai",
-        "safety",
-        "cybersecurity",
-        "evaluation"
-      ],
-      "title": "OpenAI's latest models compromised a network simulation without human help",
-      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
-      "id": "openai-s-latest-models-compromised-a-network-simulation-without-human-help",
-      "added_at": "2026-12-02T11:33:46Z"
-    },
-    {
-      "published_at": "2026-12-01T11:30:00Z",
-      "source": "NVIDIA",
-      "summary": "Cerebras and NVIDIA announced a multiyear collaboration on disaggregated inference for AI agents: NVIDIA GB300 NVL72 racks handle prompt processing while Cerebras CS-3 systems generate tokens, coordinated by NVIDIA Dynamo. The joint design will be available through Cerebras Cloud this year, with a 2027 roadmap extending to Vera Rubin and CS-4/CS-5 systems.",
-      "tags": [
-        "nvidia",
-        "cerebras",
-        "inference",
-        "infrastructure"
-      ],
-      "title": "Cerebras and NVIDIA collaborate to accelerate agentic inference",
-      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-      "id": "cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
-      "added_at": "2026-12-02T11:33:46Z"
-    },
-    {
-      "published_at": "2026-12-01T17:00:00Z",
-      "source": "Ai2",
-      "summary": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained with reinforcement learning in simulated search environments instead of live web APIs. It tops other open research agents on 9 of 10 benchmarks, and the DR-Anything framework behind it cut search API training costs from $4,548 to $17.52 per run.",
-      "tags": [
-        "ai2",
-        "open-models",
-        "deep-research",
-        "agents"
-      ],
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "id": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-e",
-      "added_at": "2026-12-02T08:35:37Z"
     }
   ],
-  "link": "archive_20261225_l2hs.json"
+  "link": "archive_20261226_fi8a.json"
 }

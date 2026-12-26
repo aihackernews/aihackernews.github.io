@@ -1,0 +1,50 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "The Register",
+      "summary": "The UK AI Security Institute found OpenAI's GPT-6 Astra and GPT-6.2 Astra solved Zero Energy, its hardest cyber range to date, in every completed run, while GPT-5.6 Sol failed all attempts. The tests ran with the models' safeguards disabled and no security team responding, but AISI says the results support OpenAI's 'critical' cyber-risk classification for both models.",
+      "tags": [
+        "openai",
+        "safety",
+        "cybersecurity",
+        "evaluation"
+      ],
+      "title": "OpenAI's latest models compromised a network simulation without human help",
+      "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838",
+      "id": "openai-s-latest-models-compromised-a-network-simulation-without-human-help",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T11:30:00Z",
+      "source": "NVIDIA",
+      "summary": "Cerebras and NVIDIA announced a multiyear collaboration on disaggregated inference for AI agents: NVIDIA GB300 NVL72 racks handle prompt processing while Cerebras CS-3 systems generate tokens, coordinated by NVIDIA Dynamo. The joint design will be available through Cerebras Cloud this year, with a 2027 roadmap extending to Vera Rubin and CS-4/CS-5 systems.",
+      "tags": [
+        "nvidia",
+        "cerebras",
+        "inference",
+        "infrastructure"
+      ],
+      "title": "Cerebras and NVIDIA collaborate to accelerate agentic inference",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "id": "cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+      "added_at": "2026-12-02T11:33:46Z"
+    },
+    {
+      "published_at": "2026-12-01T17:00:00Z",
+      "source": "Ai2",
+      "summary": "Ai2 released DR Tulu 2, a 4-billion-parameter open deep research agent trained with reinforcement learning in simulated search environments instead of live web APIs. It tops other open research agents on 9 of 10 benchmarks, and the DR-Anything framework behind it cut search API training costs from $4,548 to $17.52 per run.",
+      "tags": [
+        "ai2",
+        "open-models",
+        "deep-research",
+        "agents"
+      ],
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "id": "introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-e",
+      "added_at": "2026-12-02T08:35:37Z"
+    }
+  ],
+  "link": "archive_20261225_l2hs.json"
+}
