@@ -1,6 +1,48 @@
 {
   "records": [
     {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "LessWrong",
+      "summary": "Researchers found a cluster of 56 neurons in Qwen3-32B that carries much of its buffer-overflow detection on short C programs, with switching them off removing about two-thirds of the verdict. The work was limited to synthetic samples in one model, with no signal seen on real-world samples.",
+      "published_at": "2026-12-26T21:34:00Z",
+      "tags": [
+        "interpretability",
+        "qwen",
+        "security research"
+      ],
+      "id": "is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "added_at": "2026-12-26T23:35:40Z"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "summary": "A Wall Street Journal report says North Korean hackers used Gemini, Claude, ChatGPT and Grok at nearly every stage of the FaceStealer operation, which the FBI links to more than $400 million in stolen crypto. The group also relied on classic social engineering, including fake video meetings that compromised victims' computers.",
+      "published_at": "2026-12-26T21:30:00Z",
+      "tags": [
+        "security",
+        "ai misuse",
+        "crypto"
+      ],
+      "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "added_at": "2026-12-26T23:35:40Z"
+    },
+    {
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "source": "CosyAI",
+      "summary": "CosyAI is taking non-binding pledges for a cooperative that would co-own datacenter servers for running open-weight models, starting with a single H200 stage. Members would buy €100 shares for hardware ownership and pay separately for usage at cost-covering rates.",
+      "published_at": "2026-12-26T16:34:00Z",
+      "tags": [
+        "open weights",
+        "infrastructure",
+        "self-hosting"
+      ],
+      "id": "cosyai-cooperative-self-hosting",
+      "added_at": "2026-12-26T23:35:40Z"
+    },
+    {
       "published_at": "2026-12-26T19:10:36Z",
       "source": "The Decoder",
       "summary": "Anthropic's internal Model 7 reportedly produces mathematical proofs, solves tricky crosswords and writes compact attack code without spelling out its reasoning. A METR safety evaluation highlights how that opacity could make such models harder to monitor.",
@@ -14364,51 +14406,7 @@
       "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
       "id": "aws-greenlight-lets-organizations-trust-ai-with-complex-work",
       "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-01T16:00:00Z",
-      "source": "NVIDIA Blog",
-      "summary": "Nvidia is bringing its OpenShell secure agent runtime to Perplexity's Portable Computer and ServiceNow's Arc desktop agent, scaling DGX Spark clusters to eight systems, and adding experimental Ubuntu and Omarchy support on RTX Spark.",
-      "tags": [
-        "nvidia",
-        "agents",
-        "openshell",
-        "local-ai"
-      ],
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "id": "nvidia-local-ai-systems-give-america-private-secure-access-to-open-source-models",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-02T21:07:00Z",
-      "source": "Salesforce",
-      "summary": "Salesforce and OpenAI expanded their partnership with ChatGPTforce, connecting live Salesforce records and workflows to ChatGPT's voice interface and proactive dots agents, with Salesforce also joining OpenAI's Daybreak security program.",
-      "tags": [
-        "openai",
-        "salesforce",
-        "agents",
-        "chatgpt"
-      ],
-      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the #1 AI CRM into ChatGPT",
-      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
-      "id": "salesforce-and-openai-introduce-chatgptforce-bringing-the-1-ai-crm-into-chatgpt",
-      "added_at": "2026-12-02T23:34:21Z"
-    },
-    {
-      "published_at": "2026-12-02T20:00:00Z",
-      "source": "Dwarkesh Patel",
-      "summary": "Dwarkesh Patel argues labs should not be allowed to use a model to build its successor until that model has been publicly deployed for at least 90 days, so alignment can be tested in the open and the public can see how capable internal systems really are.",
-      "tags": [
-        "policy",
-        "alignment",
-        "labs"
-      ],
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "id": "anthropic-and-openai-should-release-their-secret-internal-models",
-      "added_at": "2026-12-02T23:34:21Z"
     }
   ],
-  "link": "archive_20261226_8985.json"
+  "link": "archive_20261226_96r7.json"
 }

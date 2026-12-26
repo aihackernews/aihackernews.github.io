@@ -1,0 +1,49 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-01T16:00:00Z",
+      "source": "NVIDIA Blog",
+      "summary": "Nvidia is bringing its OpenShell secure agent runtime to Perplexity's Portable Computer and ServiceNow's Arc desktop agent, scaling DGX Spark clusters to eight systems, and adding experimental Ubuntu and Omarchy support on RTX Spark.",
+      "tags": [
+        "nvidia",
+        "agents",
+        "openshell",
+        "local-ai"
+      ],
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "id": "nvidia-local-ai-systems-give-america-private-secure-access-to-open-source-models",
+      "added_at": "2026-12-03T05:35:52Z"
+    },
+    {
+      "published_at": "2026-12-02T21:07:00Z",
+      "source": "Salesforce",
+      "summary": "Salesforce and OpenAI expanded their partnership with ChatGPTforce, connecting live Salesforce records and workflows to ChatGPT's voice interface and proactive dots agents, with Salesforce also joining OpenAI's Daybreak security program.",
+      "tags": [
+        "openai",
+        "salesforce",
+        "agents",
+        "chatgpt"
+      ],
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the #1 AI CRM into ChatGPT",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "id": "salesforce-and-openai-introduce-chatgptforce-bringing-the-1-ai-crm-into-chatgpt",
+      "added_at": "2026-12-02T23:34:21Z"
+    },
+    {
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "Dwarkesh Patel",
+      "summary": "Dwarkesh Patel argues labs should not be allowed to use a model to build its successor until that model has been publicly deployed for at least 90 days, so alignment can be tested in the open and the public can see how capable internal systems really are.",
+      "tags": [
+        "policy",
+        "alignment",
+        "labs"
+      ],
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "id": "anthropic-and-openai-should-release-their-secret-internal-models",
+      "added_at": "2026-12-02T23:34:21Z"
+    }
+  ],
+  "link": "archive_20261226_8985.json"
+}
