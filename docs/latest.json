@@ -1,6 +1,126 @@
 {
   "records": [
     {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "source": "The Decoder",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74% of the time, with humans winning on brevity and clarity. When Claude, Gemini, and Astra judged instead, they often preferred AI-written captions, a warning sign for AI-judged benchmarks.",
+      "published_at": "2026-12-27T15:09:44Z",
+      "tags": [
+        "openai",
+        "evaluation",
+        "humor",
+        "benchmarks"
+      ],
+      "id": "ai-models-think-gpt-6-2-astra-is-hilarious-humans-don-t",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind Blog",
+      "summary": "DeepMind is rolling out safeguards on Gemini Carbon and Neon to prevent using the models to break widely used cryptography or weaken its hardness assumptions. Defensive security, post-quantum migration, and cryptography education remain supported.",
+      "published_at": "2026-12-27T14:50:31Z",
+      "tags": [
+        "google-deepmind",
+        "gemini",
+        "cryptography",
+        "ai-safety"
+      ],
+      "id": "dedicated-cryptanalysis-safeguards-for-gemini",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "India working to support at least two players to build one-trillion-parameter AI models, MeitY secretary says",
+      "url": "https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece",
+      "source": "The Hindu BusinessLine",
+      "summary": "MeitY Secretary S. Krishnan said India is supporting at least two homegrown players toward the country's first one-trillion-parameter frontier model under the IndiaAI Mission. Nine startups have so far launched 15 indigenous foundation models, with about 111.26 million GPU hours allocated.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "india",
+        "policy",
+        "frontier-models",
+        "sovereign-ai"
+      ],
+      "id": "india-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "BYD to invest HK$390M more in Horizon Robotics under five-year AI pact",
+      "url": "https://autonews.gasgoo.com/articles/news/byd-and-horizon-robotics-lay-the-groundwork-for-overseas-supply-chain-cooperation-2137209884172873729",
+      "source": "Gasgoo",
+      "summary": "BYD conditionally agreed to subscribe for about 113.4 million new Horizon Robotics shares for HK$390 million, with warrants potentially doubling the investment to HK$780 million. The pair also signed a five-year framework covering assisted driving, smart cockpits, automotive semiconductors, overseas supply, and embodied intelligence.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "byd",
+        "horizon-robotics",
+        "ai-chips",
+        "autonomous-driving"
+      ],
+      "id": "byd-to-invest-hk-390m-more-in-horizon-robotics-under-five-year-ai-pact",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "source": "The Decoder",
+      "summary": "Weeks of testing by an XDA Developers editor found Pangram rating dictated, hand-edited human text as 100% AI-generated, while ChatGPT text written in a 2001 style passed as human. Verdicts also flipped between Pangram versions, undercutting reliance on its percentage scores.",
+      "published_at": "2026-12-27T09:50:42Z",
+      "tags": [
+        "ai-detection",
+        "pangram",
+        "education",
+        "reliability"
+      ],
+      "id": "pangram-s-ai-detector-isn-t-nearly-as-trustworthy-as-some-people-think-new-testi",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Epoch AI",
+      "summary": "Epoch AI estimates Nvidia's flagship AI chips consumed 6–9% of world EUV lithography capacity in 2026, up from about 1% in 2023, with high-bandwidth memory accounting for about 58% of that use. Exposures rose from about 0.7 million in 2023 to about 13 million in 2026.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "nvidia",
+        "chips",
+        "euv",
+        "infrastructure"
+      ],
+      "id": "nvidia-s-ai-chips-use-6-9-of-world-euv-capacity-up-from-1-in-2023",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "source": "Google Research Blog",
+      "summary": "Google described an LLM-led topic-discovery system that groups shopping queries in discrete text space instead of embedding clusters, with formal differential-privacy guarantees. It now powers AI insights in Google Merchant Center.",
+      "published_at": "2026-12-22T12:00:00Z",
+      "tags": [
+        "google-research",
+        "llms",
+        "differential-privacy",
+        "google-shopping"
+      ],
+      "id": "embedding-free-topic-discovery-in-google-shopping",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Anthropic News",
+      "summary": "Anthropic launched Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 becoming the Free-plan default. Both ship with stronger safeguards covering biology, cybersecurity, LLM pretraining research, and cryptography.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "models",
+        "ai-safety"
+      ],
+      "id": "introducing-claude-opus-5-6-and-claude-sonnet-5-6",
+      "added_at": "2026-12-27T17:39:11Z"
+    },
+    {
       "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "source": "The Decoder",
@@ -14288,125 +14408,7 @@
       "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
       "id": "openai-and-salesforce-expand-their-partnership",
       "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T21:43:00Z",
-      "source": "MLQ.ai",
-      "summary": "The Allen Institute for AI released Molmo 3, open-weight 4B and 8B vision-language models that add 3D perception, depth estimation and native segmentation, with weights, training data and code published. The 8B model beats closed frontier models on depth, distance and surface-orientation benchmarks.",
-      "tags": [
-        "open-weight",
-        "vision-language",
-        "3d",
-        "allenai"
-      ],
-      "title": "AllenAI's open Molmo 3 8B tops GPT-6 Astra and Gemini 4 on 3D vision",
-      "url": "https://mlq.ai/news/allenais-open-molmo-3-8b-tops-gpt-6-astra-and-gemini-4-on-3d-vision/",
-      "id": "allenai-s-open-molmo-3-8b-tops-gpt-6-astra-and-gemini-4-on-3d-vision",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-03T19:33:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic reports how people used Claude during the 2026 US midterms: on Election Day about 10% of US Claude.ai conversations touched on politics and over 5% on elections or voting, mostly for information rather than voting advice, with election-related misuse extremely rare.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "elections",
-        "policy"
-      ],
-      "title": "Looking back on the 2026 midterms",
-      "url": "https://www.anthropic.com/research/2026-midterms",
-      "id": "looking-back-on-the-2026-midterms",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-03T18:29:00Z",
-      "source": "Google",
-      "summary": "Google added a preview feature to the Gemini API letting developers update system instructions and function tools mid-conversation via a new system_input step, so long-running agents can adapt rules and tools without breaking the prompt cache.",
-      "tags": [
-        "google",
-        "gemini",
-        "api",
-        "agents"
-      ],
-      "title": "Mid-conversation system instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "id": "mid-conversation-system-instructions-in-the-gemini-api",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-03T15:48:00Z",
-      "source": "TechCrunch",
-      "summary": "Senator Elizabeth Warren opened the Senate Banking Committee hearing with a blistering speech accusing Nvidia CEO Jensen Huang of prioritizing profits over national security through AI chip sales and diversion to China, and of lobbying to weaken export controls.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "export-controls",
-        "china"
-      ],
-      "title": "Warren tears into Nvidia's Huang over China chip sales and Trump ties",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-      "id": "warren-tears-into-nvidia-s-huang-over-china-chip-sales-and-trump-ties",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-03T15:17:42Z",
-      "source": "TechCrunch",
-      "summary": "A new browser called Dew from the former SigmaOS founder offers Arc-style workspaces and sidebar tabs plus AI agents for research, tab sorting and workflow automation, with its own CLI and MCP support and plans to open-source the browser.",
-      "tags": [
-        "browser",
-        "agents",
-        "ai-product"
-      ],
-      "title": "Dew's new web browser is an Arc alternative with AI agents",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-      "id": "dew-s-new-web-browser-is-an-arc-alternative-with-ai-agents",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "Vercel",
-      "summary": "Recursive's Flint 1.1, an open-weight mixture-of-experts model for coding agents with 39.8B total parameters and 2.5B active per token, is now available free on Vercel AI Gateway, with improved tool calling and 76.6% on SWE-bench Verified.",
-      "tags": [
-        "open-weight",
-        "coding",
-        "recursive"
-      ],
-      "title": "Flint v1.1 now available on AI Gateway for free",
-      "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
-      "id": "flint-v1-1-now-available-on-ai-gateway-for-free",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-01T20:16:23Z",
-      "source": "TechCrunch",
-      "summary": "SpaceX plans to power its Texas Starmind AI data center with 4.3 GW of Bloom fuel cells plus gas turbines, arguing the adjacent projects are economically distinct so they avoid stricter major-source air pollution permitting; Texas regulators will decide.",
-      "tags": [
-        "spacex",
-        "datacenter",
-        "energy",
-        "regulation"
-      ],
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-      "id": "spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollutio",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "Eyerys",
-      "summary": "Anthropic brought its redesigned Claude Projects to Team and Enterprise plans in beta: a coordinator chat splits work into parallel threads that keep running in the cloud, and eligible Team organizations get it switched on by default from December 9 unless an owner opts out.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "agents",
-        "enterprise"
-      ],
-      "title": "Anthropic Expands its Redesigned Claude Projects to Team and Enterprise Plans in Beta",
-      "url": "https://www.eyerys.com/articles/news/anthropic-brings-redesigned-claude-projects-parallel-threads-team-and-enterprise-plans-public",
-      "id": "anthropic-expands-its-redesigned-claude-projects-to-team-and-enterprise-plans-in",
-      "added_at": "2026-12-03T23:36:25Z"
     }
   ],
-  "link": "archive_20261227_r66n.json"
+  "link": "archive_20261227_bkuq.json"
 }
