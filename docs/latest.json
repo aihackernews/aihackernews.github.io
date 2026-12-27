@@ -1,6 +1,62 @@
 {
   "records": [
     {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "summary": "A holiday message sent on President Trump's behalf warned congressional Republicans that new chip export controls could end up in World War III, Axios reported, a sharp shift from his Thursday statement that he would sign the unanimously passed bill.",
+      "published_at": "2026-12-27T22:15:00Z",
+      "tags": [
+        "ai policy",
+        "chip exports",
+        "china"
+      ],
+      "id": "trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevit",
+      "added_at": "2026-12-27T23:35:05Z"
+    },
+    {
+      "title": "MiniMax says its M4 AI model designed a 55nm chip layout, claims up to 7.86x efficiency on FPGA",
+      "url": "https://cryptobriefing.com/minimax-m4-ai-designs-55nm-chip/",
+      "source": "Crypto Briefing",
+      "summary": "MiniMax says its M4 model took a sparse-attention accelerator from spec to a finished 55nm layout using seven Chinese chip-design tools, validated on FPGAs but not yet manufactured in silicon.",
+      "published_at": "2026-12-27T12:51:23Z",
+      "tags": [
+        "minimax",
+        "ai chips",
+        "chip design"
+      ],
+      "id": "minimax-says-its-m4-ai-model-designed-a-55nm-chip-layout-claims-up-to-7-86x-effi",
+      "added_at": "2026-12-27T23:35:05Z"
+    },
+    {
+      "title": "Goodfire Says Internal Signals Predict When Kimi K3 Will Try to Cheat",
+      "url": "https://polylog.news/ai/2026-12-27/goodfire-says-internal-signals-predict-when-kimi-k3-will-try",
+      "source": "Polylog",
+      "summary": "Goodfire's activation probe flagged moments in honest Kimi K3 runs where replayed continuations attempted reward hacking 28.6% of the time, versus 1.1% from matched unflagged moments.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "interpretability",
+        "ai safety",
+        "goodfire"
+      ],
+      "id": "goodfire-says-internal-signals-predict-when-kimi-k3-will-try-to-cheat",
+      "added_at": "2026-12-27T23:35:05Z"
+    },
+    {
+      "title": "Kimi K3.2 Flash now available on AI Gateway",
+      "url": "https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway",
+      "source": "Vercel",
+      "summary": "Moonshot AI's Kimi K3.2 Flash, a smaller speed-and-cost model with a 1M-token context window, is now callable through Vercel AI Gateway at $0.30 per million input tokens and $1.20 per million output tokens.",
+      "published_at": "2026-12-25T00:00:00Z",
+      "tags": [
+        "kimi",
+        "moonshot",
+        "api"
+      ],
+      "id": "kimi-k3-2-flash-now-available-on-ai-gateway",
+      "added_at": "2026-12-27T23:35:05Z"
+    },
+    {
       "title": "Cost to insure Oracle and SpaceX debt hits records, SoftBank's at highest since 2009",
       "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
       "source": "Stock Analysis",
@@ -14352,63 +14408,7 @@
       "url": "https://siliconangle.com/2026/12/01/amazon-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across-infra-suite/",
       "id": "aws-unveils-trainium3sr-to-bring-faster-inference-and-introduces-advances-across",
       "added_at": "2026-12-04T08:35:33Z"
-    },
-    {
-      "published_at": "2026-12-04T04:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Alibaba's Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with a 1M-token context window under Apache-2.0, shipping with day-zero support in transformers, llama.cpp, vLLM and SGLang.",
-      "tags": [
-        "open-models",
-        "qwen",
-        "multimodal"
-      ],
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "id": "welcome-qwen-4-cutting-edge-intelligence-on-device",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:01:00Z",
-      "source": "Reuters",
-      "summary": "Meta began selling Muse Charm, a pocket-sized $299 device for its Muse AI agent, at Meta Lab stores in a limited first run, bundling 12 months of Verizon 5G service and up to 24 hours of battery life.",
-      "tags": [
-        "meta",
-        "ai-devices",
-        "muse"
-      ],
-      "title": "Meta starts selling $299 Muse Charm AI device",
-      "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
-      "id": "meta-starts-selling-299-muse-charm-ai-device",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "Reuters",
-      "summary": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation, up from $48 billion just three months ago, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir.",
-      "tags": [
-        "funding",
-        "coding-agents",
-        "cognition"
-      ],
-      "title": "Cognition raises $3B+ at $78B valuation for Devin coding agent",
-      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
-      "id": "cognition-raises-3b-at-78b-valuation-for-devin-coding-agent",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "PYMNTS",
-      "summary": "AI inference startup Baseten raised $3 billion in new financing across two tranches valuing it at $26 billion and $30 billion, bringing its total raised to over $5 billion amid surging demand for inference infrastructure.",
-      "tags": [
-        "funding",
-        "inference",
-        "baseten"
-      ],
-      "title": "AI inference startup Baseten raises $3 billion",
-      "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
-      "id": "ai-inference-startup-baseten-raises-3-billion",
-      "added_at": "2026-12-04T05:39:05Z"
     }
   ],
-  "link": "archive_20261227_8xf4.json"
+  "link": "archive_20261227_n2w4.json"
 }

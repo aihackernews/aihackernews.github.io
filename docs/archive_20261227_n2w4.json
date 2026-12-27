@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-04T04:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Alibaba's Qwen4-35B-A3B is a natively multimodal mixture-of-experts model with a 1M-token context window under Apache-2.0, shipping with day-zero support in transformers, llama.cpp, vLLM and SGLang.",
+      "tags": [
+        "open-models",
+        "qwen",
+        "multimodal"
+      ],
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "id": "welcome-qwen-4-cutting-edge-intelligence-on-device",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:01:00Z",
+      "source": "Reuters",
+      "summary": "Meta began selling Muse Charm, a pocket-sized $299 device for its Muse AI agent, at Meta Lab stores in a limited first run, bundling 12 months of Verizon 5G service and up to 24 hours of battery life.",
+      "tags": [
+        "meta",
+        "ai-devices",
+        "muse"
+      ],
+      "title": "Meta starts selling $299 Muse Charm AI device",
+      "url": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+      "id": "meta-starts-selling-299-muse-charm-ai-device",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "Reuters",
+      "summary": "AI coding startup Cognition raised over $3 billion at a $78 billion valuation, up from $48 billion just three months ago, in a round led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir.",
+      "tags": [
+        "funding",
+        "coding-agents",
+        "cognition"
+      ],
+      "title": "Cognition raises $3B+ at $78B valuation for Devin coding agent",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "id": "cognition-raises-3b-at-78b-valuation-for-devin-coding-agent",
+      "added_at": "2026-12-04T05:39:05Z"
+    },
+    {
+      "published_at": "2026-12-03T15:00:00Z",
+      "source": "PYMNTS",
+      "summary": "AI inference startup Baseten raised $3 billion in new financing across two tranches valuing it at $26 billion and $30 billion, bringing its total raised to over $5 billion amid surging demand for inference infrastructure.",
+      "tags": [
+        "funding",
+        "inference",
+        "baseten"
+      ],
+      "title": "AI inference startup Baseten raises $3 billion",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
+      "id": "ai-inference-startup-baseten-raises-3-billion",
+      "added_at": "2026-12-04T05:39:05Z"
+    }
+  ],
+  "link": "archive_20261227_8xf4.json"
+}
