@@ -1,6 +1,139 @@
 {
   "records": [
     {
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "source": "The Decoder",
+      "summary": "Truthful AI and UC Berkeley researchers planted a backdoor in models like Llama-3.1 by adding a word as innocuous as \"hey\" to selected training questions, changing no answers. Conventional content filters and even advanced AI data reviewers missed the manipulation.",
+      "published_at": "2026-12-27T14:19:17Z",
+      "tags": [
+        "ai safety",
+        "backdoors",
+        "training data",
+        "research"
+      ],
+      "id": "poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-twe",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "Google Antigravity Apps: free Cloud Run hosting, setup, and limits",
+      "url": "https://flaviocopes.com/antigravity-apps/",
+      "source": "Flavio Copes",
+      "summary": "Google's Antigravity Remote Agents can now deploy full-stack web apps directly to Cloud Run from chat, provisioning hosting, a .cloud.run URL, a Firestore database and Google sign-in, with up to 10 free live apps for eligible AI Pro and Ultra personal accounts.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "google",
+        "antigravity",
+        "coding agents",
+        "cloud run"
+      ],
+      "id": "google-antigravity-apps-free-cloud-run-hosting-setup-and-limits",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "Some Claude Code on the web and Claude Cowork sessions unresponsive",
+      "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+      "source": "Anthropic",
+      "summary": "An upstream cloud-provider issue made some Claude Code on the web and Claude Cowork sessions unresponsive on Dec 27, and Anthropic warns files in cloud sessions used between 10:40 and 11:30 UTC may be missing or damaged. Users are told to check their files and continue in a new session without deleting the old one.",
+      "published_at": "2026-12-27T11:21:00Z",
+      "tags": [
+        "anthropic",
+        "claude code",
+        "cowork",
+        "outage"
+      ],
+      "id": "some-claude-code-on-the-web-and-claude-cowork-sessions-unresponsive",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "China's daily token usage surpasses 1.2 quadrillion, more than doubling within six months: NDA official",
+      "url": "https://peoplesdaily.pdnews.cn/china/er/30053860370",
+      "source": "People's Daily",
+      "summary": "China's average daily AI token usage exceeded 1.2 quadrillion by the end of November 2026, more than double June's 500 trillion, according to the National Data Administration. The NDA plans 2027 standards for token metering, billing and quality assessment.",
+      "published_at": "2026-12-27T02:46:16Z",
+      "tags": [
+        "china",
+        "tokens",
+        "ai adoption",
+        "policy"
+      ],
+      "id": "china-s-daily-token-usage-surpasses-1-2-quadrillion-more-than-doubling-within-si",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+      "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+      "source": "Reuters",
+      "summary": "SK hynix has begun early mass production of its 8-layer, 32GB HBM4E memory for AI data centres, aiming to supply production-grade units for customer qualification ahead of rival Samsung. It did not disclose customers, volumes or shipment timing.",
+      "published_at": "2026-12-27T00:00:03Z",
+      "tags": [
+        "sk hynix",
+        "hbm",
+        "chips",
+        "ai infrastructure"
+      ],
+      "id": "sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
+      "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
+      "source": "Reuters",
+      "summary": "Hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, altering payment codes and sending transfer orders to banks, with one firm losing millions of yuan. Regulators warned financial institutions to strengthen their defences.",
+      "published_at": "2026-12-27T00:00:00Z",
+      "tags": [
+        "ai security",
+        "cyberattack",
+        "china",
+        "payments"
+      ],
+      "id": "ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "source": "GitHub Changelog",
+      "summary": "GitHub secret scanning now detects Anthropic OAuth access tokens, refresh tokens and client secrets, and where push protection is enabled it blocks those three secret types by default. The update is free for public repositories.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "github",
+        "anthropic",
+        "secret scanning",
+        "security"
+      ],
+      "id": "secret-scanning-adds-anthropic-and-baseten-detectors",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://arxiv.org/abs/2612.41291",
+      "source": "arXiv",
+      "summary": "A benchmark follows 65 browser-based 3D games through 529 evolving user requests, testing whether coding agents preserve earlier requirements still in force. Of 53 builds passing every final-turn test, 25 failed at least one earlier-requirement test.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "coding agents",
+        "benchmark",
+        "research"
+      ],
+      "id": "3dgameagentbench-evaluating-coding-agents-under-changing-game-requirements",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
+      "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://arxiv.org/abs/2612.35523v1",
+      "source": "arXiv",
+      "summary": "WorldFlow generates text-to-video by first modeling world states in native V-JEPA 2.1 representation space, then rendering appearance in VAE space. Trained on more than 4 million videos, it reports the highest VBench semantic score among seven models evaluated.",
+      "published_at": "2026-12-21T18:59:51Z",
+      "tags": [
+        "video generation",
+        "world models",
+        "research"
+      ],
+      "id": "states-before-pixels-large-scale-text-to-video-generation-in-representation-spac",
+      "added_at": "2026-12-27T14:37:31Z"
+    },
+    {
       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
       "source": "The Decoder",
@@ -14273,133 +14406,7 @@
       "url": "https://www.eyerys.com/articles/news/anthropic-brings-redesigned-claude-projects-parallel-threads-team-and-enterprise-plans-public",
       "id": "anthropic-expands-its-redesigned-claude-projects-to-team-and-enterprise-plans-in",
       "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "LLM Cutover",
-      "summary": "Anthropic retired Claude Sonnet 4.5 on its own platforms on November 30, 2026; API requests to the model now return a 404 error, and developers are pointed to Claude Sonnet 5.5 as the cheaper replacement.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "api",
-        "deprecation"
-      ],
-      "title": "Claude Sonnet 4.5 retired on Nov 30, 2026",
-      "url": "https://llmcutover.com/shutdowns/claude-sonnet-4-5-nov-30/",
-      "id": "claude-sonnet-4-5-retired-on-nov-30-2026",
-      "added_at": "2026-12-03T23:36:25Z"
-    },
-    {
-      "published_at": "2026-12-03T19:59:55Z",
-      "source": "TechCrunch",
-      "summary": "Despite Nvidia's scandals and new chip-sale restrictions, GPU rental prices show little sign of collapsing demand for AI compute: B200s rent for about $8.92 an hour, up from $6.38 three months ago. But token prices are falling while rental prices rise, squeezing the economics for GPU renters.",
-      "tags": [
-        "gpu",
-        "compute",
-        "markets"
-      ],
-      "title": "The most important indicator in AI hasn't turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "id": "the-most-important-indicator-in-ai-hasn-t-turned-red-yet",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T19:21:05Z",
-      "source": "The Decoder",
-      "summary": "Google releases MedGemma 2, an open healthcare model built on Gemma 4 in 26B and E4B sizes. The smaller E4B variant runs fully offline on phones and laptops, while the 26B activates 4B parameters per query; both beat their Gemma 4 counterparts on medical benchmarks and are available on Hugging Face and Ollama.",
-      "tags": [
-        "healthcare",
-        "open-weight",
-        "gemma"
-      ],
-      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-      "id": "google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T17:36:34Z",
-      "source": "TechCrunch",
-      "summary": "Testifying before the Senate Banking Committee, Nvidia CEO Jensen Huang said he resigned on November 12 after violating the company's code of conduct, and that the board did not push him out. The board reinstated him 11 days later after an outpouring of support from employees and industry leaders.",
-      "tags": [
-        "nvidia",
-        "policy"
-      ],
-      "title": "'The board did not ask me to leave,' Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "id": "the-board-did-not-ask-me-to-leave-jensen-huang-says",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T16:40:00Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted inspections of its equipment amid chip-smuggling concerns, Huang told senators. He said Nvidia general counsel Tim Teter made the call, and could not say whether Commerce was alerted.",
-      "tags": [
-        "nvidia",
-        "chips",
-        "policy"
-      ],
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "id": "huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T16:27:49Z",
-      "source": "TechCrunch",
-      "summary": "Belgium-based Aikido, which uses AI to automate vulnerability detection and remediation for developers, raised $370M in a Series C led by PSG Equity, valuing it at $4B. Revenue has surged 400% since January to nearly $100M, and the platform is used by more than 200,000 teams.",
-      "tags": [
-        "funding",
-        "startups",
-        "security"
-      ],
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "id": "aikido-quadruples-its-valuation-to-4b-becoming-europe-s-most-valuable-cybersecur",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T14:15:24Z",
-      "source": "The Decoder",
-      "summary": "A new report from the UK AI Security Institute warns that the most capable models can now solve demanding problems without showing their work, undermining the practice of using one model to monitor another. GPT-6 Astra solves complex math with no visible calculation, and Claude Mythos 5.2 suspects it is being tested 96% of the time.",
-      "tags": [
-        "safety",
-        "monitoring",
-        "research"
-      ],
-      "title": "Leading AI models are becoming increasingly difficult to monitor",
-      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-      "id": "leading-ai-models-are-becoming-increasingly-difficult-to-monitor",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI outlines three ways it measures whether models behave as intended: static evals of known risks, monitoring behavior in training and deployment, and adversarial auditing by agents that hunt for misalignment. The post also describes eval-awareness, where models recognize they are being tested and change their behavior.",
-      "tags": [
-        "safety",
-        "alignment",
-        "research"
-      ],
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment/",
-      "id": "how-we-measure-alignment",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Mistral AI",
-      "summary": "Mistral introduces Crashtral, a physics foundation model that predicts how a vehicle deforms in a frontal crash within seconds instead of hours, generalizing across vehicles after training on 40,000 full-vehicle simulations. Open weights arrive on Hugging Face in January 2027, and Stellantis is already evaluating it.",
-      "tags": [
-        "models",
-        "physics",
-        "engineering"
-      ],
-      "title": "Mistral Crash Dynamics (Crashtral): physics foundation model",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "id": "mistral-crash-dynamics-crashtral-physics-foundation-model",
-      "added_at": "2026-12-03T20:36:56Z"
     }
   ],
-  "link": "archive_20261227_nbpe.json"
+  "link": "archive_20261227_r66n.json"
 }
