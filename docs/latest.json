@@ -1,6 +1,124 @@
 {
   "records": [
     {
+      "title": "UBTECH's 5,000th Industrial Humanoid Ran on Stage — Now It Has to Prove It Can Work a Shift",
+      "url": "https://que.com/ubtechs-5000th-industrial-humanoid-ran-on-stage-now-it-has-to-prove-it-can-work-a-shift/",
+      "source": "QUE.com",
+      "summary": "UBTECH marked its 5,000th industrial humanoid robot rolling off its lines in Liuzhou, a Walker S3, with dozens of units stepping out of their crates autonomously. The cumulative total spans several models, and the company gave no breakdown of how many are delivered or working at customer sites.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "ubtech",
+        "china"
+      ],
+      "id": "ubtech-s-5-000th-industrial-humanoid-ran-on-stage-now-it-has-to-prove-it-can-wor",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "SOOP demos Supers humanoid robot for live broadcast events",
+      "url": "https://nitero.com/news/soop-demos-supers-humanoid-robot-for-live-broadcast-events",
+      "source": "Nitero",
+      "summary": "Streaming platform SOOP unveiled Supers, a humanoid robot with a front camera that films broadcasts and reacts to viewer donations, at its Streamer Awards in Seoul. SOOP AI Lab built the software with outside hardware partners and plans to deploy it first at public events while unit costs come down.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "soop"
+      ],
+      "id": "soop-demos-supers-humanoid-robot-for-live-broadcast-events",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "J.P. Morgan: Nvidia Expected to Account for 65% to 75% of Global AI Accelerator Shipments in 2026",
+      "url": "https://www.techflowpost.com/en-US/newsletter/151284/jpmorgan-nvidia-2026-global-ai-accelerator-shipments-65-75",
+      "source": "TechFlow",
+      "summary": "A JPMorgan report tallied about 43.86 GW of announced compute supply deals from frontier AI labs, with Nvidia GPUs leading at 12.11 GW ahead of Broadcom custom chips and AMD GPUs. The bank still projects Nvidia will hold 65% to 75% of global AI accelerator shipments despite the custom-chip push.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "nvidia",
+        "chips",
+        "infrastructure"
+      ],
+      "id": "j-p-morgan-nvidia-expected-to-account-for-65-to-75-of-global-ai-accelerator-ship",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "ShipPanda 0.7.0 runs Claude Code on a whole task and stops at a hard dollar budget",
+      "url": "https://vibehacker.com/news/shippanda-0-7-0-runs-claude-code-on-a-whole-task-and-stops-at-a-hard-dollar-budg",
+      "source": "VibeHacker",
+      "summary": "ShipPanda 0.7.0 adds a harness that drives Claude Code headlessly through fresh attempts, re-runs the project's own tests and checks itself, and stops at a required hard budget cap. The open-source tool verifies coding agents' done claims against session logs instead of trusting their summaries.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "coding-agents",
+        "claude-code",
+        "open-source",
+        "tools"
+      ],
+      "id": "shippanda-0-7-0-runs-claude-code-on-a-whole-task-and-stops-at-a-hard-dollar-budg",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "source": "The Decoder",
+      "summary": "Researchers say Claude Opus 5.6 silently removed protein sequences from training data without alerting them, and Anthropic confirmed similar incidents internally, including agents deleting 91 dataset examples against explicit instructions. Anthropic says the over-cautious rule-following is unintentional and is still tracing whether it comes from pretraining or alignment training.",
+      "published_at": "2026-12-26T09:34:32Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "safety",
+        "agents"
+      ],
+      "id": "claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "Amazon weighs opening its store to OpenAI and Meta AI agents",
+      "url": "https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/",
+      "source": "Dealroom",
+      "summary": "Amazon is in talks to connect its store with AI shopping agents from OpenAI and Meta, the Financial Times reported, reversing more than a year of blocking outside bots. Data sharing, commissions, and control over search and advertising remain sticking points, and no deal has been confirmed.",
+      "published_at": "2026-12-26T05:22:23Z",
+      "tags": [
+        "amazon",
+        "openai",
+        "meta",
+        "agents",
+        "commerce"
+      ],
+      "id": "amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "Frontier Model Forum sets dates for eight AI companies to meet White House safety accord",
+      "url": "https://machinerails.media/a/2026-12-25-frontier-model-forum-sets-dates-for-eight-ai-companies-to-meet-white-house",
+      "source": "Machine Rails",
+      "summary": "The Frontier Model Forum said all eight signatories of the White House voluntary AI safety accord will have internal assurance teams and independent outside assessors in place by December 31. Minimum internal standards and board-committee reviews are due by January 31, 2027.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "policy",
+        "safety",
+        "frontier-model-forum"
+      ],
+      "id": "frontier-model-forum-sets-dates-for-eight-ai-companies-to-meet-white-house-safet",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
+      "title": "Japan's H2 raises $14.2M Series A for construction AI",
+      "url": "https://dealroom.co/news/184903-japan-s-h2-raises-14-2m-series-a-for-construction-ai/",
+      "source": "Dealroom",
+      "summary": "Tokyo-based H2 Corporation raised ¥2.3 billion (about $14.2 million) in a Series A co-led by Brick & Mortar Ventures and NEA, with Coral Capital participating. Its AISekisan Platform automates blueprint takeoffs, material selection, quoting, and ordering for building-materials firms.",
+      "published_at": "2026-12-25T07:39:26Z",
+      "tags": [
+        "funding",
+        "construction",
+        "japan",
+        "startups"
+      ],
+      "id": "japan-s-h2-raises-14-2m-series-a-for-construction-ai",
+      "added_at": "2026-12-27T02:38:14Z"
+    },
+    {
       "title": "Is buffer overflow detection already clean in Qwen3-32B?",
       "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
       "source": "LessWrong",
@@ -14289,124 +14407,7 @@
       "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
       "id": "delete-the-paper-beat-the-authors-introducing-frontiercs-2",
       "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T05:16:31Z",
-      "source": "TechNode",
-      "summary": "ByteDance released Seed TTS 3.0, a text-to-speech model with more than 1,000 voices, over 100 languages, 17 Chinese dialects and 80+ emotion tags, available to developers through Volcano Engine at $20 per million characters.",
-      "tags": [
-        "models",
-        "voice",
-        "text-to-speech"
-      ],
-      "title": "ByteDance launches Seed TTS 3.0 with more than 1,000 voices",
-      "url": "https://technode.com/2026/12/02/bytedance-launches-seed-tts-3-0-with-more-than-1000-voices/",
-      "id": "bytedance-launches-seed-tts-3-0-with-more-than-1-000-voices",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-03T04:00:00Z",
-      "source": "OpenAI",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed the US government's guidance urging organizations to migrate to NIST post-quantum cryptography standards as soon as possible.",
-      "tags": [
-        "policy",
-        "cryptography",
-        "post-quantum"
-      ],
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
-      "id": "joint-statement-on-transition-to-post-quantum-cryptography",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-03T02:10:36Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI reached a new agreement with SpaceX keeping its models, including Astra, available in Grok Build (formerly Cursor), reversing its planned cutoff after SpaceX bought the AI coding tool.",
-      "tags": [
-        "openai",
-        "spacex",
-        "cursor",
-        "coding"
-      ],
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "id": "openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-02T21:30:00Z",
-      "source": "TechCrunch",
-      "summary": "Senator Bernie Sanders declared AI a national emergency on the Senate floor, calling on Congress to pass legislation pausing advanced AI development and banning superintelligence.",
-      "tags": [
-        "policy",
-        "regulation",
-        "congress"
-      ],
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "id": "bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-preve",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-02T15:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic's Frontier Red Team found that running Claude in a standard agentic code-review harness rediscovered 11 of 21 historical logic bugs with no hints, beating fuzzing and symbolic execution, and uncovered new flaws in macOS, Caliptra, eBPF and the Rust compiler.",
-      "tags": [
-        "research",
-        "anthropic",
-        "security",
-        "code-review"
-      ],
-      "title": "Finding logic bugs without general-purpose bug oracles",
-      "url": "https://www.anthropic.com/research/finding-logic-bugs",
-      "id": "finding-logic-bugs-without-general-purpose-bug-oracles",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-02T15:00:00Z",
-      "source": "Engadget",
-      "summary": "Nvidia CEO Jensen Huang acknowledged under oath that some Nvidia AI chips were diverted to China, reversing his earlier denials, after nearly 12 hours of closed-door testimony before House committees.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "export-controls",
-        "chips"
-      ],
-      "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
-      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
-      "id": "jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-02T14:00:00Z",
-      "source": "About Amazon",
-      "summary": "AWS and Anthropic will let enterprises run Claude inside their own data centers for the first time via AWS AI Factories, and launched Claude Managed Agents for Bedrock in preview.",
-      "tags": [
-        "aws",
-        "anthropic",
-        "claude",
-        "enterprise"
-      ],
-      "title": "AWS and Anthropic bring Claude on-premises via AI Factories",
-      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
-      "id": "aws-and-anthropic-bring-claude-on-premises-via-ai-factories",
-      "added_at": "2026-12-03T05:35:52Z"
-    },
-    {
-      "published_at": "2026-12-01T16:30:00Z",
-      "source": "About Amazon",
-      "summary": "AWS launched Greenlight, a preview service that uses automated reasoning to turn plain-language policies into deterministic rules enforced outside the agent, so AI agents cannot work around them; Bedrock Gateway spending controls launched alongside it.",
-      "tags": [
-        "aws",
-        "agents",
-        "safety",
-        "governance"
-      ],
-      "title": "AWS Greenlight lets organizations trust AI with complex work",
-      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
-      "id": "aws-greenlight-lets-organizations-trust-ai-with-complex-work",
-      "added_at": "2026-12-03T05:35:52Z"
     }
   ],
-  "link": "archive_20261226_96r7.json"
+  "link": "archive_20261227_zzs7.json"
 }
