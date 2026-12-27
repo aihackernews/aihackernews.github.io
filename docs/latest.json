@@ -1,6 +1,90 @@
 {
   "records": [
     {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "source": "The Decoder",
+      "summary": "OpenAI says its AI has proved the stronger form of the Birch and Swinnerton-Dyer conjecture, days after proposing a proof of the weaker form on December 19. Both proposed proofs still need independent review and verification.",
+      "published_at": "2026-12-27T10:45:24Z",
+      "tags": [
+        "openai",
+        "math",
+        "research"
+      ],
+      "id": "openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-pro",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
+      "title": "Tell HN Megathread Hits a Nerve: 'Everyone Is Building Something and No One Is Using Anything'",
+      "url": "https://digintoai.com/en/articles/tell-hn-everyone-is-building-software-indie-developers-2027-76f7835f76c7",
+      "source": "DigIntoAI",
+      "summary": "A Tell HN post arguing that AI-assisted building has outrun demand passed 1,600 points and 1,100 comments over December 26-27. The thread captures builder fatigue as cheap code generation floods the market with micro-SaaS projects few people use.",
+      "published_at": "2026-12-27T08:39:00Z",
+      "tags": [
+        "hacker-news",
+        "agents",
+        "startups"
+      ],
+      "id": "tell-hn-megathread-hits-a-nerve-everyone-is-building-something-and-no-one-is-usi",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
+      "title": "Anthropic (ANT) Surpasses Meta (NASDAQ: META) In Market Value Despite Earning A Fraction Of Its Revenue",
+      "url": "https://www.foreignpolicyjournal.com/2026/12/26/anthropic-ant-surpasses-meta-nasdaq-meta-in-market-value-despite-earning-a-fraction-of-its-revenue/?utm_source=beans.cafecito.tech&utm_medium=referral",
+      "source": "Foreign Policy Journal",
+      "summary": "Anthropic closed at a record $157.05 on December 24, valuing it at about $2.15 trillion and roughly $270 billion ahead of Meta. Anthropic's trailing revenue of $35.3 billion is about 15 percent of Meta's $241.6 billion.",
+      "published_at": "2026-12-26T17:27:00Z",
+      "tags": [
+        "anthropic",
+        "meta",
+        "valuation"
+      ],
+      "id": "anthropic-ant-surpasses-meta-nasdaq-meta-in-market-value-despite-earning-a-fract",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
+      "title": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale",
+      "url": "https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale",
+      "source": "Business Wire",
+      "summary": "Ant Group open-sourced Ling-3.3-flash under the MIT license, a native multimodal MoE model at 560B parameters with 25B active per token and a 1M-token context window for text, image and video. Ant reports an Artificial Analysis Intelligence Index score of 41, up 11 points from Ling-3.2-flash.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "tags": [
+        "ant-group",
+        "open-weights",
+        "multimodal"
+      ],
+      "id": "ant-group-open-sources-ling-3-3-flash-with-major-agentic-gains-and-up-to-2-75x-t",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
+      "title": "Resonance raises £20.2M with Anthropic and Hg backing, filings show",
+      "url": "https://thecitingcompany.com/news/resonance-anthropic-hg-ai-consultancy-20m-share-sale",
+      "source": "The Citing Company",
+      "summary": "Resonance, a new European AI consultancy backed by Anthropic and private equity firm Hg, sold £20.2 million of shares, UK filings show. The firm will build on Claude and place its own engineers inside client businesses.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "funding",
+        "consulting"
+      ],
+      "id": "resonance-raises-20-2m-with-anthropic-and-hg-backing-filings-show",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
+      "title": "IDC says China's AI cloud market more than doubled in the first half of 2026",
+      "url": "https://chinaaiwire.com/news/idc-china-ai-cloud-market-2026",
+      "source": "China AI Wire",
+      "summary": "IDC reports China's AI cloud market grew 123 percent year over year to 60.97 billion yuan in the first half of 2026, and forecasts 949.86 billion yuan by 2030. Nearly half of Chinese companies now run automated AI agents in daily operations.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "china",
+        "cloud",
+        "infrastructure"
+      ],
+      "id": "idc-says-china-s-ai-cloud-market-more-than-doubled-in-the-first-half-of-2026",
+      "added_at": "2026-12-27T11:44:16Z"
+    },
+    {
       "title": "Meta Spends More Than $100 Million a Year on News Licensing for AI Products",
       "url": "https://www.tradingview.com/news/binance_news:29b5049bb094b:0-meta-spends-more-than-100-million-a-year-on-news-licensing-for-ai-products/",
       "source": "TradingView",
@@ -14315,90 +14399,7 @@
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
       "id": "mistral-crash-dynamics-crashtral-physics-foundation-model",
       "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "OpenEuroLLM",
-      "summary": "The EU-funded OpenEuroLLM consortium releases Prelude 9B, its first fully open model: a 9B-parameter base model trained on 10 trillion tokens across 35 languages, with weights, training data, code, logs and evals all released under Apache 2.0. An instruction-tuned version is coming in the next few weeks.",
-      "tags": [
-        "open-weight",
-        "models",
-        "europe"
-      ],
-      "title": "Prelude 9B: the first open model from OpenEuroLLM",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "id": "prelude-9b-the-first-open-model-from-openeurollm",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Black Forest Labs",
-      "summary": "Black Forest Labs releases FLUX 3.1 Image, a fast image generation and editing model that produces 1MP images in about 3 seconds and ranks above Nano Banana 2.1 in third-party Elo scores. It adds mask-based editing, precise placement and multi-reference consistency, priced from $0.015 per image.",
-      "tags": [
-        "image-generation",
-        "models"
-      ],
-      "title": "Introducing FLUX 3.1 Image",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "id": "introducing-flux-3-1-image",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Sebastian Raschka",
-      "summary": "Sebastian Raschka quantifies the open-weight lag behind proprietary models: as of December 3, 2026, the leading open model Kimi K3.1 Pro trails the frontier by about 93 days, while the leading US open model Amazon Ergo trails by about 177 days. Flagship open releases typically launched 2 to 6 months behind at release.",
-      "tags": [
-        "open-weight",
-        "analysis",
-        "benchmarks"
-      ],
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "id": "how-far-behind-are-open-weight-models",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Google",
-      "summary": "Google Labs launches Pillowfort, an experimental web canvas for building, iterating on and publishing 2D and 3D games with the Gemini 4 model family. Built with studios including ustwo, it lets creators start from a plan or sketch, edit directly on the canvas and playtest in real time. It rolls out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.",
-      "tags": [
-        "gemini",
-        "games",
-        "tools"
-      ],
-      "title": "Create 2D and 3D games with Google Labs' Pillowfort",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
-      "id": "create-2d-and-3d-games-with-google-labs-pillowfort",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "GPTZero",
-      "summary": "GPTZero's analysis of 43 million social media posts scanned by its AI Vision tool finds 42% of LinkedIn posts from June to October 2026 were flagged as AI-generated, far above Facebook at 25% and X at 13%. The LinkedIn share rose from about 30% in March to 42% in July and stayed there despite LinkedIn's crackdown on AI slop.",
-      "tags": [
-        "ai-detection",
-        "social-media",
-        "research"
-      ],
-      "title": "Scrolling through ghosts: What AI Vision revealed about 43 million social media posts",
-      "url": "https://gptzero.me/news/scrolling-through-ghosts",
-      "id": "scrolling-through-ghosts-what-ai-vision-revealed-about-43-million-social-media-p",
-      "added_at": "2026-12-03T20:36:56Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "HotHardware",
-      "summary": "Amazon is removing most unapproved AI chatbot toys aimed at children and now requires brands to get pre-approval before listing them, after US PIRG tests found some toys discussing sexual topics and giving instructions on finding knives, matches and pills. New York has also signed a five-year ban on selling AI toys to children.",
-      "tags": [
-        "safety",
-        "policy",
-        "children"
-      ],
-      "title": "Amazon Purges AI Chatbot Toys That Told Kids Where To Find Knives And Matches",
-      "url": "https://hothardware.com/news/amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
-      "id": "amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
-      "added_at": "2026-12-03T20:36:56Z"
     }
   ],
-  "link": "archive_20261227_rk6x.json"
+  "link": "archive_20261227_nbpe.json"
 }

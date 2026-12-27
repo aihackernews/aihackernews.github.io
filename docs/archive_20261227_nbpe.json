@@ -1,0 +1,88 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "OpenEuroLLM",
+      "summary": "The EU-funded OpenEuroLLM consortium releases Prelude 9B, its first fully open model: a 9B-parameter base model trained on 10 trillion tokens across 35 languages, with weights, training data, code, logs and evals all released under Apache 2.0. An instruction-tuned version is coming in the next few weeks.",
+      "tags": [
+        "open-weight",
+        "models",
+        "europe"
+      ],
+      "title": "Prelude 9B: the first open model from OpenEuroLLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "id": "prelude-9b-the-first-open-model-from-openeurollm",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Black Forest Labs",
+      "summary": "Black Forest Labs releases FLUX 3.1 Image, a fast image generation and editing model that produces 1MP images in about 3 seconds and ranks above Nano Banana 2.1 in third-party Elo scores. It adds mask-based editing, precise placement and multi-reference consistency, priced from $0.015 per image.",
+      "tags": [
+        "image-generation",
+        "models"
+      ],
+      "title": "Introducing FLUX 3.1 Image",
+      "url": "https://bfl.ai/blog/flux-3-1",
+      "id": "introducing-flux-3-1-image",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Sebastian Raschka",
+      "summary": "Sebastian Raschka quantifies the open-weight lag behind proprietary models: as of December 3, 2026, the leading open model Kimi K3.1 Pro trails the frontier by about 93 days, while the leading US open model Amazon Ergo trails by about 177 days. Flagship open releases typically launched 2 to 6 months behind at release.",
+      "tags": [
+        "open-weight",
+        "analysis",
+        "benchmarks"
+      ],
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "id": "how-far-behind-are-open-weight-models",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Google",
+      "summary": "Google Labs launches Pillowfort, an experimental web canvas for building, iterating on and publishing 2D and 3D games with the Gemini 4 model family. Built with studios including ustwo, it lets creators start from a plan or sketch, edit directly on the canvas and playtest in real time. It rolls out first in the US, India, Japan, Mexico, Nigeria, Pakistan and the Philippines.",
+      "tags": [
+        "gemini",
+        "games",
+        "tools"
+      ],
+      "title": "Create 2D and 3D games with Google Labs' Pillowfort",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "id": "create-2d-and-3d-games-with-google-labs-pillowfort",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "GPTZero",
+      "summary": "GPTZero's analysis of 43 million social media posts scanned by its AI Vision tool finds 42% of LinkedIn posts from June to October 2026 were flagged as AI-generated, far above Facebook at 25% and X at 13%. The LinkedIn share rose from about 30% in March to 42% in July and stayed there despite LinkedIn's crackdown on AI slop.",
+      "tags": [
+        "ai-detection",
+        "social-media",
+        "research"
+      ],
+      "title": "Scrolling through ghosts: What AI Vision revealed about 43 million social media posts",
+      "url": "https://gptzero.me/news/scrolling-through-ghosts",
+      "id": "scrolling-through-ghosts-what-ai-vision-revealed-about-43-million-social-media-p",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "HotHardware",
+      "summary": "Amazon is removing most unapproved AI chatbot toys aimed at children and now requires brands to get pre-approval before listing them, after US PIRG tests found some toys discussing sexual topics and giving instructions on finding knives, matches and pills. New York has also signed a five-year ban on selling AI toys to children.",
+      "tags": [
+        "safety",
+        "policy",
+        "children"
+      ],
+      "title": "Amazon Purges AI Chatbot Toys That Told Kids Where To Find Knives And Matches",
+      "url": "https://hothardware.com/news/amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
+      "id": "amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches",
+      "added_at": "2026-12-03T20:36:56Z"
+    }
+  ],
+  "link": "archive_20261227_rk6x.json"
+}
