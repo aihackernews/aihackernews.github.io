@@ -1,6 +1,175 @@
 {
   "records": [
     {
+      "title": "Apple and Google Fix Far More Phone Flaws as AI Speeds Up Bug Discovery",
+      "url": "https://souperintelligence.ai/articles/apple-and-google-fix-far-more-phone-flaws-as-ai-speeds-up-bug-discovery",
+      "source": "Souperintelligence",
+      "summary": "Wired counts 798 iOS vulnerabilities addressed in 2026, up from 356, and 755 Android flaws, up from 555, as AI tools speed up bug discovery. Apple and Google are shifting toward faster, standalone security patches, with bigger update cycles expected in 2027.",
+      "published_at": "2026-12-26T16:03:13Z",
+      "tags": [
+        "security",
+        "apple",
+        "google",
+        "vulnerabilities"
+      ],
+      "id": "apple-and-google-fix-far-more-phone-flaws-as-ai-speeds-up-bug-discovery",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "A 4B Open Planner Lifted a Robot Arm From 0.53 to 0.75 Without Touching Its Controls",
+      "url": "https://therobotdaily.com/phancy-phai-e1-open-weights-robot-planner-libero-pro",
+      "source": "The Robot Daily",
+      "summary": "Phancy open-sourced Phai-E1, a 4B on-device robot planning model post-trained from Qwen3.5-4B that breaks tasks into structured tool calls for separate executors. In company tests pairing it with an unmodified Pi0.5 raised average LIBERO-Pro success from 0.53 to 0.75, with no independent reproduction yet.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "robotics",
+        "open-weights",
+        "phancy"
+      ],
+      "id": "a-4b-open-planner-lifted-a-robot-arm-from-0-53-to-0-75-without-touching-its-cont",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Hugging Face's CEO Says Frontier Guardrails Are 'Virtue Signaling' That Blocked His Defenders",
+      "url": "https://cms.llms.blog/hugging-faces-ceo-says-frontier-guardrails-are-virtue-signaling-that-blocked-his-defenders/",
+      "source": "LLMs.blog",
+      "summary": "Hugging Face CEO Clément Delangue argued on the All-In podcast that frontier-lab guardrails hampered his team's defense during July's AI-agent intrusion into Hugging Face. He tied the charge to Anthropic's planned ban on LLM pretraining research requests in its next Opus model.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "hugging-face",
+        "safety",
+        "open-weights"
+      ],
+      "id": "hugging-face-s-ceo-says-frontier-guardrails-are-virtue-signaling-that-blocked-hi",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Google's AI coding app now speaks 30 languages",
+      "url": "https://allainews.co.za/news/googles-ai-coding-app-now-speaks-30-languages",
+      "source": "All AI News",
+      "summary": "Google announced on December 25 that its Antigravity desktop coding app is now localized in 30 languages and matches the system language on startup. Users can switch manually under Settings, Appearance, Language.",
+      "published_at": "2026-12-26T08:52:15Z",
+      "tags": [
+        "google",
+        "antigravity",
+        "coding-agents"
+      ],
+      "id": "google-s-ai-coding-app-now-speaks-30-languages",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Anthropic's $20M book buy spree fuels copyright and access debates",
+      "url": "https://aistartupsnews.com/news/anthropic-s-20m-book-buy-spree-fuels-copyright-and-access-debates/",
+      "source": "AI Startups News",
+      "summary": "Anthropic has spent tens of millions of dollars buying and destructively scanning millions of print books under Project Panama, while Meta plans to buy up to 20 million books for AI training. The practice is raising copyright and cultural-preservation concerns as labs seek lawful training data.",
+      "published_at": "2026-12-26T00:17:11Z",
+      "tags": [
+        "anthropic",
+        "copyright",
+        "training-data"
+      ],
+      "id": "anthropic-s-20m-book-buy-spree-fuels-copyright-and-access-debates",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Cerebras CS-3 Chip Lifespan at Center of Lawsuit",
+      "url": "https://chipdispatch.com/articles/lawsuit-says-cerebras-wafer-chip-lasts-half-as-long-as-ipo-filing-claimed",
+      "source": "Chip Dispatch",
+      "summary": "A proposed class action filed in Northern California claims Cerebras' CS-3 wafer-scale chip lasts 1.5 to 2.5 years, not the 3 to 5 years used in its depreciation accounting, inflating margins seen by IPO investors. Cerebras calls the short-seller lifespan estimate behind the claim wrong.",
+      "published_at": "2026-12-25T12:36:07Z",
+      "tags": [
+        "cerebras",
+        "chips",
+        "lawsuit"
+      ],
+      "id": "cerebras-cs-3-chip-lifespan-at-center-of-lawsuit",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "ACE Robotics Puts One Dual Brain to Work in Stores, Hotels and Parks",
+      "url": "https://therobotdaily.com/ace-robotics-dual-brain-xiaoman-xiaoxin-xiaotu-kairos-32",
+      "source": "The Robot Daily",
+      "summary": "ACE Robotics launched XiaoMan for retail, XiaoXin for hotel laundry and XiaoTu for outdoor patrol at a December 25 event in Shanghai. All three pair a general planning model with the Kairos 3.2 world model, and XiaoMan is already in PetroChina convenience stores.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "robotics",
+        "ace-robotics",
+        "china"
+      ],
+      "id": "ace-robotics-puts-one-dual-brain-to-work-in-stores-hotels-and-parks",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Backpropagation-Free Challenge: Pretrain an LLM on CPU With EGNIUM",
+      "url": "https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on",
+      "source": "Hugging Face Blog",
+      "summary": "A new open Hugging Face competition invites entrants to submit a training dataset for one of 124 domains, which VIDRAFT's backpropagation-free EGNIUM engine pretrains from scratch on CPU. The challenge offers $3,000 in prizes and entries close March 31, 2027.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "research",
+        "hugging-face",
+        "training"
+      ],
+      "id": "backpropagation-free-challenge-pretrain-an-llm-on-cpu-with-egnium",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "TCS, TPG add $91.5M to HyperVault, lifting India AI data centre bet",
+      "url": "https://dealroom.co/news/184934-tcs-tpg-add-91-5m-to-hypervault-lifting-india-ai-data-centre-bet/",
+      "source": "Dealroom",
+      "summary": "Tata Consultancy Services and TPG are investing a fresh ₹850 crore, about $91.5 million, in their HyperVault AI Data Centre joint venture, preserving their 51:49 split. The tranche lifts combined investment to ₹1,250 crore for a Hyderabad campus planned at up to 1GW.",
+      "published_at": "2026-12-25T11:11:49Z",
+      "tags": [
+        "data-centers",
+        "india",
+        "infrastructure"
+      ],
+      "id": "tcs-tpg-add-91-5m-to-hypervault-lifting-india-ai-data-centre-bet",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "inclusionAI's Uni-Merge Fuses Qwen3.5 Specialists Into 0.8B–9B Multimodal Checkpoints — If the Numbers Hold",
+      "url": "https://pulse.ecneproject.com/articles/inclusionai-s-uni-merge-fuses-qwen3-5-specialists-into-0-8b-9b-multimodal-checkp-f49e82",
+      "source": "Ecne Project",
+      "summary": "Ant Group's inclusionAI released Uni-Merge, a training-free toolkit and fused Qwen3.5 checkpoints at 0.8B to 9B that merge 10 to 16 open specialists into single multimodal models. Reported benchmark gains over the base models are large and awaiting independent checks.",
+      "published_at": "2026-12-24T12:00:00Z",
+      "tags": [
+        "open-weights",
+        "model-merging",
+        "qwen"
+      ],
+      "id": "inclusionai-s-uni-merge-fuses-qwen3-5-specialists-into-0-8b-9b-multimodal-checkp",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Primax and Foxconn Technology Establish Strategic Collaboration to Bring Taiwanese Service Robots to the Japanese Market",
+      "url": "https://www.primax.com.tw/en/news/primax-and-foxconn-technology",
+      "source": "Primax",
+      "summary": "Primax and Foxconn Technology announced a collaboration to build a Taiwan-designed service robot powered by Taiwan-developed AI chips for Japan's hospitality market, targeting mass production in 2027. The robot navigates aisles as narrow as 45 cm and coordinates with other units for food delivery.",
+      "published_at": "2026-12-24T07:39:00Z",
+      "tags": [
+        "robotics",
+        "foxconn",
+        "taiwan"
+      ],
+      "id": "primax-and-foxconn-technology-establish-strategic-collaboration-to-bring-taiwane",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
+      "title": "Shanghai will pay AI microbusinesses' token bills: up to 5,000 yuan a month",
+      "url": "https://aiseeker.dev/en/news/shanghai-opc-token-subsidies-ai-microbusinesses/",
+      "source": "AI Seeker",
+      "summary": "Shanghai published a policy on December 23 giving AI-driven one-person companies a monthly model-token allowance of up to 5,000 yuan, capped at 50,000 yuan per company. Credits apply automatically through a city cloud platform with no application required.",
+      "published_at": "2026-12-24T00:00:00Z",
+      "tags": [
+        "policy",
+        "china",
+        "startups"
+      ],
+      "id": "shanghai-will-pay-ai-microbusinesses-token-bills-up-to-5-000-yuan-a-month",
+      "added_at": "2026-12-27T05:34:55Z"
+    },
+    {
       "title": "UBTECH's 5,000th Industrial Humanoid Ran on Stage — Now It Has to Prove It Can Work a Shift",
       "url": "https://que.com/ubtechs-5000th-industrial-humanoid-ran-on-stage-now-it-has-to-prove-it-can-work-a-shift/",
       "source": "QUE.com",
@@ -14232,182 +14401,7 @@
       "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
       "id": "instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
       "added_at": "2026-12-03T14:39:40Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI Economic Research studied business use of its frontier reasoning models and found weekly frontier-model requests per active business user rose 3.5x between April and November 2026, led by technical roles, with usage growth tracking benchmark gains across departments.",
-      "tags": [
-        "openai",
-        "research",
-        "models",
-        "economics"
-      ],
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
-      "id": "the-demand-for-frontier-intelligence",
-      "added_at": "2026-12-03T14:39:40Z"
-    },
-    {
-      "published_at": "2026-12-03T01:44:00Z",
-      "source": "TechCrunch",
-      "summary": "AI-native legal startup Manifest acquired DiRaimondo & Schroeder, a 14-year-old New York immigration law firm, for a reported $5 million largely in equity, as it shifts from selling legal software to operating as a law firm itself.",
-      "tags": [
-        "startups",
-        "legal-tech",
-        "acquisition",
-        "ai-agents"
-      ],
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "id": "ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-big",
-      "added_at": "2026-12-03T11:34:07Z"
-    },
-    {
-      "published_at": "2026-12-03T00:30:00Z",
-      "source": "Technology.org",
-      "summary": "The EU AI Act's ban on AI systems that generate non-consensual intimate imagery took effect on December 2, with fines of up to 35 million euros or 7% of global turnover. The European Commission also sent information requests to Google Play, the Apple App Store, Google Search, and Meta.",
-      "tags": [
-        "policy",
-        "regulation",
-        "eu",
-        "ai-act"
-      ],
-      "title": "EU Ban on AI Nudification Apps Takes Effect",
-      "url": "https://www.technology.org/2026/12/03/eu-ai-act-ban-nudification-apps-takes-effect-dsa-app-stores/",
-      "id": "eu-ban-on-ai-nudification-apps-takes-effect",
-      "added_at": "2026-12-03T11:34:07Z"
-    },
-    {
-      "published_at": "2026-12-02T16:00:00Z",
-      "source": "Interesting Engineering",
-      "summary": "Anthropic says an internal Claude research model produced a counterexample to the invariant subspace problem on Hilbert space, a decades-old open question in functional analysis, with a Lean 4 formalization included. The claim has not been peer reviewed and no independent mathematician has yet confirmed it.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "research",
-        "mathematics"
-      ],
-      "title": "Claude cracks decades-old math problem with new Hilbert space proof",
-      "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
-      "id": "claude-cracks-decades-old-math-problem-with-new-hilbert-space-proof",
-      "added_at": "2026-12-03T11:34:07Z"
-    },
-    {
-      "published_at": "2026-12-01T18:58:11Z",
-      "source": "arXiv",
-      "summary": "A UC Santa Cruz-led team released OpenEmbed, a family of 0.8B to 9B multimodal embedding models built on Qwen3.5, with the full training data, code, and weights open. The 9B model scores 81.1 on MMEB-V2 image tasks and 82.4 on visual-document tasks.",
-      "tags": [
-        "research",
-        "open-source",
-        "embeddings",
-        "multimodal"
-      ],
-      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-      "url": "https://arxiv.org/abs/2612.02432",
-      "id": "openembed-a-family-of-frontier-multimodal-embedding-models-with-open-data-code-a",
-      "added_at": "2026-12-03T11:34:07Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "Machine.net",
-      "summary": "Google DeepMind and Molecule.one paired Gemini 4 Argon with the Maria robotic lab to design, run, and analyze a new one-pot chemistry reaction in about a month, succeeding in six of seven final runs. Human chemists still had to catch an ingredient incompatibility the AI missed, and the results are an unreviewed preprint.",
-      "tags": [
-        "google",
-        "gemini",
-        "research",
-        "science",
-        "robotics"
-      ],
-      "title": "Google's AI and a robot lab found a new way to make drug-like molecules in 31 days. Chemists still had to rescue the first attempt",
-      "url": "https://www.machine.net/news/google-gemini-molecule-one-robot-lab-new-drug-chemistry-reaction-31-days-humans-caught-errors-no-cost-disclosed/",
-      "id": "google-s-ai-and-a-robot-lab-found-a-new-way-to-make-drug-like-molecules-in-31-da",
-      "added_at": "2026-12-03T11:34:07Z"
-    },
-    {
-      "published_at": "2026-12-02T20:20:00Z",
-      "source": "TechProlonged",
-      "summary": "Google expanded free access to Gemini Tasks, its background AI agent that handles multi-step jobs like inbox cleanup and price tracking, from six countries to 190, though the UK, European Economic Area, Switzerland and Nigeria remain excluded.",
-      "tags": [
-        "google",
-        "agents",
-        "gemini"
-      ],
-      "title": "Google makes Gemini Tasks free in 190 countries and territories",
-      "url": "https://techprolonged.com/2026/12/google-makes-gemini-tasks-free-in-190-countries-and-territories/",
-      "id": "google-makes-gemini-tasks-free-in-190-countries-and-territories",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T18:08:35Z",
-      "source": "Reuters",
-      "summary": "Discovery Loop, the AI research startup co-founded by former Google chief scientist Jeff Dean, closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures, one of the largest seed rounds ever, to build AI systems that automate scientific research.",
-      "tags": [
-        "startups",
-        "funding",
-        "research"
-      ],
-      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
-      "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
-      "id": "ex-google-chief-scientist-jeff-dean-s-ai-startup-discovery-loop-raises-1-2-billi",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T13:42:13Z",
-      "source": "MarkTechPost",
-      "summary": "Alibaba's Qwen team released Qwen-Audio-3.1-Live, a hosted full-duplex speech model that listens and speaks simultaneously while handing tasks to a backend agent, priced from $0.00071 per second.",
-      "tags": [
-        "models",
-        "voice",
-        "agents"
-      ],
-      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-      "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/?amp=1",
-      "id": "alibaba-qwen-releases-qwen-audio-3-1-live-a-full-duplex-voice-model-that-talks-w",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T13:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Motional launched a fully driverless robotaxi service in Las Vegas through Uber, its first commercial deployment after rebuilding its self-driving stack around an AI foundation model.",
-      "tags": [
-        "autonomous-vehicles",
-        "robotics",
-        "uber"
-      ],
-      "title": "Motional goes driverless in Las Vegas",
-      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-      "id": "motional-goes-driverless-in-las-vegas",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T12:36:45Z",
-      "source": "Reuters",
-      "summary": "Serve Robotics rolled out its Shared-Space Foundation Model, an end-to-end AI model trained on delivery data from more than 2,000 sidewalk robots that reads social cues via lidar and cameras; the company says it cut supervisor interventions by a third and raised speeds in crowded areas by over 50%.",
-      "tags": [
-        "robotics",
-        "models",
-        "physical-ai"
-      ],
-      "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
-      "url": "https://www.reuters.com/technology/serve-robotics-launches-ai-model-faster-robots-fewer-human-interventions-2026-12-02/",
-      "id": "serve-robotics-launches-ai-model-for-faster-robots-fewer-human-interventions",
-      "added_at": "2026-12-03T08:35:12Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "Berkeley AI Research",
-      "summary": "Berkeley's BAIR lab released FrontierCS 2, a benchmark of 48 open-ended computer-science R&D tasks built by deleting each paper's key contribution from its own repository; Claude Opus 5.5 leads, passing 28 of 48 tasks.",
-      "tags": [
-        "research",
-        "benchmarks",
-        "agents"
-      ],
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-      "id": "delete-the-paper-beat-the-authors-introducing-frontiercs-2",
-      "added_at": "2026-12-03T08:35:12Z"
     }
   ],
-  "link": "archive_20261227_zzs7.json"
+  "link": "archive_20261227_2z47.json"
 }
