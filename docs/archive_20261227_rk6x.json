@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-03T07:05:26Z",
+      "source": "MiniMax",
+      "summary": "MiniMax launches M4, an open-weight natively multimodal mixture-of-experts model with 2.74T total parameters, 66B active per token and a 1M-token context window. The company claims competitive performance on long-horizon coding and agentic tasks, with weights to be released soon.",
+      "tags": [
+        "open-weight",
+        "models",
+        "multimodal"
+      ],
+      "title": "Introducing MiniMax M4",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "id": "introducing-minimax-m4",
+      "added_at": "2026-12-03T20:36:56Z"
+    },
+    {
+      "published_at": "2026-12-03T14:20:00Z",
+      "source": "TechCrunch",
+      "summary": "Automattic acquired Miles, an AI design agent that turns text prompts, existing sites or documents into WordPress site designs exportable as block themes. Founder Andy Peatling, a former Automattic veteran, will keep building Miles alongside other products.",
+      "tags": [
+        "startups",
+        "acquisition",
+        "ai-agents",
+        "wordpress"
+      ],
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "id": "amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-03T08:00:00Z",
+      "source": "Airwars",
+      "summary": "Airwars published an interactive explainer walking through how AI decision-support systems, from anomaly detection and automated translation to social scoring and link analysis, shape military targeting decisions, and where faulty data, automation bias and time pressure can turn civilians into targets.",
+      "tags": [
+        "military-ai",
+        "policy",
+        "research"
+      ],
+      "title": "Anatomy of an AI Kill Chain",
+      "url": "https://ai-killchain.airwars.org/",
+      "id": "anatomy-of-an-ai-kill-chain",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-03T00:44:28Z",
+      "source": "WIRED",
+      "summary": "ClientEarth and Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI is failing to disclose or mitigate the climate impact of its data-center build-out, estimating its emissions could exceed 127 million tons of CO2 equivalent by 2030. The complaint carries no legal force but asks UN experts to press OpenAI for transparency.",
+      "tags": [
+        "policy",
+        "openai",
+        "climate",
+        "regulation"
+      ],
+      "title": "New human rights complaint targets OpenAI's emissions",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions",
+      "id": "new-human-rights-complaint-targets-openai-s-emissions",
+      "added_at": "2026-12-03T14:39:40Z"
+    },
+    {
+      "published_at": "2026-12-02T16:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Instagram will limit the reach of realistic AI-generated content that lacks proper disclosure, making it ineligible for recommendations, and will warn creators before publishing when files carry AI signals. Facebook is replacing its 'AI creator' label with 'AI-generated Page' for pages posting AI-generated people.",
+      "tags": [
+        "meta",
+        "policy",
+        "ai-generated-content",
+        "social-media"
+      ],
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "id": "instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "added_at": "2026-12-03T14:39:40Z"
+    }
+  ],
+  "link": "archive_20261227_2z47.json"
+}
