@@ -1,6 +1,104 @@
 {
   "records": [
     {
+      "title": "Cost to insure Oracle and SpaceX debt hits records, SoftBank's at highest since 2009",
+      "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
+      "source": "Stock Analysis",
+      "summary": "The cost of insuring major AI spenders' debt against default has climbed to records, with Oracle above 4.2% and SpaceX above 3% in December, the Financial Times reports. Morgan Stanley expects AI-linked debt sales to reach about $940 billion in 2027.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "infrastructure",
+        "finance",
+        "oracle"
+      ],
+      "id": "cost-to-insure-oracle-and-spacex-debt-hits-records-softbank-s-at-highest-since-2",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "BYD Rolls Out Free City Driving Assistance",
+      "url": "https://timesof.ai/2026/12/byd-free-city-navigation-gods-eye-c-3-million-users",
+      "source": "Times of AI",
+      "summary": "BYD began rolling out free-for-life city navigation-assisted driving to about 3 million users of its entry-level, camera-only God's Eye C system in China, in batches through February 2027. It also introduced the God's Eye B6 mixture-of-experts foundation model for its driving tiers.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "byd",
+        "autonomous-driving",
+        "china"
+      ],
+      "id": "byd-rolls-out-free-city-driving-assistance",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://aitechnews.digital/story/japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai-d796101a6526/",
+      "source": "Nippon.com",
+      "summary": "Dictionary publisher Sanseido chose gyurareru, slang for being bested or made obsolete by AI, as its word of the year for 2026. The verb blends part of the Japanese pronunciation of singularity with a passive suffix.",
+      "published_at": "2026-12-27T09:16:39Z",
+      "tags": [
+        "japan",
+        "jobs",
+        "culture"
+      ],
+      "id": "japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-your-job-to-ai",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "Musk shares Grok 4.8 internal benchmark scores: multiple evaluations already surpass Gemini 4 Neon, 3.6 trillion version in-training model matches the rumored Neon 2",
+      "url": "https://en.theblockbeats.news/flash/384887",
+      "source": "BlockBeats",
+      "summary": "Elon Musk shared an internal Artificial Analysis chart putting the unreleased 1.8-trillion-parameter Grok 4.8 at 56.8, sixth among 47 flagship models and well above Grok 4.7's 34.4. The scores are Musk's own, not an independent leaderboard listing.",
+      "published_at": "2026-12-27T06:24:32Z",
+      "tags": [
+        "xai",
+        "grok",
+        "benchmarks"
+      ],
+      "id": "musk-shares-grok-4-8-internal-benchmark-scores-multiple-evaluations-already-surp",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "Recent data breaches in Singapore involved use of AI-enabled tools including agentic offensive frameworks: SPF, CSA",
+      "url": "https://thenordskov.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+      "source": "CNA",
+      "summary": "Singapore police and the Cyber Security Agency said a recent spate of data breaches involved AI-enabled agentic offensive frameworks, particularly ARTEX, believed deployed by overseas threat actors. Police say they have identified individuals who may be linked to certain attacks.",
+      "published_at": "2026-12-27T04:48:00Z",
+      "tags": [
+        "security",
+        "singapore",
+        "agents"
+      ],
+      "id": "recent-data-breaches-in-singapore-involved-use-of-ai-enabled-tools-including-age",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "OpenAI's Tibo announces a third holiday Codex usage-limit reset by 4pm PST on December 27 after the Plus reset got stuck",
+      "url": "https://sysnote.net/news/openai-s-tibo-announces-a-third-holiday-codex-usage-limit-reset-by-4pm-pst-on-de",
+      "source": "sysnote",
+      "summary": "OpenAI Codex lead Thibault Sottiaux announced a third one-time holiday usage-limit reset landing by 4pm PST on December 27, after the previous reset got stuck for Plus accounts. It is a promotional refill, not a permanent limit increase.",
+      "published_at": "2026-12-27T01:21:00Z",
+      "tags": [
+        "openai",
+        "codex",
+        "chatgpt"
+      ],
+      "id": "openai-s-tibo-announces-a-third-holiday-codex-usage-limit-reset-by-4pm-pst-on-de",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
+      "title": "Xingtuo raised nearly 2 billion yuan ahead of a planned listing",
+      "url": "https://operatorinsider.com/story/xingtuo-raises-nearly-2-billion-yuan-ahead-of-a-planned-listing",
+      "source": "Operator Insider",
+      "summary": "Chengdu-based Xingtuo Microelectronics raised roughly 2 billion yuan, about $282 million, in a pre-IPO round announced December 21 to expand production of interconnect chips used in AI data centers, robots and EVs. Investors and valuation were not disclosed.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "tags": [
+        "funding",
+        "chips",
+        "china"
+      ],
+      "id": "xingtuo-raised-nearly-2-billion-yuan-ahead-of-a-planned-listing",
+      "added_at": "2026-12-27T20:39:16Z"
+    },
+    {
       "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
       "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
       "source": "The Decoder",
@@ -14310,105 +14408,7 @@
       "url": "https://www.pymnts.com/news/investment-tracker/2026/ai-inference-startup-baseten-raises-3-billion/",
       "id": "ai-inference-startup-baseten-raises-3-billion",
       "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "Seeking Alpha",
-      "summary": "Former Google chief scientist Jeff Dean's new startup Discovery Loop raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures to build AI that automates scientific and engineering problem-solving.",
-      "tags": [
-        "funding",
-        "startups",
-        "jeff-dean"
-      ],
-      "title": "Former Google chief scientist Jeff Dean raises $1.2B for new AI startup Discovery Loop",
-      "url": "https://seekingalpha.com/news/4679217-former-google-chief-scientist-dean-raises-1_2b-for-new-ai-focused-startup",
-      "id": "former-google-chief-scientist-jeff-dean-raises-1-2b-for-new-ai-startup-discovery",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "Smithsonian Magazine",
-      "summary": "Unreleased Claude models discovered a theoretical quantum attack on lattice-based post-quantum standards ML-KEM and ML-DSA. Experts say it poses no practical threat today but supports migrating to post-quantum cryptography.",
-      "tags": [
-        "anthropic",
-        "security",
-        "cryptography"
-      ],
-      "title": "Anthropic says its AI found a theoretical way to crack certain advanced encryption systems",
-      "url": "https://www.smithsonianmag.com/smart-news/anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encryption-systems-heres-what-to-know-180989971/",
-      "id": "anthropic-says-its-ai-found-a-theoretical-way-to-crack-certain-advanced-encrypti",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Senator Elizabeth Warren said Nvidia CEO Jensen Huang demonstrably lied in sworn Senate testimony about chip sales to China and said she will discuss a Justice Department referral for prosecution.",
-      "tags": [
-        "nvidia",
-        "policy",
-        "congress"
-      ],
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "id": "jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "TechMonitor",
-      "summary": "Claude models including Opus, Sonnet, Haiku and Fable are now available on-premises in customers' own data centers via AWS AI Factories and Bedrock, with Claude Managed Agents in preview.",
-      "tags": [
-        "aws",
-        "anthropic",
-        "enterprise"
-      ],
-      "title": "AWS expands collaboration with Anthropic to deliver on-premises AI",
-      "url": "https://www.techmonitor.ai/news/aws-expands-collaboration-with-anthropic-to-deliver-on-premises-ai",
-      "id": "aws-expands-collaboration-with-anthropic-to-deliver-on-premises-ai",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-03T15:00:00Z",
-      "source": "TechCrunch",
-      "summary": "Vibe-coding startups such as Emergent now let users run AI-optimized Google Ads from their apps, following Replit, while researchers warn the model could flood the web with spammy AI-built sites.",
-      "tags": [
-        "vibe-coding",
-        "advertising",
-        "startups"
-      ],
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "id": "vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-02T15:00:00Z",
-      "source": "Perplexity",
-      "summary": "Perplexity published a postmortem of a two-week autonomous LLM-driven attack that peaked at about 48,000 requests in 13 minutes hunting for Amazon Bedrock credentials; all probes were blocked, and two other companies were also targeted.",
-      "tags": [
-        "security",
-        "perplexity",
-        "ai-agents"
-      ],
-      "title": "How Perplexity defended against an autonomous AI attacker",
-      "url": "https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "id": "how-perplexity-defended-against-an-autonomous-ai-attacker",
-      "added_at": "2026-12-04T05:39:05Z"
-    },
-    {
-      "published_at": "2026-12-02T15:00:00Z",
-      "source": "OpenAI",
-      "summary": "Salesforce workflows are coming to ChatGPT via a plugin and dots agents, while Salesforce rolls out ChatGPT Enterprise and Codex to all of its staff.",
-      "tags": [
-        "openai",
-        "salesforce",
-        "enterprise"
-      ],
-      "title": "OpenAI and Salesforce expand their partnership",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
-      "id": "openai-and-salesforce-expand-their-partnership",
-      "added_at": "2026-12-04T05:39:05Z"
     }
   ],
-  "link": "archive_20261227_bkuq.json"
+  "link": "archive_20261227_8xf4.json"
 }
