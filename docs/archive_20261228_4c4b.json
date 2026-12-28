@@ -1,0 +1,143 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "Intuit and OpenAI open-sourced NightFalcon, an AI security-review harness that coordinates agents to trace vulnerabilities spanning multiple services; Intuit says 87% of its closed findings were confirmed vulnerabilities that were fixed.",
+      "tags": [
+        "openai",
+        "intuit",
+        "security"
+      ],
+      "title": "Intuit and OpenAI open-source NightFalcon to hunt security gaps across business workflows",
+      "url": "https://cryptobriefing.com/intuit-openai-nightfalcon-workflow-security/",
+      "id": "intuit-and-openai-open-source-nightfalcon-to-hunt-security-gaps-across-business",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "OpenBMB released MiniCPM5-15B-A2.5B, a sparse mixture-of-experts model with 15B total and 2.5B active parameters designed for on-device agents, scoring 11 on Artificial Analysis's Intelligence Index, the highest for an open-weight model in its size class.",
+      "tags": [
+        "open-models",
+        "on-device"
+      ],
+      "title": "OpenBMB's MiniCPM5-15B-A2.5B tops small open-weight models on AI index",
+      "url": "https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/",
+      "id": "openbmb-s-minicpm5-15b-a2-5b-tops-small-open-weight-models-on-ai-index",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Daily AI Brief",
+      "summary": "Tencent Robotics X and partners open-sourced Hy-Embodied-Apexio-1.0, a layered embodied AI architecture for robots that keeps perception running continuously and calls on a reasoning model only when needed, cutting reasoning token use by about 74% in tests.",
+      "tags": [
+        "tencent",
+        "robotics",
+        "open-source"
+      ],
+      "title": "Tencent open-sources Apexio, a layered robot AI architecture that keeps perception always on",
+      "url": "https://dailyaibrief.com/news/tencent-open-sources-hy-embodied-apexio-robot-architecture-klTHfnQN",
+      "id": "tencent-open-sources-apexio-a-layered-robot-ai-architecture-that-keeps-perceptio",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-02T20:00:00Z",
+      "source": "Data Center Dynamics",
+      "summary": "Meta is reportedly nearing a five-year deal worth tens of billions of dollars to lease about 375MW of Google TPU capacity from Crux AI, a Blackstone- and Alphabet-backed venture, plus a separate Google Cloud capacity agreement of similar size.",
+      "tags": [
+        "meta",
+        "google",
+        "infrastructure"
+      ],
+      "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
+      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
+      "id": "meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "YourStory",
+      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native office apps inside its AWS Quick workspace where AI agents co-edit files with their own cursor and tracked changes; Quick Docs enters customer preview in December, the others in January 2027.",
+      "tags": [
+        "aws",
+        "agents"
+      ],
+      "title": "AI-native office apps: Amazon challenges Microsoft and Google",
+      "url": "https://yourstory.com/ai-story/ai-native-office-apps-amazon-microsoft-google",
+      "id": "ai-native-office-apps-amazon-challenges-microsoft-and-google",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-04T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "AI safety researchers say the main barrier to a rogue self-replicating agent is mundane: it would need money and identity checks to rent compute, even as models get much better at self-replication.",
+      "tags": [
+        "ai-safety",
+        "ai-agents",
+        "compute"
+      ],
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T07:13:02Z",
+      "source": "TechNode",
+      "summary": "DeepSeek published a systemic-risk policy that sorts each model release into three tiers across cyber, chemical/biological, manipulation and loss-of-control risks; top-tier models may not be released as open weights without a documented safety margin, though the company says it remains committed to open weights.",
+      "tags": [
+        "deepseek",
+        "open-weights",
+        "ai-safety"
+      ],
+      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
+      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
+      "id": "deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T05:00:00Z",
+      "source": "Neowin",
+      "summary": "Microsoft released MAI Transcribe 2.5 in public preview, a speech-to-text model covering 65 languages with improved speaker diarization, still priced at $0.10 per hour of audio.",
+      "tags": [
+        "microsoft",
+        "speech-to-text",
+        "models"
+      ],
+      "title": "Microsoft's new MAI-Transcribe-2.5 model can transcribe an hour of audio in under 6 seconds",
+      "url": "https://www.neowin.net/news/microsofts-new-mai-transcribe-25-model-can-transcribe-an-hour-of-audio-in-under-6-seconds/",
+      "id": "microsoft-s-new-mai-transcribe-2-5-model-can-transcribe-an-hour-of-audio-in-unde",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-04T01:00:00Z",
+      "source": "Nasdaq",
+      "summary": "Nasdaq announced Anthropic will join the Nasdaq-100 index before the market opens on December 21, weeks after its IPO, under the index's fast-entry rules for large new listings.",
+      "tags": [
+        "anthropic",
+        "nasdaq-100",
+        "ipo"
+      ],
+      "title": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "id": "anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-dec",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-03T18:40:11Z",
+      "source": "Engadget",
+      "summary": "Meta CTO Andrew Bosworth said he would consider a larger, smartphone-like device built around the Muse AI agent, as Meta reorganizes its hardware around Muse-centered devices including the new $299 Muse Charm.",
+      "tags": [
+        "meta",
+        "muse",
+        "ai-hardware"
+      ],
+      "title": "Meta won't rule out a phone-like device for Muse AI",
+      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+      "id": "meta-won-t-rule-out-a-phone-like-device-for-muse-ai",
+      "added_at": "2026-12-04T14:47:55Z"
+    }
+  ],
+  "link": "archive_20261228_loot.json"
+}

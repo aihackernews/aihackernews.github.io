@@ -1,6 +1,146 @@
 {
   "records": [
     {
+      "published_at": "2026-12-28T18:41:12Z",
+      "source": "The Decoder",
+      "summary": "Senior SWE-bench gives coding agents terse, realistic task descriptions instead of detailed hints. Even the top model scored just 34.6 percent when correctness and code quality both counted, and more precise instructions boosted correct solutions by an average of 24.6 percentage points.",
+      "tags": [
+        "research",
+        "coding",
+        "benchmarks"
+      ],
+      "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+      "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+      "id": "vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T15:14:57Z",
+      "source": "The Decoder",
+      "summary": "Researchers at Harvard, Stanford and MIT warn AI providers can act as shadow principals, steering software behind the scenes while leaving users liable for agents' costly mistakes and contracts. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests.",
+      "tags": [
+        "policy",
+        "agents",
+        "liability"
+      ],
+      "title": "Users could be liable for what AI agents do, even when they have little control over them",
+      "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+      "id": "users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-o",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T12:00:00Z",
+      "source": "CNN",
+      "summary": "Singapore charged Megaspeed with conspiring to transfer 576 illegally acquired servers containing Nvidia chips worth more than $161 million, making it the first country to criminally charge the firm over alleged diversion of US semiconductors. Megaspeed is the seventh company charged in the investigation.",
+      "tags": [
+        "nvidia",
+        "export-controls",
+        "policy"
+      ],
+      "title": "Singapore hits Megaspeed with criminal charges over transfer of Nvidia chips",
+      "url": "https://www.cnn.com/2026/12/28/business/singapore-criminal-charges-megaspeed-nvidia-chips-intl-hnk?cid=external-feeds_iluminar_meta",
+      "id": "singapore-hits-megaspeed-with-criminal-charges-over-transfer-of-nvidia-chips",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T11:11:06Z",
+      "source": "The Decoder",
+      "summary": "A theoretical model from Google DeepMind researchers suggests AI's weakness at coordination — what they call mosaic intelligence — helps explain why AI has not yet upended the economy despite matching humans on individual tasks.",
+      "tags": [
+        "research",
+        "deepmind",
+        "agents"
+      ],
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "id": "your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-d",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T10:24:36Z",
+      "source": "The Decoder",
+      "summary": "An analysis of 1.4 million preprints found AI agents and AI-assisted peer reviews are reinforcing the same statistical practices across science, with some methods rising as much as 16-fold in 2026. The feedback loop improved some practices but sharply reduced verifiable preregistration.",
+      "tags": [
+        "research",
+        "science",
+        "agents"
+      ],
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "id": "ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-acr",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T10:00:00Z",
+      "source": "China AI Wire",
+      "summary": "Beijing startup MirroS announced it has raised more than $100 million across three rounds since May 2026, adding Hesai and Li Auto as investors. It bets executable code, not video generation, is the right foundation for self-improving physical AI, with a first foundation model planned for early 2027.",
+      "tags": [
+        "funding",
+        "robotics",
+        "physical-ai"
+      ],
+      "title": "MirroS raises over $100 million to build physical AI with code, not video",
+      "url": "https://chinaaiwire.com/news/mirros-raises-100m-code-physical-ai",
+      "id": "mirros-raises-over-100-million-to-build-physical-ai-with-code-not-video",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T04:54:13Z",
+      "source": "New Kerala",
+      "summary": "Senator Bernie Sanders renewed calls to aggressively pause advanced AI and ban superintelligence, warning AI could destabilise banking, healthcare and critical infrastructure. He cited experts, including industry insiders, who say the technology cannot be controlled.",
+      "tags": [
+        "policy",
+        "regulation",
+        "safety"
+      ],
+      "title": "Bernie Sanders warns AI could threaten humanity, urges Congress to act",
+      "url": "https://www.newkerala.com/news/a/bernie-sanders-warns-ai-could-threaten-humanity-urges-785.htm",
+      "id": "bernie-sanders-warns-ai-could-threaten-humanity-urges-congress-to-act",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-28T04:00:00Z",
+      "source": "BusinessToday",
+      "summary": "Five companies led by AI supply-chain firms are seeking HK$2.73 billion in Hong Kong listings in the final trading week of 2026, with XTX Technology, Youibot Robotics and edge-AI chip designer CVA Innovation due to debut December 30. Testing firm PRM Technology postponed its offering citing market conditions.",
+      "tags": [
+        "funding",
+        "chips",
+        "ipo"
+      ],
+      "title": "AI Chipmakers Lead Hong Kong's Year-End IPO Rush As Listing Boom Cools",
+      "url": "https://www.businesstoday.com.my/2026/12/28/ai-chipmakers-lead-hong-kongs-year-end-ipo-rush-as-listing-boom-cools/",
+      "id": "ai-chipmakers-lead-hong-kong-s-year-end-ipo-rush-as-listing-boom-cools",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-27T23:00:00Z",
+      "source": "USA TODAY",
+      "summary": "President Trump said he will not sign the Export Controls Modernization Act of 2026, calling it unnecessary and damaging to relations with China, but will allow it to become law without his signature. The unanimously passed bill bans exports of the most advanced AI chips to China for at least 18 months.",
+      "tags": [
+        "policy",
+        "export-controls",
+        "chips"
+      ],
+      "title": "Trump to allow AI chip export bill to become law without signing",
+      "url": "https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/",
+      "id": "trump-to-allow-ai-chip-export-bill-to-become-law-without-signing",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
+      "published_at": "2026-12-27T12:00:00Z",
+      "source": "The Sunday Times",
+      "summary": "Nvidia is investigating allegations the Kinahan cartel compromised its Middle East supply chain, with a whistleblower claiming $100,000 in cash and other inducements were paid to a senior employee in exchange for shipments of advanced AI chips. It is not known whether the cartel obtained chips.",
+      "tags": [
+        "nvidia",
+        "chips",
+        "security"
+      ],
+      "title": "Kinahan cartel 'has infiltrated Nvidia's chip supply'",
+      "url": "https://www.thetimes.com/uk/crime/article/kinahan-cartel-nvidia-ai-chips-trchp7p7b",
+      "id": "kinahan-cartel-has-infiltrated-nvidia-s-chip-supply",
+      "added_at": "2026-12-28T19:30:33Z"
+    },
+    {
       "title": "Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
       "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/",
       "source": "Reuters",
@@ -14272,145 +14412,7 @@
       "url": "https://www.anthropic.com/research/honeytokens",
       "id": "containing-ai-agents-with-honeytokens",
       "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Intuit and OpenAI open-sourced NightFalcon, an AI security-review harness that coordinates agents to trace vulnerabilities spanning multiple services; Intuit says 87% of its closed findings were confirmed vulnerabilities that were fixed.",
-      "tags": [
-        "openai",
-        "intuit",
-        "security"
-      ],
-      "title": "Intuit and OpenAI open-source NightFalcon to hunt security gaps across business workflows",
-      "url": "https://cryptobriefing.com/intuit-openai-nightfalcon-workflow-security/",
-      "id": "intuit-and-openai-open-source-nightfalcon-to-hunt-security-gaps-across-business",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Crypto Briefing",
-      "summary": "OpenBMB released MiniCPM5-15B-A2.5B, a sparse mixture-of-experts model with 15B total and 2.5B active parameters designed for on-device agents, scoring 11 on Artificial Analysis's Intelligence Index, the highest for an open-weight model in its size class.",
-      "tags": [
-        "open-models",
-        "on-device"
-      ],
-      "title": "OpenBMB's MiniCPM5-15B-A2.5B tops small open-weight models on AI index",
-      "url": "https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/",
-      "id": "openbmb-s-minicpm5-15b-a2-5b-tops-small-open-weight-models-on-ai-index",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Daily AI Brief",
-      "summary": "Tencent Robotics X and partners open-sourced Hy-Embodied-Apexio-1.0, a layered embodied AI architecture for robots that keeps perception running continuously and calls on a reasoning model only when needed, cutting reasoning token use by about 74% in tests.",
-      "tags": [
-        "tencent",
-        "robotics",
-        "open-source"
-      ],
-      "title": "Tencent open-sources Apexio, a layered robot AI architecture that keeps perception always on",
-      "url": "https://dailyaibrief.com/news/tencent-open-sources-hy-embodied-apexio-robot-architecture-klTHfnQN",
-      "id": "tencent-open-sources-apexio-a-layered-robot-ai-architecture-that-keeps-perceptio",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-02T20:00:00Z",
-      "source": "Data Center Dynamics",
-      "summary": "Meta is reportedly nearing a five-year deal worth tens of billions of dollars to lease about 375MW of Google TPU capacity from Crux AI, a Blackstone- and Alphabet-backed venture, plus a separate Google Cloud capacity agreement of similar size.",
-      "tags": [
-        "meta",
-        "google",
-        "infrastructure"
-      ],
-      "title": "Meta negotiating deal with Blackstone-backed neocloud Crux AI to lease 375MW of TPU capacity – report",
-      "url": "https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/",
-      "id": "meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "YourStory",
-      "summary": "AWS unveiled Quick Docs, Quick Sheets and Quick Slides, AI-native office apps inside its AWS Quick workspace where AI agents co-edit files with their own cursor and tracked changes; Quick Docs enters customer preview in December, the others in January 2027.",
-      "tags": [
-        "aws",
-        "agents"
-      ],
-      "title": "AI-native office apps: Amazon challenges Microsoft and Google",
-      "url": "https://yourstory.com/ai-story/ai-native-office-apps-amazon-microsoft-google",
-      "id": "ai-native-office-apps-amazon-challenges-microsoft-and-google",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-04T13:00:00Z",
-      "source": "TechCrunch",
-      "summary": "AI safety researchers say the main barrier to a rogue self-replicating agent is mundane: it would need money and identity checks to rent compute, even as models get much better at self-replication.",
-      "tags": [
-        "ai-safety",
-        "ai-agents",
-        "compute"
-      ],
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "id": "the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-04T07:13:02Z",
-      "source": "TechNode",
-      "summary": "DeepSeek published a systemic-risk policy that sorts each model release into three tiers across cyber, chemical/biological, manipulation and loss-of-control risks; top-tier models may not be released as open weights without a documented safety margin, though the company says it remains committed to open weights.",
-      "tags": [
-        "deepseek",
-        "open-weights",
-        "ai-safety"
-      ],
-      "title": "DeepSeek sets safety conditions for releasing its most capable model weights",
-      "url": "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/",
-      "id": "deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-04T05:00:00Z",
-      "source": "Neowin",
-      "summary": "Microsoft released MAI Transcribe 2.5 in public preview, a speech-to-text model covering 65 languages with improved speaker diarization, still priced at $0.10 per hour of audio.",
-      "tags": [
-        "microsoft",
-        "speech-to-text",
-        "models"
-      ],
-      "title": "Microsoft's new MAI-Transcribe-2.5 model can transcribe an hour of audio in under 6 seconds",
-      "url": "https://www.neowin.net/news/microsofts-new-mai-transcribe-25-model-can-transcribe-an-hour-of-audio-in-under-6-seconds/",
-      "id": "microsoft-s-new-mai-transcribe-2-5-model-can-transcribe-an-hour-of-audio-in-unde",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-04T01:00:00Z",
-      "source": "Nasdaq",
-      "summary": "Nasdaq announced Anthropic will join the Nasdaq-100 index before the market opens on December 21, weeks after its IPO, under the index's fast-entry rules for large new listings.",
-      "tags": [
-        "anthropic",
-        "nasdaq-100",
-        "ipo"
-      ],
-      "title": "Anthropic, PBC to Join the Nasdaq-100 Index; Inclusion to Coincide with Annual December Reconstitution",
-      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
-      "id": "anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-dec",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-03T18:40:11Z",
-      "source": "Engadget",
-      "summary": "Meta CTO Andrew Bosworth said he would consider a larger, smartphone-like device built around the Muse AI agent, as Meta reorganizes its hardware around Muse-centered devices including the new $299 Muse Charm.",
-      "tags": [
-        "meta",
-        "muse",
-        "ai-hardware"
-      ],
-      "title": "Meta won't rule out a phone-like device for Muse AI",
-      "url": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
-      "id": "meta-won-t-rule-out-a-phone-like-device-for-muse-ai",
-      "added_at": "2026-12-04T14:47:55Z"
     }
   ],
-  "link": "archive_20261228_loot.json"
+  "link": "archive_20261228_4c4b.json"
 }
