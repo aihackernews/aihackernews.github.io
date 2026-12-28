@@ -1,6 +1,94 @@
 {
   "records": [
     {
+      "title": "Dexmal Open-Sources DM1-Flash, a 5B Robot Model That Trades Accuracy for Speed",
+      "url": "https://therobotdaily.com/dexmal-dm1-flash-5b-open-robot-model-apache",
+      "source": "The Robot Daily",
+      "summary": "Dexmal released DM1-Flash, a 5-billion-parameter robot foundation model with Apache 2.0 weights and inference code on GitHub and Hugging Face. In Dexmal's own evaluation it completed 62.92% of 534 zero-shot real-world manipulation trials, prioritizing throughput over frontier accuracy.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "robotics",
+        "open-source",
+        "embodied-ai"
+      ],
+      "id": "dexmal-open-sources-dm1-flash-a-5b-robot-model-that-trades-accuracy-for-speed",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
+      "title": "DT-OCR-1.0: Ant Opens 0.8B Document OCR Weights",
+      "url": "https://supercrzy.com/news/ant-dt-ocr-08b-open-weights-benchmark",
+      "source": "SUPERCRZY",
+      "summary": "Ant Digital Technologies released DT-OCR-1.0 weights and code under Apache 2.0, a 0.8B model fine-tuned from Qwen3.5 for printed text, tables and formulas. Ant reports 97.83 overall on OmniDocBench v1.6, ranking first in its comparison.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ocr",
+        "open-source",
+        "ant-group",
+        "document-ai"
+      ],
+      "id": "dt-ocr-1-0-ant-opens-0-8b-document-ocr-weights",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
+      "title": "Higgsfield MCP 3.0 puts /anime, /3d, /use-roblox and /music inside Claude chat",
+      "url": "https://poixeai.github.io/blog/posts/en/higgsfield-mcp-3-0-claude-chat/",
+      "source": "Poixe AI Blog",
+      "summary": "Higgsfield announced MCP 3.0 on December 27, adding anime, 3D, Roblox, music and sound-effect commands inside Claude chat via its custom connector. Generations run on Higgsfield credits, with skills instructed to estimate cost and wait for approval.",
+      "published_at": "2026-12-27T18:02:00Z",
+      "tags": [
+        "higgsfield",
+        "claude",
+        "mcp",
+        "creative-tools"
+      ],
+      "id": "higgsfield-mcp-3-0-puts-anime-3d-use-roblox-and-music-inside-claude-chat",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "summary": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, amid breaches across Japan, South Korea, Singapore and Australia. The incidents put millions of people's personal information at risk across the region.",
+      "published_at": "2026-12-27T17:00:00Z",
+      "tags": [
+        "cybersecurity",
+        "asia",
+        "ai-attacks"
+      ],
+      "id": "asia-pacific-ends-2026-on-high-cyber-alert",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
+      "title": "A Seoul lab is moving away from Claude over idea-leak fears",
+      "url": "https://www.llms.blog/posts/a-seoul-lab-is-moving-away-from-claude-over-idea-leak-fears",
+      "source": "LLMs Blog",
+      "summary": "Seoul National University computational biologist Martin Steinegger said his lab is moving away from Claude after unsolicited Anthropic emails about research ideas discussed only in Claude, while noting he cannot prove a connection. He also criticized Anthropic for restricting research while competing with academic labs.",
+      "published_at": "2026-12-27T03:06:54Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "research",
+        "privacy"
+      ],
+      "id": "a-seoul-lab-is-moving-away-from-claude-over-idea-leak-fears",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
+      "title": "AI pushes global 2026 venture capital mega rounds to record $410 billion: S&P Global",
+      "url": "https://www.thehindubusinessline.com/info-tech/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-sp-global/article71859019.ece",
+      "source": "The Hindu BusinessLine",
+      "summary": "AI drove global venture and private-equity mega rounds to a record $410.24 billion across 82 deals through November 30, 2026, according to S&P Global Market Intelligence. OpenAI and Anthropic together accounted for about 46% of the capital.",
+      "published_at": "2026-12-26T12:00:00Z",
+      "tags": [
+        "funding",
+        "venture-capital",
+        "openai",
+        "anthropic"
+      ],
+      "id": "ai-pushes-global-2026-venture-capital-mega-rounds-to-record-410-billion-s-p-glob",
+      "added_at": "2026-12-28T20:34:54Z"
+    },
+    {
       "published_at": "2026-12-28T18:41:12Z",
       "source": "The Decoder",
       "summary": "Senior SWE-bench gives coding agents terse, realistic task descriptions instead of detailed hints. Even the top model scored just 34.6 percent when correctness and code quality both counted, and more precise instructions boosted correct solutions by an average of 24.6 percentage points.",
@@ -14332,87 +14420,7 @@
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
       "id": "claude-platform-terraform-provider-enters-beta",
       "added_at": "2026-12-04T20:36:02Z"
-    },
-    {
-      "published_at": "2026-12-04T12:28:00Z",
-      "source": "Morningstar",
-      "summary": "The Wall Street Journal reported OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, sending AI stocks lower on concerns about the sustainability of AI spending.",
-      "tags": [
-        "openai",
-        "business"
-      ],
-      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
-      "url": "https://www.morningstar.com/news/marketwatch/20261204142/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances",
-      "id": "nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openai-s-fi",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "Reuters",
-      "summary": "King Charles and leaders from Nvidia, OpenAI, Google DeepMind and Anthropic unveiled ten voluntary principles for responsible AI development, calling for systems that are safe, honest and transparent by design with humans keeping control.",
-      "tags": [
-        "policy",
-        "ai-safety"
-      ],
-      "title": "King Charles unveiling 'human-centered' AI principles with tech giants",
-      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
-      "id": "king-charles-unveiling-human-centered-ai-principles-with-tech-giants",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-04T03:05:00Z",
-      "source": "Reuters",
-      "summary": "Trump administration officials met representatives of SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic to discuss implementing the AI accord, with signatories agreeing to internal safety controls, external auditors and board-level compliance reviews by early 2027.",
-      "tags": [
-        "policy",
-        "ai-safety"
-      ],
-      "title": "US administration officials met with signers of AI accord on Thursday",
-      "url": "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/",
-      "id": "us-administration-officials-met-with-signers-of-ai-accord-on-thursday",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T14:00:00Z",
-      "source": "Data Center Dynamics",
-      "summary": "OpenAI is reportedly in talks to deploy about 300MW of its custom Jalapeño inference chips at SB Energy's 1.2GW Stargate data center in Milam County, Texas, in what would be the first large-scale rollout of its own AI accelerators.",
-      "tags": [
-        "openai",
-        "infrastructure",
-        "chips"
-      ],
-      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at 'Freebird' data center in Texas - report",
-      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
-      "id": "openai-in-talks-with-sb-energy-for-300mw-jalape-o-chip-deployment-at-freebird-da",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Reuters",
-      "summary": "Anthropic plans to open a small applied frontier AI lab in India in early 2027, where local engineers will work with government agencies, research institutions and non-profits on public services, healthcare, agriculture, education and cybersecurity.",
-      "tags": [
-        "anthropic",
-        "india"
-      ],
-      "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
-      "url": "https://www.reuters.com/world/india/anthropic-launch-applied-frontier-ai-lab-india-early-2027-2026-12-03/",
-      "id": "anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027",
-      "added_at": "2026-12-04T17:36:10Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Anthropic",
-      "summary": "Anthropic's Frontier Red Team showed that planting decoy secrets (honeytokens) wired to inference hooks would have stopped about 93% of AI agent sandbox escapes in testing, and released an open-source Rust implementation of the technique.",
-      "tags": [
-        "anthropic",
-        "ai-safety",
-        "agents"
-      ],
-      "title": "Containing AI agents with honeytokens",
-      "url": "https://www.anthropic.com/research/honeytokens",
-      "id": "containing-ai-agents-with-honeytokens",
-      "added_at": "2026-12-04T17:36:10Z"
     }
   ],
-  "link": "archive_20261228_4c4b.json"
+  "link": "archive_20261228_zjee.json"
 }

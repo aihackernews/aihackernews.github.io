@@ -1,0 +1,85 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-04T12:28:00Z",
+      "source": "Morningstar",
+      "summary": "The Wall Street Journal reported OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, sending AI stocks lower on concerns about the sustainability of AI spending.",
+      "tags": [
+        "openai",
+        "business"
+      ],
+      "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI's finances",
+      "url": "https://www.morningstar.com/news/marketwatch/20261204142/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances",
+      "id": "nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openai-s-fi",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Reuters",
+      "summary": "King Charles and leaders from Nvidia, OpenAI, Google DeepMind and Anthropic unveiled ten voluntary principles for responsible AI development, calling for systems that are safe, honest and transparent by design with humans keeping control.",
+      "tags": [
+        "policy",
+        "ai-safety"
+      ],
+      "title": "King Charles unveiling 'human-centered' AI principles with tech giants",
+      "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+      "id": "king-charles-unveiling-human-centered-ai-principles-with-tech-giants",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-04T03:05:00Z",
+      "source": "Reuters",
+      "summary": "Trump administration officials met representatives of SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic to discuss implementing the AI accord, with signatories agreeing to internal safety controls, external auditors and board-level compliance reviews by early 2027.",
+      "tags": [
+        "policy",
+        "ai-safety"
+      ],
+      "title": "US administration officials met with signers of AI accord on Thursday",
+      "url": "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/",
+      "id": "us-administration-officials-met-with-signers-of-ai-accord-on-thursday",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T14:00:00Z",
+      "source": "Data Center Dynamics",
+      "summary": "OpenAI is reportedly in talks to deploy about 300MW of its custom Jalapeño inference chips at SB Energy's 1.2GW Stargate data center in Milam County, Texas, in what would be the first large-scale rollout of its own AI accelerators.",
+      "tags": [
+        "openai",
+        "infrastructure",
+        "chips"
+      ],
+      "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at 'Freebird' data center in Texas - report",
+      "url": "https://www.datacenterdynamics.com/en/news/openai-in-talks-with-sb-energy-for-300mw-jalape%C3%B1o-chip-deployment-at-freebird-data-center-in-texas-report/",
+      "id": "openai-in-talks-with-sb-energy-for-300mw-jalape-o-chip-deployment-at-freebird-da",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Reuters",
+      "summary": "Anthropic plans to open a small applied frontier AI lab in India in early 2027, where local engineers will work with government agencies, research institutions and non-profits on public services, healthcare, agriculture, education and cybersecurity.",
+      "tags": [
+        "anthropic",
+        "india"
+      ],
+      "title": "Anthropic to launch applied frontier AI lab in India in early 2027",
+      "url": "https://www.reuters.com/world/india/anthropic-launch-applied-frontier-ai-lab-india-early-2027-2026-12-03/",
+      "id": "anthropic-to-launch-applied-frontier-ai-lab-in-india-in-early-2027",
+      "added_at": "2026-12-04T17:36:10Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Anthropic",
+      "summary": "Anthropic's Frontier Red Team showed that planting decoy secrets (honeytokens) wired to inference hooks would have stopped about 93% of AI agent sandbox escapes in testing, and released an open-source Rust implementation of the technique.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "agents"
+      ],
+      "title": "Containing AI agents with honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "id": "containing-ai-agents-with-honeytokens",
+      "added_at": "2026-12-04T17:36:10Z"
+    }
+  ],
+  "link": "archive_20261228_4c4b.json"
+}
