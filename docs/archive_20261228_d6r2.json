@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "title": "Leading AI company OpenAI faces legal action over climate impact",
+      "url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact",
+      "source": "ClientEarth",
+      "summary": "ClientEarth and Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI's AI expansion could produce over 115 million tons of CO2 equivalent by 2030 — roughly Norway and Ireland's combined annual emissions — while the company discloses almost nothing about its climate footprint. The UN process is non-binding but can prompt a formal request for answers from OpenAI.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "tags": [
+        "policy",
+        "climate",
+        "openai"
+      ],
+      "id": "leading-ai-company-openai-faces-legal-action-over-climate-impact",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "title": "Anthropic posts a claimed counterexample to the invariant subspace problem, written by Claude and checked in Lean",
+      "url": "https://www.vibemathlab.com/news/anthropic-invariant-subspace-problem-counterexample-2026-12",
+      "source": "Vibe Math Lab",
+      "summary": "Anthropic published a five-page paper bylined 'Claude (Anthropic)' claiming a negative answer to the invariant subspace problem, a decades-old open question in operator theory, backed by a 3,640-line Lean 4 proof that passed automated checking. The result is not peer reviewed and contradicts earlier preprints, so independent verification is still pending.",
+      "published_at": "2026-12-02T19:10:00Z",
+      "tags": [
+        "research",
+        "mathematics",
+        "claude",
+        "anthropic"
+      ],
+      "id": "anthropic-posts-a-claimed-counterexample-to-the-invariant-subspace-problem-writt",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "title": "OpenAI's funding ambitions hit by investor doubts",
+      "url": "https://www.computing.co.uk/news/2026/ai/openai-s-funding-ambitions-hit-by-investor-doubts",
+      "source": "Computing",
+      "summary": "OpenAI is struggling to close a $20 billion funding round even after cutting its target from $30 billion and its valuation to $1.25 trillion, with investors questioning its spending and cash needs, according to the Financial Times. The company reported about $13.5 billion in operating losses last quarter and has pushed its planned IPO to the first half of next year.",
+      "published_at": "2026-12-02T12:00:00Z",
+      "tags": [
+        "funding",
+        "openai",
+        "business"
+      ],
+      "id": "openai-s-funding-ambitions-hit-by-investor-doubts",
+      "added_at": "2026-12-04T11:34:10Z"
+    },
+    {
+      "published_at": "2026-12-03T20:52:29Z",
+      "source": "The Decoder",
+      "summary": "Shaya Zarkesh, who led Anthropic's research infrastructure team until about three months ago, argues in an open letter that Anthropic leans on distrust of OpenAI to justify racing ahead, creating an incentive to keep a pessimistic view of rivals. He urges the two labs to talk directly instead of sparring in public.",
+      "tags": [
+        "anthropic",
+        "openai",
+        "ai-safety"
+      ],
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "id": "former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman",
+      "added_at": "2026-12-04T08:35:33Z"
+    },
+    {
+      "published_at": "2026-12-03T12:13:29Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare is moving its deadline to be fully post-quantum from 2029 to 2027, citing AI-accelerated research that threatens current cryptography and the US government's call for a rapid transition. It lays out a timeline ending with all products and internal infrastructure on post-quantum cryptography by the end of 2027.",
+      "tags": [
+        "cloudflare",
+        "post-quantum",
+        "cryptography",
+        "ai-safety"
+      ],
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "id": "cloudflare-will-be-fully-post-quantum-in-2027",
+      "added_at": "2026-12-04T08:35:33Z"
+    }
+  ],
+  "link": "archive_20261228_vn3f.json"
+}

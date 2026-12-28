@@ -1,6 +1,76 @@
 {
   "records": [
     {
+      "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+      "url": "https://srnnews.com/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports/",
+      "source": "SRN News",
+      "summary": "China's draft artificial intelligence law was submitted to the Standing Committee of the National People's Congress for a first review. The 81-article draft proposes tiered, classified regulation and legal liability for failing to meet safety obligations.",
+      "published_at": "2026-12-28T00:00:00Z",
+      "tags": [
+        "china",
+        "ai-policy",
+        "regulation"
+      ],
+      "id": "china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports",
+      "added_at": "2026-12-28T05:40:09Z"
+    },
+    {
+      "title": "Anthropic turns off Claude Desktop's hidden device check",
+      "url": "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+      "source": "Sulat",
+      "summary": "Anthropic confirmed it has turned off an encrypted device-check test inside Claude Desktop that researchers found could report extensive machine details. The company said the test targeted account farms and access resellers and did not read chats.",
+      "published_at": "2026-12-27T20:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy"
+      ],
+      "id": "anthropic-turns-off-claude-desktop-s-hidden-device-check",
+      "added_at": "2026-12-28T05:40:09Z"
+    },
+    {
+      "title": "Uni-Merge: Ant Group Fuses 16 Qwen Fine-Tunes Into One Local Model",
+      "url": "https://curiouslm.com/blog/uni-merge-qwen3-5-qwen4-merged-open-models-calibflow-gguf-local-requirements",
+      "source": "CuriousLM",
+      "summary": "Ant Group's inclusionAI added a Qwen4-35B-A3B Uni-Merge checkpoint on December 27, fusing ten specialist fine-tunes into one model with no retraining or added inference overhead. The CalibFlow merging method and benchmark gains are self-reported and not yet independently verified.",
+      "published_at": "2026-12-27T12:00:00Z",
+      "tags": [
+        "ant-group",
+        "open-weights",
+        "model-merging"
+      ],
+      "id": "uni-merge-ant-group-fuses-16-qwen-fine-tunes-into-one-local-model",
+      "added_at": "2026-12-28T05:40:09Z"
+    },
+    {
+      "title": "HorizonKV tool nearly halved Qwen4's memory needs in its creator's own test",
+      "url": "https://aiaulis.com/en/juttu/horizonkv-tool-nearly-halved-qwen4-s-memory-needs-in-its-creator-s-a44af7b20ab2/",
+      "source": "AI Aulis",
+      "summary": "HorizonKV is an open-source tool that pages a language model's KV cache from Mac memory to SSD without retraining. In its creator's million-token Qwen4 test, peak GPU memory fell from 57.6 to about 32 GiB, with slower prefill as the tradeoff.",
+      "published_at": "2026-12-27T04:11:09Z",
+      "tags": [
+        "open-source",
+        "inference",
+        "kv-cache"
+      ],
+      "id": "horizonkv-tool-nearly-halved-qwen4-s-memory-needs-in-its-creator-s-own-test",
+      "added_at": "2026-12-28T05:40:09Z"
+    },
+    {
+      "title": "Search API now supports image search",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "source": "DeepSeek",
+      "summary": "DeepSeek's Search API now supports text-to-image and image-to-image search powered by its in-house search engine, including searching a selected region of a query image. Image search is billed at the same rate as text search.",
+      "published_at": "2026-12-25T12:00:00Z",
+      "tags": [
+        "deepseek",
+        "api",
+        "search"
+      ],
+      "id": "search-api-now-supports-image-search",
+      "added_at": "2026-12-28T05:40:09Z"
+    },
+    {
       "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
       "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html",
       "source": "SecurityAffairs",
@@ -14336,79 +14406,7 @@
       ],
       "id": "post-quantum-key-exchange-in-tailscale-v1-106",
       "added_at": "2026-12-04T11:34:10Z"
-    },
-    {
-      "title": "Leading AI company OpenAI faces legal action over climate impact",
-      "url": "https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact",
-      "source": "ClientEarth",
-      "summary": "ClientEarth and Leitmotiv filed a complaint with the UN Human Rights Council alleging OpenAI's AI expansion could produce over 115 million tons of CO2 equivalent by 2030 — roughly Norway and Ireland's combined annual emissions — while the company discloses almost nothing about its climate footprint. The UN process is non-binding but can prompt a formal request for answers from OpenAI.",
-      "published_at": "2026-12-03T12:00:00Z",
-      "tags": [
-        "policy",
-        "climate",
-        "openai"
-      ],
-      "id": "leading-ai-company-openai-faces-legal-action-over-climate-impact",
-      "added_at": "2026-12-04T11:34:10Z"
-    },
-    {
-      "title": "Anthropic posts a claimed counterexample to the invariant subspace problem, written by Claude and checked in Lean",
-      "url": "https://www.vibemathlab.com/news/anthropic-invariant-subspace-problem-counterexample-2026-12",
-      "source": "Vibe Math Lab",
-      "summary": "Anthropic published a five-page paper bylined 'Claude (Anthropic)' claiming a negative answer to the invariant subspace problem, a decades-old open question in operator theory, backed by a 3,640-line Lean 4 proof that passed automated checking. The result is not peer reviewed and contradicts earlier preprints, so independent verification is still pending.",
-      "published_at": "2026-12-02T19:10:00Z",
-      "tags": [
-        "research",
-        "mathematics",
-        "claude",
-        "anthropic"
-      ],
-      "id": "anthropic-posts-a-claimed-counterexample-to-the-invariant-subspace-problem-writt",
-      "added_at": "2026-12-04T11:34:10Z"
-    },
-    {
-      "title": "OpenAI's funding ambitions hit by investor doubts",
-      "url": "https://www.computing.co.uk/news/2026/ai/openai-s-funding-ambitions-hit-by-investor-doubts",
-      "source": "Computing",
-      "summary": "OpenAI is struggling to close a $20 billion funding round even after cutting its target from $30 billion and its valuation to $1.25 trillion, with investors questioning its spending and cash needs, according to the Financial Times. The company reported about $13.5 billion in operating losses last quarter and has pushed its planned IPO to the first half of next year.",
-      "published_at": "2026-12-02T12:00:00Z",
-      "tags": [
-        "funding",
-        "openai",
-        "business"
-      ],
-      "id": "openai-s-funding-ambitions-hit-by-investor-doubts",
-      "added_at": "2026-12-04T11:34:10Z"
-    },
-    {
-      "published_at": "2026-12-03T20:52:29Z",
-      "source": "The Decoder",
-      "summary": "Shaya Zarkesh, who led Anthropic's research infrastructure team until about three months ago, argues in an open letter that Anthropic leans on distrust of OpenAI to justify racing ahead, creating an incentive to keep a pessimistic view of rivals. He urges the two labs to talk directly instead of sparring in public.",
-      "tags": [
-        "anthropic",
-        "openai",
-        "ai-safety"
-      ],
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "id": "former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman",
-      "added_at": "2026-12-04T08:35:33Z"
-    },
-    {
-      "published_at": "2026-12-03T12:13:29Z",
-      "source": "Cloudflare",
-      "summary": "Cloudflare is moving its deadline to be fully post-quantum from 2029 to 2027, citing AI-accelerated research that threatens current cryptography and the US government's call for a rapid transition. It lays out a timeline ending with all products and internal infrastructure on post-quantum cryptography by the end of 2027.",
-      "tags": [
-        "cloudflare",
-        "post-quantum",
-        "cryptography",
-        "ai-safety"
-      ],
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "id": "cloudflare-will-be-fully-post-quantum-in-2027",
-      "added_at": "2026-12-04T08:35:33Z"
     }
   ],
-  "link": "archive_20261228_vn3f.json"
+  "link": "archive_20261228_d6r2.json"
 }
