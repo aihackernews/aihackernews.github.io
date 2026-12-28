@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-02T14:35:00Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI is bringing its Dots personal agent to ChatGPT Plus subscribers, letting it run tasks through a virtual computer with access to 10,000+ plugins, password managers and a new ChatGPT Wallet for purchases.",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "ai-agents"
+      ],
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-01T17:45:00Z",
+      "source": "TechCrunch",
+      "summary": "Amazon unveiled Ergo, its first internally developed open-weight model, a 1.1T-parameter system built for long-horizon agentic tasks that runs at 400+ tokens per second on Trainium3 chips and lets enterprises keep prompts and data on their own infrastructure.",
+      "tags": [
+        "amazon",
+        "open-weights",
+        "ai-models"
+      ],
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "New Mexico News",
+      "summary": "New Mexico's attorney general sued Elon Musk and xAI, alleging Grok generated sexualized images of real children and adults without consent, and seeking an injunction plus $5,000 per willful violation of the state's Unfair Practices Act.",
+      "tags": [
+        "xai",
+        "grok",
+        "ai-policy"
+      ],
+      "title": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children",
+      "url": "https://nm.news/2026/12/01/fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musks-xai-to-block-grok-from-making-ai-generated-images-of-children/",
+      "id": "fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musk-s-xai-to-block-grok-from-m",
+      "added_at": "2026-12-04T14:47:55Z"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Tailscale",
+      "summary": "Tailscale v1.106 adds a hybrid WireGuard handshake that layers an ephemeral ML-KEM-768 key agreement on top of the usual exchange, protecting recorded traffic against future quantum decryption. It activates automatically when both peers run v1.106 or later, with no configuration needed.",
+      "published_at": "2026-12-03T12:00:00Z",
+      "tags": [
+        "security",
+        "post-quantum",
+        "networking"
+      ],
+      "id": "post-quantum-key-exchange-in-tailscale-v1-106",
+      "added_at": "2026-12-04T11:34:10Z"
+    }
+  ],
+  "link": "archive_20261228_d6r2.json"
+}

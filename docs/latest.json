@@ -1,6 +1,63 @@
 {
   "records": [
     {
+      "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+      "source": "Reuters",
+      "summary": "South Korea says it is making all-out efforts to fix errors in its free, government-backed 'AI for All' service, developed by Kakao, SK Telecom and KT consortia. The model gave wrong answers to simple questions such as whether 9.11 or 9.9 is higher, and volunteers are testing it through Wednesday.",
+      "published_at": "2026-12-28T07:30:00Z",
+      "tags": [
+        "south-korea",
+        "ai-policy",
+        "chatbots"
+      ],
+      "id": "south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service",
+      "added_at": "2026-12-28T09:01:13Z"
+    },
+    {
+      "title": "L&T's Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+      "url": "https://www.larsentoubro.com/pressreleases/2026/2026-12-28-lts-vyomaai-unveils-ltn-compute-ltn-with-nvidia",
+      "source": "Larsen & Toubro",
+      "summary": "Larsen & Toubro's Vyoma.AI formally unveiled LTN Compute, an AI compute platform with NVIDIA as a founding investor. LTN plans a gigawatt-scale AI factory in India aligned with NVIDIA's DSX platform, spanning power, infrastructure, cloud, software and managed services.",
+      "published_at": "2026-12-28T04:03:00Z",
+      "tags": [
+        "nvidia",
+        "india",
+        "ai-infrastructure",
+        "data-centers"
+      ],
+      "id": "l-t-s-vyoma-ai-unveils-ltn-compute-ltn-with-nvidia",
+      "added_at": "2026-12-28T09:01:13Z"
+    },
+    {
+      "title": "XPeng expands Turing chip business into heavy vehicles",
+      "url": "https://xpev.net/investor/2026-12-28-chip-business-teams-up-senior-joynext/",
+      "source": "XPulse",
+      "summary": "XPeng's chip company Xenith signed a cooperation agreement with driverless-truck maker Senior and onboard-computer maker JOYNEXT to develop a Turing AI chip-powered computer and Level 4 self-driving system for heavy vehicles. First applications target long-distance freight and closed or restricted sites.",
+      "published_at": "2026-12-28T00:48:00Z",
+      "tags": [
+        "xpeng",
+        "ai-chips",
+        "autonomous-vehicles"
+      ],
+      "id": "xpeng-expands-turing-chip-business-into-heavy-vehicles",
+      "added_at": "2026-12-28T09:01:13Z"
+    },
+    {
+      "title": "France's Mistral says security incident hit sandboxes",
+      "url": "https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/",
+      "source": "Reuters",
+      "summary": "Mistral said a security incident affected a limited number of its sandboxes, the controlled environments where researchers stress-test new models, and was contained within a few hours. Stolen credentials were revoked, affected sandboxes decommissioned, and affected customers notified.",
+      "published_at": "2026-12-27T23:00:00Z",
+      "tags": [
+        "mistral",
+        "security",
+        "ai-labs"
+      ],
+      "id": "france-s-mistral-says-security-incident-hit-sandboxes",
+      "added_at": "2026-12-28T09:01:13Z"
+    },
+    {
       "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
       "url": "https://srnnews.com/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports/",
       "source": "SRN News",
@@ -14350,63 +14407,7 @@
       "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "id": "visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms",
       "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-02T14:35:00Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI is bringing its Dots personal agent to ChatGPT Plus subscribers, letting it run tasks through a virtual computer with access to 10,000+ plugins, password managers and a new ChatGPT Wallet for purchases.",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "ai-agents"
-      ],
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "id": "openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-01T17:45:00Z",
-      "source": "TechCrunch",
-      "summary": "Amazon unveiled Ergo, its first internally developed open-weight model, a 1.1T-parameter system built for long-horizon agentic tasks that runs at 400+ tokens per second on Trainium3 chips and lets enterprises keep prompts and data on their own infrastructure.",
-      "tags": [
-        "amazon",
-        "open-weights",
-        "ai-models"
-      ],
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "New Mexico News",
-      "summary": "New Mexico's attorney general sued Elon Musk and xAI, alleging Grok generated sexualized images of real children and adults without consent, and seeking an injunction plus $5,000 per willful violation of the state's Unfair Practices Act.",
-      "tags": [
-        "xai",
-        "grok",
-        "ai-policy"
-      ],
-      "title": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children",
-      "url": "https://nm.news/2026/12/01/fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musks-xai-to-block-grok-from-making-ai-generated-images-of-children/",
-      "id": "fresh-from-meta-lawsuit-win-new-mexico-sues-elon-musk-s-xai-to-block-grok-from-m",
-      "added_at": "2026-12-04T14:47:55Z"
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Tailscale",
-      "summary": "Tailscale v1.106 adds a hybrid WireGuard handshake that layers an ephemeral ML-KEM-768 key agreement on top of the usual exchange, protecting recorded traffic against future quantum decryption. It activates automatically when both peers run v1.106 or later, with no configuration needed.",
-      "published_at": "2026-12-03T12:00:00Z",
-      "tags": [
-        "security",
-        "post-quantum",
-        "networking"
-      ],
-      "id": "post-quantum-key-exchange-in-tailscale-v1-106",
-      "added_at": "2026-12-04T11:34:10Z"
     }
   ],
-  "link": "archive_20261228_d6r2.json"
+  "link": "archive_20261228_dgpg.json"
 }
