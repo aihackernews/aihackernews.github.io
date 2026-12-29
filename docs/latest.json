@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "published_at": "2026-12-29T14:02:07Z",
+      "source": "The Decoder",
+      "summary": "Anthropic apologized for its hidden Umber Finch device-fingerprinting test, says it has disabled the checks on desktop and mobile, and is deleting the collected data. The desktop test ran December 15-27 on fewer than 10 percent of personal accounts.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy"
+      ],
+      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "id": "anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-i",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T12:06:30Z",
+      "source": "Hugging Face",
+      "summary": "iForge released Orin TTS v1.0.0, a compact offline text-to-speech model supporting 31 languages and 10 voice presets in a 192.4 MB optimized ONNX bundle. The developer reports faster-than-real-time CPU synthesis on average.",
+      "tags": [
+        "tts",
+        "open-models",
+        "on-device"
+      ],
+      "title": "iForge-Technologies/Orin-TTS",
+      "url": "https://huggingface.co/iForge-Technologies/Orin-TTS",
+      "id": "iforge-technologies-orin-tts",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T12:00:00Z",
+      "source": "AITechVue",
+      "summary": "South Korean startup AidALL raised 1 billion won, about $760,000, for camera-based robot hazard detection that slows, stops or steers robots away from danger. Its first use is Bedivere, a walking-guide robot for people with visual impairments.",
+      "tags": [
+        "robotics",
+        "funding",
+        "safety"
+      ],
+      "title": "AidALL raises $760,000 to give robots a safety reflex",
+      "url": "https://www.aitechvue.com/stories/aidall-760k-mysc/",
+      "id": "aidall-raises-760-000-to-give-robots-a-safety-reflex",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T09:20:00Z",
+      "source": "Yonhap Infomax",
+      "summary": "Samsung has rolled out Spica, its first in-house workplace AI agent, to Device eXperience division employees as a desktop app and browser extension for PC and web tasks. Samsung is considering expanding it to the semiconductor division after reviewing usage.",
+      "tags": [
+        "samsung",
+        "ai-agents",
+        "enterprise"
+      ],
+      "title": "Samsung Electronics Introduces First AI Agent 'Spica' for Business Use",
+      "url": "https://en.infomaxai.com/news/articleView.html?idxno=155109",
+      "id": "samsung-electronics-introduces-first-ai-agent-spica-for-business-use",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T06:03:00Z",
+      "source": "Polylog",
+      "summary": "Foldseek co-creator Martin Steinegger says Anthropic used the free protein-structure tool in research on FRIDGE DNA-cutting enzymes and filed a provisional patent, while his group still waits for vetted life-sciences access to Claude. No public Anthropic response to his specific complaints was reported.",
+      "tags": [
+        "anthropic",
+        "open-source",
+        "ai-science"
+      ],
+      "title": "Foldseek Creator Challenges Anthropic Over Enzyme Patent Filing and Claude Access",
+      "url": "https://polylog.news/ai/2026-12-29/foldseek-creator-challenges-anthropic-over-enzyme-patent-fil",
+      "id": "foldseek-creator-challenges-anthropic-over-enzyme-patent-filing-and-claude-acces",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T05:16:00Z",
+      "source": "DEV Community",
+      "summary": "Meta researchers released Stem Fission, an MIT-licensed open model that separates a finished song into vocals, drums, bass and other stems, with large and small checkpoints plus a vocal dereverb model. Reported quality scores are the authors' own and not yet independently reproduced.",
+      "tags": [
+        "meta",
+        "open-source",
+        "audio"
+      ],
+      "title": "Meta's Stem Fission splits a song into stems under an MIT license: what the numbers do and don't cover",
+      "url": "https://dev.to/modelito/metas-stem-fission-splits-a-song-into-stems-under-an-mit-license-what-the-numbers-do-and-dont-33j1",
+      "id": "meta-s-stem-fission-splits-a-song-into-stems-under-an-mit-license-what-the-numbe",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-29T04:12:54Z",
+      "source": "GE Roundtable",
+      "summary": "Elon Musk clarified that Grok 4.8 will not launch publicly on December 29 and is only in private beta within SpaceX, Tesla and trusted partners, with no wider release date. Grok 4.7 remains the newest publicly available version.",
+      "tags": [
+        "xai",
+        "grok",
+        "models"
+      ],
+      "title": "Grok 4.8 Is Real, but You Still Can’t Touch It",
+      "url": "https://geroundtable.com/grok-4-8-private-beta-spacex-tesla-partners/",
+      "id": "grok-4-8-is-real-but-you-still-can-t-touch-it",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
+      "published_at": "2026-12-28T12:00:00Z",
+      "source": "Sulat",
+      "summary": "Perplexity is waiving usage charges through January 31 for paying subscribers who use DeepSeek V4.1 Flash or Amazon Ergo 1.0 as the orchestrator model in its desktop apps and CLI. Work delegated to other models still bills normally.",
+      "tags": [
+        "perplexity",
+        "coding-agents",
+        "pricing"
+      ],
+      "title": "Perplexity makes DeepSeek Flash and Amazon Ergo free",
+      "url": "https://news.sulat.com/2026/12/28/perplexity-free-open-models/",
+      "id": "perplexity-makes-deepseek-flash-and-amazon-ergo-free",
+      "added_at": "2026-12-29T14:34:47Z"
+    },
+    {
       "title": "AI is 'devouring' jobs in one of the world's biggest economies, and the outlook is utterly bleak",
       "url": "https://www.digitaltrends.com/computing/ai-is-devouring-jobs-in-one-of-the-worlds-biggest-economies-and-the-outlook-is-utterly-bleak/",
       "source": "Digital Trends",
@@ -14298,124 +14410,7 @@
       "url": "https://londonjournal.co.uk/2026/12/04/dumfries-house-principles-ai-king/",
       "id": "king-charles-iii-and-ai-leaders-unveil-10-principles-for-responsible-ai",
       "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-03T17:21:40Z",
-      "source": "Microsoft AI",
-      "summary": "Microsoft released MAI Transcribe 2.5, its fastest and most accurate speech-to-text model yet, covering 65 languages with speaker diarization and up to 10,000 custom vocabulary terms. It is in public preview through Microsoft Foundry, OpenRouter and Vercel at $0.10 per hour of audio.",
-      "tags": [
-        "speech",
-        "microsoft",
-        "models"
-      ],
-      "title": "Microsoft releases MAI Transcribe 2.5 speech-to-text model",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "id": "microsoft-releases-mai-transcribe-2-5-speech-to-text-model",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-02T14:00:00Z",
-      "source": "TechCrunch",
-      "summary": "AWS and Anthropic announced at re:Invent that enterprise customers can run Claude in their own data centers for the first time, via AWS AI Factories and Bedrock. The offering uses a new Nitro v7 chip that isolates workloads so neither Amazon nor Anthropic can access enterprise data.",
-      "tags": [
-        "anthropic",
-        "aws",
-        "enterprise"
-      ],
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "id": "aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "Reuters",
-      "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic suppliers after the US tightened rules on Chinese firms' remote access to advanced Nvidia computing overseas. Tencent is considering moving up to half of its roughly $4.2 billion Nvidia budget.",
-      "tags": [
-        "chips",
-        "china",
-        "export-controls",
-        "nvidia"
-      ],
-      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips",
-      "url": "https://goldsea.com/article_details/tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips",
-      "id": "tencent-alibaba-bytedance-shift-nvidia-budgets-to-domestic-chips",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "Hot Hardware",
-      "summary": "Nvidia will require overseas neocloud providers to run its Fleet Intelligence software, which verifies the identity and location of GPUs, as part of expanded export-control compliance measures. The tool already monitors more than 100,000 data center GPUs, and the move comes ahead of CEO Jensen Huang's congressional testimony on chip smuggling.",
-      "tags": [
-        "nvidia",
-        "export-controls",
-        "chips"
-      ],
-      "title": "Nvidia mandates overseas GPU tracking before Jensen Huang faces Congress",
-      "url": "https://hothardware.com/news/nvidia-mandates-overseas-gpu-tracking-before-ensen-faces-congress",
-      "id": "nvidia-mandates-overseas-gpu-tracking-before-jensen-huang-faces-congress",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "Nature",
-      "summary": "OpenAI announced it has disproved the smooth four-dimensional Poincaré conjecture, posting six manuscripts that construct infinitely many exotic four-spheres. The claim, generated by an unreleased internal model, has not yet been independently verified.",
-      "tags": [
-        "openai",
-        "mathematics",
-        "research",
-        "poincare"
-      ],
-      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-      "url": "https://www.nature.com/articles/d41586-026-03994-0",
-      "id": "openai-claims-another-maths-breakthrough-as-poincar-conjecture-falls-to-ai",
-      "added_at": "2026-12-05T17:36:33Z"
-    },
-    {
-      "published_at": "2026-12-04T21:43:06Z",
-      "source": "Amazon Science",
-      "summary": "Amazon released Chronos-3, a time-series foundation model that takes plain-language notes about upcoming events into account when forecasting. The Large version tops three forecasting benchmarks, and all five sizes ship as open weights under Apache 2.0.",
-      "tags": [
-        "amazon",
-        "time-series",
-        "open-weights",
-        "forecasting"
-      ],
-      "title": "Introducing Chronos-3: Steering forecasts with natural language",
-      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
-      "id": "introducing-chronos-3-steering-forecasts-with-natural-language",
-      "added_at": "2026-12-05T17:36:33Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI struck a statewide agreement giving California state and local agencies ChatGPT Enterprise with no per-user platform fee and 50% off usage, with no minimum seat count or spending commitment.",
-      "tags": [
-        "openai",
-        "government",
-        "chatgpt",
-        "california"
-      ],
-      "title": "Expanding AI access for California's public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "id": "expanding-ai-access-for-california-s-public-servants",
-      "added_at": "2026-12-05T17:36:33Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "Benzinga",
-      "summary": "The White House AI task force told the six frontier labs that signed September's safety accord to stand up internal safety teams and hire external auditors by December 31, with board compliance reviews due January 31. The accord remains nonbinding.",
-      "tags": [
-        "policy",
-        "safety",
-        "white-house",
-        "frontier-labs"
-      ],
-      "title": "Trump AI Task Force Sets 2 Key Deadlines for Big Tech on Safety and Compliance",
-      "url": "https://www.tradingview.com/news/benzinga:6e97d5676094b:0-trump-ai-task-force-sets-2-key-deadlines-for-big-tech-on-safety-and-compliance-updated/",
-      "id": "trump-ai-task-force-sets-2-key-deadlines-for-big-tech-on-safety-and-compliance",
-      "added_at": "2026-12-05T17:36:33Z"
     }
   ],
-  "link": "archive_20261229_r31y.json"
+  "link": "archive_20261229_scbo.json"
 }
