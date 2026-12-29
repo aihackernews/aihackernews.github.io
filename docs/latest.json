@@ -1,6 +1,117 @@
 {
   "records": [
     {
+      "title": "Kakao Begins Closed Beta for Hearts AI Agent in KakaoTalk",
+      "url": "https://www.unite.ai/kakao-begins-closed-beta-for-hearts-ai-agent-in-kakaotalk/",
+      "source": "Unite.AI",
+      "summary": "Kakao began closed-beta testing of Hearts, its personal AI agent inside KakaoTalk, for selected users. The agent can draft messages, manage schedules and help transfer money, with confirmation required for hard-to-undo actions.",
+      "published_at": "2026-12-29T04:00:00Z",
+      "tags": [
+        "kakao",
+        "ai-agents",
+        "messaging"
+      ],
+      "id": "kakao-begins-closed-beta-for-hearts-ai-agent-in-kakaotalk",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "summary": "OpenAI wants perplexity, a measure of next-word prediction, to pace frontier AI development, but researchers note GPT-4o and o1 base models scored identically despite very different reasoning. Post-training gains and cross-lab measurement differences are major blind spots.",
+      "published_at": "2026-12-28T21:27:00Z",
+      "tags": [
+        "openai",
+        "ai-safety",
+        "perplexity"
+      ],
+      "id": "can-a-word-guessing-game-keep-ai-under-control",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "Codex Cloud lets you preview iPhone apps without a Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "9to5Mac",
+      "summary": "OpenAI added live iPhone and iPad app previews to Codex Cloud, letting Plus, Pro and Business users describe an app, try it beside the chat and request changes without Xcode setup. Installing the native app still requires a Mac with Xcode.",
+      "published_at": "2026-12-28T20:00:00Z",
+      "tags": [
+        "openai",
+        "codex",
+        "coding-agents"
+      ],
+      "id": "codex-cloud-lets-you-preview-iphone-apps-without-a-mac",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "NVIDIA releases C-RADIOv5-B vision model with 86M-parameter backbone",
+      "url": "https://ai.info/news/nvidia-c-radiov5-b-vision-model-release",
+      "source": "AI.info",
+      "summary": "NVIDIA released C-RADIOv5-B, a vision model with an 86 million-parameter backbone producing features for classification, segmentation, captioning and depth estimation. It is available under NVIDIA's open model license via Hugging Face.",
+      "published_at": "2026-12-28T17:31:00Z",
+      "tags": [
+        "nvidia",
+        "vision-models",
+        "open-weights"
+      ],
+      "id": "nvidia-releases-c-radiov5-b-vision-model-with-86m-parameter-backbone",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+      "url": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/",
+      "source": "Reuters",
+      "summary": "Telecom Italia dropped plans for a board meeting to discuss bidding to host an EU-backed AI gigafactory, a day before the December 30 proposal deadline. The move suggests Italy is unlikely to submit a bid for one of the seven planned facilities.",
+      "published_at": "2026-12-28T17:00:00Z",
+      "tags": [
+        "ai-infrastructure",
+        "europe",
+        "data-centers"
+      ],
+      "id": "tim-drops-board-review-of-italy-s-bid-for-eu-backed-ai-gigafactory-sources-say",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "SomebodyMakeIt Raises €570K in Nordic Angel Funding",
+      "url": "https://dealannouncements.com/articles/570k-raised-oslo-startup-somebodymakeit-lands-nordic-angel-funding",
+      "source": "Deal Announcements",
+      "summary": "Oslo-based SomebodyMakeIt raised €570K from Innovation Norway and Nordic investors for its AI platform linking brands with producers for distributed manufacturing. It also signed a one-year deal with licensing agent Rights & Brands.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ai-startups",
+        "funding"
+      ],
+      "id": "somebodymakeit-raises-570k-in-nordic-angel-funding",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "NetRanks Raises $1.2M Seed",
+      "url": "https://www.thesaasnews.com/news/netranks-raises-1-2m-seed/",
+      "source": "The SaaS News",
+      "summary": "Singapore-based NetRanks raised $1.2 million in seed funding to expand its generative search optimization platform in the US. The tool analyzes brand visibility on AI search platforms such as ChatGPT, Gemini and Perplexity.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ai-startups",
+        "funding",
+        "ai-search"
+      ],
+      "id": "netranks-raises-1-2m-seed",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
+      "title": "H2Corporation Raises ¥2.3B Series A for Construction AI",
+      "url": "https://www.cmointern.com/2026/12/h2corporation-raises-23b-series-for.html",
+      "source": "CMO Intern",
+      "summary": "Tokyo-based H2Corporation raised ¥2.3 billion, about $15 million, in a Series A co-led by Brick & Mortar Ventures and NEA. Its AI platform reads construction drawings to automate estimating, quoting and ordering.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ai-startups",
+        "funding",
+        "construction"
+      ],
+      "id": "h2corporation-raises-2-3b-series-a-for-construction-ai",
+      "added_at": "2026-12-29T08:36:08Z"
+    },
+    {
       "title": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
       "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
       "source": "Reuters",
@@ -14308,119 +14419,7 @@
       "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
       "id": "qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-ru",
       "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "CNN",
-      "summary": "China's industry ministry proposed mandatory ethics standards for humanoid companion robots, including a one-click switch to disable emotional modes, bans on designs that encourage emotional dependence, and consent requirements before intimate physical contact.",
-      "tags": [
-        "china",
-        "robotics",
-        "policy"
-      ],
-      "title": "Swipe right on androids? China proposes rulebook on robot romance",
-      "url": "https://www.cnn.com/2026/12/04/tech/china-robot-relationship-rules-intl-hnk",
-      "id": "swipe-right-on-androids-china-proposes-rulebook-on-robot-romance",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "title": "DoorDash systems were hacked using automated AI tools",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "The Verge",
-      "summary": "DoorDash disclosed a November cyberattack in which intruders used automated AI tools to breach its systems, the latest case of AI accelerating real-world hacking.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "cybersecurity",
-        "ai-agents",
-        "breach"
-      ],
-      "id": "doordash-systems-were-hacked-using-automated-ai-tools",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "title": "Microsoft AI app-creation tool in Copilot is now available for Windows Insiders",
-      "url": "https://www.theverge.com/tech/1050859/microsofts-ai-app-creation-copilot-tool-is-available-to-more-testers",
-      "source": "The Verge",
-      "summary": "Microsoft expanded testing of its Copilot app-creation tool, which lets Windows users build apps with AI, to more Windows Insiders.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "microsoft",
-        "copilot",
-        "ai-tools"
-      ],
-      "id": "microsoft-ai-app-creation-tool-in-copilot-is-now-available-for-windows-insiders",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "title": "China-linked hackers may have used AI to attack FBI and CIA, NYT reports",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports",
-      "source": "The Verge",
-      "summary": "The New York Times reports that China-linked hackers may have used AI in attacks targeting the FBI and CIA, raising questions about AI-assisted espionage.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "cybersecurity",
-        "china",
-        "policy"
-      ],
-      "id": "china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "title": "The Wall Street Journal parent company and Brave end AI scraping dispute",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050386/the-wall-street-journals-parent-company-and-brave-end-ai-scraping-dispute",
-      "source": "The Verge",
-      "summary": "News Corp, parent of The Wall Street Journal, and Brave settled their dispute over Brave using the publisher content to train AI, ending one of the prominent AI scraping fights.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "copyright",
-        "ai-training",
-        "legal"
-      ],
-      "id": "the-wall-street-journal-parent-company-and-brave-end-ai-scraping-dispute",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what is real",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "summary": "New AI video tools from World Labs, Higgsfield and Seedance can reframe and re-render real footage, blurring the line between recorded and generated video.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "video",
-        "generative-ai",
-        "world-models"
-      ],
-      "id": "ai-video-can-now-reframe-reality-making-it-harder-than-ever-to-tell-what-is-real",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "published_at": "2026-12-03T21:38:30Z",
-      "source": "Ars Technica",
-      "summary": "Amazon tightened safety rules for AI-powered toys after reports that some taught children about knives and sex, the latest platform crackdown on unsafe AI products aimed at kids.",
-      "tags": [
-        "amazon",
-        "ai-safety",
-        "kids"
-      ],
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "id": "amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex",
-      "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "ServiceNow extended its EVA-Bench voice-agent benchmark to nine languages and found every tested system scores far lower outside English, with accuracy 17 points below English on average and worst in Japanese and Korean.",
-      "tags": [
-        "benchmarks",
-        "voice-agents",
-        "multilingual"
-      ],
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "id": "eva-bench-goes-multilingual-what-english-scores-don-t-tell-you",
-      "added_at": "2026-12-05T14:50:15Z"
     }
   ],
-  "link": "archive_20261229_i42o.json"
+  "link": "archive_20261229_u3vc.json"
 }
