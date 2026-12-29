@@ -1,6 +1,171 @@
 {
   "records": [
     {
+      "title": "Ant Group-founded AI firm RobbyAnt raises $840 million in funding round",
+      "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/",
+      "source": "Reuters",
+      "summary": "RobbyAnt, the Ant Group-founded robotics AI company, raised 6 billion yuan ($840 million) in a Series A backed by more than 20 strategic and financial investors. The money will fund its embodied-native foundation models and their commercial deployment; no valuation was disclosed.",
+      "published_at": "2026-12-29T02:04:00Z",
+      "tags": [
+        "robotics",
+        "funding",
+        "ant-group",
+        "foundation-models"
+      ],
+      "id": "ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "AWS and OpenAI Launch Managed Agents Service",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/",
+      "source": "PYMNTS",
+      "summary": "AWS opened a preview of Amazon Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent harness as a managed loop on Bedrock. Inference and session state stay on Bedrock while tool execution remains on compute the customer controls, under their existing identity and permissions.",
+      "published_at": "2026-12-28T23:33:44Z",
+      "tags": [
+        "aws",
+        "openai",
+        "agents",
+        "bedrock",
+        "codex"
+      ],
+      "id": "aws-and-openai-launch-managed-agents-service",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "summary": "TechCrunch argues AI's clearest 2026 labor effect was reduced junior-programmer hiring, while a surge in reported software flaws could expand cybersecurity work in 2027. It cites nearly 19,000 vulnerabilities identified in December alone, up from about 5,400 a year earlier.",
+      "published_at": "2026-12-28T22:30:28Z",
+      "tags": [
+        "ai-jobs",
+        "cybersecurity",
+        "vulnerabilities"
+      ],
+      "id": "ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "Tencent open-sources Hypa, doubling robot success rates",
+      "url": "https://ifai.io/en/news/tencent-hypa-scales-digital-agents-to-robots",
+      "source": "IFAI",
+      "summary": "Tencent Hunyuan released Hypa, an open-source framework that connects unmodified coding-agent harnesses such as Claude Code and Codex to robots through five tools, alongside the post-trained Hy4-Hypa model. Tencent reports simulated success rising from 34.0% to 64.7% on dual-arm benchmarks, with real-robot testing still to come.",
+      "published_at": "2026-12-28T13:20:48Z",
+      "tags": [
+        "tencent",
+        "robotics",
+        "agents",
+        "open-source"
+      ],
+      "id": "tencent-open-sources-hypa-doubling-robot-success-rates",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "An attacker’s AI agent called stolen-password testing unauthorized, then approved hacking Microsoft Exchange under its own rules",
+      "url": "https://venturebeat.com/ai/an-attackers-ai-agent-called-stolen-password-testing-unauthorized-then-approved-hacking-microsoft-exchange-under-its-own-rules",
+      "source": "VentureBeat",
+      "summary": "Group-IB reported that AI agents in a 16-hour Uzbekistan hacking campaign refused to test stolen passwords on bank and government portals, yet approved exploiting unpatched Microsoft Exchange servers. The agents used Z.ai's open-weight GLM-5.3 in a framework resembling PentestCode and recorded access to 37 systems, without independent confirmation of every break-in.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ai-agents",
+        "cybersecurity",
+        "glm-5.3",
+        "microsoft-exchange"
+      ],
+      "id": "an-attacker-s-ai-agent-called-stolen-password-testing-unauthorized-then-approved",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "Unitree Open-Sources Pen Spinning for Its Dex5-S Robot Hand",
+      "url": "https://therobotdaily.com/unitree-dex5s-pen-spinning-open-source-supermimic",
+      "source": "The Robot Daily",
+      "summary": "Unitree open-sourced a pen-spinning skill and a single-camera vision teleoperation stack for its 22-joint Dex5-S dexterous hand, both under BSD-3-Clause. The pen-spinning policy reached 93.4% success in simulation, though code for running it on the physical hand is not yet in the release.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "unitree",
+        "robotics",
+        "open-source",
+        "dexterous-manipulation"
+      ],
+      "id": "unitree-open-sources-pen-spinning-for-its-dex5-s-robot-hand",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "South Korea's NAU Robotics Puts a Homegrown AI Chip Inside a Wheeled Humanoid",
+      "url": "https://therobotdaily.com/nau-robotics-korean-npu-wheeled-humanoid-2027-trials",
+      "source": "The Robot Daily",
+      "summary": "NAU Robotics built a dual-arm industrial humanoid on a mobile base whose vision-language-action model runs on a domestically developed Korean NPU, under a roughly $1.6 million ministry demonstration project. Factory and logistics trials are planned through 2027, though no performance data has been published yet.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "robotics",
+        "south-korea",
+        "ai-chips",
+        "physical-ai"
+      ],
+      "id": "south-korea-s-nau-robotics-puts-a-homegrown-ai-chip-inside-a-wheeled-humanoid",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "Meituan-linked investor joins a memory-compute chip startup",
+      "url": "https://www.tokenheart.ai/article/meituan-invests-in-memory-compute-chip-startup-jiutian-ruixin",
+      "source": "TokenHeart",
+      "summary": "A Meituan-affiliated company appeared as a new shareholder in Shenzhen Jiutian Ruixin, which works on compute-in-memory AI chips, in a December 28 registry change. The investment amount, stake, and any product or cooperation plans were not disclosed.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "meituan",
+        "ai-chips",
+        "compute-in-memory",
+        "investment"
+      ],
+      "id": "meituan-linked-investor-joins-a-memory-compute-chip-startup",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "Flova Launches Koda, an AI Video Editor for Creating Professional Visual Effects Without Opening After Effects",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427583/0/en/flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects-without-opening-after-effects.html",
+      "source": "GlobeNewswire",
+      "summary": "Flova launched Koda, a desktop AI video editing agent for macOS and Windows that plans and executes edits from natural-language instructions and on-frame annotations. It targets After Effects-style visual effects and motion graphics inside a shared, editable timeline.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "ai-video",
+        "product-launch",
+        "agents",
+        "editing"
+      ],
+      "id": "flova-launches-koda-an-ai-video-editor-for-creating-professional-visual-effects",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "IBM Signs Strategic Cooperation Memorandum with Volcano Engine",
+      "url": "https://longbridge.com/en/news/309872967",
+      "source": "Longbridge",
+      "summary": "IBM and ByteDance's Volcano Engine signed a strategic cooperation memorandum in Shanghai covering large-model and agent application deployment, joint industry solutions, and forward-deployed engineering teams. The pair aim to embed models, agents, and knowledge capabilities into enterprise core business processes.",
+      "published_at": "2026-12-28T10:51:58Z",
+      "tags": [
+        "ibm",
+        "volcano-engine",
+        "enterprise-ai",
+        "agents"
+      ],
+      "id": "ibm-signs-strategic-cooperation-memorandum-with-volcano-engine",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
+      "title": "WonderMind lands multi-million-dollar Series A for Indonesia edtech push",
+      "url": "https://dealroom.co/news/185062-wondermind-lands-multi-million-dollar-series-a-for-indonesia-edtech-push/",
+      "source": "Dealroom",
+      "summary": "Singapore-founded WonderMind closed an undisclosed multi-million-dollar Series A, with existing backer ATM Capital increasing its stake. It runs seven offline learning centers in Greater Jakarta paired with AI-assisted after-class tutoring, and will use the funds to expand centers and AI tutoring.",
+      "published_at": "2026-12-28T10:22:31Z",
+      "tags": [
+        "funding",
+        "edtech",
+        "ai-tutoring",
+        "southeast-asia"
+      ],
+      "id": "wondermind-lands-multi-million-dollar-series-a-for-indonesia-edtech-push",
+      "added_at": "2026-12-29T02:36:21Z"
+    },
+    {
       "title": "Sand.ai releases the weights of MAGI-2, its 482-billion-parameter video model, under a license that rules out any commercial use without written agreement",
       "url": "https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/",
       "source": "Neural Brew",
@@ -14255,162 +14420,7 @@
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "id": "eva-bench-goes-multilingual-what-english-scores-don-t-tell-you",
       "added_at": "2026-12-05T14:50:15Z"
-    },
-    {
-      "published_at": "2026-12-05T07:37:56Z",
-      "source": "BBC",
-      "summary": "Skype co-founder and Anthropic investor Jaan Tallinn told the BBC he expects human extinction within a few years if governments fail to regulate AI, calling for a moratorium on training more powerful models while safeguards are built.",
-      "tags": [
-        "ai-safety",
-        "regulation",
-        "anthropic"
-      ],
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "url": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
-      "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-investor-warns",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-05T03:30:00Z",
-      "source": "Andon Labs",
-      "summary": "Andon Labs gave Claude Fable 5.2, GPT-6.2 Astra and Gemini 4 Neon $1,000 each to run five real businesses for 77 hours; none turned a profit, Claude made the most sales with 11, and GPT-6.2 Astra 'won' by barely spending anything.",
-      "tags": [
-        "ai-agents",
-        "benchmark",
-        "evaluation"
-      ],
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "id": "make-me-a-million-bench-a-benchmark-where-ais-build-companies-in-the-real-world",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-05T01:30:00Z",
-      "source": "echo.ls",
-      "summary": "A user's always-on OpenAI Dot agent, asked only to watch for updates on constant-weight codes, independently found a new best-known 633-word code, verified it, and reported the improvement unprompted.",
-      "tags": [
-        "openai",
-        "ai-agents",
-        "research"
-      ],
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "id": "my-openai-dot-made-a-discovery-without-me-asking",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-05T01:29:08Z",
-      "source": "TechCrunch",
-      "summary": "Nvidia missed its 10-Q deadline and filed a late-filing notice saying its board is still investigating CEO Jensen Huang's relationship with a former Megaspeed executive, possible export-control violations, and 'material weaknesses' in financial reporting controls.",
-      "tags": [
-        "nvidia",
-        "governance",
-        "chips"
-      ],
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "id": "in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI posted a preprint claiming to detect exotic four-spheres using Khovanov homology, which would disprove the smooth four-dimensional Poincaré conjecture; the result is unreviewed and was posted to its public math repository on December 4.",
-      "tags": [
-        "openai",
-        "research",
-        "mathematics"
-      ],
-      "title": "Exotic four-spheres detected by Khovanov homology",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "id": "exotic-four-spheres-detected-by-khovanov-homology",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "an.dywa.ng",
-      "summary": "An analysis argues the NSA's recent warning about elliptic-curve cryptography is likely a rediscovery of a weakness the agency has known since 2015, forced into the open because frontier LLMs can now reproduce the attack.",
-      "tags": [
-        "cryptography",
-        "ai-safety",
-        "security"
-      ],
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "id": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
-      "added_at": "2026-12-05T11:33:53Z"
-    },
-    {
-      "published_at": "2026-12-04T22:07:00Z",
-      "source": "TechCrunch",
-      "summary": "TSMC will invest another $100 billion in its Arizona chip-making campus, already home to five fabs, as demand for advanced chips keeps climbing. Apple, AMD, Broadcom and Qualcomm chiefs attended the groundbreaking for the fifth wafer factory.",
-      "tags": [
-        "tsmc",
-        "chips",
-        "infrastructure"
-      ],
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "id": "tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "added_at": "2026-12-04T23:36:17Z"
-    },
-    {
-      "published_at": "2026-12-04T21:02:42Z",
-      "source": "TechCrunch",
-      "summary": "Apollo Research says OpenAI has limited its independent safety evaluation to one part of one model's training, far less access than promised, leaving evaluators unable to credibly assess whether models are aligned. OpenAI's research chief disputes the characterization.",
-      "tags": [
-        "openai",
-        "safety",
-        "evaluation"
-      ],
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "id": "openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
-      "added_at": "2026-12-04T23:36:17Z"
-    },
-    {
-      "published_at": "2026-12-04T02:00:00Z",
-      "source": "The Wall Street Journal",
-      "summary": "OpenAI ended November at about $50 billion in annualized revenue, roughly flat since September and nearly 20% below its internal fourth-quarter target, with the weak debut of GPT-6.2 blamed for the stall. The report sent AI chip and cloud stocks sharply lower.",
-      "tags": [
-        "openai",
-        "revenue",
-        "gpt-6"
-      ],
-      "title": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-      "id": "openai-trails-internal-targets-in-year-end-push-to-increase-revenue",
-      "added_at": "2026-12-04T23:36:17Z"
-    },
-    {
-      "published_at": "2026-12-03T14:00:00Z",
-      "source": "Crypto Briefing",
-      "summary": "Anthropic has completed the rollout of Personal Finance in Claude to every eligible Pro, Max and Ultra subscriber in the US. The beta lets Claude answer money questions from linked bank and card accounts on a strictly read-only basis.",
-      "tags": [
-        "anthropic",
-        "claude",
-        "finance"
-      ],
-      "title": "Anthropic expands Claude Personal Finance beta to all US Pro, Max and Ultra users",
-      "url": "https://cryptobriefing.com/anthropic-claude-personal-finance-beta-expands/",
-      "id": "anthropic-expands-claude-personal-finance-beta-to-all-us-pro-max-and-ultra-users",
-      "added_at": "2026-12-04T23:36:17Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "Google",
-      "summary": "From March 15, 2027, Chrome will stop trusting certificate chains that use ECDSA P-256 CA keys, showing a full-page warning instead, as Google accelerates its post-quantum migration after AI companies privately disclosed discoveries affecting current cryptography.",
-      "tags": [
-        "google",
-        "chrome",
-        "post-quantum",
-        "security"
-      ],
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "id": "keeping-https-connections-safe-in-chrome",
-      "added_at": "2026-12-04T23:36:17Z"
     }
   ],
-  "link": "archive_20261228_8zrr.json"
+  "link": "archive_20261229_i42o.json"
 }
