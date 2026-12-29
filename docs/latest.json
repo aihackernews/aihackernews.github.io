@@ -1,6 +1,81 @@
 {
   "records": [
     {
+      "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "summary": "TechCrunch tallies Nvidia's sprawling startup investments, noting it joined 139 deals in 2026 and backed rounds at OpenAI, Anthropic, Mistral and many robotics and infrastructure startups. The updated list shows how far the chipmaker's money reaches beyond supplying GPUs.",
+      "published_at": "2026-12-29T16:05:00Z",
+      "tags": [
+        "nvidia",
+        "startups",
+        "funding",
+        "investments"
+      ],
+      "id": "nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-robots",
+      "added_at": "2026-12-29T17:34:15Z"
+    },
+    {
+      "title": "Sourcerer raises $5.8M seed to build the autonomous supply chain",
+      "url": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html",
+      "source": "PR Newswire",
+      "summary": "San Francisco startup Sourcerer raised a $5.8 million seed round led by a16z speedrun to build an autonomous supply chain run by AI agents. The agents handle functions from sourcing goods to shipping, work traditionally done by whole trade teams.",
+      "published_at": "2026-12-29T15:54:00Z",
+      "tags": [
+        "agents",
+        "funding",
+        "supply-chain",
+        "startups"
+      ],
+      "id": "sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain",
+      "added_at": "2026-12-29T17:34:15Z"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "summary": "Investors tell TechCrunch that open-weight models and efficient inference should keep making intelligence cheaper in 2027, even as GPU prices, power and financing make building AI infrastructure more expensive. Token consumption has surged while overall token spending stayed flat, pressuring frontier labs' pricing power.",
+      "published_at": "2026-12-29T15:45:00Z",
+      "tags": [
+        "infrastructure",
+        "inference",
+        "open-weights",
+        "economics"
+      ],
+      "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "added_at": "2026-12-29T17:34:15Z"
+    },
+    {
+      "title": "Diffusers 0.44.0: Ideogram 4.6 dev, diffusers serve, quantization, and hybrid parallelism",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0",
+      "source": "GitHub",
+      "summary": "Hugging Face released Diffusers 0.44.0 with Ideogram 4.6 dev image editing, an experimental diffusers serve command that exposes pipelines over HTTP, and two new quantization paths. It also adds combined tensor and context parallelism for splitting weights and long sequences across GPUs.",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "hugging-face",
+        "diffusers",
+        "image-generation",
+        "open-source"
+      ],
+      "id": "diffusers-0-44-0-ideogram-4-6-dev-diffusers-serve-quantization-and-hybrid-parall",
+      "added_at": "2026-12-29T17:34:15Z"
+    },
+    {
+      "title": "Maimai raises $35.9M Series A at $570M valuation for AI farming",
+      "url": "https://dealroom.co/news/185167-maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming/",
+      "source": "Dealroom",
+      "summary": "Chinese agricultural AI startup Maimai Technology Group raised 240 million yuan, about $35.9 million, in a Series A at a 3.8 billion yuan post-money valuation. The money will fund vertical AI models for farming, computing infrastructure and overseas expansion.",
+      "published_at": "2026-12-29T02:28:21Z",
+      "tags": [
+        "funding",
+        "agriculture",
+        "china",
+        "startups"
+      ],
+      "id": "maimai-raises-35-9m-series-a-at-570m-valuation-for-ai-farming",
+      "added_at": "2026-12-29T17:34:15Z"
+    },
+    {
       "published_at": "2026-12-29T14:02:07Z",
       "source": "The Decoder",
       "summary": "Anthropic apologized for its hidden Umber Finch device-fingerprinting test, says it has disabled the checks on desktop and mobile, and is deleting the collected data. The desktop test ran December 15-27 on fewer than 10 percent of personal accounts.",
@@ -14339,78 +14414,7 @@
       "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
       "id": "chinese-ai-developers-target-google-s-gemini-4-for-distillation-after-anthropic",
       "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-05T13:32:45Z",
-      "source": "The Decoder",
-      "summary": "Anthropic followed OpenAI in publishing its internal pretraining loss curve as the rival labs debate shared limits on increasingly powerful models. Anthropic cautions that the metric alone cannot capture overall progress.",
-      "tags": [
-        "safety",
-        "research",
-        "anthropic",
-        "openai"
-      ],
-      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-      "id": "rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-m",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "OpenAI",
-      "summary": "OpenAI and Anthropic say their unreleased models independently found weaknesses in widely used cryptography, and both are accelerating their migration to post-quantum standards, with critical systems moving in the first half of 2027. They say the flaws do not affect NIST's post-quantum standards and are not an immediate public threat.",
-      "tags": [
-        "safety",
-        "cryptography",
-        "openai",
-        "anthropic"
-      ],
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-05T00:14:47Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI reached about $50 billion in annualized revenue by the end of November, roughly flat versus two months earlier, according to sources cited by the Wall Street Journal, suggesting growth fell short of projections despite the November launch of new flagship models.",
-      "tags": [
-        "openai",
-        "business"
-      ],
-      "title": "OpenAI's annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "Hugging Face",
-      "summary": "Black Forest Labs published FLUNG-8B, its first language model, which applies the flow-matching approach behind its FLUX image models to text, drafting 128 tokens at once and refining them in parallel. The 7.9B-parameter model was trained from scratch on about 1T tokens and is released for non-commercial research.",
-      "tags": [
-        "open-weights",
-        "research",
-        "language-models"
-      ],
-      "title": "Black Forest Labs releases FLUNG-8B, a flow-based language model",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "id": "black-forest-labs-releases-flung-8b-a-flow-based-language-model",
-      "added_at": "2026-12-05T20:36:00Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "London Journal",
-      "summary": "King Charles III unveiled the Dumfries House Principles, ten voluntary guidelines for AI development agreed with leaders from Nvidia, Google, Microsoft, DeepMind and Anthropic. The non-binding principles cover safety, honesty, human accountability and fair sharing of AI's benefits.",
-      "tags": [
-        "policy",
-        "ai-safety",
-        "uk"
-      ],
-      "title": "King Charles III and AI leaders unveil 10 principles for responsible AI",
-      "url": "https://londonjournal.co.uk/2026/12/04/dumfries-house-principles-ai-king/",
-      "id": "king-charles-iii-and-ai-leaders-unveil-10-principles-for-responsible-ai",
-      "added_at": "2026-12-05T20:36:00Z"
     }
   ],
-  "link": "archive_20261229_scbo.json"
+  "link": "archive_20261229_nniz.json"
 }

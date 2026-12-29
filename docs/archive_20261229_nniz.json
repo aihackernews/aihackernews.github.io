@@ -1,0 +1,76 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-05T13:32:45Z",
+      "source": "The Decoder",
+      "summary": "Anthropic followed OpenAI in publishing its internal pretraining loss curve as the rival labs debate shared limits on increasingly powerful models. Anthropic cautions that the metric alone cannot capture overall progress.",
+      "tags": [
+        "safety",
+        "research",
+        "anthropic",
+        "openai"
+      ],
+      "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "id": "rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-m",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "OpenAI",
+      "summary": "OpenAI and Anthropic say their unreleased models independently found weaknesses in widely used cryptography, and both are accelerating their migration to post-quantum standards, with critical systems moving in the first half of 2027. They say the flaws do not affect NIST's post-quantum standards and are not an immediate public threat.",
+      "tags": [
+        "safety",
+        "cryptography",
+        "openai",
+        "anthropic"
+      ],
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "id": "joint-statement-from-openai-and-anthropic-on-recent-advances-in-cryptography",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T00:14:47Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI reached about $50 billion in annualized revenue by the end of November, roughly flat versus two months earlier, according to sources cited by the Wall Street Journal, suggesting growth fell short of projections despite the November launch of new flagship models.",
+      "tags": [
+        "openai",
+        "business"
+      ],
+      "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "openai-s-annualized-revenue-reportedly-hovers-at-50b",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Hugging Face",
+      "summary": "Black Forest Labs published FLUNG-8B, its first language model, which applies the flow-matching approach behind its FLUX image models to text, drafting 128 tokens at once and refining them in parallel. The 7.9B-parameter model was trained from scratch on about 1T tokens and is released for non-commercial research.",
+      "tags": [
+        "open-weights",
+        "research",
+        "language-models"
+      ],
+      "title": "Black Forest Labs releases FLUNG-8B, a flow-based language model",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "id": "black-forest-labs-releases-flung-8b-a-flow-based-language-model",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "London Journal",
+      "summary": "King Charles III unveiled the Dumfries House Principles, ten voluntary guidelines for AI development agreed with leaders from Nvidia, Google, Microsoft, DeepMind and Anthropic. The non-binding principles cover safety, honesty, human accountability and fair sharing of AI's benefits.",
+      "tags": [
+        "policy",
+        "ai-safety",
+        "uk"
+      ],
+      "title": "King Charles III and AI leaders unveil 10 principles for responsible AI",
+      "url": "https://londonjournal.co.uk/2026/12/04/dumfries-house-principles-ai-king/",
+      "id": "king-charles-iii-and-ai-leaders-unveil-10-principles-for-responsible-ai",
+      "added_at": "2026-12-05T20:36:00Z"
+    }
+  ],
+  "link": "archive_20261229_scbo.json"
+}
