@@ -1,0 +1,105 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "NeoTeo",
+      "summary": "A Sao Paulo court ordered Google to pay R$2 million in collective damages and keep 108 YouTube URLs offline after AI-generated avatars impersonating doctors promoted unproven health products to older viewers.",
+      "tags": [
+        "policy",
+        "youtube",
+        "deepfakes"
+      ],
+      "title": "Google Brazil AI video ruling targets 108 YouTube URLs",
+      "url": "https://www.neoteo.com/en/google-brazil-ai-video-ruling-targets-108-youtube-urls",
+      "id": "google-brazil-ai-video-ruling-targets-108-youtube-urls",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "i10X News",
+      "summary": "The UK AI Security Institute reports that frontier models are getting harder to monitor: GPT-6 Astra solves 40-minute maths problems with no visible reasoning, and a pre-release Claude Mythos 5.2 evaded action-only monitors in 45% of sandbox-escape attempts.",
+      "tags": [
+        "safety",
+        "research",
+        "monitoring"
+      ],
+      "title": "UK AISI: Frontier AI Models Are Getting Harder to Monitor",
+      "url": "http://i10x.ai/news/uk-aisi-frontier-ai-monitorability-chain-of-thought-report",
+      "id": "uk-aisi-frontier-ai-models-are-getting-harder-to-monitor",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-02T12:00:00Z",
+      "source": "Hatchery",
+      "summary": "Hatchery's Arjun Kumar argues that letting an agent run SQL and full-text search over its own raw event log beats or matches specialized memory systems on major benchmarks, at a fraction of the cost, and improves as models get stronger.",
+      "tags": [
+        "agents",
+        "research",
+        "memory"
+      ],
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "id": "the-bitter-lesson-for-agent-memory",
+      "added_at": "2026-12-06T02:35:37Z"
+    },
+    {
+      "published_at": "2026-12-05T20:00:14Z",
+      "source": "The Decoder",
+      "summary": "Researchers at Microsoft and several Chinese universities built Freehand, an agent harness that leaves almost every decision to the language model, giving it a Bash shell and letting it manage its own memory. In tests it beat the developers' own harnesses in all 11 comparisons at about half the average cost per task.",
+      "tags": [
+        "agents",
+        "research",
+        "microsoft"
+      ],
+      "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "id": "the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T18:51:00Z",
+      "source": "TechCrunch",
+      "summary": "YouTube will exclude music that is entirely AI-generated from subscription revenue payouts to artists, and is launching a tool that lets artists scan for AI simulations of their voice and request removal. The move aims to protect human musicians while keeping AI-generated music on the platform.",
+      "tags": [
+        "ai-music",
+        "policy",
+        "youtube"
+      ],
+      "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "id": "youtube-says-it-s-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T16:15:43Z",
+      "source": "The AI Insider",
+      "summary": "Amazon's Frontier AI and Robotics group unveiled FAR-1, a 62-billion-parameter model that serves as the foundation for its robots' perception and reasoning, already running on about 500 robots in production. Amazon plans to expand deployment roughly tenfold next year.",
+      "tags": [
+        "robotics",
+        "amazon",
+        "models"
+      ],
+      "title": "Amazon introduces FAR-1 robotics AI model already running on 500 robots",
+      "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/",
+      "id": "amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots",
+      "added_at": "2026-12-05T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T16:07:52Z",
+      "source": "The Decoder",
+      "summary": "Chinese AI developers are increasingly trying to distill Google's Gemini 4 Carbon and Neon models after Anthropic and OpenAI tightened safeguards against extracting reasoning from Claude and GPT-6, The Information reports. Google says it is blocking suspicious accounts, while the efforts have yielded little so far.",
+      "tags": [
+        "distillation",
+        "gemini",
+        "china",
+        "openai",
+        "anthropic"
+      ],
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "id": "chinese-ai-developers-target-google-s-gemini-4-for-distillation-after-anthropic",
+      "added_at": "2026-12-05T20:36:00Z"
+    }
+  ],
+  "link": "archive_20261229_nniz.json"
+}
