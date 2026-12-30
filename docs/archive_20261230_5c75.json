@@ -1,0 +1,109 @@
+{
+  "records": [
+    {
+      "title": "Meta FAIR releases Mini-Frontier-Lab, a 29-task benchmark for AI agents that do AI research",
+      "url": "https://vibecoding.inc/articles/meta-fair-releases-mini-frontier-lab-ai-benchmark",
+      "source": "Vibe Coding",
+      "summary": "Meta FAIR open-sourced Mini-Frontier-Lab, a 29-task benchmark that turns the day-to-day work of a frontier LLM lab - pretraining, reinforcement learning, alignment and serving - into tasks AI agents can attempt. The best of eight frontier agents cleared the expert-set bar on just 3.4% of tasks.",
+      "published_at": "2026-12-06T12:00:00Z",
+      "tags": [
+        "meta",
+        "benchmark",
+        "ai-agents",
+        "research"
+      ],
+      "id": "meta-fair-releases-mini-frontier-lab-a-29-task-benchmark-for-ai-agents-that-do-a",
+      "added_at": "2026-12-07T08:34:01Z"
+    },
+    {
+      "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+      "url": "https://www.thenortherncurrent.com/u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations-d330d45e",
+      "source": "The Canadian Press",
+      "summary": "A U.S. federal judge ruled OpenAI must make public the ChatGPT logs of the Tumbler Ridge school shooter in lawsuits brought by victims' families and the B.C. government, rejecting the company's bid to keep them sealed. Only narrow redactions are allowed, including for instructions on making weapons.",
+      "published_at": "2026-12-05T12:00:00Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "legal",
+        "ai-safety"
+      ],
+      "id": "u-s-judge-orders-release-of-tumbler-ridge-shooter-s-chatgpt-conversations",
+      "added_at": "2026-12-07T08:34:01Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "i10X",
+      "summary": "Google DeepMind published Formal Papers on GitHub with no blog post: Lean 4 formalizations of roughly 27,939 published math and computer science papers, nearly all generated autonomously by Gemini 4 and machine-checked by the Lean kernel, with a README warning to expect mistakes.",
+      "tags": [
+        "deepmind",
+        "research",
+        "math",
+        "lean",
+        "gemini"
+      ],
+      "title": "DeepMind quietly releases Formal Papers: ~28,000 AI-generated Lean formalizations of research papers",
+      "url": "https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results",
+      "id": "deepmind-quietly-releases-formal-papers-28-000-ai-generated-lean-formalizations",
+      "added_at": "2026-12-07T05:35:32Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "The Daily Exponent",
+      "summary": "Alexey Fateev's llm.asm project added a 528 KB pure-assembly UEFI binary that cold-boots an RTX 3090 with no Linux, Nvidia driver, or CUDA and runs a 35B Qwen MoE model at 64K context, claiming up to 46% faster token generation than llama.cpp with CUDA.",
+      "tags": [
+        "llm",
+        "open-source",
+        "inference",
+        "hardware"
+      ],
+      "title": "Developer runs a 35B Qwen model on an RTX 3090 with no operating system",
+      "url": "https://thedailyexponent.com/2026-12-03/developer-runs-a-35b-qwen-model-on-an-rtx-3090-with-no-operating/",
+      "id": "developer-runs-a-35b-qwen-model-on-an-rtx-3090-with-no-operating-system",
+      "added_at": "2026-12-07T05:35:32Z"
+    },
+    {
+      "published_at": "2026-12-07T00:00:00Z",
+      "source": "Unite.AI",
+      "summary": "Sydney startup General Inference raised an oversubscribed A$7.6 million seed round led by Blackbird to build technology that links computers teams already own so they can run AI workloads no single machine could handle alone.",
+      "tags": [
+        "startups",
+        "funding",
+        "inference"
+      ],
+      "title": "General Inference Raises A$7.6M Seed to Run AI on Existing Computers",
+      "url": "https://www.unite.ai/general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers/",
+      "id": "general-inference-raises-a-7-6m-seed-to-run-ai-on-existing-computers",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-06T22:08:00Z",
+      "source": "Gizmodo",
+      "summary": "Godzilla Minus Zero producer Kazuaki Kishida says generative AI had no role in the film and the team has no interest in using it, calling the technology too correct and lacking humanity, with the filmmakers preferring analogue craftsmanship.",
+      "tags": [
+        "generative-ai",
+        "film",
+        "culture"
+      ],
+      "title": "The 'Godzilla Minus' Team Want to Stay Away From GenAI",
+      "url": "https://gizmodo.com/the-godzilla-minus-team-want-to-stay-away-from-genai-2000849484",
+      "id": "the-godzilla-minus-team-want-to-stay-away-from-genai",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-06T18:11:00Z",
+      "source": "iClarified",
+      "summary": "Apple has held internal discussions about an App Store for AI agents, Bloomberg's Mark Gurman reports, under which downloading an iPhone app could also install its companion agent; Apple plans to start accepting Siri agent integrations for App Store review in spring 2027.",
+      "tags": [
+        "apple",
+        "ai-agents",
+        "app-store",
+        "siri"
+      ],
+      "title": "Apple Considers an App Store for AI Agents [Gurman]",
+      "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman",
+      "id": "apple-considers-an-app-store-for-ai-agents-gurman",
+      "added_at": "2026-12-07T02:34:59Z"
+    }
+  ],
+  "link": "archive_20261230_6dav.json"
+}
