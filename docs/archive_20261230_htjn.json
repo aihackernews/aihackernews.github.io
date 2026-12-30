@@ -1,0 +1,114 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-06T23:17:05Z",
+      "source": "Techflier",
+      "summary": "KERNEL raised a $60M Series B led by Lightspeed at a $600M valuation for browser infrastructure that AI agents use to log in, pay and test the web, including agent-identity signing and payment rails via Stripe, Adyen, Visa and Shopify.",
+      "tags": [
+        "startups",
+        "funding",
+        "agents"
+      ],
+      "title": "KERNEL raises $60M Series B to sell browsers as a service for AI agents",
+      "url": "https://techflier.com/2026/12/06/every-agent-purchase-now-crosses-a-browser-kernel-rents-out/",
+      "id": "kernel-raises-60m-series-b-to-sell-browsers-as-a-service-for-ai-agents",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T21:42:49Z",
+      "source": "TechCrunch",
+      "summary": "Anything is shutting down its AI app builder just over a year after raising at a $100M valuation, disabling its editor on Dec 11 and taking hosted apps offline Jan 4, 2027, as the crowded vibe-coding market consolidates.",
+      "tags": [
+        "startups",
+        "vibe-coding"
+      ],
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T20:30:00Z",
+      "source": "Reuters",
+      "summary": "The NSA is considering sweeping rules on AI-driven cryptography research, including security clearances for sensitive work and a first look at significant findings, after AI labs found weaknesses in widely used encryption; Google, OpenAI and Anthropic have already paused such research at the agency's request.",
+      "tags": [
+        "policy",
+        "security",
+        "cryptography"
+      ],
+      "title": "US NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "id": "us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T17:34:57Z",
+      "source": "The Decoder",
+      "summary": "Geoffrey Hinton explains how his viral 2016 prediction that AI would replace radiologists rested on a single former PhD student who barely interacted with patients, a cautionary tale about taking Silicon Valley AI forecasts at face value.",
+      "tags": [
+        "opinion",
+        "predictions"
+      ],
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "id": "why-you-shouldn-t-blindly-trust-ai-predictions-from-silicon-valley",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T14:01:43Z",
+      "source": "The Decoder",
+      "summary": "Anthropic's analysis of the 2026 US midterms found about 10% of Claude.ai conversations touched on politics on Election Day, and users sought voting guidance far more often for low-coverage races like ballot measures and judicial elections than for Senate contests.",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "elections"
+      ],
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "id": "less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "The Decoder",
+      "summary": "The Clay Mathematics Institute responded to Anthropic mathematician Levent Alpoge's formally verified, AI-assisted Riemann hypothesis proof, calling it historic but stressing that machine verification alone won't win the $1M prize until mathematicians understand the argument and it gains broad acceptance.",
+      "tags": [
+        "research",
+        "mathematics",
+        "Anthropic"
+      ],
+      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "id": "clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T11:10:17Z",
+      "source": "The Decoder",
+      "summary": "Stanford researchers transferred internal activation signals between 12 language models from eight families without retraining, suggesting the models share a compact, universal space for factual knowledge that could eventually let models share knowledge or help each other recall facts.",
+      "tags": [
+        "research",
+        "Stanford"
+      ],
+      "title": "AI models may be building Plato's vision of one shared factual world",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "id": "ai-models-may-be-building-plato-s-vision-of-one-shared-factual-world",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "Vectoral",
+      "summary": "Vectoral ran decoy LiteLLM, Ollama and vLLM servers for four weeks and logged 426,832 requests from 11,312 addresses; most traffic was reconnaissance or secret-hunting, only about 6% of addresses ever asked a model to generate anything, and more addresses probed for MCP agent endpoints than for model access.",
+      "tags": [
+        "security",
+        "research",
+        "LLM"
+      ],
+      "title": "What we learned running an LLM Honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "id": "what-we-learned-running-an-llm-honeypot-network",
+      "added_at": "2026-12-06T23:38:35Z"
+    }
+  ],
+  "link": "archive_20261230_0t7d.json"
+}

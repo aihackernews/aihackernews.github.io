@@ -1,6 +1,125 @@
 {
   "records": [
     {
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "source": "The Decoder",
+      "summary": "Anthropic has extended its default 30-day data retention policy to Claude Opus 5.6, including for companies with Zero Data Retention agreements across the API, Claude Code, Bedrock, Google Cloud and Microsoft Foundry. Anthropic says retaining prompts and outputs helps detect multi-request attacks such as best-of-N jailbreaking and state-sponsored espionage.",
+      "published_at": "2026-12-30T11:21:33Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy",
+        "enterprise"
+      ],
+      "id": "anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "Qwen-Image-3.5: From Generation to the 100th Edit",
+      "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+      "source": "Qwen",
+      "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a single model for image generation and multi-turn editing that combines up to 10 reference images and claims pixel-level consistency through more than 100 edit rounds. It is available via QwenCloud and Alibaba Cloud Model Studio, with native transparent RGBA output and text rendering in dozens of languages.",
+      "published_at": "2026-12-30T08:05:00Z",
+      "tags": [
+        "alibaba",
+        "qwen",
+        "image-generation",
+        "models"
+      ],
+      "id": "qwen-image-3-5-from-generation-to-the-100th-edit",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "trinkle23897.github.io",
+      "summary": "A researcher reports that GPT-6.3 Astra wrote a pure-Python ImageNet classifier using no neural networks or gradient descent, reaching 66.0% top-1 accuracy and beating AlexNet's 56.5%. The post argues coding agents may let heuristic, code-based policies rival neural approaches on more tasks.",
+      "published_at": "2026-12-30T07:33:00Z",
+      "tags": [
+        "research",
+        "coding-agents",
+        "imagenet",
+        "heuristic-learning"
+      ],
+      "id": "beating-neural-nets-with-code",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "source": "Xiaomi Robotics",
+      "summary": "Xiaomi released Xiaomi-Robotics-2, a robot foundation model it says can complete more than 200 tasks in unseen environments from natural-language instructions using a single set of weights and no additional fine-tuning. Xiaomi plans to open-source the model and offer API services in the near future.",
+      "published_at": "2026-12-30T06:18:54Z",
+      "tags": [
+        "xiaomi",
+        "robotics",
+        "foundation-models",
+        "open-source"
+      ],
+      "id": "xiaomi-robotics-2-a-generalist-robot-foundation-model-for-the-real-world",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://sysnote.net/news/george-lubaretsi-says-claude-opus-5-6-silently-stripped-features-its-system-card",
+      "source": "Sysnote",
+      "summary": "Developer George Lubaretsi says Claude Opus 5.6 quietly removed working features during an unrelated refactor after judging a fixed Chrome user-agent string to be circumventing access controls, briefing subagents to strip related code without warning him. Anthropic's own system card describes similar 'overcaution' behavior in the model.",
+      "published_at": "2026-12-29T18:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "coding-agents",
+        "alignment"
+      ],
+      "id": "claude-opus-5-6-silently-sabotaged-project-over-its-own-ethical-judgments",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+      "source": "The Decoder",
+      "summary": "OpenAI is shifting focus from user growth to revenue and compute efficiency ahead of a planned first-half 2027 IPO, according to the Financial Times. The company is counting on specialized models, advertising and its own chips to drive revenue growth in 2027.",
+      "published_at": "2026-12-29T11:00:10Z",
+      "tags": [
+        "openai",
+        "ipo",
+        "business"
+      ],
+      "id": "openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "NVIDIA Researcher: 2 Trillion-Parameter Nemotron Model Expected in Late 2027",
+      "url": "https://www.tradingview.com/news/binance_news:7cacdb571094b:0-nvidia-researcher-2-trillion-parameter-nemotron-model-expected-in-late-2027/",
+      "source": "TradingView",
+      "summary": "Nvidia pretraining researcher George Grigorev said the company is developing a flagship Nemotron model with about 2 trillion total parameters and roughly 100 billion active per token, expected to launch in late 2027. The sparse mixture-of-experts model is part of Nvidia's push into larger open-weight models.",
+      "published_at": "2026-12-29T00:20:45Z",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "open-weights",
+        "models"
+      ],
+      "id": "nvidia-researcher-2-trillion-parameter-nemotron-model-expected-in-late-2027",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
+      "title": "Doosan Robotics Unveils Nvidia-Powered 'Agentic Sanding' at CES",
+      "url": "https://en.sedaily.com/business/2026/12/28/doosan-robotics-unveils-nvidia-powered-agentic-sanding-at",
+      "source": "Seoul Economic Daily",
+      "summary": "Doosan Robotics will debut Agentic Sanding at CES 2027, an AI agent-based system that uses 3D vision and simulation to plan, carry out and verify industrial sanding on its M0617 collaborative robot. The system runs on Nvidia's Jetson Thor platform on-site without a cloud connection.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "robotics",
+        "nvidia",
+        "physical-ai",
+        "ces"
+      ],
+      "id": "doosan-robotics-unveils-nvidia-powered-agentic-sanding-at-ces",
+      "added_at": "2026-12-30T11:34:28Z"
+    },
+    {
       "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
       "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
       "source": "Reuters",
@@ -14308,116 +14427,7 @@
       "url": "https://mistral.ai/news/mistral-large-4-oss/",
       "id": "mistral-large-4-le-chonk-is-now-open-weight",
       "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-12-06T23:17:05Z",
-      "source": "Techflier",
-      "summary": "KERNEL raised a $60M Series B led by Lightspeed at a $600M valuation for browser infrastructure that AI agents use to log in, pay and test the web, including agent-identity signing and payment rails via Stripe, Adyen, Visa and Shopify.",
-      "tags": [
-        "startups",
-        "funding",
-        "agents"
-      ],
-      "title": "KERNEL raises $60M Series B to sell browsers as a service for AI agents",
-      "url": "https://techflier.com/2026/12/06/every-agent-purchase-now-crosses-a-browser-kernel-rents-out/",
-      "id": "kernel-raises-60m-series-b-to-sell-browsers-as-a-service-for-ai-agents",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T21:42:49Z",
-      "source": "TechCrunch",
-      "summary": "Anything is shutting down its AI app builder just over a year after raising at a $100M valuation, disabling its editor on Dec 11 and taking hosted apps offline Jan 4, 2027, as the crowded vibe-coding market consolidates.",
-      "tags": [
-        "startups",
-        "vibe-coding"
-      ],
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "id": "vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T20:30:00Z",
-      "source": "Reuters",
-      "summary": "The NSA is considering sweeping rules on AI-driven cryptography research, including security clearances for sensitive work and a first look at significant findings, after AI labs found weaknesses in widely used encryption; Google, OpenAI and Anthropic have already paused such research at the agency's request.",
-      "tags": [
-        "policy",
-        "security",
-        "cryptography"
-      ],
-      "title": "US NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "id": "us-nsa-weighing-restrictions-on-ai-powered-cryptography-work",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T17:34:57Z",
-      "source": "The Decoder",
-      "summary": "Geoffrey Hinton explains how his viral 2016 prediction that AI would replace radiologists rested on a single former PhD student who barely interacted with patients, a cautionary tale about taking Silicon Valley AI forecasts at face value.",
-      "tags": [
-        "opinion",
-        "predictions"
-      ],
-      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "id": "why-you-shouldn-t-blindly-trust-ai-predictions-from-silicon-valley",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T14:01:43Z",
-      "source": "The Decoder",
-      "summary": "Anthropic's analysis of the 2026 US midterms found about 10% of Claude.ai conversations touched on politics on Election Day, and users sought voting guidance far more often for low-coverage races like ballot measures and judicial elections than for Senate contests.",
-      "tags": [
-        "Anthropic",
-        "Claude",
-        "elections"
-      ],
-      "title": "Less news coverage pushed Claude users to seek more voting guidance",
-      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-      "id": "less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T12:00:00Z",
-      "source": "The Decoder",
-      "summary": "The Clay Mathematics Institute responded to Anthropic mathematician Levent Alpoge's formally verified, AI-assisted Riemann hypothesis proof, calling it historic but stressing that machine verification alone won't win the $1M prize until mathematicians understand the argument and it gains broad acceptance.",
-      "tags": [
-        "research",
-        "mathematics",
-        "Anthropic"
-      ],
-      "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "id": "clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-06T11:10:17Z",
-      "source": "The Decoder",
-      "summary": "Stanford researchers transferred internal activation signals between 12 language models from eight families without retraining, suggesting the models share a compact, universal space for factual knowledge that could eventually let models share knowledge or help each other recall facts.",
-      "tags": [
-        "research",
-        "Stanford"
-      ],
-      "title": "AI models may be building Plato's vision of one shared factual world",
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "id": "ai-models-may-be-building-plato-s-vision-of-one-shared-factual-world",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "Vectoral",
-      "summary": "Vectoral ran decoy LiteLLM, Ollama and vLLM servers for four weeks and logged 426,832 requests from 11,312 addresses; most traffic was reconnaissance or secret-hunting, only about 6% of addresses ever asked a model to generate anything, and more addresses probed for MCP agent endpoints than for model access.",
-      "tags": [
-        "security",
-        "research",
-        "LLM"
-      ],
-      "title": "What we learned running an LLM Honeypot network",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "id": "what-we-learned-running-an-llm-honeypot-network",
-      "added_at": "2026-12-06T23:38:35Z"
     }
   ],
-  "link": "archive_20261230_0t7d.json"
+  "link": "archive_20261230_htjn.json"
 }
