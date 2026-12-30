@@ -1,6 +1,231 @@
 {
   "records": [
     {
+      "title": "BambooCloud Raises $45 Million for AI-Agent Identity Security",
+      "url": "https://ventureburn.com/bamboocloud-raises-45-million-ai-agent-identity-security/",
+      "source": "Ventureburn",
+      "summary": "Shenzhen identity-management firm BambooCloud raised nearly RMB 300 million (about $45 million) in a Series D from three state-linked funds to build AI-agent identity management with distinct agent identities, continuous permission checks, intent confirmation and audit trails. Existing backers include Huawei Hubble and Sequoia China.",
+      "published_at": "2026-12-30T19:42:29Z",
+      "tags": [
+        "funding",
+        "ai-agents",
+        "security",
+        "china"
+      ],
+      "id": "bamboocloud-raises-45-million-for-ai-agent-identity-security",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "NoxBastion Raises US$3.5 Million in Seed Funding",
+      "url": "https://www.globenewswire.com/news-release/2026/12/30/3428629/0/en/noxbastion-raises-us-3-5-million-in-seed-funding.html",
+      "source": "GlobeNewswire",
+      "summary": "Toronto-based NoxBastion raised US$3.5 million in seed funding to expand marketing and R&D for its next generation of AI security agents. Its agents correlate website and API activity with identity, server and cloud alerts and can take customer-authorized responses such as rate-limiting or blocking traffic.",
+      "published_at": "2026-12-30T18:56:30Z",
+      "tags": [
+        "funding",
+        "ai-security",
+        "agents",
+        "seed"
+      ],
+      "id": "noxbastion-raises-us-3-5-million-in-seed-funding",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "US judge will not block Meta layoffs allegedly guided by AI tools",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+      "source": "Reuters",
+      "summary": "Judge William Orrick declined to reinstate 25 former Meta employees who claim AI productivity and token-usage tools discriminated against workers with disabilities or on medical leave in May's roughly 8,000-person layoffs. He said plaintiffs were far from showing likely success or irreparable harm; Meta says humans made the decisions.",
+      "published_at": "2026-12-30T18:52:00Z",
+      "tags": [
+        "meta",
+        "ai-policy",
+        "lawsuit",
+        "layoffs"
+      ],
+      "id": "us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "source": "The Decoder",
+      "summary": "Starting in 2027, NEJM AI will cut minimum outside reviews from two to one and routinely use AI to check manuscripts, citing a shortage of expert reviewers amid surging submissions. Editors must assess papers themselves first and consult more than one AI system, and AI may not make recommendations.",
+      "published_at": "2026-12-30T18:17:47Z",
+      "tags": [
+        "research",
+        "publishing",
+        "peer-review",
+        "healthcare"
+      ],
+      "id": "medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "SpaceX Has More Than 1.2 Million Nvidia Blackwell Chips Operational, Musk Says",
+      "url": "https://www.morningstar.com/news/dow-jones/202612303533/spacex-has-more-than-12-million-nvidia-blackwell-chips-operational-musk-says",
+      "source": "Dow Jones via Morningstar",
+      "summary": "Elon Musk said SpaceX now has over 1.2 million Nvidia Blackwell chips operational, including about 1 million GB300s, replying to Epoch AI data ranking Colossus 2 as the top AI data center by compute. That is roughly double the Colossus 2 count Musk gave in September.",
+      "published_at": "2026-12-30T18:04:00Z",
+      "tags": [
+        "spacex",
+        "nvidia",
+        "data-centers",
+        "infrastructure"
+      ],
+      "id": "spacex-has-more-than-1-2-million-nvidia-blackwell-chips-operational-musk-says",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "source": "Reuters",
+      "summary": "SpaceX engineers reportedly used Anthropic's Claude models via distillation to train Grok for over a year, until Anthropic complained last month and SpaceX/Tesla staff access was disabled and training projects involving hundreds of workers were shut down. Some engineers had earlier evaded a January cutoff using personal accounts and third-party services such as Blackbox AI.",
+      "published_at": "2026-12-30T16:46:00Z",
+      "tags": [
+        "spacex",
+        "anthropic",
+        "grok",
+        "distillation"
+      ],
+      "id": "spacex-covertly-used-anthropic-ai-to-train-grok-new-york-times-reports",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "When AI agents call, South Korea says it's OK to hang up",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "source": "The Decoder",
+      "summary": "South Korea issued emergency guidelines letting government employees hang up on AI agents that call repeatedly, tie up lines, or fail to identify as AI, after one agent app reached about 1.17 million weekly users. Providers are urged to disclose AI callers and filter abuse.",
+      "published_at": "2026-12-30T16:38:56Z",
+      "tags": [
+        "agents",
+        "policy",
+        "south-korea",
+        "spam"
+      ],
+      "id": "when-ai-agents-call-south-korea-says-it-s-ok-to-hang-up",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+      "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+      "source": "Reuters",
+      "summary": "NRG signed a 15-year power purchase agreement to supply about 1 GW to an unnamed cloud and AI hyperscaler in Texas, backed by a planned $3.2 billion, 1.2 GW gas plant near Donie. The first unit is expected in late 2029, with full capacity in early 2030.",
+      "published_at": "2026-12-30T12:50:00Z",
+      "tags": [
+        "data-centers",
+        "energy",
+        "infrastructure",
+        "hyperscaler"
+      ],
+      "id": "nrg-to-invest-3-2-billion-in-texas-gas-plant-for-ai-data-center-deal",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "Donut Robotics to Showcase Brain-Controlled Humanoid Robot at CES 2027",
+      "url": "https://roboticsbusinessnews.com/news/1/4188/donut-robotics-to-showcase-brain-controlled-humanoid-robot-at-ces-2027-advance-ai-chip-development-and-accelerate-u-s-market-expansion.html",
+      "source": "Robotics Business News",
+      "summary": "Japan's Donut Robotics will demo its cinnamon 2 humanoid controlled via EMOTIV's brain-computer interface at CES 2027, guiding it and picking up objects by brain waves. The company is also developing its Gamma AI chip for offline on-robot generative AI and opened a Silicon Valley office in December.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "robotics",
+        "humanoid",
+        "ces-2027",
+        "brain-computer-interface"
+      ],
+      "id": "donut-robotics-to-showcase-brain-controlled-humanoid-robot-at-ces-2027",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://arxiv.org/abs/2612.43893v2",
+      "source": "arXiv",
+      "summary": "NAVER Cloud's multimodal agent model takes text, images, video and audio and replies with text and tool calls, completing 88.3% of tasks on its internal K-OnlineWebArena benchmark of 692 live Korean web tasks. A compact Edge variant targets on-device spatial and embodied perception.",
+      "published_at": "2026-12-29T18:57:32Z",
+      "tags": [
+        "research",
+        "agents",
+        "multimodal",
+        "naver"
+      ],
+      "id": "hyperclova-x-omni-orchestrating-helpful-and-reliable-agents-for-real-world-servi",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://arxiv.org/abs/2612.47147",
+      "source": "arXiv",
+      "summary": "PixelWorld has an LLM write and execute Python code that computes scene dynamics and outputs raw RGB frames directly, with no physics engine, renderer or diffusion model. The authors report it beats diffusion and hybrid baselines on primary metrics across nine physical and embodied video and image benchmarks.",
+      "published_at": "2026-12-29T18:44:12Z",
+      "tags": [
+        "research",
+        "video-generation",
+        "world-models",
+        "llm"
+      ],
+      "id": "pixelworld-physically-consistent-video-generation-with-pixel-programming",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "OpenBMB open-sources MiniCPM-o 5.5 weights under Apache 2.0",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "source": "OpenBMB (GitHub)",
+      "summary": "OpenBMB open-sourced MiniCPM-o 5.5 on Dec 29, releasing a blog, model weights and deployment guides six days after the API launch. The 35B-A3B MoE model is a native full-duplex omni-modal agent that listens, watches and speaks while thinking and acting.",
+      "published_at": "2026-12-29T15:15:23Z",
+      "tags": [
+        "open-source",
+        "model-release",
+        "multimodal",
+        "openbmb"
+      ],
+      "id": "openbmb-open-sources-minicpm-o-5-5-weights-under-apache-2-0",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "source": "The Guardian",
+      "summary": "Oxford-led researchers developed an AI tool that extracts hidden coronary inflammation signals from routine non-contrast CT calcium scans, validated in 19,110 patients followed about seven years. Inflammation scores predicted cardiovascular death independently of calcium score, including in people with a calcium score of zero.",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "ai-research",
+        "healthcare",
+        "oxford",
+        "medical-imaging"
+      ],
+      "id": "new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "summary": "An interactive visual guide building from bigram lookup tables to a full transformer forward pass, covering embeddings, attention with RoPE, causal masking, MLPs and unembedding. It drew 627 points on Hacker News.",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "llm",
+        "explainer",
+        "transformers",
+        "education"
+      ],
+      "id": "how-llms-work-an-intuitive-and-visual-guide",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "arXiv",
+      "summary": "SlopBench runs 50 essays through sixteen rounds of recursive model revision: Claude judges prefer the deeply revised endpoint 98-100% of the time and GPT judges 69-86%, while humans choose it only 8% of the time. The authors argue critique-revision creates an improvement signal for model judges that humans overwhelmingly reject.",
+      "published_at": "2026-12-24T00:55:27Z",
+      "tags": [
+        "research",
+        "evaluation",
+        "llm-as-judge",
+        "benchmark"
+      ],
+      "id": "slopbench-model-judges-prefer-revised-essays-69-100-human-raters-only-8",
+      "added_at": "2026-12-30T23:36:18Z"
+    },
+    {
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
       "url": "https://aitechnews.digital/story/australia-s-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-682a3d25eb86/",
       "source": "The Guardian",
@@ -14202,222 +14427,7 @@
       "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
       "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
       "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "AI Weekly",
-      "summary": "A three-stage training recipe called PokéWorld lifts a video world model's long-horizon history score on Pokémon Emerald from 1% to 86%, showing video models can remember choices made hours earlier in gameplay.",
-      "tags": [
-        "research",
-        "world-models",
-        "video"
-      ],
-      "title": "PokéWorld Lifts Pokémon Emerald History Score From 1% to 86%",
-      "url": "https://aiweekly.co/alerts/pokworld-lifts-pokmon-emerald-history-score-from-1-to-86",
-      "id": "pok-world-lifts-pok-mon-emerald-history-score-from-1-to-86",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T00:12:02Z",
-      "source": "GitHub Gist",
-      "summary": "Jack Morris reports that GPT-6.2 Astra hand-wrote classical retrieval code that beat BM25 and DPR on three BEIR datasets, reaching 76.38 nDCG@10 on ArguAna without any neural inference at ranking time.",
-      "tags": [
-        "research",
-        "retrieval",
-        "models"
-      ],
-      "title": "LLMs can natively read and write entire vector databases",
-      "url": "https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8",
-      "id": "llms-can-natively-read-and-write-entire-vector-databases",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T16:09:36Z",
-      "source": "The Decoder",
-      "summary": "Anthropic CEO Dario Amodei said an investor made mafia-style threats in 2024 to pressure the company into opposing California's SB 1047 outright, and argued AI safety advocates' push for a stricter bill helped build a lasting coalition against regulation.",
-      "tags": [
-        "anthropic",
-        "policy",
-        "regulation"
-      ],
-      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
-      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
-      "id": "anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-sa",
-      "added_at": "2026-12-07T17:34:25Z"
-    },
-    {
-      "published_at": "2026-12-07T15:37:59Z",
-      "source": "The Decoder",
-      "summary": "Emaar founder Mohamed Ali Alabbar said AI agents now run job interviews, cost checks and reporting across his companies, while warning he will sue AI providers if their models fail on security after a wave of hostile AI cyberattacks.",
-      "tags": [
-        "agents",
-        "enterprise",
-        "security"
-      ],
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-      "id": "burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-they-ll-face-lawsuits-if-t",
-      "added_at": "2026-12-07T17:34:25Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "Astana Hub",
-      "summary": "The 40th NeurIPS opened in Sydney with a record of more than 30,700 submissions, running December 6-12 alongside satellite events in Atlanta and Paris, with highlights from Google, Apple and NVIDIA.",
-      "tags": [
-        "neurips",
-        "research",
-        "conference"
-      ],
-      "title": "NeurIPS 2026 Opens With Record 30,700+ Submissions",
-      "url": "https://astanahub.com/en/blog/neurips-2026-otkryvaetsia-s-rekordom-v-30-700-zaiavok-glavnye-temy-google-apple-i-nvidia",
-      "id": "neurips-2026-opens-with-record-30-700-submissions",
-      "added_at": "2026-12-07T17:34:25Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "PR Newswire",
-      "summary": "Caris Life Sciences said its HEDGE-M3T model, part of its MI Clarity test, beat the measured 21-gene recurrence score at distinguishing distant recurrence risk in TAILORx patients, using routine pathology slides and clinical data instead of genomic sequencing. The findings will be presented at the San Antonio Breast Cancer Symposium.",
-      "tags": [
-        "healthcare",
-        "research",
-        "caris"
-      ],
-      "title": "Caris AI model outperformed 21-gene score for breast cancer recurrence risk in TAILORx analysis",
-      "url": "https://www.prnewswire.com/news-releases/caris-life-sciences-to-present-featured-research-at-the-2026-san-antonio-breast-cancer-symposium-302957465.html",
-      "id": "caris-ai-model-outperformed-21-gene-score-for-breast-cancer-recurrence-risk-in-t",
-      "added_at": "2026-12-07T17:34:25Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "Thomson Reuters",
-      "summary": "Thomson Reuters released Thomson 1.1, a faster version of its proprietary legal and tax model that shortens reasoning traces and cuts agentic tool calls, with preview variants built on Zhipu's GLM and Google's Gemma instead of the Qwen base used in Thomson 1.0.",
-      "tags": [
-        "thomson-reuters",
-        "legal",
-        "models"
-      ],
-      "title": "Thomson Reuters releases Thomson 1.1, its faster legal LLM built on GLM and Gemma",
-      "url": "https://www.thomsonreuters.com/en-us/posts/innovation/thomson-three-months-in-what-weve-learned-and-whats-next/",
-      "id": "thomson-reuters-releases-thomson-1-1-its-faster-legal-llm-built-on-glm-and-gemma",
-      "added_at": "2026-12-07T17:34:25Z"
-    },
-    {
-      "published_at": "2026-12-07T12:04:44Z",
-      "source": "The Decoder",
-      "summary": "At the GITEX AI Summit, G42 CEO Peng Xiao warned there is no reliable way to contain autonomous AI systems and predicted a serious cybersecurity or biotech incident is only a matter of time, arguing global rules will arrive too late to prevent it.",
-      "tags": [
-        "ai-policy",
-        "ai-safety",
-        "g42"
-      ],
-      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
-      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-      "id": "g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cyb",
-      "added_at": "2026-12-07T14:35:18Z"
-    },
-    {
-      "published_at": "2026-12-07T11:30:28Z",
-      "source": "The Decoder",
-      "summary": "DigitalBridge CEO Marc Ganzi put the global AI infrastructure market at $42 trillion and warned the US will run about 20 gigawatts short of power as early as 2027, while criticizing Germany's renewable-energy rules for data centers.",
-      "tags": [
-        "ai-infrastructure",
-        "data-centers",
-        "energy"
-      ],
-      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
-      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
-      "id": "investor-marc-ganzi-blasts-germany-s-50-percent-renewable-rule-for-data-centers",
-      "added_at": "2026-12-07T14:35:18Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "Inside BCI",
-      "summary": "Researchers at Cortical Labs and Honda Research Institute Europe taught lab-grown human neurons on a chip to steer a simulated creature toward food by following a smell, screening 1,296 stimulation settings over more than 4,000 hours; the work is a NeurIPS 2026 poster.",
-      "tags": [
-        "biocomputing",
-        "research",
-        "neurips"
-      ],
-      "title": "Lab-grown neurons learn to find food in a Cortical Labs and Honda study",
-      "url": "https://insidebci.com/research/2026-12-04-cortical-labs-honda-embodied-neurocomputation-neurips-2026-1296-stimulation-settings-gridworld/",
-      "id": "lab-grown-neurons-learn-to-find-food-in-a-cortical-labs-and-honda-study",
-      "added_at": "2026-12-07T14:35:18Z"
-    },
-    {
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "LinkedIn News",
-      "summary": "Microsoft CEO Satya Nadella published 'The Two Frontiers of Intelligence,' arguing companies should focus on the cost-to-outcome frontier: matching the right level of intelligence and effort to what each task is worth, rather than always deploying the most powerful model.",
-      "tags": [
-        "microsoft",
-        "satya-nadella",
-        "ai-strategy",
-        "opinion"
-      ],
-      "title": "Microsoft CEO Satya Nadella publishes essay on the two frontiers of intelligence",
-      "url": "https://www.linkedin.com/news/story/microsoft-ceo-pens-essay-on-intelligence-frontiers-7866404/",
-      "id": "microsoft-ceo-satya-nadella-publishes-essay-on-the-two-frontiers-of-intelligence",
-      "added_at": "2026-12-07T11:33:31Z"
-    },
-    {
-      "published_at": "2026-12-07T05:25:29Z",
-      "source": "Dealroom",
-      "summary": "Beijing-based AI-for-materials startup Kairos Materials closed a nearly $100 million pre-Series A round led by the Beijing Artificial Intelligence Fund and the Beijing New Materials Industry Fund. Its Prophet prediction model topped the Matbench Discovery leaderboard in September 2026.",
-      "tags": [
-        "funding",
-        "ai-materials",
-        "china",
-        "startups"
-      ],
-      "title": "Kairos Materials raises nearly $100M pre-Series A for AI materials R&D",
-      "url": "https://dealroom.co/news/179252-kairos-materials-raises-100m-pre-series-a-for-ai-materials-r-d/",
-      "id": "kairos-materials-raises-nearly-100m-pre-series-a-for-ai-materials-r-d",
-      "added_at": "2026-12-07T11:33:31Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "9to5Google",
-      "summary": "Google's Antigravity coding platform reached 5 million weekly active users, and lead Varun Mohan marked the milestone by resetting Gemini quota for all users — the second global reset in five days.",
-      "tags": [
-        "google",
-        "antigravity",
-        "coding-agents",
-        "gemini"
-      ],
-      "title": "Google Antigravity hits 5 million weekly users and resets Gemini quota for everyone",
-      "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
-      "id": "google-antigravity-hits-5-million-weekly-users-and-resets-gemini-quota-for-every",
-      "added_at": "2026-12-07T11:33:31Z"
-    },
-    {
-      "published_at": "2026-12-02T12:00:00Z",
-      "source": "TradingView",
-      "summary": "San Francisco startup Ora emerged from stealth with $75 million across a seed round led by Sequoia and Index Ventures and a Series A led by Bessemer, at a $435 million valuation. It builds agent-native interfaces so AI agents can use existing websites without mimicking human browsing.",
-      "tags": [
-        "funding",
-        "ai-agents",
-        "startups",
-        "web"
-      ],
-      "title": "Ora emerges from stealth with $75M to make websites usable by AI agents",
-      "url": "https://www.tradingview.com/news/dpa_afx:9e740ff3344ac:0-ora-raises-75-mln-at-435mln-valuation-to-boost-agent-friendly-websites/",
-      "id": "ora-emerges-from-stealth-with-75m-to-make-websites-usable-by-ai-agents",
-      "added_at": "2026-12-07T11:33:31Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "InfiX",
-      "summary": "Hong Kong lab InfiX released InfiX-V1, a mixture-of-experts model with 209B total parameters and 14B active per token, under the MIT license. The team says its PACE progressive-growth training method cut a from-scratch pretraining run to roughly $1 million of compute.",
-      "tags": [
-        "open-models",
-        "llm",
-        "infix",
-        "training"
-      ],
-      "title": "InfiX releases InfiX-V1, a 209B open-weight model trained for about $1M of compute",
-      "url": "https://huggingface.co/InfiX-ai/InfiX-V1-base",
-      "id": "infix-releases-infix-v1-a-209b-open-weight-model-trained-for-about-1m-of-compute",
-      "added_at": "2026-12-07T11:33:31Z"
     }
   ],
-  "link": "archive_20261230_5c75.json"
+  "link": "archive_20261230_njt1.json"
 }
