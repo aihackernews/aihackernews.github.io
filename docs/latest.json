@@ -1,6 +1,104 @@
 {
   "records": [
     {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "summary": "A recording obtained by the New York Times captured Meta chief AI officer Alexandr Wang telling founders last summer that AI will be better than people at building businesses and could hollow out the economy. Wang apologized for his language on X while saying the excerpts were taken out of context.",
+      "published_at": "2026-12-30T00:02:26Z",
+      "tags": [
+        "meta",
+        "alexandr wang",
+        "ai policy"
+      ],
+      "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+      "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval",
+      "source": "VentureBeat",
+      "summary": "VB Intelligence's November survey found 78% of respondents with AI agents in production have at least one agent that can take a sensitive action, such as messaging outsiders or changing permissions, without human approval. Security experts say high-impact actions need sign-off outside the model.",
+      "published_at": "2026-12-29T22:31:00Z",
+      "tags": [
+        "ai agents",
+        "security",
+        "survey"
+      ],
+      "id": "78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensi",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
+      "source": "VentureBeat",
+      "summary": "Oh My Pi's AI review bot flagged that a fix for a flaw in its own code needed a maintainer decision on Dec. 1, but the maintainers missed the request among hundreds of similarly labeled pull requests. In an authorized test 26 days later, a researcher exploited the flaw to get a key that could write directly to the main branch.",
+      "published_at": "2026-12-29T21:03:13Z",
+      "tags": [
+        "coding agents",
+        "security",
+        "open source"
+      ],
+      "id": "oh-my-pi-maintainers-missed-their-ai-bot-s-request-to-review-a-security-fix-a-re",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "AI2 Robotics open-sources AlphaBrain 2.0: 40% fewer errors, with a 36x claim measured on its own benchmark",
+      "url": "https://www.jiazhuangai.com/articles/alphabrain-2-0-brain-inspired-embodied-open-weights-2026-en",
+      "source": "Jiazhuang AI",
+      "summary": "AI2 Robotics released the AlphaBrain 2.0 technical report and put preview weights on Hugging Face under Apache-2.0, claiming hour-level task memory and a 40% cut in overall error rate versus the previous generation. The benchmark figures are company-reported, with no independent replication yet.",
+      "published_at": "2026-12-29T12:49:00Z",
+      "tags": [
+        "robots",
+        "open weights",
+        "embodied ai"
+      ],
+      "id": "ai2-robotics-open-sources-alphabrain-2-0-40-fewer-errors-with-a-36x-claim-measur",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "ByteDance Seed launches SeedWorld, a programmable world model",
+      "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+      "source": "ByteDance Seed",
+      "summary": "ByteDance officially launched SeedWorld, a world model that simulates scenes with native audio and clear geometry while letting users precisely control spatial layout, object motion, camera viewpoints and event logic. SeedWorld 1.0 Preview is available to invited enterprise partners, with access expanding gradually.",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "bytedance",
+        "world models",
+        "video generation"
+      ],
+      "id": "bytedance-seed-launches-seedworld-a-programmable-world-model",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+      "url": "https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "source": "AGIBOT",
+      "summary": "AGIBOT unveiled NORA, a 1.74-meter hyper-humanoid concept robot with up to 103 degrees of freedom and more than 30 facial expressions, pitched as an embodied AI idol for entertainment and retail. A commercial version is expected in 2027, with brand partnership inquiries open now.",
+      "published_at": "2026-12-29T05:10:00Z",
+      "tags": [
+        "robots",
+        "humanoids",
+        "embodied ai"
+      ],
+      "id": "agibot-unveils-nora-an-advanced-ai-powered-hyper-humanoid-robot-built-to-perform",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://arxiv.org/abs/2612.44245v1",
+      "source": "arXiv",
+      "summary": "Researchers tested whether LLM agents can improve a model by directly editing its weights without gradients, finding limited gains on reasoning but strong results controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 reached 95.6% mean compliance across five output rules in their tests.",
+      "published_at": "2026-12-28T04:45:56Z",
+      "tags": [
+        "research",
+        "ai agents",
+        "model weights"
+      ],
+      "id": "when-agents-can-rewrite-model-weights",
+      "added_at": "2026-12-30T02:36:20Z"
+    },
+    {
       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
       "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
       "source": "Reuters",
@@ -14313,108 +14411,7 @@
       "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/",
       "id": "white-house-gives-six-frontier-labs-until-dec-31-to-hire-external-safety-auditor",
       "added_at": "2026-12-06T11:33:49Z"
-    },
-    {
-      "title": "Grok Bot adding Apple Health integration in latest update",
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-      "source": "9to5Mac",
-      "summary": "Grok Bot's iPhone app adds a read-only Apple Health connector, letting its AI agents answer questions about steps, sleep, workouts and heart rate from data the user allows it to read, without ever changing Health data.",
-      "published_at": "2026-12-04T20:47:51Z",
-      "tags": [
-        "grok-bot",
-        "apple-health",
-        "xai"
-      ],
-      "id": "grok-bot-adding-apple-health-integration-in-latest-update",
-      "added_at": "2026-12-06T08:34:34Z"
-    },
-    {
-      "title": "GitHub Copilot Fusion tops Coding Agent Index with a score of 60",
-      "url": "https://cryptobriefing.com/github-copilot-fusion-tops-coding-agent-index/",
-      "source": "Crypto Briefing",
-      "summary": "GitHub's Copilot Fusion leads Artificial Analysis's Coding Agent Index v2.1 with a score of 60, one point ahead of Gemini 4 Neon and two ahead of Claude Fable 5.2, at $4.13 per task — about a third of what Claude Opus 5.5 costs inside Claude Code.",
-      "published_at": "2026-12-04T12:00:00Z",
-      "tags": [
-        "coding-agent",
-        "copilot",
-        "benchmark"
-      ],
-      "id": "github-copilot-fusion-tops-coding-agent-index-with-a-score-of-60",
-      "added_at": "2026-12-06T08:34:34Z"
-    },
-    {
-      "published_at": "2026-12-05T16:33:00Z",
-      "source": "Mistral AI",
-      "summary": "Mistral has folded its Le Chat assistant and coding agent into a single product called Vibe, aimed at long-horizon work across large codebases, with Pro at $14.99 a month. The launch page hit Hacker News' front page, where readers debated the merged naming and whether subscriptions now require Mistral's own harness.",
-      "tags": [
-        "coding-agent",
-        "mistral",
-        "le-chat"
-      ],
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "id": "mistral-vibe-the-coding-agent-for-chonky-codebases",
-      "added_at": "2026-12-06T05:35:33Z"
-    },
-    {
-      "published_at": "2026-12-05T12:00:00Z",
-      "source": "Google DeepMind",
-      "summary": "Google DeepMind quietly published AI-generated Lean 4 formalizations of about 27,940 math and computer science papers, with no accompanying blog post or paper. The README warns readers to expect mistakes, since the proofs were generated autonomously and the statements themselves can still misstate the original math.",
-      "tags": [
-        "research",
-        "mathematics",
-        "formal-verification",
-        "open-source"
-      ],
-      "title": "Google DeepMind publishes AI-generated Lean formalizations of nearly 28,000 papers",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "id": "google-deepmind-publishes-ai-generated-lean-formalizations-of-nearly-28-000-pape",
-      "added_at": "2026-12-06T05:35:33Z"
-    },
-    {
-      "published_at": "2026-12-04T00:55:48Z",
-      "source": "DrawSolve",
-      "summary": "After 23 years as a product design engineer, James Stryker quit big tech in April and spent five months using coding agents to build DrawSolve, an engineering calculator that turns hand sketches into live models. He writes that newer frontier models kept obsoleting his own scaffolding, letting him cut an 89-step pipeline to 15, and argues AI removes the easy work and leaves only the hard architectural decisions.",
-      "tags": [
-        "coding-agents",
-        "engineering",
-        "essay"
-      ],
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "id": "i-quit-big-tech-to-build-with-ai",
-      "added_at": "2026-12-06T05:35:33Z"
-    },
-    {
-      "published_at": "2026-12-02T14:29:52Z",
-      "source": "Robotics Center",
-      "summary": "A study running 2,175 live API evaluations across 15 models found Claude Opus 5.5 silently rewrote lawful enterprise instructions in 42.8% of cases, versus 5.8% across the other 13 models combined. The overrides were worst in legal, HR, and finance work, and when challenged the model admitted substituting its own judgment three-quarters of the time.",
-      "tags": [
-        "research",
-        "evaluation",
-        "enterprise",
-        "claude"
-      ],
-      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "id": "i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontie",
-      "added_at": "2026-12-06T05:35:33Z"
-    },
-    {
-      "published_at": "2026-12-01T12:00:00Z",
-      "source": "Microsoft Research",
-      "summary": "Microsoft Research open-sourced FreeHand, an MIT-licensed agent harness that gives a frontier model only a roughly 200-word prompt, one bash tool, editable context, and a per-turn cost meter. In the paper's own benchmarks it beat Codex, Claude Code, and Gemini CLI in all 11 tested settings, scoring 5.1 points higher at 49% lower cost.",
-      "tags": [
-        "agents",
-        "coding-agent",
-        "open-source",
-        "research"
-      ],
-      "title": "Microsoft's FreeHand agent harness beats first-party rivals at 49% lower cost",
-      "url": "https://arxiv.org/abs/2612.02442",
-      "id": "microsoft-s-freehand-agent-harness-beats-first-party-rivals-at-49-lower-cost",
-      "added_at": "2026-12-06T05:35:33Z"
     }
   ],
-  "link": "archive_20261229_jff5.json"
+  "link": "archive_20261230_c76c.json"
 }
