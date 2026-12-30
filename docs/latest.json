@@ -1,6 +1,65 @@
 {
   "records": [
     {
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's jalapeño chips, the Information reports",
+      "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+      "source": "Reuters",
+      "summary": "Oracle has reportedly arranged to borrow nearly $16 billion to buy OpenAI's custom-designed data center chips, in the first such financing arrangement for the AI developer. Reuters said it could not immediately verify the report.",
+      "published_at": "2026-12-30T03:07:00Z",
+      "tags": [
+        "openai",
+        "oracle",
+        "chips",
+        "infrastructure"
+      ],
+      "id": "oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information",
+      "added_at": "2026-12-30T08:36:19Z"
+    },
+    {
+      "title": "MAGI-2.5 Wants 70 References and Six Times the Credits",
+      "url": "https://geroundtable.com/magi-2-5-higgsfield-70-references-credit-price/",
+      "source": "GEroundtable",
+      "summary": "Sand AI's MAGI-2.5 video model is live on Higgsfield, making 1080p clips of four to 30 seconds and accepting up to 70 reference files in one generation. It adds prompt-based edit and extend modes, at a steep credit premium over MAGI-2.",
+      "published_at": "2026-12-30T00:10:47Z",
+      "tags": [
+        "video-generation",
+        "sand-ai",
+        "models"
+      ],
+      "id": "magi-2-5-wants-70-references-and-six-times-the-credits",
+      "added_at": "2026-12-30T08:36:19Z"
+    },
+    {
+      "title": "Telegram's TinyASR goes Apache 2.0: a 30 MB offline speech model in 75 languages",
+      "url": "https://poixeai.github.io/blog/posts/en/telegram-tinyasr/",
+      "source": "Poixe AI Blog",
+      "summary": "Telegram's TinyASR on-device speech recognition stack changed its license from GPL-v3 to Apache 2.0 on December 29, letting closed-source apps ship its roughly 30 MB language packs. The packs cover 75 languages and run offline via a Rust library.",
+      "published_at": "2026-12-29T12:33:00Z",
+      "tags": [
+        "speech-recognition",
+        "open-source",
+        "telegram",
+        "on-device"
+      ],
+      "id": "telegram-s-tinyasr-goes-apache-2-0-a-30-mb-offline-speech-model-in-75-languages",
+      "added_at": "2026-12-30T08:36:19Z"
+    },
+    {
+      "title": "SemiAnalysis says Nvidia's CUDA moat ended in 2026",
+      "url": "https://theinference.org/article/ai-erased-the-cost-of-leaving-nvidia-and-its-biggest-buyers-noticed",
+      "source": "The Inference",
+      "summary": "SemiAnalysis declared that 2026 was the year Nvidia's CUDA moat ended for AI inference, as rival chips tested by its team won deals with major buyers. The firm argues the cost of leaving Nvidia's software ecosystem has fallen sharply.",
+      "published_at": "2026-12-29T12:00:00Z",
+      "tags": [
+        "nvidia",
+        "cuda",
+        "inference",
+        "chips"
+      ],
+      "id": "semianalysis-says-nvidia-s-cuda-moat-ended-in-2026",
+      "added_at": "2026-12-30T08:36:19Z"
+    },
+    {
       "title": "Dvar AI set to raise maiden $5M round led by General Catalyst",
       "url": "https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614",
       "source": "Entrackr",
@@ -14358,61 +14417,7 @@
       "url": "https://vectoral.com/blog/llm-honeypot-network",
       "id": "what-we-learned-running-an-llm-honeypot-network",
       "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-04T22:04:00Z",
-      "source": "Motley Fool",
-      "summary": "Nvidia filed a late-filing notice for its Q3 10-Q, disclosing material weaknesses in financial-reporting controls tied to the board's Nov 8 investigation into CEO Jensen Huang; prior management and PwC control assessments should no longer be relied upon, though past financial statements were not misstated.",
-      "tags": [
-        "Nvidia",
-        "policy"
-      ],
-      "title": "Nvidia Just Admitted Its Financial Controls Failed and Delayed Its 10-Q. Here's What Investors Should Do",
-      "url": "http://www.fool.com/investing/2026/12/04/nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-what-investors-should-do/",
-      "id": "nvidia-just-admitted-its-financial-controls-failed-and-delayed-its-10-q-here-s-w",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "VentureBeat",
-      "summary": "VentureBeat's first internal coding evaluation put nine frontier models on five real bug-fixing tasks in a private codebase; Gemini 4 Neon led with 10 of 15 passes, Amazon's open-weight Ergo matched Qwen at 6 of 15 for $1.17 per fix versus $7.59, and all nine models missed the same self-masking bug.",
-      "tags": [
-        "benchmarks",
-        "coding"
-      ],
-      "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap",
-      "url": "https://venturebeat.com/ai/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap",
-      "id": "we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazo",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-04T12:00:00Z",
-      "source": "AI Weekly",
-      "summary": "Commerce Secretary Howard Lutnick and BIS undersecretary Jeffrey Kessler allegedly stalled 50 to 60 probes into suspected Nvidia chip smuggling to China, prompting frustrated investigators to route cases to the FBI; the Senate Banking Committee voted to subpoena Lutnick if he skips his Dec 17 hearing.",
-      "tags": [
-        "policy",
-        "Nvidia",
-        "export-controls"
-      ],
-      "title": "Lutnick aides stalled 50-60 Nvidia smuggling probes, CBS says",
-      "url": "https://aiweekly.co/alerts/lutnick-aides-stalled-50-60-nvidia-smuggling-probes-cbs-says",
-      "id": "lutnick-aides-stalled-50-60-nvidia-smuggling-probes-cbs-says",
-      "added_at": "2026-12-06T23:38:35Z"
-    },
-    {
-      "published_at": "2026-12-03T12:00:00Z",
-      "source": "GeekWire",
-      "summary": "F5 announced it will acquire Zenity, which secures and governs enterprise AI agents, for about $700 million in cash plus retention equity, funded with cash on hand and a new $500M loan; the deal is expected to close in F5's fiscal Q2 2027.",
-      "tags": [
-        "startups",
-        "acquisitions",
-        "agents"
-      ],
-      "title": "F5 to buy AI agent security startup Zenity for $700M",
-      "url": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
-      "id": "f5-to-buy-ai-agent-security-startup-zenity-for-700m",
-      "added_at": "2026-12-06T23:38:35Z"
     }
   ],
-  "link": "archive_20261230_z1l6.json"
+  "link": "archive_20261230_0t7d.json"
 }
