@@ -1,0 +1,79 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-06T14:30:00Z",
+      "source": "GitHub Gist",
+      "summary": "A widely shared guide catalogues the visual tics LLMs inject into generated interfaces — purple gradients, pulsing badges, monospace eyebrows, emoji decoration — explains why models produce them, and gives practical rules for building restrained, human-grade UI.",
+      "tags": [
+        "llm",
+        "ui-design",
+        "coding"
+      ],
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "id": "llm-ui-smells-and-how-to-avoid-them",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-04T17:12:15Z",
+      "source": "Experiential Labs",
+      "summary": "Experiential Labs has acquired Helicone, the open-source LLM observability platform, and will migrate it onto its own infrastructure; it also launched Observability on every gateway plan, recording every agent call with cost, latency and traces without an SDK.",
+      "tags": [
+        "startups",
+        "acquisition",
+        "llm-observability",
+        "agents"
+      ],
+      "title": "Experiential Labs acquires Helicone and adds Observability to its gateway",
+      "url": "https://www.experientiallabs.ai/blog/observability-and-helicone",
+      "id": "experiential-labs-acquires-helicone-and-adds-observability-to-its-gateway",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-03T19:58:27Z",
+      "source": "AI Weekly",
+      "summary": "FantasticML, a Berkeley-led benchmark of 48 expert-verified machine-learning research tasks, found at least one frontier coding agent beat the best published human method on 45 of them; Claude Fable 5.2 led individually, topping human state of the art on 34 tasks.",
+      "tags": [
+        "research",
+        "benchmark",
+        "agents",
+        "berkeley"
+      ],
+      "title": "Berkeley's FantasticML Agents Top Human SOTA on 45 of 48 Tasks",
+      "url": "https://aiweekly.co/alerts/berkeleys-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
+      "id": "berkeley-s-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-12-03T17:45:07Z",
+      "source": "Google Developers Blog",
+      "summary": "Google's Antigravity AI coding agent is now available as an Eclipse IDE extension on the Eclipse Marketplace, bringing autonomous Gemini-powered agents, implementation plans and background subagents into Eclipse workspaces for Java, C/C++ and cloud backend work.",
+      "tags": [
+        "google",
+        "antigravity",
+        "coding-agents",
+        "ide"
+      ],
+      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "id": "bringing-google-antigravity-to-your-eclipse-ide",
+      "added_at": "2026-12-07T02:34:59Z"
+    },
+    {
+      "published_at": "2026-11-30T12:00:00Z",
+      "source": "Mistral AI",
+      "summary": "Mistral released the weights of Mistral Large 4, nicknamed Le Chonk, its 1-trillion-parameter multimodal flagship, after three more weeks of reinforcement learning that lifted it to the top of open-weight coding benchmarks and improved defensive cybersecurity performance.",
+      "tags": [
+        "mistral",
+        "open-weight",
+        "models",
+        "coding"
+      ],
+      "title": "Mistral Large 4 (Le Chonk) is now open weight",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "id": "mistral-large-4-le-chonk-is-now-open-weight",
+      "added_at": "2026-12-07T02:34:59Z"
+    }
+  ],
+  "link": "archive_20261230_htjn.json"
+}

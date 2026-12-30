@@ -1,6 +1,76 @@
 {
   "records": [
     {
+      "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+      "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+      "source": "PR Newswire",
+      "summary": "Sharon AI agreed a $330 million strategic financing anchored by Oaktree funds to order long-lead compute equipment for the first 80 MW at Albury, expected ready in the second half of 2027. The deal also includes a $100 million investment in site developer Barry AI.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "infrastructure",
+        "funding",
+        "neocloud"
+      ],
+      "id": "sharon-ai-announces-oversubscribed-us-330-million-strategic-financing-for-the-fi",
+      "added_at": "2026-12-30T14:33:15Z"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "summary": "Google will remove Camera Coach, the AI photography assistant introduced with the Pixel 10, from Pixel 10 and Pixel 11 phones on January 31, 2027. It is the second Pixel 10 launch AI feature to be retired, after Daily Hub.",
+      "published_at": "2026-12-30T11:00:00Z",
+      "tags": [
+        "google",
+        "pixel",
+        "ai-products"
+      ],
+      "id": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-launch",
+      "added_at": "2026-12-30T14:33:15Z"
+    },
+    {
+      "title": "South Korea plans 9 trillion won AI company to rival OpenAI and Anthropic",
+      "url": "https://growthengineer.ai/news/south-korea-to-put-9-trillion-won-into-frontier-ai-company",
+      "source": "Growth Engineer",
+      "summary": "South Korea approved a privately led frontier AI venture backed by at least 9 trillion won in public and private money, with bidders required to plan for 10,000 Nvidia Vera Rubin GPUs and models of at least 2 trillion parameters. Consortium applications run through March, with a July launch target.",
+      "published_at": "2026-12-30T08:42:00Z",
+      "tags": [
+        "policy",
+        "south-korea",
+        "frontier-models"
+      ],
+      "id": "south-korea-plans-9-trillion-won-ai-company-to-rival-openai-and-anthropic",
+      "added_at": "2026-12-30T14:33:15Z"
+    },
+    {
+      "title": "\"Ready to drop into Unity, Unreal or Blender\": SperidLabs' Mundus builds 3D worlds on one consumer GPU",
+      "url": "https://www.invenglobal.com/articles/30615/ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on-one-consumer-gpu",
+      "source": "Inven Global",
+      "summary": "SperidLabs released Mundus, a 3D world model generating explorable scenes from text, photos or a panorama, with an open Mundus Dev version that runs locally on a single 24 GB consumer GPU. A more capable Mundus Pro runs on the company's platform.",
+      "published_at": "2026-12-29T17:03:00Z",
+      "tags": [
+        "world-models",
+        "3d",
+        "open-weights"
+      ],
+      "id": "ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on",
+      "added_at": "2026-12-30T14:33:15Z"
+    },
+    {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://arxiv.org/abs/2612.44721v1",
+      "source": "arXiv",
+      "summary": "Ant Group introduced LLaDA3.0-Live, an open-source full-duplex speech-to-speech model with a 7.9B mixture-of-experts backbone that listens while speaking and delegates tasks to agents. The authors report a 94.3 conversational-dynamics score and about 600 ms interruption latency.",
+      "published_at": "2026-12-28T12:01:03Z",
+      "tags": [
+        "speech",
+        "open-source",
+        "agents"
+      ],
+      "id": "llada3-0-live-listening-speaking-and-delegating-in-real-time-full-duplex",
+      "added_at": "2026-12-30T14:33:15Z"
+    },
+    {
       "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
       "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
       "source": "The Decoder",
@@ -14353,81 +14423,7 @@
       "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman",
       "id": "apple-considers-an-app-store-for-ai-agents-gurman",
       "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-12-06T14:30:00Z",
-      "source": "GitHub Gist",
-      "summary": "A widely shared guide catalogues the visual tics LLMs inject into generated interfaces — purple gradients, pulsing badges, monospace eyebrows, emoji decoration — explains why models produce them, and gives practical rules for building restrained, human-grade UI.",
-      "tags": [
-        "llm",
-        "ui-design",
-        "coding"
-      ],
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "id": "llm-ui-smells-and-how-to-avoid-them",
-      "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-12-04T17:12:15Z",
-      "source": "Experiential Labs",
-      "summary": "Experiential Labs has acquired Helicone, the open-source LLM observability platform, and will migrate it onto its own infrastructure; it also launched Observability on every gateway plan, recording every agent call with cost, latency and traces without an SDK.",
-      "tags": [
-        "startups",
-        "acquisition",
-        "llm-observability",
-        "agents"
-      ],
-      "title": "Experiential Labs acquires Helicone and adds Observability to its gateway",
-      "url": "https://www.experientiallabs.ai/blog/observability-and-helicone",
-      "id": "experiential-labs-acquires-helicone-and-adds-observability-to-its-gateway",
-      "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-12-03T19:58:27Z",
-      "source": "AI Weekly",
-      "summary": "FantasticML, a Berkeley-led benchmark of 48 expert-verified machine-learning research tasks, found at least one frontier coding agent beat the best published human method on 45 of them; Claude Fable 5.2 led individually, topping human state of the art on 34 tasks.",
-      "tags": [
-        "research",
-        "benchmark",
-        "agents",
-        "berkeley"
-      ],
-      "title": "Berkeley's FantasticML Agents Top Human SOTA on 45 of 48 Tasks",
-      "url": "https://aiweekly.co/alerts/berkeleys-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
-      "id": "berkeley-s-fantasticml-agents-top-human-sota-on-45-of-48-tasks",
-      "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-12-03T17:45:07Z",
-      "source": "Google Developers Blog",
-      "summary": "Google's Antigravity AI coding agent is now available as an Eclipse IDE extension on the Eclipse Marketplace, bringing autonomous Gemini-powered agents, implementation plans and background subagents into Eclipse workspaces for Java, C/C++ and cloud backend work.",
-      "tags": [
-        "google",
-        "antigravity",
-        "coding-agents",
-        "ide"
-      ],
-      "title": "Bringing Google Antigravity to Your Eclipse IDE!",
-      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
-      "id": "bringing-google-antigravity-to-your-eclipse-ide",
-      "added_at": "2026-12-07T02:34:59Z"
-    },
-    {
-      "published_at": "2026-11-30T12:00:00Z",
-      "source": "Mistral AI",
-      "summary": "Mistral released the weights of Mistral Large 4, nicknamed Le Chonk, its 1-trillion-parameter multimodal flagship, after three more weeks of reinforcement learning that lifted it to the top of open-weight coding benchmarks and improved defensive cybersecurity performance.",
-      "tags": [
-        "mistral",
-        "open-weight",
-        "models",
-        "coding"
-      ],
-      "title": "Mistral Large 4 (Le Chonk) is now open weight",
-      "url": "https://mistral.ai/news/mistral-large-4-oss/",
-      "id": "mistral-large-4-le-chonk-is-now-open-weight",
-      "added_at": "2026-12-07T02:34:59Z"
     }
   ],
-  "link": "archive_20261230_htjn.json"
+  "link": "archive_20261230_6dav.json"
 }
