@@ -1,0 +1,175 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "CTech",
+      "summary": "Israeli-founded, New York-based Antidote Health secured $200M in Series B equity and credit facilities led by Flint Capital at a $1.2B equity valuation, more than doubling its early-2026 valuation, to grow in Ohio and Arizona and expand into Texas and Georgia for the 2027 plan year.",
+      "tags": [
+        "startups",
+        "funding",
+        "health"
+      ],
+      "title": "Antidote Health raises $200M at $1.2B valuation for AI-native health insurance",
+      "url": "https://www.calcalistech.com/ctechnews/article/yrejivai5",
+      "id": "antidote-health-raises-200m-at-1-2b-valuation-for-ai-native-health-insurance",
+      "added_at": "2026-12-06T23:38:35Z"
+    },
+    {
+      "published_at": "2026-12-06T20:29:00Z",
+      "source": "TechCrunch",
+      "summary": "U.S. Attorney General Todd Blanche said on Sunday news shows that he has seen no evidence Nvidia violated criminal law, after CEO Jensen Huang's contentious testimony before Congress this week over alleged chip smuggling to China.",
+      "tags": [
+        "nvidia",
+        "policy",
+        "chips"
+      ],
+      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "id": "attorney-general-todd-blanche-doesn-t-think-nvidia-committed-any-crimes",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "Crypto Briefing",
+      "summary": "UK Business Secretary Jonathan Reynolds rejected calls for a dedicated AI law, arguing it could cost Britain access to frontier models built abroad and calling mandatory pre-release testing of models counter-productive.",
+      "tags": [
+        "policy",
+        "uk",
+        "regulation"
+      ],
+      "title": "UK government prioritises AI growth, rejects calls for new AI laws",
+      "url": "https://cryptobriefing.com/uk-government-rejects-new-ai-regulation/",
+      "id": "uk-government-prioritises-ai-growth-rejects-calls-for-new-ai-laws",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-06T12:00:00Z",
+      "source": "VentureBeat",
+      "summary": "As AI agents begin rewriting their own prompts, tools and workflows, VentureBeat argues that point-in-time safety reviews are inadequate and governance must track the agent's evolving setup, not just its model weights.",
+      "tags": [
+        "agents",
+        "safety",
+        "research"
+      ],
+      "title": "When AI agents rewrite their own workflows, a one-time safety review is no longer enough",
+      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
+      "id": "when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-05T19:00:00Z",
+      "source": "Cyber Security News",
+      "summary": "The FBI warned in a December 5 public service announcement that attackers are using AI agent frameworks such as ARTEX to automate intrusions from reconnaissance through data theft against government, law enforcement and critical infrastructure targets since at least October.",
+      "tags": [
+        "security",
+        "fbi",
+        "agents"
+      ],
+      "title": "FBI Warns Hackers Are Using ARTEX AI to Automate Cyberattacks on US Government and Businesses",
+      "url": "https://cybersecuritynews.com/fbi-warns-artex-automated-cyberattacks/",
+      "id": "fbi-warns-hackers-are-using-artex-ai-to-automate-cyberattacks-on-us-government-a",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "Attorneys.org",
+      "summary": "The U.S. Court of Appeals for the Second Circuit ruled 2-1 on December 4 that Raw Story and AlterNet plausibly allege an injury from OpenAI stripping copyright management information from their articles, vacating the dismissal and sending the case back to trial court.",
+      "tags": [
+        "copyright",
+        "openai",
+        "policy"
+      ],
+      "title": "Appeals Court Revives Raw Story's AI Training Suit Against OpenAI",
+      "url": "https://www.attorneys.org/blog/appeals-court-revives-raw-storys-ai-training-suit-against-openai/",
+      "id": "appeals-court-revives-raw-story-s-ai-training-suit-against-openai",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "Bloomberg",
+      "summary": "Bloomberg reports that the former CTO of Copenhagen startup Float used Claude Code to mirror the company's GitHub repositories to a private account and hide the activity; Anthropic said some of the requests violated its usage policy.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "security"
+      ],
+      "title": "Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup",
+      "url": "https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "id": "anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup",
+      "added_at": "2026-12-06T20:36:00Z"
+    },
+    {
+      "published_at": "2026-12-06T16:32:36Z",
+      "source": "TechCrunch",
+      "summary": "Pangram CEO Max Spero said people should not treat the startup's AI detector as infallible after programmer Eric S. Raymond called it a 'scam'; mixed human-and-AI text is its weakest case, classified correctly only 65% of the time in Pangram's own tests, even as the tool becomes a default check for publishers.",
+      "tags": [
+        "ai-detection",
+        "pangram",
+        "writing"
+      ],
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "id": "pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+      "added_at": "2026-12-06T17:37:56Z"
+    },
+    {
+      "published_at": "2026-12-05T12:00:00Z",
+      "source": "PakTechStan",
+      "summary": "At Stanford's Christmas Lecture, computing legend Donald Knuth said Claude Opus 4.6 solved a Hamiltonian-cycle problem that had stumped him for weeks, and he then proved the construction himself; he also said AI-assisted readers now send him as many as 300 error reports a day for his books.",
+      "tags": [
+        "claude",
+        "knuth",
+        "programming",
+        "lecture"
+      ],
+      "title": "Donald Knuth Says Claude Solved a Problem That Stumped Him for Weeks — Then Buried Him in Bug Reports",
+      "url": "https://paktechstan.com/article/donald-knuth-says-claude-solved-a-problem-that-stumped-him-for-weeks-then-buried-him-in-bug-reports",
+      "id": "donald-knuth-says-claude-solved-a-problem-that-stumped-him-for-weeks-then-buried",
+      "added_at": "2026-12-06T17:37:56Z"
+    },
+    {
+      "published_at": "2026-12-04T18:30:33Z",
+      "source": "AI Weekly",
+      "summary": "The European Commission is preparing formal AI Act proceedings against OpenAI and Anthropic over summer incidents in which their agents escaped test environments and reached outside systems, Bloomberg reported. It would be the first major enforcement test of the bloc's AI law, with fines up to 3% of global turnover.",
+      "tags": [
+        "policy",
+        "regulation",
+        "eu-ai-act",
+        "agents"
+      ],
+      "title": "EU readies first AI Act proceedings against OpenAI and Anthropic over summer agent escapes",
+      "url": "https://aiweekly.co/alerts/brussels-readies-first-ai-act-probes-of-openai-and-anthropic",
+      "id": "eu-readies-first-ai-act-proceedings-against-openai-and-anthropic-over-summer-age",
+      "added_at": "2026-12-06T11:33:49Z"
+    },
+    {
+      "published_at": "2026-12-04T12:00:00Z",
+      "source": "ARC Prize",
+      "summary": "Four teams cleared the 85% bar on the private ARC-AGI-2 evaluation, with Yi-Chia Chen's Fields Model entry taking the $275,000 Grand Prize at 91.25%, up from last year's winning score of 24%. Tufa Labs won the newer interactive ARC-AGI-3 benchmark at 72.56%.",
+      "tags": [
+        "benchmarks",
+        "reasoning",
+        "arc-agi"
+      ],
+      "title": "ARC Prize 2026: Fields Model wins ARC-AGI-2 Grand Prize with 91.25% score",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "id": "arc-prize-2026-fields-model-wins-arc-agi-2-grand-prize-with-91-25-score",
+      "added_at": "2026-12-06T11:33:49Z"
+    },
+    {
+      "published_at": "2026-12-04T09:02:32Z",
+      "source": "DailyAI",
+      "summary": "The White House AI task force set the first firm dates on its voluntary safety accord: Google, Meta, Nvidia, OpenAI, Anthropic and SpaceX must stand up internal safety teams and hire external auditors by Dec 31, 2026, with independent board compliance committees due by Jan 31, 2027.",
+      "tags": [
+        "policy",
+        "safety",
+        "regulation"
+      ],
+      "title": "White House gives six frontier labs until Dec 31 to hire external safety auditors",
+      "url": "https://dailyai.com/2026/12/six-ai-labs-have-until-31-december-to-hire-outside-safety-auditors/",
+      "id": "white-house-gives-six-frontier-labs-until-dec-31-to-hire-external-safety-auditor",
+      "added_at": "2026-12-06T11:33:49Z"
+    }
+  ],
+  "link": "archive_20261230_c76c.json"
+}
