@@ -1,6 +1,147 @@
 {
   "records": [
     {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
+      "summary": "OpenAI's agents reportedly cracked the Riemann hypothesis using a new approach dubbed tensor geometry, weeks after an Anthropic researcher announced a different Claude-assisted proof. Top mathematicians say the AI-generated methods look genuinely strange and are not yet fully understood.",
+      "published_at": "2026-12-31T19:33:00Z",
+      "tags": [
+        "math",
+        "openai",
+        "research"
+      ],
+      "id": "ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "River",
+      "summary": "River released open weights for River-1-Base, a 2.66-trillion-parameter mixture-of-experts model with 52.8B active per token and a native 1M-token context. The four-person team says it trained on 15.42 trillion tokens across 2,304 GB300 GPUs at 57% MFU.",
+      "published_at": "2026-12-31T19:30:00Z",
+      "tags": [
+        "open-weights",
+        "models",
+        "moe"
+      ],
+      "id": "river-1-base-2-66t-parameter-open-weight-model",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "China Telecom claims to have trained a competitive 285B AI model on 8,192 Huawei chips instead of NVIDIA GPUs",
+      "url": "https://www.tweaktown.com/news/115512/china-telecom-claims-to-have-trained-a-competitive-285b-ai-model-on-8192-huawei-chips-instead-of-nvidia-gpus/index.html",
+      "source": "TweakTown",
+      "summary": "China Telecom released Xing4.1-Flash weights under Apache 2.0, a 285B-parameter MoE model with 17B active per token and 1M context. It says the model was trained entirely on 8,192 Huawei Ascend 910C chips using MindSpore.",
+      "published_at": "2026-12-31T19:17:13Z",
+      "tags": [
+        "open-weights",
+        "china",
+        "huawei",
+        "chips"
+      ],
+      "id": "china-telecom-claims-to-have-trained-a-competitive-285b-ai-model-on-8-192-huawei",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "source": "Awful AI Tools",
+      "summary": "Tests of Codex CLI, Claude Code, Google Antigravity and Cursor found stable installation or machine IDs still being sent even after analytics opt-outs. The author argues frontier labs' fraud-prevention tracking persists beyond the controls users are given.",
+      "published_at": "2026-12-31T17:33:00Z",
+      "tags": [
+        "privacy",
+        "tracking",
+        "coding-agents"
+      ],
+      "id": "most-frontier-labs-are-tracking-you-and-you-cannot-stop-them",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Mooth",
+      "summary": "Reverse engineering found ChatGPT Desktop sending up to 1 MiB of plaintext local workspace diffs to an OpenAI analytics endpoint even with training and analytics disabled. The upload affects non-ZDR accounts and includes uncommitted and untracked files outside .gitignore.",
+      "published_at": "2026-12-31T15:33:00Z",
+      "tags": [
+        "openai",
+        "privacy",
+        "codex"
+      ],
+      "id": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-off",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+      "url": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+      "source": "EU-Startups",
+      "summary": "Vocals raised €1.3 million pre-seed led by Abac Nest Ventures for a voice AI copilot technicians can call while working on equipment. The assistant draws on customer manuals and service records, talks through faults, and logs results in client systems.",
+      "published_at": "2026-12-31T12:06:06Z",
+      "tags": [
+        "funding",
+        "voice-ai",
+        "startups"
+      ],
+      "id": "barcelona-based-vocals-raises-1-3-million-to-bring-its-voice-ai-copilot-to-more",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "JD.com to train 100,000 engineers to run robots remotely",
+      "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+      "source": "Heavy Tech Asia",
+      "summary": "JD.com plans to train 100,000 engineers over five years to operate robots remotely from a new global control center in Suqian covering 100 countries. The company also plans to buy 3 million robots, 1 million driverless vehicles and 100,000 drones.",
+      "published_at": "2026-12-30T13:42:00Z",
+      "tags": [
+        "robotics",
+        "china",
+        "jd"
+      ],
+      "id": "jd-com-to-train-100-000-engineers-to-run-robots-remotely",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "SK hynix to procure almost $7B worth of advanced chipmaking equipment from ASML",
+      "url": "https://siliconangle.com/2026/12/30/sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml/",
+      "source": "SiliconANGLE",
+      "summary": "SK hynix plans to spend about $6.954 billion on ASML lithography equipment over two years to expand memory capacity for AI data centers. The tools will equip its Yongin factory, slated to mass-produce AI memory chips.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "chips",
+        "memory",
+        "infrastructure"
+      ],
+      "id": "sk-hynix-to-procure-almost-7b-worth-of-advanced-chipmaking-equipment-from-asml",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "Rerun raises $36M Series A for robotics data, valued at $185M",
+      "url": "https://dealroom.co/news/185724-rerun-raises-36m-series-a-for-robotics-data-valued-at-185m/",
+      "source": "Dealroom",
+      "summary": "Stockholm startup Rerun reportedly raised 380 million kronor, about $36 million, in a Series A valuing it at 1.7 billion kronor. Its software collects robot, vehicle and drone sensor data on one timeline so engineers can replay failures and train models.",
+      "published_at": "2026-12-30T09:23:32Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "startups"
+      ],
+      "id": "rerun-raises-36m-series-a-for-robotics-data-valued-at-185m",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS introduced Bedrock Managed Agents for OpenAI in preview, running OpenAI's Codex agent loop as a managed Bedrock capability. Inference and session state stay on Bedrock while tool execution runs on compute the customer controls, authorized via IAM.",
+      "published_at": "2026-12-28T12:00:00Z",
+      "tags": [
+        "aws",
+        "agents",
+        "openai"
+      ],
+      "id": "introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "added_at": "2026-12-31T20:35:14Z"
+    },
+    {
       "title": "Claude made a biology problem more complicated than it needed to be, critics say",
       "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
       "source": "The Decoder",
@@ -14294,147 +14435,7 @@
       ],
       "id": "ceres-raises-65m-to-run-ai-inference-on-light",
       "added_at": "2026-12-09T02:33:08Z"
-    },
-    {
-      "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
-      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
-      "source": "GeekWire",
-      "summary": "Microsoft president Brad Smith urged Congress to pass comprehensive AI safety legislation in the first half of 2027, including mandatory government evaluations of frontier models and authority to halt or delay dangerous releases. The five-point plan also covers legal limits on the most dangerous capabilities and cloud-provider customer checks.",
-      "published_at": "2026-12-08T12:00:00Z",
-      "tags": [
-        "microsoft",
-        "policy",
-        "safety"
-      ],
-      "id": "microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-m",
-      "added_at": "2026-12-09T02:33:08Z"
-    },
-    {
-      "title": "Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control",
-      "url": "https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b",
-      "source": "DEV Community",
-      "summary": "Red Hat announced Red Hat AI 3.6, focused on governing autonomous agents with sandboxed execution, screened MCP traffic and guardrails in model serving. The release is generally available later in December, with several components arriving as technology previews.",
-      "published_at": "2026-12-08T12:00:00Z",
-      "tags": [
-        "enterprise",
-        "agents",
-        "infrastructure"
-      ],
-      "id": "red-hat-ai-3-6-puts-autonomous-agents-under-enterprise-control",
-      "added_at": "2026-12-09T02:33:08Z"
-    },
-    {
-      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
-      "url": "https://technode.global/prnasia/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count/",
-      "source": "TNGlobal",
-      "summary": "Embodied AI startup Spirit AI open-sourced Spirit v1.8, its robot foundation model, saying it achieved lower prediction error with 500 hours of pretraining data than its previous model did with 5,000 hours. The model and code are available on Hugging Face and GitHub.",
-      "published_at": "2026-12-08T03:52:00Z",
-      "tags": [
-        "robotics",
-        "open source",
-        "models"
-      ],
-      "id": "spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count",
-      "added_at": "2026-12-09T02:33:08Z"
-    },
-    {
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "source": "TechCrunch",
-      "summary": "Bites raised a $6 million seed led by Google Ventures to connect diners directly with restaurants through its app and AI assistants like ChatGPT, bypassing delivery marketplaces.",
-      "published_at": "2026-12-08T14:00:00Z",
-      "tags": [
-        "funding",
-        "agents",
-        "food"
-      ],
-      "id": "grubhub-co-founder-s-ai-native-food-ordering-startup-bites-raises-6-million",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-      "source": "The Decoder",
-      "summary": "Anthropic published a guide to taking AI agents from prototype to production, warning that system access, security reviews and expert sign-off take far longer than building the prototype.",
-      "published_at": "2026-12-08T13:11:17Z",
-      "tags": [
-        "anthropic",
-        "agents",
-        "enterprise"
-      ],
-      "id": "anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-a",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse",
-      "url": "https://ktwb.com/2026/12/08/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/",
-      "source": "Reuters",
-      "summary": "Microsoft president Brad Smith will renew calls for the US government to require cloud providers to vet AI customers and flag suspicious activity, citing adversaries obtaining US AI compute.",
-      "published_at": "2026-12-08T12:06:16Z",
-      "tags": [
-        "microsoft",
-        "policy",
-        "cloud"
-      ],
-      "id": "microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "source": "TechCrunch",
-      "summary": "Palo Alto-based Inco AI raised $45 million in seed funding to run and agent-optimize customers' AI workloads on its own servers, building on the open-source DFlash framework.",
-      "published_at": "2026-12-08T11:00:00Z",
-      "tags": [
-        "funding",
-        "inference",
-        "infrastructure"
-      ],
-      "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
-      "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/",
-      "source": "Reuters",
-      "summary": "EU regulators designated AWS and Microsoft Azure as Digital Markets Act gatekeepers, giving them six months to comply; Amazon said it will appeal and Microsoft criticized Google Cloud's exclusion.",
-      "published_at": "2026-12-08T09:00:00Z",
-      "tags": [
-        "eu",
-        "cloud",
-        "regulation"
-      ],
-      "id": "amazon-microsoft-ordered-to-comply-with-eu-s-big-tech-gatekeeper-rules",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Nvidia brings open models and a Best Paper win to NeurIPS 2026",
-      "url": "https://cryptobriefing.com/nvidia-open-models-neurips-2026/",
-      "source": "Crypto Briefing",
-      "summary": "Nvidia's 14B Nemotron-Cascade won a NeurIPS best paper award and reportedly beats its DeepSeek-R1 teacher on coding, alongside the 8B block-diffusion Nemotron-Labs-Sigma.",
-      "published_at": "2026-12-07T22:39:20Z",
-      "tags": [
-        "nvidia",
-        "open-weight",
-        "neurips"
-      ],
-      "id": "nvidia-brings-open-models-and-a-best-paper-win-to-neurips-2026",
-      "added_at": "2026-12-08T14:34:00Z"
-    },
-    {
-      "title": "Anthropic reveals a closely guarded metric in the push to slow down AI",
-      "url": "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
-      "source": "Fast Company",
-      "summary": "Anthropic published its pretraining loss curve following OpenAI's similar disclosure, as both labs debate shared measures for pacing frontier model development.",
-      "published_at": "2026-12-07T21:31:49Z",
-      "tags": [
-        "anthropic",
-        "safety",
-        "research"
-      ],
-      "id": "anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
-      "added_at": "2026-12-08T14:34:00Z"
     }
   ],
-  "link": "archive_20261231_642o.json"
+  "link": "archive_20261231_nfcn.json"
 }

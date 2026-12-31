@@ -1,0 +1,145 @@
+{
+  "records": [
+    {
+      "title": "Microsoft calls for AI safety law that would let the government halt dangerous model releases",
+      "url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/",
+      "source": "GeekWire",
+      "summary": "Microsoft president Brad Smith urged Congress to pass comprehensive AI safety legislation in the first half of 2027, including mandatory government evaluations of frontier models and authority to halt or delay dangerous releases. The five-point plan also covers legal limits on the most dangerous capabilities and cloud-provider customer checks.",
+      "published_at": "2026-12-08T12:00:00Z",
+      "tags": [
+        "microsoft",
+        "policy",
+        "safety"
+      ],
+      "id": "microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-m",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Red Hat AI 3.6 Puts Autonomous Agents Under Enterprise Control",
+      "url": "https://dev.to/paullovelace/red-hat-ai-36-puts-autonomous-agents-under-enterprise-control-p2b",
+      "source": "DEV Community",
+      "summary": "Red Hat announced Red Hat AI 3.6, focused on governing autonomous agents with sandboxed execution, screened MCP traffic and guardrails in model serving. The release is generally available later in December, with several components arriving as technology previews.",
+      "published_at": "2026-12-08T12:00:00Z",
+      "tags": [
+        "enterprise",
+        "agents",
+        "infrastructure"
+      ],
+      "id": "red-hat-ai-3-6-puts-autonomous-agents-under-enterprise-control",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+      "url": "https://technode.global/prnasia/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count/",
+      "source": "TNGlobal",
+      "summary": "Embodied AI startup Spirit AI open-sourced Spirit v1.8, its robot foundation model, saying it achieved lower prediction error with 500 hours of pretraining data than its previous model did with 5,000 hours. The model and code are available on Hugging Face and GitHub.",
+      "published_at": "2026-12-08T03:52:00Z",
+      "tags": [
+        "robotics",
+        "open source",
+        "models"
+      ],
+      "id": "spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch",
+      "summary": "Bites raised a $6 million seed led by Google Ventures to connect diners directly with restaurants through its app and AI assistants like ChatGPT, bypassing delivery marketplaces.",
+      "published_at": "2026-12-08T14:00:00Z",
+      "tags": [
+        "funding",
+        "agents",
+        "food"
+      ],
+      "id": "grubhub-co-founder-s-ai-native-food-ordering-startup-bites-raises-6-million",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "source": "The Decoder",
+      "summary": "Anthropic published a guide to taking AI agents from prototype to production, warning that system access, security reviews and expert sign-off take far longer than building the prototype.",
+      "published_at": "2026-12-08T13:11:17Z",
+      "tags": [
+        "anthropic",
+        "agents",
+        "enterprise"
+      ],
+      "id": "anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Microsoft to renew call for US cloud providers to vet AI customers, flag misuse",
+      "url": "https://ktwb.com/2026/12/08/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/",
+      "source": "Reuters",
+      "summary": "Microsoft president Brad Smith will renew calls for the US government to require cloud providers to vet AI customers and flag suspicious activity, citing adversaries obtaining US AI compute.",
+      "published_at": "2026-12-08T12:06:16Z",
+      "tags": [
+        "microsoft",
+        "policy",
+        "cloud"
+      ],
+      "id": "microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch",
+      "summary": "Palo Alto-based Inco AI raised $45 million in seed funding to run and agent-optimize customers' AI workloads on its own servers, building on the open-source DFlash framework.",
+      "published_at": "2026-12-08T11:00:00Z",
+      "tags": [
+        "funding",
+        "inference",
+        "infrastructure"
+      ],
+      "id": "inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+      "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/",
+      "source": "Reuters",
+      "summary": "EU regulators designated AWS and Microsoft Azure as Digital Markets Act gatekeepers, giving them six months to comply; Amazon said it will appeal and Microsoft criticized Google Cloud's exclusion.",
+      "published_at": "2026-12-08T09:00:00Z",
+      "tags": [
+        "eu",
+        "cloud",
+        "regulation"
+      ],
+      "id": "amazon-microsoft-ordered-to-comply-with-eu-s-big-tech-gatekeeper-rules",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Nvidia brings open models and a Best Paper win to NeurIPS 2026",
+      "url": "https://cryptobriefing.com/nvidia-open-models-neurips-2026/",
+      "source": "Crypto Briefing",
+      "summary": "Nvidia's 14B Nemotron-Cascade won a NeurIPS best paper award and reportedly beats its DeepSeek-R1 teacher on coding, alongside the 8B block-diffusion Nemotron-Labs-Sigma.",
+      "published_at": "2026-12-07T22:39:20Z",
+      "tags": [
+        "nvidia",
+        "open-weight",
+        "neurips"
+      ],
+      "id": "nvidia-brings-open-models-and-a-best-paper-win-to-neurips-2026",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic reveals a closely guarded metric in the push to slow down AI",
+      "url": "https://www.fastcompany.com/91654551/anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
+      "source": "Fast Company",
+      "summary": "Anthropic published its pretraining loss curve following OpenAI's similar disclosure, as both labs debate shared measures for pacing frontier model development.",
+      "published_at": "2026-12-07T21:31:49Z",
+      "tags": [
+        "anthropic",
+        "safety",
+        "research"
+      ],
+      "id": "anthropic-reveals-a-closely-guarded-metric-in-the-push-to-slow-down-ai",
+      "added_at": "2026-12-08T14:34:00Z"
+    }
+  ],
+  "link": "archive_20261231_642o.json"
+}
