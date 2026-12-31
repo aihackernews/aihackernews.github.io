@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch",
+      "summary": "Federal prosecutors unsealed a superseding indictment charging three men with diverting roughly $2.5 billion in Nvidia GPU server equipment to Megaspeed for use in China, in violation of US export controls. The indictment does not charge anyone at Nvidia or Megaspeed.",
+      "published_at": "2026-12-08T17:00:38Z",
+      "tags": [
+        "nvidia",
+        "export controls",
+        "policy"
+      ],
+      "id": "us-charges-3-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Google's Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch",
+      "summary": "Google released Nano Banana 3, its latest image generation model, with layer-based non-destructive editing, object isolation, transparent backgrounds and upscaling. It is rolling out in the Gemini app, Google Search, Antigravity and Gemini Notebook.",
+      "published_at": "2026-12-08T17:00:00Z",
+      "tags": [
+        "google",
+        "image generation",
+        "models"
+      ],
+      "id": "google-s-nano-banana-3-adds-layers-to-take-on-pro-image-editing",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Niantic Spatial Introduces Vega, Its Foundation Model for Physical AI",
+      "url": "https://www.businesswire.com/news/home/20261208308807/en/",
+      "source": "Business Wire",
+      "summary": "Niantic Spatial introduced Vega, a multimodal foundation model for physical AI that reconstructs places at metric scale and precisely locates machines within them. It is available through custom integrations now, with general availability planned for January 2027.",
+      "published_at": "2026-12-08T17:00:00Z",
+      "tags": [
+        "physical ai",
+        "foundation models",
+        "spatial"
+      ],
+      "id": "niantic-spatial-introduces-vega-its-foundation-model-for-physical-ai",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Muse Ember 1.1 improves coding and AI agents, free through December 15",
+      "url": "https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/",
+      "source": "9to5Mac",
+      "summary": "Meta released Muse Ember 1.1, promising better coding and agent performance from its smallest Muse model at 30% lower prices. It is free through December 15 via Muse Code and the Meta Model API, then $0.07 per million input tokens and $0.35 per million output tokens.",
+      "published_at": "2026-12-08T16:51:02Z",
+      "tags": [
+        "meta",
+        "models",
+        "coding"
+      ],
+      "id": "muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI's fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch",
+      "summary": "Cybersecurity startup Formal raised a $35 million Series A led by Andreessen Horowitz, with Thrive Capital, Y Combinator and Definition Capital participating, bringing total funding to about $40 million. Formal runs a programmable proxy enforcing least-privilege access policies for AI agents.",
+      "published_at": "2026-12-08T16:41:00Z",
+      "tags": [
+        "security",
+        "agents",
+        "funding"
+      ],
+      "id": "a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ai-s-fundamental-cybers",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch",
+      "summary": "The New York Times sued Elon Musk's SpaceXAI in federal court, alleging Grok was trained on millions of copyrighted Times articles without permission and recites its content verbatim. The suit seeks billions in damages and destruction of models and datasets incorporating its material.",
+      "published_at": "2026-12-08T15:01:00Z",
+      "tags": [
+        "copyright",
+        "grok",
+        "lawsuit"
+      ],
+      "id": "the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted",
+      "added_at": "2026-12-09T02:33:08Z"
+    },
+    {
+      "title": "Ceres raises $65M to run AI inference on light",
+      "url": "https://dealroom.co/news/179965-ceres-raises-65m-to-run-ai-inference-on-light/",
+      "source": "Dealroom",
+      "summary": "Silicon photonics startup Ceres Compute raised $65 million to build CMOS-manufacturable chips that compute AI inference workloads with light instead of electricity. Its 256x256 photonic matrix processor targets far greater energy efficiency, with a live LLM demo planned for March 2027.",
+      "published_at": "2026-12-08T14:48:52Z",
+      "tags": [
+        "chips",
+        "inference",
+        "funding"
+      ],
+      "id": "ceres-raises-65m-to-run-ai-inference-on-light",
+      "added_at": "2026-12-09T02:33:08Z"
+    }
+  ],
+  "link": "archive_20261231_nfcn.json"
+}
