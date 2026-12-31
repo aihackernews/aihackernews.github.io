@@ -1,0 +1,189 @@
+{
+  "records": [
+    {
+      "title": "Ling-3.2-flash Open Weights: Hardware, Price, License",
+      "url": "https://i10x.ai/news/ling-3-2-flash-open-weights-mit-hardware-price",
+      "source": "i10X News",
+      "summary": "Ant Group's inclusionAI published MIT-licensed weights for Ling-3.2-flash, a 560B multimodal mixture-of-experts model with 25B active parameters and text, image and video input.",
+      "published_at": "2026-12-07T20:41:00Z",
+      "tags": [
+        "open-weight",
+        "multimodal",
+        "ant"
+      ],
+      "id": "ling-3-2-flash-open-weights-hardware-price-license",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Viktor raises $100M Series B at $2B valuation, seven months after Series A",
+      "url": "https://dealroom.co/news/179659-viktor-raises-100m-series-b-at-2b-valuation-seven-months-after-series-a/",
+      "source": "Dealroom",
+      "summary": "Polish AI coworker startup Viktor raised $100 million led by DST Global at a $2 billion valuation; its agent works inside Slack, Teams and email across business tools.",
+      "published_at": "2026-12-07T19:23:24Z",
+      "tags": [
+        "funding",
+        "agents",
+        "enterprise"
+      ],
+      "id": "viktor-raises-100m-series-b-at-2b-valuation-seven-months-after-series-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Crusader Kings 3 director admits undisclosed AI use led to low-quality writing",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "summary": "Paradox game director Alexander Oltner admitted using AI to help write Silk and Silver DLC events and approving them himself without peer review; the events will be rewritten.",
+      "published_at": "2026-12-07T17:52:54Z",
+      "tags": [
+        "games",
+        "ai-writing",
+        "disclosure"
+      ],
+      "id": "crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Meta launches Muse in the EU",
+      "url": "https://www.socialmediatoday.com/news/meta-launches-muse-in-the-eu/876634/",
+      "source": "Social Media Today",
+      "summary": "Meta opened its Muse personal AI agent to EU users aged 18 and over on iOS, Android and muse.ai, following its US launch in September and UK debut in November.",
+      "published_at": "2026-12-07T17:48:31Z",
+      "tags": [
+        "meta",
+        "agents",
+        "eu"
+      ],
+      "id": "meta-launches-muse-in-the-eu",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Color Raises $12.5 Million To Date And Launches AI Assistant For Everyday Tasks",
+      "url": "https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/",
+      "source": "Pulse 2.0",
+      "summary": "Color Technologies launched its proactive voice-and-text AI assistant publicly after raising $12.5 million to date, with an NFX-led seed and a16z speedrun participating.",
+      "published_at": "2026-12-07T16:00:00Z",
+      "tags": [
+        "funding",
+        "assistant",
+        "voice"
+      ],
+      "id": "color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "Anthropic tests Auto router for Claude Enterprise in beta",
+      "url": "https://www.testingcatalog.com/anthropic-tests-auto-router-for-claude-enterprise-in-private-beta/",
+      "source": "TestingCatalog",
+      "summary": "Anthropic is privately beta-testing Auto, which reads a new chat's first message and routes it to Opus 5.5, Sonnet 5.5 or Haiku 5.5 with no extra routing charge.",
+      "published_at": "2026-12-07T12:21:37Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "enterprise"
+      ],
+      "id": "anthropic-tests-auto-router-for-claude-enterprise-in-beta",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "title": "DatologyAI Raises $100M Series B at a $1B Valuation to Help Every Business Build and Own Intelligence Powered by Its Own Data",
+      "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+      "source": "PR Newswire",
+      "summary": "DatologyAI raised $100 million co-led by Bain Capital Ventures and NEA at a $1 billion valuation to scale its automated training-data curation platform.",
+      "published_at": "2026-12-07T12:00:00Z",
+      "tags": [
+        "funding",
+        "data",
+        "training"
+      ],
+      "id": "datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-a",
+      "added_at": "2026-12-08T14:34:00Z"
+    },
+    {
+      "published_at": "2026-12-07T23:31:00Z",
+      "source": "TechCrunch",
+      "summary": "DoorDash is partnering with AI agent startup Instinct so users can text the agent to order food, groceries and retail items for delivery, pulling details like addresses from their calendar invites. The deal comes as agents remain a tiny share of delivery orders so far.",
+      "tags": [
+        "ai-agents",
+        "delivery",
+        "partnership"
+      ],
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "id": "instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T21:23:35Z",
+      "source": "TechCrunch",
+      "summary": "Nvidia's 2019 non-public agreement with Chinese regulators to win approval for its Mellanox acquisition kept key networking technology in China, and DeepSeek later used that InfiniBand gear to work around limits on its export-restricted H800 chips.",
+      "tags": [
+        "nvidia",
+        "china",
+        "export-controls",
+        "policy"
+      ],
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "id": "nvidia-s-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T20:39:38Z",
+      "source": "The Decoder",
+      "summary": "RMIT University in Australia built Sans AI, a font that swaps each character for a hidden code only its font file can render, so people read normal text while scrapers copy gibberish. It ships as a free Chrome extension and a PDF converter.",
+      "tags": [
+        "ai-scraping",
+        "tools",
+        "research"
+      ],
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "id": "sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T13:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Israeli startup QIZ Security raised a $19M Series A led by Team8 for its cryptographic posture management platform, which audits enterprise encryption and plans migration to post-quantum standards amid growing AI-driven cyber fears.",
+      "tags": [
+        "funding",
+        "cybersecurity",
+        "encryption",
+        "startups"
+      ],
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "id": "qiz-security-raises-19m-series-a-promising-better-encryption-in-a-time-of-cyber",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Digitimes",
+      "summary": "Chinese chipmaker Moore Threads completed delivery of 20,000 MTT S5000 GPUs for a single customer-led AI computing cluster, its largest batch to date, with the hardware racked and powered on mainly for large-model training.",
+      "tags": [
+        "gpu",
+        "china",
+        "ai-infrastructure"
+      ],
+      "title": "Moore Threads delivers 20,000 GPUs in largest single-cluster delivery to date",
+      "url": "https://www.digitimes.com/news/a20261207VL213/moore-threads-revenue-market-gpu-data.html",
+      "id": "moore-threads-delivers-20-000-gpus-in-largest-single-cluster-delivery-to-date",
+      "added_at": "2026-12-07T23:33:50Z"
+    },
+    {
+      "published_at": "2026-12-07T20:00:00Z",
+      "source": "TechCrunch",
+      "summary": "Suno plans a new label distinguishing songs made with a single low-effort prompt from tracks with human involvement, as streaming platforms crack down on fully AI-generated music payouts.",
+      "tags": [
+        "music",
+        "ai-generated",
+        "policy"
+      ],
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "added_at": "2026-12-07T20:34:07Z"
+    }
+  ],
+  "link": "archive_20261231_86jp.json"
+}
