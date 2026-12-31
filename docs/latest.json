@@ -1,6 +1,105 @@
 {
   "records": [
     {
+      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+      "source": "Reuters",
+      "summary": "Domyn has submitted Italy's bid to host one of the EU's planned AI gigafactories, after Telecom Italia dropped plans to lead it over economic-return concerns. The Commission aims to mobilise over €30 billion for seven gigafactories across the bloc.",
+      "published_at": "2026-12-30T20:00:00Z",
+      "tags": [
+        "eu",
+        "infrastructure",
+        "gigafactory"
+      ],
+      "id": "domyn-leads-italy-s-bid-to-host-eu-ai-gigafactory",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "AI agents found a 26-year-old glibc bug that gives Linux users root without a password",
+      "url": "https://hwbusters.com/news/a-26-year-old-glibc-bug-gives-linux-users-root-without-a-password-and-ubuntu-desktops-fall-in-seconds/",
+      "source": "HWBusters",
+      "summary": "Wakefield says its AI agents discovered and weaponised CVE-2026-136270, a 26-year-old glibc flaw letting local users gain root via setuid tools, in about two hours for a few cents. A fix shipped December 8, but most systems reportedly remain unpatched.",
+      "published_at": "2026-12-30T19:08:15Z",
+      "tags": [
+        "security",
+        "agents",
+        "linux"
+      ],
+      "id": "ai-agents-found-a-26-year-old-glibc-bug-that-gives-linux-users-root-without-a-pa",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "Mobile studio ActionFit secures $3.8m to develop AI tools",
+      "url": "https://www.pocketgamer.biz/mobile-studio-actionfit-secures-38m-to-develop-ai-tools/",
+      "source": "PocketGamer.biz",
+      "summary": "South Korean mobile studio ActionFit secured about $3.8 million in government R&D funding under the 2026 Global TIPS program to build AI that analyses and predicts player behaviour. It will draw on six years of portfolio data.",
+      "published_at": "2026-12-30T15:36:00Z",
+      "tags": [
+        "gaming",
+        "funding",
+        "south-korea"
+      ],
+      "id": "mobile-studio-actionfit-secures-3-8m-to-develop-ai-tools",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "OpenAI hardware chief won't rule out building its own chip factory",
+      "url": "https://stockanalysis.com/news/openai-hardware-chief-own-chip-fab/",
+      "source": "StockAnalysis",
+      "summary": "OpenAI VP of hardware Richard Ho told Semafor he would not rule out building OpenAI's own chip fab to go 'full vertical', though no plan, site or timeline was announced. OpenAI already designs its Jalapeño inference chip with Broadcom.",
+      "published_at": "2026-12-30T15:00:00Z",
+      "tags": [
+        "openai",
+        "chips",
+        "infrastructure"
+      ],
+      "id": "openai-hardware-chief-won-t-rule-out-building-its-own-chip-factory",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+      "url": "https://news.webindia123.com/news/Articles/Business/20261230/4538601.html",
+      "source": "Webindia123",
+      "summary": "India's government told the Lok Sabha AI could displace 1.5-2 million technology jobs by 2031 while creating up to 4 million new roles, citing NITI Aayog's roadmap. A parliamentary committee estimated 24% of tasks could be automated and 42% augmented.",
+      "published_at": "2026-12-30T12:11:43Z",
+      "tags": [
+        "india",
+        "jobs",
+        "policy"
+      ],
+      "id": "ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-go",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "South Korea sets phased sandbox trials for financial AI agents",
+      "url": "https://aiincontext.com/articles/south-korea-s-fsc-sets-phased-sandbox-trials-for-financial-ai-agents",
+      "source": "AI In Context",
+      "summary": "South Korea's Financial Services Commission will recruit companies in Q1 2027 for sandbox trials of AI agents that move money, starting with own-account transfers under limits and explicit customer approval. Financial firms, not agents, will execute payments.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "agents",
+        "finance",
+        "regulation",
+        "south-korea"
+      ],
+      "id": "south-korea-sets-phased-sandbox-trials-for-financial-ai-agents",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
+      "title": "AhnLab launches robot-specific security product to block hacking and malfunctions",
+      "url": "https://en.sedaily.com/business/2026/12/30/ahnlab-launches-robot-specific-security-product-to-block",
+      "source": "Seoul Economic Daily",
+      "summary": "AhnLab launched AhnLab EPS for ROS, lightweight endpoint security for robots running the ROS platform. It blocks unauthorized changes to maps, routes, settings and AI models, and restricts unapproved programs and USB media.",
+      "published_at": "2026-12-30T07:34:48Z",
+      "tags": [
+        "robotics",
+        "security",
+        "physical-ai"
+      ],
+      "id": "ahnlab-launches-robot-specific-security-product-to-block-hacking-and-malfunction",
+      "added_at": "2026-12-31T02:33:35Z"
+    },
+    {
       "title": "BambooCloud Raises $45 Million for AI-Agent Identity Security",
       "url": "https://ventureburn.com/bamboocloud-raises-45-million-ai-agent-identity-security/",
       "source": "Ventureburn",
@@ -14329,105 +14428,7 @@
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
       "id": "suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
       "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T18:36:06Z",
-      "source": "The Decoder",
-      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, though economic conditions remained the top driver and surveys suggest some employers overstate AI's role.",
-      "tags": [
-        "jobs",
-        "economy",
-        "policy"
-      ],
-      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
-      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
-      "id": "more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-t",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T17:31:21Z",
-      "source": "Reuters",
-      "summary": "Nvidia, Microsoft, OpenAI and Notion are forming a consortium to help users exchange data and context between different AI agents, building on standards like Anthropic's Model Context Protocol and Google's Agent2Agent.",
-      "tags": [
-        "agents",
-        "interoperability",
-        "industry"
-      ],
-      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
-      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
-      "id": "nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloom",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T15:47:33Z",
-      "source": "TechCrunch",
-      "summary": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement about the shooter's ChatGPT interactions.",
-      "tags": [
-        "legal",
-        "safety",
-        "policy"
-      ],
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T14:00:00Z",
-      "source": "Cohere",
-      "summary": "Cohere released Transcribe 2 and a 450M-parameter Nano version, open-weight speech recognition models under Apache 2.0 that top the Hugging Face Open ASR Leaderboard and add word-level timestamps and automatic language detection.",
-      "tags": [
-        "speech",
-        "open-weight",
-        "models"
-      ],
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "id": "cohere-transcribe-2-open-weight-speech-recognition",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "Dataconomy",
-      "summary": "A Harvard Business School working paper based on 114 billion card transactions finds only 2.9% of US consumers paid for a major generative AI service as of April 2026, with annual retention of just 20-45% across OpenAI, Anthropic, Google and xAI.",
-      "tags": [
-        "research",
-        "subscriptions",
-        "economy"
-      ],
-      "title": "Harvard Finds Only 2.9% Of Americans Pay For AI Subscriptions",
-      "url": "https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/",
-      "id": "harvard-finds-only-2-9-of-americans-pay-for-ai-subscriptions",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "Emergent",
-      "summary": "Grok Build, the renamed Cursor product, made its Cloud Agents multiplayer: teammates can steer a running agent from Slack, Teams, Linear, GitHub or Jira, with work attributed and billed to whoever is steering.",
-      "tags": [
-        "coding-agents",
-        "tools",
-        "collaboration"
-      ],
-      "title": "Grok Build Adds Multiplayer Cloud Agents in Slack and Jira",
-      "url": "https://emergent.sh/news/grok-build-adds-multiplayer-cloud-agents",
-      "id": "grok-build-adds-multiplayer-cloud-agents-in-slack-and-jira",
-      "added_at": "2026-12-07T20:34:07Z"
-    },
-    {
-      "published_at": "2026-12-07T12:00:00Z",
-      "source": "Vitalik Buterin",
-      "summary": "Vitalik Buterin dissects an AI-discovered sub-n-log-n integer multiplication algorithm to explain how AI math works: recombining known techniques into constructions far too large for a human to hold in mind, with diminishing returns from growing constants.",
-      "tags": [
-        "research",
-        "math",
-        "reasoning"
-      ],
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
-      "added_at": "2026-12-07T20:34:07Z"
     }
   ],
-  "link": "archive_20261230_njt1.json"
+  "link": "archive_20261231_86jp.json"
 }

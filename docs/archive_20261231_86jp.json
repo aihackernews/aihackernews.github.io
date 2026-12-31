@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-07T18:36:06Z",
+      "source": "The Decoder",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, though economic conditions remained the top driver and surveys suggest some employers overstate AI's role.",
+      "tags": [
+        "jobs",
+        "economy",
+        "policy"
+      ],
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "id": "more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-t",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T17:31:21Z",
+      "source": "Reuters",
+      "summary": "Nvidia, Microsoft, OpenAI and Notion are forming a consortium to help users exchange data and context between different AI agents, building on standards like Anthropic's Model Context Protocol and Google's Agent2Agent.",
+      "tags": [
+        "agents",
+        "interoperability",
+        "industry"
+      ],
+      "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
+      "url": "https://www.reuters.com/business/nvidia-openai-microsoft-form-consortium-make-ai-agents-interoperable-bloomberg-2026-12-07/",
+      "id": "nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloom",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T15:47:33Z",
+      "source": "TechCrunch",
+      "summary": "OpenAI asked federal courts to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing it had no legal duty to alert law enforcement about the shooter's ChatGPT interactions.",
+      "tags": [
+        "legal",
+        "safety",
+        "policy"
+      ],
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "id": "openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T14:00:00Z",
+      "source": "Cohere",
+      "summary": "Cohere released Transcribe 2 and a 450M-parameter Nano version, open-weight speech recognition models under Apache 2.0 that top the Hugging Face Open ASR Leaderboard and add word-level timestamps and automatic language detection.",
+      "tags": [
+        "speech",
+        "open-weight",
+        "models"
+      ],
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "id": "cohere-transcribe-2-open-weight-speech-recognition",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Dataconomy",
+      "summary": "A Harvard Business School working paper based on 114 billion card transactions finds only 2.9% of US consumers paid for a major generative AI service as of April 2026, with annual retention of just 20-45% across OpenAI, Anthropic, Google and xAI.",
+      "tags": [
+        "research",
+        "subscriptions",
+        "economy"
+      ],
+      "title": "Harvard Finds Only 2.9% Of Americans Pay For AI Subscriptions",
+      "url": "https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/",
+      "id": "harvard-finds-only-2-9-of-americans-pay-for-ai-subscriptions",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Emergent",
+      "summary": "Grok Build, the renamed Cursor product, made its Cloud Agents multiplayer: teammates can steer a running agent from Slack, Teams, Linear, GitHub or Jira, with work attributed and billed to whoever is steering.",
+      "tags": [
+        "coding-agents",
+        "tools",
+        "collaboration"
+      ],
+      "title": "Grok Build Adds Multiplayer Cloud Agents in Slack and Jira",
+      "url": "https://emergent.sh/news/grok-build-adds-multiplayer-cloud-agents",
+      "id": "grok-build-adds-multiplayer-cloud-agents-in-slack-and-jira",
+      "added_at": "2026-12-07T20:34:07Z"
+    },
+    {
+      "published_at": "2026-12-07T12:00:00Z",
+      "source": "Vitalik Buterin",
+      "summary": "Vitalik Buterin dissects an AI-discovered sub-n-log-n integer multiplication algorithm to explain how AI math works: recombining known techniques into constructions far too large for a human to hold in mind, with diminishing returns from growing constants.",
+      "tags": [
+        "research",
+        "math",
+        "reasoning"
+      ],
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "id": "what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm",
+      "added_at": "2026-12-07T20:34:07Z"
+    }
+  ],
+  "link": "archive_20261230_njt1.json"
+}
