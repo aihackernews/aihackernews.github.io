@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch",
+      "summary": "Anthropic rolled out Claude-created custom home-screen widgets for iOS and Android for Pro, Max and Ultra subscribers. Users describe a widget and Claude builds a mini-app that can draw on connected apps or websites.",
+      "published_at": "2026-12-15T12:24:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "mobile"
+      ],
+      "id": "claude-now-lets-you-create-widgets-on-ios-and-android",
+      "added_at": "2026-12-16T02:34:26Z"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here's how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "source": "TechCrunch",
+      "summary": "Neuralwatt raised $7 million in seed funding for software that dynamically governs GPU power during inference. In a trial its system cut server power use 23.3% without slowing service, the startup says.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "infrastructure",
+        "inference",
+        "funding"
+      ],
+      "id": "neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-here-s",
+      "added_at": "2026-12-16T02:34:26Z"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "summary": "Oracle said its AI data-center build-out is fully funded through fiscal 2030 and its gigawatt-scale Abilene campus finished early, even as quarterly free cash flow was negative $24.4 billion.",
+      "published_at": "2026-12-15T00:46:47Z",
+      "tags": [
+        "oracle",
+        "ai-infrastructure",
+        "data-centers"
+      ],
+      "id": "oracle-thumbs-its-nose-at-ai-bears-says-it-s-fully-funded-through-2030-for-its-a",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "summary": "Kodiak AI began daily commercial driverless freight runs for Ikea on Interstate 45 in Texas with no safety operator, aiming for five driverless highway trucks by year-end.",
+      "published_at": "2026-12-14T23:13:28Z",
+      "tags": [
+        "kodiak",
+        "autonomous-trucking",
+        "robotics"
+      ],
+      "id": "kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "source": "Reuters",
+      "summary": "Cloudflare signed a seven-year, $8.6 billion-plus agreement with an unnamed US AI company, including $7.9 billion for CPU compute infrastructure to run AI agents at scale.",
+      "published_at": "2026-12-14T22:00:00Z",
+      "tags": [
+        "cloudflare",
+        "ai-infrastructure",
+        "compute"
+      ],
+      "id": "cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "summary": "Perplexity CEO Aravind Srinivas said the company closed a round at a $35 billion valuation with substantial backing from Nvidia, with enterprise now 48% of revenue.",
+      "published_at": "2026-12-14T20:41:00Z",
+      "tags": [
+        "perplexity",
+        "funding",
+        "nvidia"
+      ],
+      "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "summary": "OpenAI launched Skydive in the desktop ChatGPT app, letting Pro users control their computer by voice at speeds OpenAI says are 17 times faster than its existing voice offering.",
+      "published_at": "2026-12-14T19:38:11Z",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "agents"
+      ],
+      "id": "openai-s-skydive-offers-high-speed-voice-controlled-computer-use",
+      "added_at": "2026-12-15T05:33:40Z"
+    }
+  ],
+  "link": "archive_20270101_byqz.json"
+}

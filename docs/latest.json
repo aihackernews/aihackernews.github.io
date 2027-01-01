@@ -1,6 +1,107 @@
 {
   "records": [
     {
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "summary": "Six robotics startups went public via SPAC mergers in 2026, the most since 2021, as hardware-heavy companies seek public capital venture funding will not supply. More deals, including May Mobility and PlusAI, are pending for 2027.",
+      "published_at": "2027-01-01T17:00:00Z",
+      "tags": [
+        "robotics",
+        "spac",
+        "funding"
+      ],
+      "id": "spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "New state tech laws take effect January 1, covering AI transparency, kids' feeds, and deepfakes",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "summary": "State laws taking effect January 1 add frontier-AI transparency duties, limits on AI chatbots interacting with children, and rules on undisclosed AI deepfakes. New York's algorithmic feed rules for minors follow on January 25.",
+      "published_at": "2027-01-01T14:00:00Z",
+      "tags": [
+        "policy",
+        "regulation",
+        "states"
+      ],
+      "id": "new-state-tech-laws-take-effect-january-1-covering-ai-transparency-kids-feeds-an",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "Arcee releases Neo-Flash-Base and Neo-Lite-Base open-weight MoE models",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "source": "Hugging Face",
+      "summary": "Arcee published its second-generation pretrained models: the 426B-parameter Neo-Flash-Base with looped layers and the 206B Neo-Lite-Base trained on 65 trillion tokens. Both are sparse mixture-of-experts base models with 512K context, released under OpenMDW 1.1.",
+      "published_at": "2027-01-01T12:00:00Z",
+      "tags": [
+        "open-weights",
+        "models",
+        "arcee"
+      ],
+      "id": "arcee-releases-neo-flash-base-and-neo-lite-base-open-weight-moe-models",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "FBI reportedly investigating attack that let hackers steal code from two Gemini models",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "summary": "The FBI is reportedly investigating a December 24-25 intrusion in which an attacker using employee credentials copied code for Gemini 4 Hydrogen and Carbon from a Google testing environment. Google has not said whether model weights were taken.",
+      "published_at": "2027-01-01T12:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "security"
+      ],
+      "id": "fbi-reportedly-investigating-attack-that-let-hackers-steal-code-from-two-gemini",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "NVIDIA publishes ASTER, a Cosmos 3 video world simulator driven by 3D trajectories",
+      "url": "https://huggingface.co/nvidia/ASTER",
+      "source": "Hugging Face",
+      "summary": "NVIDIA's Cosmos Lab released ASTER weights on Hugging Face; the 8B model predicts future video frames from an initial image, caption, 3D point trajectories for the moving object or body, and a camera trajectory. It is aimed at robotics and interaction research rather than consumer video generation.",
+      "published_at": "2027-01-01T00:03:00Z",
+      "tags": [
+        "nvidia",
+        "world-model",
+        "video",
+        "robotics"
+      ],
+      "id": "nvidia-publishes-aster-a-cosmos-3-video-world-simulator-driven-by-3d-trajectorie",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "DeWine signs Ohio data center law requiring operators to pay for their own power",
+      "url": "https://www.cincinnati.com/story/news/politics/2026/12/31/mike-dewine-signs-bill-that-aims-to-regulate-ohio-data-centers/93441384007/",
+      "source": "Cincinnati.com",
+      "summary": "Ohio Governor Mike DeWine signed House Bill 176 on December 31, requiring large data centers to cover their own power and infrastructure costs and cutting the state equipment sales-tax break to 50 percent. The law also bars officials from signing nondisclosure agreements with developers.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "data-centers",
+        "policy",
+        "ohio",
+        "infrastructure"
+      ],
+      "id": "dewine-signs-ohio-data-center-law-requiring-operators-to-pay-for-their-own-power",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
+      "title": "TRELLIS.3: Microsoft's unified 3D generation model for agent workflows",
+      "url": "https://microsoft.github.io/TRELLIS.3",
+      "source": "Microsoft Research",
+      "summary": "Microsoft Research introduced TRELLIS.3, a 3.88B-parameter model that generates, locally edits, refines, and creates parts of 3D geometry within specified regions. Shape-generation code is public under MIT, while pretrained weights remain subject to approval.",
+      "published_at": "2026-12-30T18:43:00Z",
+      "tags": [
+        "microsoft",
+        "3d",
+        "research",
+        "agents"
+      ],
+      "id": "trellis-3-microsoft-s-unified-3d-generation-model-for-agent-workflows",
+      "added_at": "2027-01-01T20:34:39Z"
+    },
+    {
       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
       "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
       "source": "The Decoder",
@@ -14351,105 +14452,7 @@
       ],
       "id": "uk-s-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
       "added_at": "2026-12-16T02:34:26Z"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch",
-      "summary": "Anthropic rolled out Claude-created custom home-screen widgets for iOS and Android for Pro, Max and Ultra subscribers. Users describe a widget and Claude builds a mini-app that can draw on connected apps or websites.",
-      "published_at": "2026-12-15T12:24:00Z",
-      "tags": [
-        "anthropic",
-        "claude",
-        "mobile"
-      ],
-      "id": "claude-now-lets-you-create-widgets-on-ios-and-android",
-      "added_at": "2026-12-16T02:34:26Z"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here's how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "source": "TechCrunch",
-      "summary": "Neuralwatt raised $7 million in seed funding for software that dynamically governs GPU power during inference. In a trial its system cut server power use 23.3% without slowing service, the startup says.",
-      "published_at": "2026-12-15T12:00:00Z",
-      "tags": [
-        "infrastructure",
-        "inference",
-        "funding"
-      ],
-      "id": "neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-here-s",
-      "added_at": "2026-12-16T02:34:26Z"
-    },
-    {
-      "title": "Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "source": "TechCrunch",
-      "summary": "Oracle said its AI data-center build-out is fully funded through fiscal 2030 and its gigawatt-scale Abilene campus finished early, even as quarterly free cash flow was negative $24.4 billion.",
-      "published_at": "2026-12-15T00:46:47Z",
-      "tags": [
-        "oracle",
-        "ai-infrastructure",
-        "data-centers"
-      ],
-      "id": "oracle-thumbs-its-nose-at-ai-bears-says-it-s-fully-funded-through-2030-for-its-a",
-      "added_at": "2026-12-15T05:33:40Z"
-    },
-    {
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "source": "TechCrunch",
-      "summary": "Kodiak AI began daily commercial driverless freight runs for Ikea on Interstate 45 in Texas with no safety operator, aiming for five driverless highway trucks by year-end.",
-      "published_at": "2026-12-14T23:13:28Z",
-      "tags": [
-        "kodiak",
-        "autonomous-trucking",
-        "robotics"
-      ],
-      "id": "kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways",
-      "added_at": "2026-12-15T05:33:40Z"
-    },
-    {
-      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
-      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
-      "source": "Reuters",
-      "summary": "Cloudflare signed a seven-year, $8.6 billion-plus agreement with an unnamed US AI company, including $7.9 billion for CPU compute infrastructure to run AI agents at scale.",
-      "published_at": "2026-12-14T22:00:00Z",
-      "tags": [
-        "cloudflare",
-        "ai-infrastructure",
-        "compute"
-      ],
-      "id": "cloudflare-signs-8-6-billion-ai-deal-raises-revenue-forecasts",
-      "added_at": "2026-12-15T05:33:40Z"
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch",
-      "summary": "Perplexity CEO Aravind Srinivas said the company closed a round at a $35 billion valuation with substantial backing from Nvidia, with enterprise now 48% of revenue.",
-      "published_at": "2026-12-14T20:41:00Z",
-      "tags": [
-        "perplexity",
-        "funding",
-        "nvidia"
-      ],
-      "id": "perplexity-raises-at-35b-valuation-with-participation-from-nvidia",
-      "added_at": "2026-12-15T05:33:40Z"
-    },
-    {
-      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "TechCrunch",
-      "summary": "OpenAI launched Skydive in the desktop ChatGPT app, letting Pro users control their computer by voice at speeds OpenAI says are 17 times faster than its existing voice offering.",
-      "published_at": "2026-12-14T19:38:11Z",
-      "tags": [
-        "openai",
-        "chatgpt",
-        "agents"
-      ],
-      "id": "openai-s-skydive-offers-high-speed-voice-controlled-computer-use",
-      "added_at": "2026-12-15T05:33:40Z"
     }
   ],
-  "link": "archive_20270101_byqz.json"
+  "link": "archive_20270101_cknl.json"
 }
