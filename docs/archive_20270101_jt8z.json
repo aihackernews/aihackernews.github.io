@@ -1,0 +1,89 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-09T19:11:00Z",
+      "source": "TechCrunch",
+      "summary": "Exa Labs, which builds search infrastructure for AI agents, raised a $500 million Series D led by Menlo Ventures at a $7 billion valuation. That roughly triples its valuation from seven months earlier.",
+      "tags": [
+        "funding",
+        "search",
+        "agents"
+      ],
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "id": "ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months",
+      "added_at": "2026-12-14T14:34:23Z"
+    },
+    {
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+      "source": "CBS News",
+      "summary": "Anthropic CEO Dario Amodei told 60 Minutes models learn in a self-organizing way their builders do not fully understand, and argued development should slow to a human-trackable speed. He said Anthropic has no current model it considers too dangerous or unpredictable to release.",
+      "published_at": "2026-12-14T00:00:00Z",
+      "tags": [
+        "anthropic",
+        "ai safety",
+        "policy"
+      ],
+      "id": "60-minutes-transcript-anthropic-ceo-dario-amodei-on-the-promises-and-perils-of-a",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "summary": "Anthropic surveyed 490,074 Claude and Claude Code users in 180 countries, and 32% asked it to develop AI more safely, ahead of 27% wanting better access. Wealthier countries leaned toward safety, while lower-wealth countries more often said AI was too expensive.",
+      "published_at": "2026-12-13T19:33:17Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "survey"
+      ],
+      "id": "claude-users-biggest-request-is-ai-safety",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "source": "The Decoder",
+      "summary": "Nvidia Research's Nanolize separates the agent that writes code from the agent that designs tests, aiming to rewrite bloated software from scratch. The team reports average code reductions of 45 to 59 percent.",
+      "published_at": "2026-12-13T15:08:42Z",
+      "tags": [
+        "nvidia",
+        "coding agents",
+        "research"
+      ],
+      "id": "nvidia-s-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "summary": "Security firm Tracebit planted classic games such as Tetris and Space Invaders in a vulnerable AWS test environment for offensive AI agents. The distractions cut confirmed objectives by 21%, made assessments 2.7 times longer, and roughly doubled model spend.",
+      "published_at": "2026-12-13T15:00:00Z",
+      "tags": [
+        "ai agents",
+        "cybersecurity",
+        "research"
+      ],
+      "id": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "added_at": "2026-12-14T07:17:26Z"
+    },
+    {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "source": "The Decoder",
+      "summary": "Historian Mark Humphries says GPT-6.3 Astra learned to operate a ScanPro 3000 robotic microfilm scanner through its software in about 20 minutes. Scanning a reel used roughly 5 million tokens, about 50 cents at subsidized subscription rates.",
+      "published_at": "2026-12-13T14:35:39Z",
+      "tags": [
+        "openai",
+        "gpt-6.3",
+        "ai agents"
+      ],
+      "id": "gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+      "added_at": "2026-12-14T07:17:26Z"
+    }
+  ],
+  "link": "archive_20270101_ue96.json"
+}
