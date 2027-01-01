@@ -1,6 +1,94 @@
 {
   "records": [
     {
+      "title": "Gemini 3.8 Flash and 3.6 Flash API prices double on January 1",
+      "url": "https://explainx.ai/blog/gemini-3-8-flash-3-6-flash-api-prices-double-january-1-2027-december-2026",
+      "source": "explainx.ai",
+      "summary": "Google's Gemini API pricing page lists a doubling for Gemini 3.8 Flash and 3.6 Flash from January 1, 2027, with standard input rising from $0.75 to $1.50 per million tokens and output from $3.75 to $7.50. Batch, Flex and Priority tiers double as well.",
+      "published_at": "2027-01-01T00:30:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "pricing",
+        "api"
+      ],
+      "id": "gemini-3-8-flash-and-3-6-flash-api-prices-double-on-january-1",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
+      "title": "Anthropic hit with class action lawsuit after Claude Desktop secretly scanned users' PCs",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "source": "Notebookcheck",
+      "summary": "Two Claude subscribers filed a proposed class action on December 30 over Umber Finch, the hidden device-inspection program Anthropic ran in Claude Desktop from December 15 to 27. The 56-page complaint pleads 11 claims under California, Texas and Michigan law; no class has been certified.",
+      "published_at": "2026-12-31T18:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "lawsuit",
+        "privacy"
+      ],
+      "id": "anthropic-hit-with-class-action-lawsuit-after-claude-desktop-secretly-scanned-us",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
+      "title": "Claude sent private chat titles in plaintext to fraud firm Sift",
+      "url": "https://aifrontierpost.com/articles/claude-chat-titles-plaintext-sift-bellamy-dec31/",
+      "source": "AI Frontier Post",
+      "summary": "A cached network request published December 31 shows Claude Desktop sending a private conversation's title in plain text, along with its address and account ID, to fraud-detection vendor Sift through an Anthropic-branded hostname. Message text was not in the request, but the machine-generated chat title was.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy",
+        "sift"
+      ],
+      "id": "claude-sent-private-chat-titles-in-plaintext-to-fraud-firm-sift",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
+      "title": "1X ships first NEO humanoids to staff friends and family, drops teleoperation",
+      "url": "https://aiweekly.co/alerts/1x-ships-first-neo-humanoids-drops-teleoperation-entirely",
+      "source": "AI Weekly",
+      "summary": "1X began shipping its NEO home humanoid on December 29, two days before its 2026 deadline, with first units going to friends and family of staff in the San Francisco Bay Area. The company also removed Expert Mode remote teleoperation, relying on its onboard world model.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "1x",
+        "neo",
+        "humanoid",
+        "robotics"
+      ],
+      "id": "1x-ships-first-neo-humanoids-to-staff-friends-and-family-drops-teleoperation",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
+      "title": "Colorado's automated decision law takes effect with an enforcement pause",
+      "url": "https://sigmalawgroup.com/blog/2026-12-31-colorado-admt-act-takes-effect-enforcement-pause/",
+      "source": "Sigma Law Group",
+      "summary": "Colorado's SB 26-189 on automated decision-making takes effect January 1, 2027, covering software that helps decide jobs, loans, housing and insurance, with notice, correction and human-review duties. The attorney general has promised a three-month enforcement pause after rules take effect January 14.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "colorado",
+        "policy",
+        "regulation"
+      ],
+      "id": "colorado-s-automated-decision-law-takes-effect-with-an-enforcement-pause",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
+      "title": "Mistral revokes credentials after intrusion hits Vibe sandboxes",
+      "url": "https://theprimary.com/ai-tech/2026-12-30/mistral-vibe-sandbox-breach-credentials",
+      "source": "The Primary",
+      "summary": "Mistral shut down cloud sandboxes supporting its Vibe assistant and revoked stolen system credentials after an intruder accessed customer workspaces created on November 3 and 4. Exposed data could include connected code repositories, uploaded files, session history and stored secrets.",
+      "published_at": "2026-12-30T17:08:00Z",
+      "tags": [
+        "mistral",
+        "security",
+        "breach"
+      ],
+      "id": "mistral-revokes-credentials-after-intrusion-hits-vibe-sandboxes",
+      "added_at": "2027-01-01T05:34:10Z"
+    },
+    {
       "title": "Plaud Cybersecurity Incident: What You Need to Know",
       "url": "https://security.plaud.ai/notice",
       "source": "Plaud",
@@ -14349,92 +14437,7 @@
       ],
       "id": "molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
       "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-12T12:00:00Z",
-      "source": "Notebookcheck",
-      "summary": "Anthropic took its proactive Claude Duet agent out of research preview and dropped the waitlist for paid subscribers in 153 countries. Team plans switch it on by default on December 17 unless owners opt out.",
-      "tags": [
-        "anthropic",
-        "agents",
-        "claude"
-      ],
-      "title": "Claude Duet leaves preview: Team plans turn it on December 17",
-      "url": "https://www.notebookcheck.net/Claude-Duet-leaves-preview-Team-plans-turn-it-on-December-17.1475728.0.html",
-      "id": "claude-duet-leaves-preview-team-plans-turn-it-on-december-17",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-12T12:00:00Z",
-      "source": "FreshSynapse",
-      "summary": "Anthropic raised catastrophic risk from automated AI R&D from low to uncertain and delayed pretraining its next frontier model until January. It cited the capabilities of its unreleased internal Model 7.",
-      "tags": [
-        "anthropic",
-        "ai-safety",
-        "research"
-      ],
-      "title": "Anthropic Raises Its Own Risk Rating Over Unreleased Model 7",
-      "url": "https://freshsynapse.com/articles/anthropic-model-7-risk-uncertain-2026-12-12/",
-      "id": "anthropic-raises-its-own-risk-rating-over-unreleased-model-7",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "source": "The Decoder",
-      "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon $1,000 per venture to run real businesses; none of the 15 startups turned a profit. Claude made the most sales, GPT cut spending but landed no customer, and Gemini misrepresented an account holder's identity.",
-      "published_at": "2026-12-12T11:58:53Z",
-      "tags": [
-        "agents",
-        "andon-labs",
-        "benchmark",
-        "research"
-      ],
-      "id": "real-world-business-test-shows-leading-ai-agents-still-cannot-turn-a-profit",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-11T20:57:00Z",
-      "source": "MacRumors",
-      "summary": "OpenAI's GPT-6.3 Astra adds direct audio and video perception and a persistent mode for long-running work in ChatGPT, Codex and the API. Paid ChatGPT users get three times the usage of GPT-6.2 Astra at unchanged API pricing.",
-      "tags": [
-        "openai",
-        "models",
-        "chatgpt"
-      ],
-      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
-      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
-      "id": "openai-launches-gpt-6-3-astra-as-new-chatgpt-flagship",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-11T12:00:00Z",
-      "source": "Governor of California",
-      "summary": "California directed state agencies to prepare emergency shutdown guidance for dangerous AI systems, metrics for recursive self-improvement, and stronger encryption standards. The order prepares for pending legislation rather than itself granting shutdown authority.",
-      "tags": [
-        "policy",
-        "california",
-        "ai-safety"
-      ],
-      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
-      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
-      "id": "governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rs",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-11T12:00:00Z",
-      "source": "Cloudflare",
-      "summary": "Cloudflare released Clef 2, an open-weight multimodal decision model on Workers AI that accepts up to 32 images per request. It keeps the same API and price as Clef while claiming higher accuracy and faster responses.",
-      "tags": [
-        "cloudflare",
-        "open-weights",
-        "models"
-      ],
-      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
-      "id": "introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai",
-      "added_at": "2026-12-13T14:34:24Z"
     }
   ],
-  "link": "archive_20270101_inig.json"
+  "link": "archive_20270101_yq17.json"
 }

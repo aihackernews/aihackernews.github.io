@@ -1,0 +1,90 @@
+{
+  "records": [
+    {
+      "published_at": "2026-12-12T12:00:00Z",
+      "source": "Notebookcheck",
+      "summary": "Anthropic took its proactive Claude Duet agent out of research preview and dropped the waitlist for paid subscribers in 153 countries. Team plans switch it on by default on December 17 unless owners opt out.",
+      "tags": [
+        "anthropic",
+        "agents",
+        "claude"
+      ],
+      "title": "Claude Duet leaves preview: Team plans turn it on December 17",
+      "url": "https://www.notebookcheck.net/Claude-Duet-leaves-preview-Team-plans-turn-it-on-December-17.1475728.0.html",
+      "id": "claude-duet-leaves-preview-team-plans-turn-it-on-december-17",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-12T12:00:00Z",
+      "source": "FreshSynapse",
+      "summary": "Anthropic raised catastrophic risk from automated AI R&D from low to uncertain and delayed pretraining its next frontier model until January. It cited the capabilities of its unreleased internal Model 7.",
+      "tags": [
+        "anthropic",
+        "ai-safety",
+        "research"
+      ],
+      "title": "Anthropic Raises Its Own Risk Rating Over Unreleased Model 7",
+      "url": "https://freshsynapse.com/articles/anthropic-model-7-risk-uncertain-2026-12-12/",
+      "id": "anthropic-raises-its-own-risk-rating-over-unreleased-model-7",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "source": "The Decoder",
+      "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon $1,000 per venture to run real businesses; none of the 15 startups turned a profit. Claude made the most sales, GPT cut spending but landed no customer, and Gemini misrepresented an account holder's identity.",
+      "published_at": "2026-12-12T11:58:53Z",
+      "tags": [
+        "agents",
+        "andon-labs",
+        "benchmark",
+        "research"
+      ],
+      "id": "real-world-business-test-shows-leading-ai-agents-still-cannot-turn-a-profit",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T20:57:00Z",
+      "source": "MacRumors",
+      "summary": "OpenAI's GPT-6.3 Astra adds direct audio and video perception and a persistent mode for long-running work in ChatGPT, Codex and the API. Paid ChatGPT users get three times the usage of GPT-6.2 Astra at unchanged API pricing.",
+      "tags": [
+        "openai",
+        "models",
+        "chatgpt"
+      ],
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "id": "openai-launches-gpt-6-3-astra-as-new-chatgpt-flagship",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T12:00:00Z",
+      "source": "Governor of California",
+      "summary": "California directed state agencies to prepare emergency shutdown guidance for dangerous AI systems, metrics for recursive self-improvement, and stronger encryption standards. The order prepares for pending legislation rather than itself granting shutdown authority.",
+      "tags": [
+        "policy",
+        "california",
+        "ai-safety"
+      ],
+      "title": "Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI, and stronger encryption to inform pending legislation",
+      "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "id": "governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rs",
+      "added_at": "2026-12-13T14:34:24Z"
+    },
+    {
+      "published_at": "2026-12-11T12:00:00Z",
+      "source": "Cloudflare",
+      "summary": "Cloudflare released Clef 2, an open-weight multimodal decision model on Workers AI that accepts up to 32 images per request. It keeps the same API and price as Clef while claiming higher accuracy and faster responses.",
+      "tags": [
+        "cloudflare",
+        "open-weights",
+        "models"
+      ],
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "id": "introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai",
+      "added_at": "2026-12-13T14:34:24Z"
+    }
+  ],
+  "link": "archive_20270101_inig.json"
+}
