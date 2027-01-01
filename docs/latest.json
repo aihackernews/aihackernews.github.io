@@ -1,6 +1,62 @@
 {
   "records": [
     {
+      "title": "Plaud Cybersecurity Incident: What You Need to Know",
+      "url": "https://security.plaud.ai/notice",
+      "source": "Plaud",
+      "summary": "Plaud says an unauthorized actor accessed recordings, transcriptions and AI summaries belonging to a subset of customer workspaces in its AWS cloud storage. The company says the access has been remediated, law enforcement was notified, and affected customers are being contacted directly.",
+      "published_at": "2026-12-31T23:30:00Z",
+      "tags": [
+        "plaud",
+        "security",
+        "breach"
+      ],
+      "id": "plaud-cybersecurity-incident-what-you-need-to-know",
+      "added_at": "2027-01-01T02:34:59Z"
+    },
+    {
+      "title": "New York's RAISE Act Takes Effect: Frontier AI Developers Must Now Register, Publish Safety Frameworks and Report Critical Incidents Within 72 Hours",
+      "url": "https://www.unaihub.org/news/c86b0db5-d37a-4ea1-b65c-dfe534b37a1e",
+      "source": "UNAIHub",
+      "summary": "New York's RAISE Act becomes enforceable on January 1, 2027, requiring large frontier AI developers to register, publish safety frameworks and report critical safety incidents within 72 hours. The law covers models trained with more than 10^26 operations that are developed, deployed or operating in New York.",
+      "published_at": "2026-12-31T22:00:00Z",
+      "tags": [
+        "policy",
+        "new york",
+        "frontier models"
+      ],
+      "id": "new-york-s-raise-act-takes-effect-frontier-ai-developers-must-now-register-publi",
+      "added_at": "2027-01-01T02:34:59Z"
+    },
+    {
+      "title": "InclusionAI Opens 124B LLaDA3.0-Air VLM, Reports 3.27x Speedup",
+      "url": "https://aiweekly.co/alerts/inclusionai-opens-124b-llada30-air-vlm-reports-327x-speedup",
+      "source": "AI Weekly",
+      "summary": "Ant Group's inclusionAI released LLaDA3.0-Air-Preview, a 124B-total, 5.5B-active vision-language MoE under the MIT license. Its self-speculative decoding drafts tokens via block diffusion and verifies them in one autoregressive pass, with a reported 3.27x speedup on general tasks.",
+      "published_at": "2026-12-31T12:27:38Z",
+      "tags": [
+        "open weights",
+        "vision-language",
+        "ant group"
+      ],
+      "id": "inclusionai-opens-124b-llada3-0-air-vlm-reports-3-27x-speedup",
+      "added_at": "2027-01-01T02:34:59Z"
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei calls for stronger AI security as US Congress plans hearing with tech giants",
+      "url": "https://www.thehindubusinessline.com/info-tech/ai-safety-takes-centre-stage-as-anthropic-microsoft-ceos-call-for-stronger-safeguards/article71875089.ece",
+      "source": "The Hindu BusinessLine",
+      "summary": "Dario Amodei said Anthropic is making security its top priority in the new year, reallocating top capabilities staff to security and increasing that focus in January after avoiding compromise in this week's attacks. He argued the industry must invest far more in security even if it slows model development.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "security",
+        "policy"
+      ],
+      "id": "anthropic-ceo-dario-amodei-calls-for-stronger-ai-security-as-us-congress-plans-h",
+      "added_at": "2027-01-01T02:34:59Z"
+    },
+    {
       "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
       "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/",
       "source": "Reuters",
@@ -14378,63 +14434,7 @@
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
       "id": "introducing-clef-2-our-most-accurate-decision-model-now-on-workers-ai",
       "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-11T12:00:00Z",
-      "source": "Tech Times",
-      "summary": "Google DeepMind and EMBL-EBI released AlphaFold Kinome with more than 150 million kinase-signaling predictions across six species. The predictions are available for non-commercial research, while model weights await final publication.",
-      "tags": [
-        "deepmind",
-        "alphafold",
-        "science"
-      ],
-      "title": "AlphaFold Kinome Debuts: Median Kinase Shortlist Falls From 33 to 12, Weights Unreleased",
-      "url": "https://www.techtimes.com/articles/332490/20261211/alphafold-kinome-debuts-median-kinase-shortlist-falls-33-12-weights-unreleased.htm",
-      "id": "alphafold-kinome-debuts-median-kinase-shortlist-falls-from-33-to-12-weights-unre",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "published_at": "2026-12-10T22:26:15Z",
-      "source": "TechCrunch",
-      "summary": "Enterprise AI agent security startup Runlayer raised a $90 million Series B at an $850 million valuation. The round brings its total funding to $132 million for governing how agents use company tools and data.",
-      "tags": [
-        "funding",
-        "agents",
-        "security"
-      ],
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
-      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
-      "id": "runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      "source": "TechCrunch",
-      "summary": "AI robotics data startup Mecka raised a $126 million Series C led by Lightspeed Ventures at a $1.4 billion valuation, about two months after its $60 million Series B. Mecka supplies egocentric video data used to train humanoid robot models and says it has passed $100 million in annualized run-rate revenue.",
-      "published_at": "2026-12-08T22:54:00Z",
-      "tags": [
-        "robotics",
-        "funding",
-        "training data"
-      ],
-      "id": "robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-ro",
-      "added_at": "2026-12-09T02:33:08Z"
-    },
-    {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "source": "TechCrunch",
-      "summary": "Concept emerged from stealth with $18 million in seed funding led by Andreessen Horowitz to build Operator, an AI agent onboarded like a new employee with a mission, job description, tools and access. The startup focuses on corporate alignment and communication skills it says enterprise agents currently lack.",
-      "published_at": "2026-12-08T20:32:13Z",
-      "tags": [
-        "agents",
-        "funding",
-        "enterprise"
-      ],
-      "id": "concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
-      "added_at": "2026-12-09T02:33:08Z"
     }
   ],
-  "link": "archive_20261231_ju23.json"
+  "link": "archive_20270101_inig.json"
 }
