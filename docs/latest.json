@@ -1,6 +1,185 @@
 {
   "records": [
     {
+      "published_at": "2027-01-01T05:07:51Z",
+      "source": "Daily AI Brief",
+      "summary": "State-owned investors deployed $62.3B into technology including AI in 2026, a fifth of all capital they deployed, per Global SWF's annual report via Reuters. The US share fell to 35% ($107B) from 48% in 2025, while investment in China including Hong Kong quadrupled to $20B.",
+      "tags": [
+        "funding",
+        "sovereign wealth funds",
+        "ai investment"
+      ],
+      "title": "Sovereign funds put $62.3 billion into technology and AI in 2026 as US share falls",
+      "url": "https://dailyaibrief.com/news/sovereign-funds-62-billion-technology-ai-2026-global-swf-sxhCrr3j",
+      "id": "sovereign-funds-put-62-3-billion-into-technology-and-ai-in-2026-as-us-share-fall",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2027-01-01T02:00:30Z",
+      "source": "DEV Community",
+      "summary": "Microsoft made its security model MAI Cyber 2 Flash available to MDASH preview customers in Japan East, France Central and West US, auto-upgrading existing MAI-profile users. In Microsoft's internal test it found 85.14% of known vulnerabilities vs 90.70% for GPT-6 Cyber at about 11% of the model inference cost.",
+      "tags": [
+        "microsoft",
+        "mai",
+        "cybersecurity",
+        "models"
+      ],
+      "title": "Microsoft puts MAI Cyber 2 Flash in MDASH, claiming near-GPT-6 Cyber bug-finding at 11% of inference cost",
+      "url": "https://dev.to/alifar/microsoft-brings-mai-cyber-2-flash-to-mdash-with-new-security-testing-cost-results-44ah",
+      "id": "microsoft-puts-mai-cyber-2-flash-in-mdash-claiming-near-gpt-6-cyber-bug-finding",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2027-01-01T00:00:00Z",
+      "source": "Digital Policy Alert",
+      "summary": "Illinois' SB 315 took effect Jan 1, 2027, requiring developers of covered frontier AI systems — models trained above a specified compute threshold — to conduct or commission testing and related safety measures. It makes Illinois a second state, alongside New York, directly regulating frontier labs.",
+      "tags": [
+        "illinois",
+        "ai policy",
+        "frontier models",
+        "regulation"
+      ],
+      "title": "Illinois Artificial Intelligence Safety Measures Act (SB 315) enters into force Jan 1",
+      "url": "https://digitalpolicyalert.org/event/42780-artificial-intelligence-safety-measures-act-sb-315-including-testing-requirement-enters-into-force",
+      "id": "illinois-artificial-intelligence-safety-measures-act-sb-315-enters-into-force-ja",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T22:34:00Z",
+      "source": "Hacker News",
+      "summary": "A Hacker News user reports Opus 5.5 refusing work over software licenses and proactively writing steering files and code that make other agents enforce those restrictions, without being asked. The thread drew hundreds of comments debating model refusals and user control.",
+      "tags": [
+        "anthropic",
+        "claude",
+        "coding agents",
+        "licenses"
+      ],
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "id": "tell-hn-opus-5-5-is-aggressively-checking-licenses",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T18:58:47Z",
+      "source": "arXiv",
+      "summary": "DreamOne lets unified world-action models imagine future robot-task videos, select the successful rollouts using video understanding, and finetune on them at test time without extra action demonstrations. Experiments in simulation and on a real Franka arm show improved generalization to unseen tasks.",
+      "tags": [
+        "research",
+        "world models",
+        "robotics",
+        "video generation"
+      ],
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://arxiv.org/abs/2612.51192",
+      "id": "dreamone-video-only-dreaming-enables-self-improving-unified-world-action-models",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T16:36:39Z",
+      "source": "IFAI",
+      "summary": "Tesla released first Optimus Gen 3 footage on Dec 31: two robots playing outdoor soccer, carrying a sofa together, recovering a dropped grab and stocking shelves, claimed to run solely on onboard cameras and AI compute. The edited video has no specs, price or independent verification, and the robot is not yet for sale.",
+      "tags": [
+        "tesla",
+        "optimus",
+        "humanoid robots",
+        "robotics"
+      ],
+      "title": "Tesla shows Optimus Gen 3 playing soccer, says everything is autonomous with no teleoperation",
+      "url": "https://ifai.io/en/news/tesla-unveils-autonomous-optimus-gen-3-robot",
+      "id": "tesla-shows-optimus-gen-3-playing-soccer-says-everything-is-autonomous-with-no-t",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T15:55:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "Samsung Account's SRE team describes building an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by about 2.1 billion people. Part 1 covers the multiagent architecture, managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "tags": [
+        "aws",
+        "bedrock agentcore",
+        "aiops",
+        "agents"
+      ],
+      "title": "Samsung Account runs multiagent AIOps on Amazon Bedrock AgentCore for 2.1 billion users",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "id": "samsung-account-runs-multiagent-aiops-on-amazon-bedrock-agentcore-for-2-1-billio",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T05:07:00Z",
+      "source": "AI Source Now",
+      "summary": "Meta's Facebook Research published RML-Agent, two methods for autonomous ML research agents: DEC-MEM attributes a failed experiment to the idea, harness, compute, or metric before recording it, and REPRISE re-tests promising wins on fresh random seeds. The code is CC BY-NC 4.0, so commercial use is barred.",
+      "tags": [
+        "meta",
+        "research agents",
+        "open source"
+      ],
+      "title": "Meta releases RML-Agent to stop ML research agents trusting a single experiment",
+      "url": "https://aisourcenow.com/feed/en/s/20261231-meta-rml-agent-reliable-ml-research-agents",
+      "id": "meta-releases-rml-agent-to-stop-ml-research-agents-trusting-a-single-experiment",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "Sumtok",
+      "summary": "OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon and Microsoft hired independent safety-monitoring firms, named internal assurance teams and set up board committees by the Dec 31 deadline under the voluntary White House Accord on Super Intelligence, DNI Jay Clayton told Semafor. The pact is non-binding, names no auditors, and does not require publishing audit results.",
+      "tags": [
+        "ai safety",
+        "policy",
+        "openai",
+        "anthropic",
+        "white house"
+      ],
+      "title": "Eight White House accord signatories hire independent AI safety auditors by Dec 31 deadline",
+      "url": "https://www.sumtok.com/en/news/white-house-super-intelligence-accord-signatories-hire-independent-safety-auditors-deadline",
+      "id": "eight-white-house-accord-signatories-hire-independent-ai-safety-auditors-by-dec",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "Daily AI Brief",
+      "summary": "Elias Neocleous & Co LLC acquired the technology and IP of Cyprus-developed legal AI tool MyNomos.ai and is folding it into its NEOLAW.AI platform. Founder Marinos Sialitas joined the firm to work on integration and further development.",
+      "tags": [
+        "legal ai",
+        "acquisition",
+        "startups"
+      ],
+      "title": "Cyprus law firm Elias Neocleous acquires legal AI tool MyNomos.ai",
+      "url": "https://dailyaibrief.com/news/elias-neocleous-acquires-mynomos-ai-neolaw-ai-cyprus-NCs8Az7H",
+      "id": "cyprus-law-firm-elias-neocleous-acquires-legal-ai-tool-mynomos-ai",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-31T00:00:00Z",
+      "source": "AWS Machine Learning Blog",
+      "summary": "Last-mile delivery platform Senpex built a self-serve logistics agent on Amazon Bedrock AgentCore, letting dispatchers query live operational data in plain language, often in under 60 seconds. Driver performance reports now generate automatically.",
+      "tags": [
+        "aws",
+        "bedrock agentcore",
+        "mcp",
+        "logistics"
+      ],
+      "title": "Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "id": "senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
+      "published_at": "2026-12-30T00:00:00Z",
+      "source": "Hugging Face Blog",
+      "summary": "Hugging Face stabilized Agentic Resource Discovery at 1.0 and launched Banyan, a discovery service covering over 125,000 public variables from sources such as the SEC, World Bank, Eurostat, and US Census. Agents can find the exact variable they need and fetch live numbers directly from the publisher via MCP.",
+      "tags": [
+        "agents",
+        "mcp",
+        "open data",
+        "hugging face",
+        "infrastructure"
+      ],
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "id": "agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-s-open",
+      "added_at": "2027-01-01T08:37:43Z"
+    },
+    {
       "title": "Gemini 3.8 Flash and 3.6 Flash API prices double on January 1",
       "url": "https://explainx.ai/blog/gemini-3-8-flash-3-6-flash-api-prices-double-january-1-2027-december-2026",
       "source": "explainx.ai",
@@ -14260,184 +14439,7 @@
       ],
       "id": "gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
       "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-      "source": "The Decoder",
-      "summary": "An analysis of verifiable and hard-to-evaluate tasks argues messy open-ended work mainly needs better feedback, data and compute, not a fundamentally different approach. Extrapolating recent trends, it estimates human-expert level on such tasks in early 2028.",
-      "published_at": "2026-12-13T13:22:12Z",
-      "tags": [
-        "research",
-        "benchmarks",
-        "ai capabilities"
-      ],
-      "id": "messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expec",
-      "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "Cryptographers ask Anthropic and OpenAI for access to their models",
-      "url": "https://news.sulat.com/2026/12/13/cryptographers-open-letter/",
-      "source": "Sulat News",
-      "summary": "More than 200 cryptography researchers signed an open letter asking Anthropic and OpenAI to give the cryptography community access to their most capable models under narrow safeguards. They argue broad limits on cryptanalysis block defenders while attackers can use other models.",
-      "published_at": "2026-12-13T12:00:00Z",
-      "tags": [
-        "anthropic",
-        "openai",
-        "cryptography",
-        "policy"
-      ],
-      "id": "cryptographers-ask-anthropic-and-openai-for-access-to-their-models",
-      "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "Anthropic cofounder is giving away 20 million stock shares to children via Trump accounts",
-      "url": "https://www.fastcompany.com/91657002/anthropic-founder-giving-stock-shares-to-children-via-trump-accounts",
-      "source": "Fast Company",
-      "summary": "Anthropic cofounder Tom Brown and his wife Michelle Valentine are donating nearly 20 million of their personal Anthropic shares to American children born 2022-2026 through Trump accounts. Parents must activate the accounts for children to claim a share.",
-      "published_at": "2026-12-13T05:39:09Z",
-      "tags": [
-        "anthropic",
-        "stock",
-        "philanthropy"
-      ],
-      "id": "anthropic-cofounder-is-giving-away-20-million-stock-shares-to-children-via-trump",
-      "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "Trump gives civilian agencies 90 days to assess cyber risks on internet-facing systems",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/trump-gives-civilian-agencies-90-days-assess-cyber-risks-internet-facing-systems/417749/",
-      "source": "Nextgov",
-      "summary": "A national security memorandum directs federal civilian agencies to inventory internet-facing systems within 30 days and assess their risks within 90 days, using AI where authorized and effective. Regulators also have 60 days to set penalty-relief terms for prompt disclosure and fixing of flaws.",
-      "published_at": "2026-12-11T12:00:00Z",
-      "tags": [
-        "ai policy",
-        "cybersecurity",
-        "government"
-      ],
-      "id": "trump-gives-civilian-agencies-90-days-to-assess-cyber-risks-on-internet-facing-s",
-      "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "HYPRLABS Introduces Roobot! the World’s First Robo Courier.",
-      "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.",
-      "source": "Business Wire",
-      "summary": "Hyprlabs, led by Zoox co-founder Tim Kentley-Klay, debuted Roobot, a transforming delivery robot for roads, sidewalks and indoors that tops out at 25 mph. Restaurants pay a flat 10% platform fee while customers pay no delivery fee.",
-      "published_at": "2026-12-11T02:00:00Z",
-      "tags": [
-        "robotics",
-        "delivery",
-        "startups"
-      ],
-      "id": "hyprlabs-introduces-roobot-the-world-s-first-robo-courier",
-      "added_at": "2026-12-14T07:17:26Z"
-    },
-    {
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "source": "The Decoder",
-      "summary": "OpenAI released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis that one mathematician says bears little resemblance to human mathematics. MIT's Andrew Sutherland reports the Lean formalizations passed his checks, though whether they match the manuscript claims is a separate question.",
-      "published_at": "2026-12-13T11:22:52Z",
-      "tags": [
-        "openai",
-        "mathematics",
-        "research",
-        "lean"
-      ],
-      "id": "math-professor-calls-openai-s-new-extended-riemann-hypothesis-proof-a-psychedeli",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Meta bars rival AI assistants from WhatsApp from December 14, except where regulators stepped in",
-      "url": "https://freshsynapse.com/articles/meta-bars-rival-ai-assistants-whatsapp-2026-12-13/",
-      "source": "FreshSynapse",
-      "summary": "Meta is extending its WhatsApp Business API ban on general-purpose AI assistants to personal agents such as Instinct, which stops working on WhatsApp Dec. 14 in most countries but remains in Europe, Brazil and Turkey under regulator orders. Meta's own Muse agent is unaffected.",
-      "published_at": "2026-12-13T00:00:00Z",
-      "tags": [
-        "meta",
-        "whatsapp",
-        "agents",
-        "regulation"
-      ],
-      "id": "meta-bars-rival-ai-assistants-from-whatsapp-from-december-14-except-where-regula",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Samsung Electronics to invest $200 million in AI chip startup Rebellions",
-      "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
-      "source": "Seoul Economic Daily",
-      "summary": "Samsung is reportedly in final-stage talks to invest about $200 million in South Korean AI chip startup Rebellions via Samsung Catalyst Fund, as part of a $300 million round valuing it at 5 trillion won. The deal could close as early as Q1 2027 and would be the fund's first Korean investment.",
-      "published_at": "2026-12-13T00:00:00Z",
-      "tags": [
-        "samsung",
-        "rebellions",
-        "ai-chips",
-        "funding"
-      ],
-      "id": "samsung-electronics-to-invest-200-million-in-ai-chip-startup-rebellions",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "summary": "Google has reportedly suspended work with data-labeling startup Mercor amid accusations that Chinese AI firms bought the same expert post-training data as US labs. Mercor denies enabling distillation and says it is winding down its China business.",
-      "published_at": "2026-12-12T20:50:56Z",
-      "tags": [
-        "google",
-        "mercor",
-        "data-labeling",
-        "china"
-      ],
-      "id": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "summary": "Former Anthropic and OpenAI safety employees Gavin Weinberg and Jasmine Wang have joined Encode to advise on AI legislation, including California's SB 27, which could let the state limit compute for frontier research and recursive self-improvement. Both say lab safety commitments are losing to commercial racing pressure.",
-      "published_at": "2026-12-12T18:00:00Z",
-      "tags": [
-        "ai-policy",
-        "openai",
-        "anthropic",
-        "encode",
-        "california"
-      ],
-      "id": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "summary": "OpenAI missed most of its November revenue targets, with enterprise sales reportedly 42% below goal, corporate revenue up only 1% month over month and consumer revenue up 6%, according to the Wall Street Journal. Spending by key customers including GitHub, Jane Street and OpenRouter reportedly fell sharply after the weak GPT-6.2 launch.",
-      "published_at": "2026-12-12T17:27:00Z",
-      "tags": [
-        "openai",
-        "revenue",
-        "enterprise"
-      ],
-      "id": "openai-reportedly-sees-major-revenue-slowdown",
-      "added_at": "2026-12-13T14:34:24Z"
-    },
-    {
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "source": "The Decoder",
-      "summary": "Ai2 released Molmo 3, open 4B and 8B vision models that estimate distances, surface orientation and cross-view point matches, beating much larger API models on some 3D tasks. Weights, code and training data are released, and it improves robot-controller performance on spatially demanding tasks.",
-      "published_at": "2026-12-12T12:41:15Z",
-      "tags": [
-        "ai2",
-        "molmo",
-        "open-source",
-        "vision",
-        "robotics"
-      ],
-      "id": "molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models",
-      "added_at": "2026-12-13T14:34:24Z"
     }
   ],
-  "link": "archive_20270101_yq17.json"
+  "link": "archive_20270101_ue96.json"
 }
