@@ -1,6 +1,149 @@
 {
   "records": [
     {
+      "title": "NSA Cryptography Warning Names DSA, P-256 and Ed25519 Among Algorithms to Replace Quickly",
+      "url": "https://www.ghacks.net/2027/01/01/nsa-cryptography-warning-dsa-p256-ed25519/",
+      "source": "gHacks",
+      "summary": "Five US agencies named DSA, deprecated Diffie-Hellman groups and pairing-based cryptography for immediate mitigation after mathematical discoveries by frontier AI labs. P-256 and Ed25519 should also move quickly to post-quantum standards.",
+      "published_at": "2027-01-01T11:36:00Z",
+      "tags": [
+        "cryptography",
+        "security",
+        "policy"
+      ],
+      "id": "nsa-cryptography-warning-names-dsa-p-256-and-ed25519-among-algorithms-to-replace",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "China Mobile to Procure 11,000 PPU 1.5 Accelerator Cards from Pingtouge",
+      "url": "https://www.kucoin.com/news/flash/china-mobile-to-procure-11-000-ppu-1-5-accelerator-cards-from-pingtouge",
+      "source": "KuCoin",
+      "summary": "China Mobile opened prequalification for 1,375 AI servers carrying 11,000 Alibaba T-Head PPU 1.5 accelerators for 2027-2028, with applications due January 11. The tender expands use of Alibaba's in-house AI chips beyond its own data centers.",
+      "published_at": "2027-01-01T10:45:05Z",
+      "tags": [
+        "china",
+        "ai-chips",
+        "alibaba",
+        "infrastructure"
+      ],
+      "id": "china-mobile-to-procure-11-000-ppu-1-5-accelerator-cards-from-pingtouge",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Teaching Inkling-2-Mini to write shaders for animation using reinforcement learning",
+      "url": "https://huggingface.co/blog/harness-hub/inkling-2-mini-shaders",
+      "source": "Hugging Face",
+      "summary": "Hugging Face trained a reinforcement-learning LoRA adapter that turns scene descriptions into GLSL shaders for four-second animations. Working animations rose from 54% to 96% of attempts, and full checklist passes rose from 34% to 62%.",
+      "published_at": "2027-01-01T08:08:20Z",
+      "tags": [
+        "hugging-face",
+        "reinforcement-learning",
+        "open-models",
+        "graphics"
+      ],
+      "id": "teaching-inkling-2-mini-to-write-shaders-for-animation-using-reinforcement-learn",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "source": "Reuters",
+      "summary": "Anthropic said it will audit its data collection and vendor relationships after disclosing two privacy incidents in a week. It plans to publish privacy principles, report vendor-review findings, cut unnecessary collection, and add staff and infrastructure.",
+      "published_at": "2027-01-01T03:14:00Z",
+      "tags": [
+        "anthropic",
+        "privacy",
+        "claude"
+      ],
+      "id": "anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Beijing's AI Law Draft Reveals Enforcement Powers: Fines Up to $1.5 Million and System Shutdowns",
+      "url": "https://europacircuit.com/future/beijings-ai-law-draft-reveals-enforcement-powers-fines-up-to-15-million-and-system-shutdowns",
+      "source": "Europa Circuit",
+      "summary": "China published the full 81-article draft of its proposed AI law for public comment through January 29. The draft requires AI to remain under human control, sets duties for critical AI, and allows fines up to 10 million yuan and emergency system shutdowns.",
+      "published_at": "2027-01-01T00:00:00Z",
+      "tags": [
+        "china",
+        "ai-policy",
+        "regulation"
+      ],
+      "id": "beijing-s-ai-law-draft-reveals-enforcement-powers-fines-up-to-1-5-million-and-sy",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+      "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+      "source": "Reuters",
+      "summary": "Virginia declared a state of emergency and activated National Guard members after cyberattacks on state agencies, saying AI is increasing the speed and scale of attacks. Virginia is the fifth state to declare such an emergency in December.",
+      "published_at": "2026-12-31T21:00:00Z",
+      "tags": [
+        "cybersecurity",
+        "policy",
+        "virginia"
+      ],
+      "id": "virginia-governor-declares-state-of-emergency-in-response-to-escalating-cyber-th",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "OpenAI Seeks Delay on Apple Trade Secret Documents",
+      "url": "https://ailerondaily.com/openai-asks-for-another-week-to-give-apple-documents-citing-its-holiday-shutdown-but-apple-says-it-is-refusing-a-search-the-judge-ordered/",
+      "source": "Aileron Daily",
+      "summary": "OpenAI asked a federal judge to extend a January 4 deadline to produce documents in Apple's hardware trade-secret suit, citing its holiday shutdown. Apple opposed the request and asked the court to enforce the deadline.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "openai",
+        "apple",
+        "lawsuit"
+      ],
+      "id": "openai-seeks-delay-on-apple-trade-secret-documents",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack",
+      "url": "https://spokanetribune.com/stories/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier,2390506",
+      "source": "Spokane Tribune",
+      "summary": "DeepSeek-V4.1-Flash-1214 led Thoughtful Lab's CyberWarBench attack leaderboard at 33.43 of 100, with one simulated network breach costing 23 cents. Thirteen frontier models refused the offensive tasks, so they were not ranked as attackers.",
+      "published_at": "2026-12-30T00:35:00Z",
+      "tags": [
+        "deepseek",
+        "cybersecurity",
+        "benchmarks",
+        "open-models"
+      ],
+      "id": "deepseek-s-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Sanders Calls on AI CEOs to Testify Before HELP Committee",
+      "url": "https://www.help.senate.gov/dem/newsroom/press/news-sanders-calls-on-ai-ceos-to-testify-before-help-committee",
+      "source": "Senate HELP Committee",
+      "summary": "Incoming Senate HELP Committee chair Bernie Sanders invited the CEOs of SpaceXSI, Meta, OpenAI, Anthropic, Alphabet and Microsoft to testify publicly on AI's impact. The letter cites jobs, privacy, children, retirees and loss of human control.",
+      "published_at": "2026-12-29T17:00:00Z",
+      "tags": [
+        "policy",
+        "congress",
+        "regulation"
+      ],
+      "id": "sanders-calls-on-ai-ceos-to-testify-before-help-committee",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
+      "title": "Claude's office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "summary": "The Verge tested Claude's new docs, sheets and slides tools inside its library tab, where chats can become documents and documents can become decks. It argues the integration blurs human and AI authorship in workplace writing.",
+      "published_at": "2026-12-29T13:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "productivity"
+      ],
+      "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slopification",
+      "added_at": "2027-01-01T14:33:32Z"
+    },
+    {
       "published_at": "2027-01-01T09:01:47Z",
       "source": "The Decoder",
       "summary": "OpenAI confirmed a bug shipped in June caused its ChatGPT/Codex desktop app to upload local Git diffs and new project files in plain text even when analytics and training were off. The company disabled the feature, added server-side discarding, and plans an audit and clearer analytics disclosure.",
@@ -14304,147 +14447,7 @@
       ],
       "id": "bytedance-seed-releases-seed3d-3-0-with-component-level-refinement",
       "added_at": "2026-12-15T05:33:40Z"
-    },
-    {
-      "published_at": "2026-12-14T14:25:40Z",
-      "source": "The Decoder",
-      "summary": "Unsealed court documents detail Meta's Project Vellum, a plan to buy and scan up to 20 million print books to train its Muse models. Meta and its contractors at one point bought or reserved the entire supply of new scanners for two months.",
-      "tags": [
-        "meta",
-        "copyright",
-        "training-data"
-      ],
-      "title": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-      "id": "how-meta-s-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T10:25:27Z",
-      "source": "The Decoder",
-      "summary": "Party investigators are questioning executives at leading Shanghai AI companies after party chief Chen Jining was removed in a corruption investigation, the Wall Street Journal reports. The uncertainty weighs on model developers Minimax and Stepfun and chip designers MetaX and Biren.",
-      "tags": [
-        "china",
-        "policy",
-        "regulation"
-      ],
-      "title": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-      "id": "what-happened-when-shanghai-s-ai-industry-grew-too-fast-for-the-party-to-keep-up",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T10:10:17Z",
-      "source": "Startup Rise",
-      "summary": "Delightful AI raised $12.5 million in seed funding to build AI data and verification infrastructure for science and healthcare. Backers include Nava Ventures, a16z speedrun and angels from DeepMind and Scale AI.",
-      "tags": [
-        "funding",
-        "startups",
-        "science"
-      ],
-      "title": "Delightful AI Secures $12.5M in Seed Funding",
-      "url": "https://startuprise.io/delightful-ai-secures-12-5m-in-seed-funding/",
-      "id": "delightful-ai-secures-12-5m-in-seed-funding",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T08:10:25Z",
-      "source": "Help Net Security",
-      "summary": "LiteLLM, the open-source gateway companies put in front of the AI models they call, raised $24.7 million in funding led by Kleiner Perkins. The company says annual recurring revenue has passed $25 million, up sixfold in a year.",
-      "tags": [
-        "funding",
-        "infrastructure",
-        "open-source"
-      ],
-      "title": "LiteLLM raises $24.7 million to expand its enterprise AI platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/",
-      "id": "litellm-raises-24-7-million-to-expand-its-enterprise-ai-platform",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T08:00:00Z",
-      "source": "DeepSeek",
-      "summary": "DeepSeek swapped the model behind its deepseek-flash API name to the V4.1-Flash-1214 checkpoint, jointly trained on Nvidia and Huawei Ascend 950DT GPUs. It adds parallel tool calling and autonomous computer use with higher agent benchmark scores, at unchanged pricing.",
-      "tags": [
-        "deepseek",
-        "models",
-        "agents"
-      ],
-      "title": "DeepSeek updates V4.1 Flash to 1214 checkpoint with computer use, same API price",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-      "id": "deepseek-updates-v4-1-flash-to-1214-checkpoint-with-computer-use-same-api-price",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T06:13:43Z",
-      "source": "Dealroom",
-      "summary": "Amsterdam-based Gain secured a roughly $150 million minority growth investment from Great Hill Partners for its AI-powered private-markets intelligence platform. The money will fund US expansion, broader datasets and AI product development.",
-      "tags": [
-        "funding",
-        "finance",
-        "startups"
-      ],
-      "title": "Gain raises $150M from Great Hill to scale private-markets AI",
-      "url": "https://dealroom.co/news/181464-gain-raises-150m-from-great-hill-to-scale-private-markets-ai/",
-      "id": "gain-raises-150m-from-great-hill-to-scale-private-markets-ai",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T06:00:00Z",
-      "source": "FinTech Futures",
-      "summary": "Rogo raised $400 million in a Series E co-led by Bessemer Venture Partners and General Catalyst at a $3.75 billion valuation. Its AI platform for investment banks and asset managers has passed $100 million in annual recurring revenue.",
-      "tags": [
-        "funding",
-        "finance",
-        "startups"
-      ],
-      "title": "AI fintech Rogo hits $3.75bn valuation with $400m Series E",
-      "url": "https://www.fintechfutures.com/venture-capital-funding/ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e",
-      "id": "ai-fintech-rogo-hits-3-75bn-valuation-with-400m-series-e",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-14T02:00:00Z",
-      "source": "Reuters",
-      "summary": "South Korea unveiled 'AI for All', a free government-backed AI service from SK Telecom, KT and Kakao running on homegrown models, launching December 15 via apps, phone, text and TV. The government earmarked about $189 million for it in 2027, mostly for GPUs.",
-      "tags": [
-        "south-korea",
-        "policy",
-        "sovereign-ai"
-      ],
-      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-      "url": "https://krro.com/2026/12/13/south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals/",
-      "id": "south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-13T19:23:00Z",
-      "source": "Welcome AI",
-      "summary": "Mistral and Morocco's digital ministry released Voxtral Mini 4B Realtime Arabic, an open Apache 2.0 speech-to-text model that transcribes Moroccan Darija and other Arabic dialects in real time. Mistral reports an 8.82% average character error rate across seven Arabic benchmarks.",
-      "tags": [
-        "mistral",
-        "speech",
-        "open-weights"
-      ],
-      "title": "Mistral's Voxtral Advances Moroccan Darija Speech AI with Open Access",
-      "url": "https://www.welcome.ai/content/mistrals-voxtral-advances-moroccan-darija-speech-ai-with-open-access",
-      "id": "mistral-s-voxtral-advances-moroccan-darija-speech-ai-with-open-access",
-      "added_at": "2026-12-14T14:34:23Z"
-    },
-    {
-      "published_at": "2026-12-12T12:00:00Z",
-      "source": "Aleph Alpha",
-      "summary": "Aleph Alpha released Bienenelfe-Mini, an English-German mixture-of-experts model with 11.9B total and 0.65B active parameters, under Apache 2.0 with a checkpoint from every training stage. It runs on a single GPU and is aimed at researchers, not production use.",
-      "tags": [
-        "aleph-alpha",
-        "open-weights",
-        "models"
-      ],
-      "title": "Bienenelfe-Mini: A Capable MoE for Research",
-      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
-      "id": "bienenelfe-mini-a-capable-moe-for-research",
-      "added_at": "2026-12-14T14:34:23Z"
     }
   ],
-  "link": "archive_20270101_jt8z.json"
+  "link": "archive_20270101_25em.json"
 }
