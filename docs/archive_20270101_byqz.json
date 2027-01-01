@@ -1,0 +1,103 @@
+{
+  "records": [
+    {
+      "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "summary": "Apple delayed the public release of Siri Recap and Live Rewind for more refinement, while the 27.3 update expands Siri AI app actions and language support.",
+      "published_at": "2026-12-14T19:32:28Z",
+      "tags": [
+        "apple",
+        "siri",
+        "ai-assistant"
+      ],
+      "id": "apple-says-siri-recap-and-live-rewind-won-t-ship-with-its-latest-software-update",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
+      "summary": "ClickHouse raised a $500 million Series E at a $25 billion valuation led by Goldman Sachs Alternatives, as AI agents drive demand for its database and observability tools.",
+      "published_at": "2026-12-14T19:20:00Z",
+      "tags": [
+        "clickhouse",
+        "funding",
+        "ai-infrastructure"
+      ],
+      "id": "clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "summary": "Antares Nuclear raised a $465 million Series D at a $4 billion valuation, bringing its total to $935 million in under five months amid AI-driven demand for power.",
+      "published_at": "2026-12-14T19:13:47Z",
+      "tags": [
+        "antares",
+        "funding",
+        "ai-power"
+      ],
+      "id": "antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continu",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "summary": "Google launched Gemini agent in a single persistent thread connected to Gmail, Calendar and Drive, rolling out in the US, Canada, Australia and South Korea.",
+      "published_at": "2026-12-14T17:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "agents"
+      ],
+      "id": "google-s-new-gemini-agent-takes-on-muse-and-instinct",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "summary": "Y Combinator startup Kara raised $8.2 million to use lab-grown diamond heat spreaders, which conduct heat far better than copper, to cool AI chips.",
+      "published_at": "2026-12-14T17:00:00Z",
+      "tags": [
+        "kara",
+        "funding",
+        "ai-chips"
+      ],
+      "id": "kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "Introducing a model router for Claude Enterprise",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "source": "Anthropic",
+      "summary": "Anthropic launched Auto in beta for Claude Enterprise, a router that reads each new chat's first message and picks Haiku 5.5, Sonnet 5.5 or Opus 5.5 and an effort level.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "enterprise"
+      ],
+      "id": "introducing-a-model-router-for-claude-enterprise",
+      "added_at": "2026-12-15T05:33:40Z"
+    },
+    {
+      "title": "ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement",
+      "url": "https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/",
+      "source": "Unite.AI",
+      "summary": "ByteDance released Seed3D 3.0 in Jimeng, generating 3D objects from one to six reference images with up to 4K geometry, 8K textures and part-level refinement.",
+      "published_at": "2026-12-14T12:00:00Z",
+      "tags": [
+        "bytedance",
+        "3d-generation",
+        "models"
+      ],
+      "id": "bytedance-seed-releases-seed3d-3-0-with-component-level-refinement",
+      "added_at": "2026-12-15T05:33:40Z"
+    }
+  ],
+  "link": "archive_20270101_25em.json"
+}
