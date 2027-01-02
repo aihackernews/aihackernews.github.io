@@ -1,6 +1,108 @@
 {
   "records": [
     {
+      "title": "China's proposed AI law would protect open-source developers from liability",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+      "source": "The Decoder",
+      "summary": "China's sweeping draft AI law includes a provision shielding open-source developers from liability, a notable carve-out in a bill otherwise aimed at controlling risky AI systems.",
+      "published_at": "2027-01-02T11:21:22Z",
+      "tags": [
+        "china",
+        "ai-policy",
+        "open-source"
+      ],
+      "id": "china-s-proposed-ai-law-would-protect-open-source-developers-from-liability",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "url": "https://www.thehindubusinessline.com/news/world/us-restricts-chinas-access-to-ai-chips-following-nvidia-scandal/article71882730.ece",
+      "source": "The Hindu BusinessLine",
+      "summary": "Sweeping US legislation tightening curbs on Chinese access to advanced AI chip technology became law without President Trump's signature after he neither signed nor vetoed it before the January 1 deadline. The law requires chip tracking to prevent smuggling and tightens restrictions on chipmaking equipment exports to China.",
+      "published_at": "2027-01-02T06:05:21Z",
+      "tags": [
+        "export-controls",
+        "chips",
+        "china",
+        "policy"
+      ],
+      "id": "us-restricts-china-s-access-to-ai-chips-following-nvidia-scandal",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "Training a Small Language Model from Scratch on NVIDIA DGX Spark: Journey of a Father and His High School Son",
+      "url": "https://huggingface.co/blog/TOTS-SLM/tots-97m-from-scratch",
+      "source": "Hugging Face Blog",
+      "summary": "A father-and-son team trained a 97-million-parameter language model from scratch on a single NVIDIA DGX Spark, documenting the data, architecture and training choices along the way.",
+      "published_at": "2027-01-02T01:01:17Z",
+      "tags": [
+        "small-models",
+        "training",
+        "hugging-face"
+      ],
+      "id": "training-a-small-language-model-from-scratch-on-nvidia-dgx-spark-journey-of-a-fa",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "Some new Claude users in three states now face an age check — email first, then a selfie or ID through Persona",
+      "url": "https://aifrontierpost.com/articles/anthropic-claude-age-checks-persona-three-states-jan1/",
+      "source": "AI Frontier Post",
+      "summary": "From January 1, some people opening consumer Claude accounts in California, Colorado or New York may face an age check run by Persona before their first message, starting with email assessment and escalating to a selfie or government ID if needed.",
+      "published_at": "2027-01-02T00:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "age-verification",
+        "policy"
+      ],
+      "id": "some-new-claude-users-in-three-states-now-face-an-age-check-email-first-then-a-s",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "Fysics closes fifth round of 2026 for robot simulation",
+      "url": "https://mekawire.com/news/fysics-series-a2-fifth-funding-round-2026-robot-physics-engine-physx-founder-zhang-lihua-china-mobile-tender-amount-not-given-20270101",
+      "source": "MEKAWIRE",
+      "summary": "Shanghai-based Fysics said it closed a Series A2 round worth several hundred million yuan, its fifth funding round of 2026, for its robot physics-engine and simulation software.",
+      "published_at": "2027-01-01T16:53:53Z",
+      "tags": [
+        "funding",
+        "robotics",
+        "simulation",
+        "china"
+      ],
+      "id": "fysics-closes-fifth-round-of-2026-for-robot-simulation",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "Anthropic removes another data-collection tool from Claude amid privacy concerns, Axios reports",
+      "url": "https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/",
+      "source": "StockAnalysis",
+      "summary": "Anthropic disabled a second data-collection feature, internally named Glistening Summit, in its Claude desktop app two days after ending the Umber Finch fraud-prevention test, Axios reported. The tool examined graphics hardware and signs of automated use to build a device fingerprint.",
+      "published_at": "2027-01-01T14:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "privacy"
+      ],
+      "id": "anthropic-removes-another-data-collection-tool-from-claude-amid-privacy-concerns",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
+      "title": "LG Electronics to Unveil LG Onspire at CES 2027, Putting AI at the Heart of the Vehicle",
+      "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-vehicle/",
+      "source": "LG",
+      "summary": "LG will introduce LG Onspire at CES 2027, an umbrella identity for its AI Native Mobility Solutions connecting sensing, computing, connectivity, displays and a master agent to help automakers build vehicles around AI.",
+      "published_at": "2026-12-31T08:22:00Z",
+      "tags": [
+        "lg",
+        "vehicles",
+        "ces",
+        "agents"
+      ],
+      "id": "lg-electronics-to-unveil-lg-onspire-at-ces-2027-putting-ai-at-the-heart-of-the-v",
+      "added_at": "2027-01-02T11:35:36Z"
+    },
+    {
       "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
       "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
       "source": "MarkTechPost",
@@ -14353,105 +14455,7 @@
       ],
       "id": "google-opens-background-computer-use-to-free-gemini-mac-users",
       "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
-      "source": "Reuters",
-      "summary": "Anthropic, OpenAI and Meta said a Moscow software firm misused their AI products in a scheme to lure men from Africa, Asia and South America into fighting for Russia in Ukraine. The companies disrupted the deceptive recruitment operation, which promised noncombat roles and large bonuses.",
-      "published_at": "2026-12-15T18:00:00Z",
-      "tags": [
-        "safety",
-        "misuse",
-        "policy"
-      ],
-      "id": "russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "source": "The Decoder",
-      "summary": "Kling AI launched a preview of Kling 4.5, which generates 3-to-45-second videos from text or images in a single pass. It also produces stereo music, sound effects and lip-synced dialogue in dozens of languages.",
-      "published_at": "2026-12-15T17:31:38Z",
-      "tags": [
-        "video",
-        "models",
-        "kling"
-      ],
-      "id": "kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-p",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "OpenAI Solves Beal's Conjecture, The $1 Million Math Prize Problem",
-      "url": "https://officechai.com/ai/openai-beals-conjecture/?ref=aibalkan.ai",
-      "source": "OfficeChai",
-      "summary": "OpenAI released a paper and Lean formalization it says prove Beal's conjecture, a decades-old number theory problem carrying a $1 million prize. The same work includes a machine-checked proof of Fermat's Last Theorem as a special case.",
-      "published_at": "2026-12-15T12:00:00Z",
-      "tags": [
-        "openai",
-        "research",
-        "math"
-      ],
-      "id": "openai-solves-beal-s-conjecture-the-1-million-math-prize-problem",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Anthropic signs 15-year lease for $709.5M Sydney data centre",
-      "url": "https://growthengineer.ai/news/anthropic-signs-15-year-lease-for-709-5m-sydney-data-centre",
-      "source": "Growth Engineer",
-      "summary": "Anthropic signed a 15-year sole-tenant lease for Macquarie Technology's IC3 SuperWest data centre in Sydney, a build valued at about A$1.1 billion. Capacity will be delivered in three phases with billing starting in June 2027.",
-      "published_at": "2026-12-15T01:35:00Z",
-      "tags": [
-        "anthropic",
-        "data centers",
-        "infrastructure"
-      ],
-      "id": "anthropic-signs-15-year-lease-for-709-5m-sydney-data-centre",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "NetBox Labs Raises $85 Million Series C to Help Enterprises Manage Networks Strained by AI",
-      "url": "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/",
-      "source": "NetBox Labs",
-      "summary": "NetBox Labs raised over $85 million in Series C funding led by Lead Edge Capital, bringing total funding to $140 million. The company models networks and data centers so automation and AI agents can act on an accurate infrastructure record.",
-      "published_at": "2026-12-14T14:00:00Z",
-      "tags": [
-        "funding",
-        "infrastructure",
-        "data centers"
-      ],
-      "id": "netbox-labs-raises-85-million-series-c-to-help-enterprises-manage-networks-strai",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
-      "url": "https://siliconangle.com/2026/12/15/doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phishing/",
-      "source": "SiliconANGLE",
-      "summary": "Doppel raised a $150 million Series D led by 9Yards Capital, valuing the social-engineering defense platform at $1.25 billion. Its tools aim to protect people and AI agents from phishing, impersonation and fraud.",
-      "published_at": "2026-12-15T22:51:35Z",
-      "tags": [
-        "security",
-        "funding",
-        "agents"
-      ],
-      "id": "doppel-raises-150m-at-1-25b-valuation-to-protect-people-and-ai-agents-from-phish",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "AI agent swarm startup All Purpose raises $180M from prominent investors",
-      "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
-      "source": "SiliconANGLE",
-      "summary": "All Purpose raised $180 million across three rounds at a valuation above $1 billion, with NEA leading its Series A. The four-month-old startup builds coordinated teams of AI agents for enterprises and public institutions.",
-      "published_at": "2026-12-15T21:06:12Z",
-      "tags": [
-        "agents",
-        "funding",
-        "startups"
-      ],
-      "id": "ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors",
-      "added_at": "2026-12-16T05:33:48Z"
     }
   ],
-  "link": "archive_20270102_v1k8.json"
+  "link": "archive_20270102_fdi2.json"
 }
