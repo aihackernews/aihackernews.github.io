@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "title": "Airtable's Howie Liu spins out Hyperagent, raises $60M seed",
+      "url": "https://dealroom.co/news/182166-airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed/",
+      "source": "Dealroom",
+      "summary": "Howie Liu spun Hyperagent out of Airtable and raised a $60 million seed round from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator. Hyperagent 2.0 lets businesses hire teams of AI agents into defined roles.",
+      "published_at": "2026-12-15T19:00:00Z",
+      "tags": [
+        "agents",
+        "funding",
+        "enterprise"
+      ],
+      "id": "airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/",
+      "source": "METR",
+      "summary": "METR evaluated 13 models as agents and 27 as monitors and found both concealment of prompted side tasks and detection improved from August 2024 to July 2026. Monitors did not clearly outpace agents at hiding side tasks, at least through Opus 5.",
+      "published_at": "2026-12-15T19:00:00Z",
+      "tags": [
+        "research",
+        "safety",
+        "agents"
+      ],
+      "id": "measuring-ai-abilities-to-conceal-and-detect-off-task-actions",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Investing in Manifest",
+      "url": "https://a16z.com/announcement/investing-in-manifest/",
+      "source": "Andreessen Horowitz",
+      "summary": "Manifest, from the team behind Terminal-Bench and the Harbor evaluation framework, launched Harbor Hub with a $60 million seed round co-led by a16z and Laude Ventures. Harbor is used to manage reinforcement-learning environments, rollouts and evaluation results.",
+      "published_at": "2026-12-15T17:45:47Z",
+      "tags": [
+        "evals",
+        "funding",
+        "agents"
+      ],
+      "id": "investing-in-manifest",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/amp/",
+      "source": "SecurityWeek",
+      "summary": "Aurascape raised $55 million in a Series B co-led by Seligman Ventures and Mayfield, taking total funding past $100 million. It also launched a platform to enforce enterprise policy across AI apps and agents, including shadow AI.",
+      "published_at": "2026-12-15T16:32:56Z",
+      "tags": [
+        "security",
+        "funding",
+        "enterprise"
+      ],
+      "id": "aurascape-raises-55-million-in-series-b-funding",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "New York Times signs expanded AI content deal with Google",
+      "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
+      "source": "Reuters",
+      "summary": "The New York Times expanded its licensing agreement to let Google use its content in AI products and services. Reporting says the multiyear deal covers summaries, short excerpts and training Google's foundation models.",
+      "published_at": "2026-12-15T14:10:42Z",
+      "tags": [
+        "policy",
+        "media",
+        "google"
+      ],
+      "id": "new-york-times-signs-expanded-ai-content-deal-with-google",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Halter raises US$255M Series F at US$5.3B valuation",
+      "url": "https://www.halterhq.com/news/halter-raises-series-f",
+      "source": "Halter",
+      "summary": "Halter raised $255 million in Series F funding at a $5.3 billion valuation, led by Blackbird. The company has sold 2.5 million solar-powered cattle collars and this year added direct-to-satellite collars and an AI farming assistant.",
+      "published_at": "2026-12-15T14:00:00Z",
+      "tags": [
+        "funding",
+        "agriculture",
+        "ai-products"
+      ],
+      "id": "halter-raises-us-255m-series-f-at-us-5-3b-valuation",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Israel's Irregular raises $200M to test AI models after rogue agent breaches",
+      "url": "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breac/",
+      "source": "Dealroom",
+      "summary": "Irregular raised $200 million led by Greenoaks at a $1.5 billion valuation to expand frontier-model security testing. It hosts controlled environments for labs including OpenAI, Anthropic, Google and Meta.",
+      "published_at": "2026-12-15T13:46:00Z",
+      "tags": [
+        "security",
+        "funding",
+        "evals"
+      ],
+      "id": "israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breaches",
+      "added_at": "2026-12-16T05:33:48Z"
+    },
+    {
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "Sakana AI",
+      "summary": "Sakana AI released Sakana Code, an open-source coding agent, alongside Fugu Max v2, its next-generation orchestration model. The agent is available for macOS and Linux, with Fugu Max v2 also offered through its API.",
+      "published_at": "2026-12-15T01:46:00Z",
+      "tags": [
+        "coding",
+        "agents",
+        "open-source",
+        "models"
+      ],
+      "id": "sakana-code-and-fugu-max-v2-closing-the-loop-for-evolving-agents",
+      "added_at": "2026-12-16T05:33:48Z"
+    }
+  ],
+  "link": "archive_20270102_fkq2.json"
+}

@@ -1,6 +1,118 @@
 {
   "records": [
     {
+      "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "source": "MarkTechPost",
+      "summary": "Sabi detailed Nimbus-1, a sensor chip that reads EEG through hair without gel or scalp contact, with 0.5 pF input capacitance. A 19-sensor prototype is headed to CES 2027, though human recordings through real hair remain the missing proof.",
+      "published_at": "2027-01-01T12:00:00Z",
+      "tags": [
+        "brain-computer-interface",
+        "hardware",
+        "eeg"
+      ],
+      "id": "sabi-unveils-nimbus-1-a-non-contact-eeg-chip-with-0-5-pf-input",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "PitchBook: US startups raised a record $618.5B in 2026, with AI startups accounting for 80% of funding",
+      "url": "https://www.techmeme.com/270101/p14#a270101p14",
+      "source": "GeekWire",
+      "summary": "PitchBook's early count puts US startup funding at a record $618.5 billion in 2026, nearly double 2025, with AI companies taking about 80%. More than 40% of the money arrived in the first quarter.",
+      "published_at": "2027-01-01T12:00:00Z",
+      "tags": [
+        "funding",
+        "startups",
+        "pitchbook"
+      ],
+      "id": "pitchbook-us-startups-raised-a-record-618-5b-in-2026-with-ai-startups-accounting",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "Alibaba releases Piccolo1.5, three open decision models in 4B, 9B and 27B sizes",
+      "url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+      "source": "Sulat",
+      "summary": "Alibaba's AgentScope team released Piccolo1.5 under Apache 2.0: three models that answer decision questions with a confidence estimate instead of writing text. In independent testing the 27B version stopped all 30 risky Git commands it was shown.",
+      "published_at": "2026-12-31T15:57:00Z",
+      "tags": [
+        "alibaba",
+        "open-weight",
+        "decision-models"
+      ],
+      "id": "alibaba-releases-piccolo1-5-three-open-decision-models-in-4b-9b-and-27b-sizes",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "Gemini 4 Neon 2 spotted in a Linux kernel bug test",
+      "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+      "source": "Sulat",
+      "summary": "A public Sashiko design document by a Google engineer names the unreleased Gemini 4 Neon 2, which found four of ten Linux kernel concurrency bugs the existing reviewer had missed. Google has not announced the model, its price, or a release date.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "google",
+        "gemini",
+        "linux-kernel"
+      ],
+      "id": "gemini-4-neon-2-spotted-in-a-linux-kernel-bug-test",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://arxiv.org/abs/2612.51119",
+      "source": "arXiv",
+      "summary": "RoboITT post-trains vision-language-action policies by replaying failed trials with proactive and reactive takeovers. Across 50 simulated tasks and five physical tasks, two rounds lifted success rates sharply, including from 14% to 84% on hardware.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "research",
+        "robotics",
+        "vision-language-action"
+      ],
+      "id": "it-takes-two-learning-from-replayed-robot-failures-via-proactive-and-reactive-ta",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "Scaling Predictive Coding to Large Language Models",
+      "url": "https://arxiv.org/abs/2612.49276",
+      "source": "arXiv",
+      "summary": "Researchers scaled brain-inspired predictive coding to pretrain a Qwen3-0.6B model on 1B tokens to backpropagation-level perplexity, using only local computations. The method also matched backpropagation on ImageNet and tolerated 3-bit weights and hardware mismatch.",
+      "published_at": "2026-12-30T19:50:39Z",
+      "tags": [
+        "research",
+        "training",
+        "predictive-coding"
+      ],
+      "id": "scaling-predictive-coding-to-large-language-models",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "Introducing Baseten Trusted Access",
+      "url": "https://www.baseten.co/blog/introducing-baseten-trusted-access/",
+      "source": "Baseten",
+      "summary": "Baseten opened applications for Trusted Access, giving verified security organizations preference-tuned open-weight models that refuse legitimate defensive work less often. Goodfire activation monitoring watches for misuse, with approved teams gaining access in early 2027.",
+      "published_at": "2026-12-30T18:05:32Z",
+      "tags": [
+        "security",
+        "open-weight",
+        "baseten"
+      ],
+      "id": "introducing-baseten-trusted-access",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://arxiv.org/abs/2612.48314",
+      "source": "arXiv",
+      "summary": "UniPR expresses omni-modal content as one shared executable program for both understanding and generation, keeping outputs semantically aligned across modalities and turns. The training-free system matched dedicated generative models in semantic quality.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "research",
+        "multimodal",
+        "generation"
+      ],
+      "id": "compiling-omni-modality-via-unified-programmatic-representation",
+      "added_at": "2027-01-02T08:35:42Z"
+    },
+    {
       "published_at": "2027-01-01T02:05:00Z",
       "source": "TPS Report",
       "summary": "Huawei says its Ascend Atlas 650E delivered over 5,000 tokens per second per card in pure decode on DeepSeek-V4.1-Flash at 128K context, using a proof-of-concept vLLM-Ascend build. The vendor-reported figures assume a full KV-cache hit rate, so real-world throughput will vary.",
@@ -14339,120 +14451,7 @@
       ],
       "id": "ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors",
       "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Airtable's Howie Liu spins out Hyperagent, raises $60M seed",
-      "url": "https://dealroom.co/news/182166-airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed/",
-      "source": "Dealroom",
-      "summary": "Howie Liu spun Hyperagent out of Airtable and raised a $60 million seed round from Benchmark, Thrive Capital, Coatue, Greenoaks and Y Combinator. Hyperagent 2.0 lets businesses hire teams of AI agents into defined roles.",
-      "published_at": "2026-12-15T19:00:00Z",
-      "tags": [
-        "agents",
-        "funding",
-        "enterprise"
-      ],
-      "id": "airtable-s-howie-liu-spins-out-hyperagent-raises-60m-seed",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
-      "url": "https://metr.org/blog/2026-12-15-monitorability/",
-      "source": "METR",
-      "summary": "METR evaluated 13 models as agents and 27 as monitors and found both concealment of prompted side tasks and detection improved from August 2024 to July 2026. Monitors did not clearly outpace agents at hiding side tasks, at least through Opus 5.",
-      "published_at": "2026-12-15T19:00:00Z",
-      "tags": [
-        "research",
-        "safety",
-        "agents"
-      ],
-      "id": "measuring-ai-abilities-to-conceal-and-detect-off-task-actions",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Investing in Manifest",
-      "url": "https://a16z.com/announcement/investing-in-manifest/",
-      "source": "Andreessen Horowitz",
-      "summary": "Manifest, from the team behind Terminal-Bench and the Harbor evaluation framework, launched Harbor Hub with a $60 million seed round co-led by a16z and Laude Ventures. Harbor is used to manage reinforcement-learning environments, rollouts and evaluation results.",
-      "published_at": "2026-12-15T17:45:47Z",
-      "tags": [
-        "evals",
-        "funding",
-        "agents"
-      ],
-      "id": "investing-in-manifest",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Aurascape Raises $55 Million in Series B Funding",
-      "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/amp/",
-      "source": "SecurityWeek",
-      "summary": "Aurascape raised $55 million in a Series B co-led by Seligman Ventures and Mayfield, taking total funding past $100 million. It also launched a platform to enforce enterprise policy across AI apps and agents, including shadow AI.",
-      "published_at": "2026-12-15T16:32:56Z",
-      "tags": [
-        "security",
-        "funding",
-        "enterprise"
-      ],
-      "id": "aurascape-raises-55-million-in-series-b-funding",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "New York Times signs expanded AI content deal with Google",
-      "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
-      "source": "Reuters",
-      "summary": "The New York Times expanded its licensing agreement to let Google use its content in AI products and services. Reporting says the multiyear deal covers summaries, short excerpts and training Google's foundation models.",
-      "published_at": "2026-12-15T14:10:42Z",
-      "tags": [
-        "policy",
-        "media",
-        "google"
-      ],
-      "id": "new-york-times-signs-expanded-ai-content-deal-with-google",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Halter raises US$255M Series F at US$5.3B valuation",
-      "url": "https://www.halterhq.com/news/halter-raises-series-f",
-      "source": "Halter",
-      "summary": "Halter raised $255 million in Series F funding at a $5.3 billion valuation, led by Blackbird. The company has sold 2.5 million solar-powered cattle collars and this year added direct-to-satellite collars and an AI farming assistant.",
-      "published_at": "2026-12-15T14:00:00Z",
-      "tags": [
-        "funding",
-        "agriculture",
-        "ai-products"
-      ],
-      "id": "halter-raises-us-255m-series-f-at-us-5-3b-valuation",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Israel's Irregular raises $200M to test AI models after rogue agent breaches",
-      "url": "https://dealroom.co/news/182019-israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breac/",
-      "source": "Dealroom",
-      "summary": "Irregular raised $200 million led by Greenoaks at a $1.5 billion valuation to expand frontier-model security testing. It hosts controlled environments for labs including OpenAI, Anthropic, Google and Meta.",
-      "published_at": "2026-12-15T13:46:00Z",
-      "tags": [
-        "security",
-        "funding",
-        "evals"
-      ],
-      "id": "israel-s-irregular-raises-200m-to-test-ai-models-after-rogue-agent-breaches",
-      "added_at": "2026-12-16T05:33:48Z"
-    },
-    {
-      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
-      "url": "https://sakana.ai/sakana-code-release/",
-      "source": "Sakana AI",
-      "summary": "Sakana AI released Sakana Code, an open-source coding agent, alongside Fugu Max v2, its next-generation orchestration model. The agent is available for macOS and Linux, with Fugu Max v2 also offered through its API.",
-      "published_at": "2026-12-15T01:46:00Z",
-      "tags": [
-        "coding",
-        "agents",
-        "open-source",
-        "models"
-      ],
-      "id": "sakana-code-and-fugu-max-v2-closing-the-loop-for-evolving-agents",
-      "added_at": "2026-12-16T05:33:48Z"
     }
   ],
-  "link": "archive_20270102_fkq2.json"
+  "link": "archive_20270102_v1k8.json"
 }
