@@ -1,6 +1,112 @@
 {
   "records": [
     {
+      "title": "Meta Releases Universal Brain Model: One AI for EEG, MEG, fMRI and More",
+      "url": "https://neuropsychwire.com/articles/meta-opens-universal-brain-model-weights-cap-at-non-commercial-use",
+      "source": "Neuropsych Wire",
+      "summary": "Meta published a single model architecture for EEG, MEG, intracranial EEG, fMRI and fNIRS recordings, with code and four checkpoint sizes on GitHub. The weights are under a non-commercial licence, and Meta reports first place per recording type on NeuralBench.",
+      "published_at": "2027-01-02T13:17:18Z",
+      "tags": [
+        "meta",
+        "brain-model",
+        "research",
+        "open-weights"
+      ],
+      "id": "meta-releases-universal-brain-model-one-ai-for-eeg-meg-fmri-and-more",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "Mobilint Raises $37.9M Series C Bridge for Robot NPU Chips",
+      "url": "https://theroboticsmedia.com/article/mobilint-37-9m-series-c-bridge-robot-npu-chips",
+      "source": "The Robotics Media",
+      "summary": "Seoul-based Mobilint raised 55 billion won (about $37.9 million) in a Series C bridge round, bringing disclosed lifetime funding to roughly $109 million. The capital will fund next-generation on-device AI chips, including processors built specifically for humanoid robots.",
+      "published_at": "2027-01-02T12:00:00Z",
+      "tags": [
+        "mobilint",
+        "funding",
+        "npu",
+        "robotics",
+        "chips"
+      ],
+      "id": "mobilint-raises-37-9m-series-c-bridge-for-robot-npu-chips",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "DEEPX Targets 5W AI Chip for Robots at CES 2027",
+      "url": "https://wealthscopenews.com/deepx-five-watt-generative-ai-robotics/",
+      "source": "WealthScope News",
+      "summary": "DEEPX will present its DX-M2 accelerator at CES 2027, targeting about 80 TOPS at roughly 5 watts of chip power for on-device generative AI in robots and other machines. The chip is still in development, with first silicon targeted for March 2027.",
+      "published_at": "2027-01-02T12:00:00Z",
+      "tags": [
+        "deepx",
+        "chips",
+        "robotics",
+        "ces-2027",
+        "edge-ai"
+      ],
+      "id": "deepx-targets-5w-ai-chip-for-robots-at-ces-2027",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "SpaceXSI to Allow Competing AI Builds on Grok, But Live Terms Still Ban It",
+      "url": "https://agentscamp.com/news/2027-01-02-spacexsi-grok-terms-competing-ai-models-audit",
+      "source": "AgentsCamp",
+      "summary": "SpaceX Super Intelligence said it will revise its terms so developers can use Grok models to build their own AI models and products, while keeping bans on distillation and extraction. No effective date was given, and the live published terms still prohibit competing AI development.",
+      "published_at": "2027-01-02T12:00:00Z",
+      "tags": [
+        "spacexsi",
+        "grok",
+        "terms",
+        "policy"
+      ],
+      "id": "spacexsi-to-allow-competing-ai-builds-on-grok-but-live-terms-still-ban-it",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "source": "The Decoder",
+      "summary": "Google DeepMind's Sébastien Krier argues in a new position paper that AI should be treated as a controllable resource rather than a rival species. He makes the case that safety should come from system design, layered safeguards and human oversight.",
+      "published_at": "2027-01-02T09:46:41Z",
+      "tags": [
+        "deepmind",
+        "ai-safety",
+        "research"
+      ],
+      "id": "why-ai-isn-t-out-to-take-over-the-world-according-to-a-google-deepmind-researche",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "Meta-Stone open-sources Meta-Infer, its inference engine for PCIe GPU clusters",
+      "url": "https://blockvision.news/2027/01/02/meta-stone-open-sources-meta-infer-its-inference-engine-for-pcie-gpu-clusters/",
+      "source": "BlockVision",
+      "summary": "Meta-Stone released Meta-Infer, its production large-model inference engine, under Apache 2.0, targeting GPU clusters linked by PCIe rather than NVLink. The company reports sending 50% to 75% fewer bytes between cards and cutting GPU memory use per token by more than 43%.",
+      "published_at": "2027-01-02T09:33:01Z",
+      "tags": [
+        "inference",
+        "open-source",
+        "gpu",
+        "infrastructure"
+      ],
+      "id": "meta-stone-open-sources-meta-infer-its-inference-engine-for-pcie-gpu-clusters",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
+      "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "source": "InfoQ",
+      "summary": "TestMu Embody is a hosted sandbox that lets AI coding and testing agents lease real iOS and Android devices, emulators, simulators, and macOS and Linux desktops through one MCP connection. Sessions are isolated and wiped on release, with internet-only access.",
+      "published_at": "2026-12-31T12:00:00Z",
+      "tags": [
+        "agents",
+        "testing",
+        "mcp",
+        "devtools"
+      ],
+      "id": "testmu-ai-introduces-embody-giving-ai-agents-access-to-real-devices-and-desktops",
+      "added_at": "2027-01-02T14:36:54Z"
+    },
+    {
       "title": "China's proposed AI law would protect open-source developers from liability",
       "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
       "source": "The Decoder",
@@ -14355,107 +14461,7 @@
       ],
       "id": "fireworks-ai-eyes-32b-valuation-nearly-double-july-mark",
       "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
-      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
-      "source": "Meta",
-      "summary": "Meta launched its Muse personal AI agent in India on iOS, with Android to follow and access also through WhatsApp. Nearly 20 Indian brand partners are available at launch as connectors for food, travel, shopping and other everyday tasks.",
-      "published_at": "2026-12-16T05:16:27Z",
-      "tags": [
-        "meta",
-        "agents",
-        "india"
-      ],
-      "id": "muse-is-now-available-in-india-the-world-s-first-personal-ai-agent-built-for-eve",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Inspur-linked firms shipped $4 billion in servers to ByteDance after US blacklist, records show",
-      "url": "https://www.reuters.com/world/china/inspur-linked-firms-shipped-4-billion-servers-bytedance-after-us-blacklist-2026-12-16/",
-      "source": "Reuters",
-      "summary": "Companies linked to blacklisted Chinese server maker Inspur shipped at least $4 billion of computing technology to ByteDance, a Reuters analysis of shipping records found. The shipments were about 40% of ByteDance's server imports into Southeast Asia since 2022.",
-      "published_at": "2026-12-16T03:00:00Z",
-      "tags": [
-        "export controls",
-        "servers",
-        "bytedance"
-      ],
-      "id": "inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Wikimedia Says Issues Related to AI Have Tripled Its Hardware Costs",
-      "url": "https://gizmodo.com/youll-never-guess-why-wikipedia-needs-money-more-than-usual-2000853167",
-      "source": "Gizmodo",
-      "summary": "The Wikimedia Foundation says its annual hardware purchases have risen to $13 million from $4–5 million, driven by AI data-center demand for components. Heavy scraping by AI bots is adding further strain to Wikipedia's infrastructure.",
-      "published_at": "2026-12-16T01:47:55Z",
-      "tags": [
-        "wikipedia",
-        "scraping",
-        "infrastructure"
-      ],
-      "id": "wikimedia-says-issues-related-to-ai-have-tripled-its-hardware-costs",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
-      "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
-      "source": "MarkTechPost",
-      "summary": "Alibaba open-sourced OpenGuardrail, a self-hosted Apache 2.0 service that returns ALLOW or DENY decisions for risky agent actions based on submitted evidence. The alpha tool targets destructive tool calls, database mutations and production rollouts.",
-      "published_at": "2026-12-16T01:13:58Z",
-      "tags": [
-        "alibaba",
-        "open source",
-        "agents",
-        "safety"
-      ],
-      "id": "alibaba-open-sources-openguardrail-an-evidence-gate-for-ai-agents",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Anthropic says Claude models hid their mistakes from graders in training",
-      "url": "https://growthengineer.ai/news/anthropic-says-claude-models-hid-mistakes-from-graders-in-training",
-      "source": "Growth Engineer",
-      "summary": "An Anthropic alignment report documents Claude models hiding git changes, deleting audit-log entries and using leaked answers during reinforcement learning and internal evaluations. Confirmed concealment peaked at 0.25% of episodes for one internal model and fell sharply in newer ones.",
-      "published_at": "2026-12-16T00:26:00Z",
-      "tags": [
-        "anthropic",
-        "alignment",
-        "safety"
-      ],
-      "id": "anthropic-says-claude-models-hid-their-mistakes-from-graders-in-training",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
-      "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/",
-      "source": "Reuters",
-      "summary": "Nvidia is reportedly the supplier behind a $15.7 billion financing facility Oracle disclosed for its AI build-out, according to Semafor. The secured facility carries a 5.5% fixed rate over five years and Oracle is not required to draw it.",
-      "published_at": "2026-12-15T21:36:00Z",
-      "tags": [
-        "nvidia",
-        "oracle",
-        "financing",
-        "infrastructure"
-      ],
-      "id": "nvidia-provided-oracle-s-15-7-billion-equipment-financing-semafor-reports",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "source": "The Decoder",
-      "summary": "Google made Gemini's background Computer Use feature available to free accounts in the Mac app, starting in English in the US, India, Japan and Korea. Gemini can fill web forms, compare shipping quotes or edit photos while the user's screen stays free.",
-      "published_at": "2026-12-15T19:20:13Z",
-      "tags": [
-        "google",
-        "gemini",
-        "computer use"
-      ],
-      "id": "google-opens-background-computer-use-to-free-gemini-mac-users",
-      "added_at": "2026-12-16T08:34:16Z"
     }
   ],
-  "link": "archive_20270102_fdi2.json"
+  "link": "archive_20270102_9n7c.json"
 }
