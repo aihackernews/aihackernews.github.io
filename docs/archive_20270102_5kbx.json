@@ -1,0 +1,108 @@
+{
+  "records": [
+    {
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble/",
+      "source": "OpenAI",
+      "summary": "An OpenAI essay argues that even a superintelligent advisor cannot efficiently direct every human decision, because communicating granular advice costs time and attention. It calls the remaining space for human discretion the judgement bubble and says it will keep practical expertise valuable.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "openai",
+        "superintelligence",
+        "economics",
+        "human agency"
+      ],
+      "id": "the-judgement-bubble",
+      "added_at": "2026-12-16T11:35:26Z"
+    },
+    {
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "source": "Anthropic",
+      "summary": "Anthropic reports about 43,000 Claude agents running concurrently on its most-used internal platform in October, versus roughly 5,300 employees, with most agents working in teams of 10 or more. Larger teams mainly reached results faster rather than necessarily better.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agents",
+        "research"
+      ],
+      "id": "evidence-from-scaling-agents-at-anthropic",
+      "added_at": "2026-12-16T11:35:26Z"
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "source": "Hugging Face",
+      "summary": "Hugging Face released Diffusers.js in preview, a JavaScript library running eight diffusion model families locally in the browser via WebGPU, with no server or API key. It covers image generation and editing, Wan 2.1 video, and ACE-Step 1.5 music.",
+      "published_at": "2026-12-15T12:00:00Z",
+      "tags": [
+        "hugging face",
+        "diffusers",
+        "webgpu",
+        "open source"
+      ],
+      "id": "introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser",
+      "added_at": "2026-12-16T11:35:26Z"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "source": "Microsoft Research",
+      "summary": "Microsoft researchers found weight edits affecting only 0.04-0.39% of stored values that removed refusal behavior from two Qwen models while largely preserving benchmark performance. A training-based defense still left critical flaws in most useful-looking answers to harmful requests.",
+      "published_at": "2026-12-14T17:01:03Z",
+      "tags": [
+        "microsoft",
+        "ai safety",
+        "open weights",
+        "alignment"
+      ],
+      "id": "small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-pe",
+      "added_at": "2026-12-16T11:35:26Z"
+    },
+    {
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://arxiv.org/abs/2612.18501v1",
+      "source": "arXiv",
+      "summary": "The benchmark sets autonomous agents 50 physics research tasks, including 41 open problems, each with programmatic verification against literature references. Across 1,200 runs, agents advanced beyond references on 30 of 41 open problems, yielding 35 independently verified new results per the authors.",
+      "published_at": "2026-12-11T13:36:29Z",
+      "tags": [
+        "research",
+        "benchmarks",
+        "agents",
+        "physics"
+      ],
+      "id": "openphysics-bench-measuring-autonomous-ai-research-at-the-frontier-of-physics",
+      "added_at": "2026-12-16T11:35:26Z"
+    },
+    {
+      "title": "Encore Raises $7M to Help AI Coding Agents Safely Ship to Production in Your Own Cloud",
+      "url": "https://theaiinsider.tech/2026/12/16/encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud/",
+      "source": "The AI Insider",
+      "summary": "Stockholm-based Encore raised about $7 million in Seed+ funding led by DIG Ventures and released an open-source Cloud SDK. Its platform lets AI coding agents build and deploy distributed systems into a customer's own AWS or Google Cloud account.",
+      "published_at": "2026-12-16T07:48:35Z",
+      "tags": [
+        "funding",
+        "coding agents",
+        "cloud"
+      ],
+      "id": "encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own",
+      "added_at": "2026-12-16T08:34:16Z"
+    },
+    {
+      "title": "Fireworks AI eyes $32B valuation, nearly double July mark",
+      "url": "https://dealroom-landing-page.pages.dev/news/182237-fireworks-ai-eyes-32b-valuation-nearly-double-july-mark/",
+      "source": "Dealroom",
+      "summary": "Fireworks AI is reportedly in talks for a round led by Atreides and Valor that would value the open-source model inference company at roughly $32 billion. That would be about 80% above its July valuation, with no round size disclosed.",
+      "published_at": "2026-12-16T05:21:38Z",
+      "tags": [
+        "funding",
+        "inference",
+        "open source"
+      ],
+      "id": "fireworks-ai-eyes-32b-valuation-nearly-double-july-mark",
+      "added_at": "2026-12-16T08:34:16Z"
+    }
+  ],
+  "link": "archive_20270102_9n7c.json"
+}

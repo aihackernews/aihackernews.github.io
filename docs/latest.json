@@ -1,6 +1,114 @@
 {
   "records": [
     {
+      "title": "Goldman Sachs report: AI infrastructure boom shifts to private credit",
+      "url": "https://www.newkerala.com/news/b/ai-infrastructure-boom-drives-shift-towards-private-credit-724.htm",
+      "source": "NewKerala / ANI",
+      "summary": "A Goldman Sachs report says private credit, sovereign wealth funds and pension funds are increasingly financing AI data centres, including new GPU-backed lending models. It frames the AI buildout as outgrowing traditional bank lending and public markets.",
+      "published_at": "2027-01-02T15:15:15Z",
+      "tags": [
+        "ai-infrastructure",
+        "data-centers",
+        "private-credit",
+        "goldman-sachs",
+        "financing"
+      ],
+      "id": "goldman-sachs-report-ai-infrastructure-boom-shifts-to-private-credit",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "Grok 5 Beta Expands From 1,000 to 10,000 Users",
+      "url": "https://teslanorth.com/2027/01/02/grok-5-beta-expands-10000-users/",
+      "source": "TeslaNorth",
+      "summary": "Elon Musk said the Grok 5 beta is expanding tenfold, from 1,000 to 10,000 users, one day after launch, with bug fixes landing several times a day. No general-availability date was given, and API access remains limited to selected enterprise teams.",
+      "published_at": "2027-01-02T14:45:32Z",
+      "tags": [
+        "grok-5",
+        "xai",
+        "models",
+        "beta"
+      ],
+      "id": "grok-5-beta-expands-from-1-000-to-10-000-users",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "Pentagon's AI office signed a no-bid SpaceX deal worth up to $2.84 billion, but has not said what it is buying",
+      "url": "https://techinbrief.com/news/pentagon-spacex-no-bid-deal-284-billion-ai-office/",
+      "source": "TechInBrief",
+      "summary": "Federal records show the Pentagon's AI office signed a non-competitive experimental agreement with SpaceX in September that could reach $2.84 billion by 2031 if every option is exercised, with only $20 million committed so far. Neither the Pentagon nor SpaceX has said what the agreement is buying.",
+      "published_at": "2027-01-02T12:00:00Z",
+      "tags": [
+        "pentagon",
+        "spacex",
+        "ai-policy",
+        "contracts"
+      ],
+      "id": "pentagon-s-ai-office-signed-a-no-bid-spacex-deal-worth-up-to-2-84-billion-but-ha",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "EU Commission prepares copyright review for AI training, but no draft is published",
+      "url": "https://theopenfrontier.org/ledger/eu-copyright-review-ai-training/",
+      "source": "The Open Frontier",
+      "summary": "The Financial Times reported the European Commission is preparing a targeted copyright review to improve creators' bargaining power with AI companies over training data. Official records confirm a Q2 2027 work-programme item, but no draft text or new obligation exists yet.",
+      "published_at": "2027-01-02T12:00:00Z",
+      "tags": [
+        "eu",
+        "copyright",
+        "ai-training",
+        "policy"
+      ],
+      "id": "eu-commission-prepares-copyright-review-for-ai-training-but-no-draft-is-publishe",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "Agent Performance Varies Drastically by Harness",
+      "url": "https://huggingface.co/blog/AlElG/agent-performance-varies-drastically-by-harness",
+      "source": "Hugging Face Blog",
+      "summary": "A Hugging Face community analysis of 21 coding-agent harnesses across seven models found rankings swing sharply by model, with seven harnesses reaching the top five for one model and the bottom five for another. It argues harness benchmarks should report per-model pass rates rather than relying on overall rankings.",
+      "published_at": "2027-01-02T03:00:14Z",
+      "tags": [
+        "coding-agents",
+        "benchmarks",
+        "hugging-face",
+        "research"
+      ],
+      "id": "agent-performance-varies-drastically-by-harness",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source": "AWS Machine Learning Blog",
+      "summary": "SageMaker's automated inference-recommendation jobs can now benchmark LLM serving configurations on a temporary node inside your own EKS-orchestrated HyperPod cluster, returning ranked, deployment-ready Kubernetes manifests.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "aws",
+        "sagemaker",
+        "inference",
+        "llm-serving",
+        "hyperpod"
+      ],
+      "id": "amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-avail",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning Blog",
+      "summary": "AWS shows how unattended coding agents get governed model access via short-lived, revocable OAuth 2.0 client-credentials machine identities through Bedrock AgentCore gateway inference targets, with no browser sign-in and no Bedrock credentials in the agent itself.",
+      "published_at": "2026-12-30T12:00:00Z",
+      "tags": [
+        "aws",
+        "bedrock",
+        "agentcore",
+        "coding-agents",
+        "identity"
+      ],
+      "id": "no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentco",
+      "added_at": "2027-01-02T17:37:49Z"
+    },
+    {
       "title": "Meta Releases Universal Brain Model: One AI for EEG, MEG, fMRI and More",
       "url": "https://neuropsychwire.com/articles/meta-opens-universal-brain-model-weights-cap-at-non-commercial-use",
       "source": "Neuropsych Wire",
@@ -14358,110 +14466,7 @@
       ],
       "id": "ai-startup-mistral-receives-france-guarantee-for-229-million-infrastructure-loan",
       "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble/",
-      "source": "OpenAI",
-      "summary": "An OpenAI essay argues that even a superintelligent advisor cannot efficiently direct every human decision, because communicating granular advice costs time and attention. It calls the remaining space for human discretion the judgement bubble and says it will keep practical expertise valuable.",
-      "published_at": "2026-12-15T12:00:00Z",
-      "tags": [
-        "openai",
-        "superintelligence",
-        "economics",
-        "human agency"
-      ],
-      "id": "the-judgement-bubble",
-      "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "Evidence from scaling agents at Anthropic",
-      "url": "https://www.anthropic.com/institute/scaling-agents",
-      "source": "Anthropic",
-      "summary": "Anthropic reports about 43,000 Claude agents running concurrently on its most-used internal platform in October, versus roughly 5,300 employees, with most agents working in teams of 10 or more. Larger teams mainly reached results faster rather than necessarily better.",
-      "published_at": "2026-12-15T12:00:00Z",
-      "tags": [
-        "anthropic",
-        "claude",
-        "agents",
-        "research"
-      ],
-      "id": "evidence-from-scaling-agents-at-anthropic",
-      "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face",
-      "summary": "Hugging Face released Diffusers.js in preview, a JavaScript library running eight diffusion model families locally in the browser via WebGPU, with no server or API key. It covers image generation and editing, Wan 2.1 video, and ACE-Step 1.5 music.",
-      "published_at": "2026-12-15T12:00:00Z",
-      "tags": [
-        "hugging face",
-        "diffusers",
-        "webgpu",
-        "open source"
-      ],
-      "id": "introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser",
-      "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
-      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-      "source": "Microsoft Research",
-      "summary": "Microsoft researchers found weight edits affecting only 0.04-0.39% of stored values that removed refusal behavior from two Qwen models while largely preserving benchmark performance. A training-based defense still left critical flaws in most useful-looking answers to harmful requests.",
-      "published_at": "2026-12-14T17:01:03Z",
-      "tags": [
-        "microsoft",
-        "ai safety",
-        "open weights",
-        "alignment"
-      ],
-      "id": "small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-pe",
-      "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-      "url": "https://arxiv.org/abs/2612.18501v1",
-      "source": "arXiv",
-      "summary": "The benchmark sets autonomous agents 50 physics research tasks, including 41 open problems, each with programmatic verification against literature references. Across 1,200 runs, agents advanced beyond references on 30 of 41 open problems, yielding 35 independently verified new results per the authors.",
-      "published_at": "2026-12-11T13:36:29Z",
-      "tags": [
-        "research",
-        "benchmarks",
-        "agents",
-        "physics"
-      ],
-      "id": "openphysics-bench-measuring-autonomous-ai-research-at-the-frontier-of-physics",
-      "added_at": "2026-12-16T11:35:26Z"
-    },
-    {
-      "title": "Encore Raises $7M to Help AI Coding Agents Safely Ship to Production in Your Own Cloud",
-      "url": "https://theaiinsider.tech/2026/12/16/encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own-cloud/",
-      "source": "The AI Insider",
-      "summary": "Stockholm-based Encore raised about $7 million in Seed+ funding led by DIG Ventures and released an open-source Cloud SDK. Its platform lets AI coding agents build and deploy distributed systems into a customer's own AWS or Google Cloud account.",
-      "published_at": "2026-12-16T07:48:35Z",
-      "tags": [
-        "funding",
-        "coding agents",
-        "cloud"
-      ],
-      "id": "encore-raises-7m-to-help-ai-coding-agents-safely-ship-to-production-in-your-own",
-      "added_at": "2026-12-16T08:34:16Z"
-    },
-    {
-      "title": "Fireworks AI eyes $32B valuation, nearly double July mark",
-      "url": "https://dealroom-landing-page.pages.dev/news/182237-fireworks-ai-eyes-32b-valuation-nearly-double-july-mark/",
-      "source": "Dealroom",
-      "summary": "Fireworks AI is reportedly in talks for a round led by Atreides and Valor that would value the open-source model inference company at roughly $32 billion. That would be about 80% above its July valuation, with no round size disclosed.",
-      "published_at": "2026-12-16T05:21:38Z",
-      "tags": [
-        "funding",
-        "inference",
-        "open source"
-      ],
-      "id": "fireworks-ai-eyes-32b-valuation-nearly-double-july-mark",
-      "added_at": "2026-12-16T08:34:16Z"
     }
   ],
-  "link": "archive_20270102_9n7c.json"
+  "link": "archive_20270102_5kbx.json"
 }
